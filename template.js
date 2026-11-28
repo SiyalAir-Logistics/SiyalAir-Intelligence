@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR PROPOSES 35%",
-        "titleBlue": "TARIFFS",
-        "footerSummary": "USTR targets 14 global trading partners under Section 301, threatening duties up to 35% on major freight flows."
+        "titleWhite": "NVIDIA HALTS ASIAN",
+        "titleBlue": "SHIPMENTS",
+        "footerSummary": "Nvidia freezes Asian AI server exports as US trade restrictions tighten cross-border technology flows and airfreight lanes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TRADE: USTR PROPOSES 35% TARIFFS",
+            "heading": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
             "paragraphs": [
-                "The Office of the United States Trade Representative has initiated formal Section 301 investigations targeting 14 major trading partners, introducing proposed tariff penalties reaching up to 35%. The regulatory action focuses on bilateral trade imbalances, state-subsidized manufacturing, and digital service tax practices across key import corridors. Importers face imminent tariff adjustments across industrial components, automotive assemblies, and cross-border consumer goods.",
-                "B2B procurement leaders must immediately review tariff classifications and recalculate landed costs across affected international trade lanes. The risk of supply chain friction requires organizations to assess alternative manufacturing origins and prepare bonded warehousing strategies before official comment periods conclude."
+                "Nvidia has abruptly halted scheduled server shipments to multiple Asian hubs following newly expanded US export enforcement directives targeting high-density computing clusters. The regulatory intervention has grounded high-value transpacific airfreight blocks and stalled processing at primary freight consolidators. Specialized semiconductor supply chains face immediate border holdups across key transshipment gateways.",
+                "Enterprise logistics planners must immediately re-audit trade compliance classifications and anticipate severe route reallocation. Logistics teams relying on air charter space must hedge against abrupt booking cancellations and stranded equipment liabilities."
             ],
             "imageUrl": "",
-            "nextUpTease": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
+            "nextUpTease": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_us_trading_partners_in_section_301_investigation",
-                "Published: 2026-11-27T14:30:00Z",
+                "Source: https://theloadstar.com/nvidia-halts-server-shipments-to-asian-markets-as-new-us-export-rules-bite",
+                "Published: 2026-11-26T16:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
+            "heading": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
             "paragraphs": [
-                "WiseTech Global has formally approached 16 top-tier freight forwarders with mandatory migration terms to transition enterprise users to its revised CargoWise commercial structure. The software overhaul precedes a sweeping platform-wide artificial intelligence fee mandate set for implementation across international logistics intermediaries. Major forwarding networks operating high-volume forwarding workflows face substantial contractual adjustments.",
-                "Freight forwarding executives must audit software licensing overhead against projected operational gains to protect tight forwarding margins. Evaluating digital ecosystem alternatives and negotiating customized enterprise usage tiers will be vital to prevent unanticipated operating cost inflation."
+                "Pre-holiday staff reductions across trucking, warehousing, and logistics assembly facilities have surged past 7.6K workers as industrial volumes contract. Freight brokerages and domestic motor carriers continue to right-size operational headcounts to withstand sustained freight margin compression. The contraction reflects disciplined capacity shedding across regional fulfillment centers prior to year-end audits.",
+                "Shippers face potential carrier insolvency risks and unexpected spot linehaul service cancellations across secondary freight lanes. Procurement heads must monitor broker financial liquidity and fortify core carrier commitments to preserve transit consistency."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
+            "nextUpTease": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
             "tags": [
-                "Source: https://theloadstar.com/wisetech-targets-big-forwarders-for-cargowise-price-switch-ahead-of-ai-fee",
-                "Published: 2026-11-27T11:15:00Z",
+                "Source: https://www.freightwaves.com/news/pre-holiday-layoffs-hit-over-7600-workers-in-trucking-logistics-manufacturing",
+                "Published: 2026-11-27T18:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
+            "heading": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
             "paragraphs": [
-                "C.H. Robinson has entered into a definitive agreement to acquire freight brokerage competitor RXO in a landmark $5.8B cash-and-stock consolidation. The multi-billion transaction absorbs extensive last-mile and expedited linehaul capabilities into the largest freight brokerage infrastructure network in North America. The combined entity creates unprecedented market density across domestic truckload and contract brokerage operations.",
-                "Shippers face an increasingly concentrated 3PL brokerage environment that could constrain spot market competitive bidding. Logistics managers must diversify carrier supplier panels and maintain secondary brokerage relationships to preserve negotiation leverage across critical domestic freight lanes."
+                "Total US rail traffic advanced 4.7% week-over-week as domestic and international intermodal volumes posted an aggressive 8.3% expansion. Heightened import throughput at coastal ports paired with shifting inland freight conversions continues to strain rail container depots. Major Class I railroads are deploying additional locomotive capacity across key Midwestern hub corridors.",
+                "Logistics managers are re-evaluating truckload allocations in favor of cost-efficient intermodal routing to beat rising over-the-road contract baselines. Supply chain directors must secure drayage power in advance to avoid chassis surcharges and inland ramp demurrage."
             ],
             "imageUrl": "",
-            "nextUpTease": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
+            "nextUpTease": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/c_h_robinson_agrees_to_acquire_rxo_in_5_8_billion_cash_and_stock_deal",
-                "Published: 2026-11-27T16:00:00Z",
+                "Source: https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-47-as-intermodal-surges-83",
+                "Published: 2026-11-27T17:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
+            "heading": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
             "paragraphs": [
-                "Ocean carriers have instituted fresh peak season surcharges on key deepsea lanes, driving spot rates on Asia-to-Mediterranean services upward while transpacific rates stabilize. Container lines including CMA CGM, MSC, and Hapag-Lloyd are enforcing rate hikes to counter persistent port congestion and equipment shortages. Shippers face immediate rate increases on high-demand westbound voyages originating out of primary Asian manufacturing terminals.",
-                "Supply chain directors must balance spot market vulnerability against restrictive annual contract allocations to secure urgent pre-holiday vessel bookings. Establishing flexible transshipment routing through alternative Mediterranean gateways can mitigate punitive vessel delays and excessive demurrage surcharges."
+                "Coordinated air traffic controller walkouts across Li\u00e8ge and Brussels cargo hubs have severely paralyzed European ecommerce airfreight flows ahead of Black Friday retail delivery deadlines. Scheduled freighter arrivals were forced into holding patterns or diverted across regional gateways, creating severe ramp gridlock. Ground handlers report backlogged sorting facilities across major European parcel sorting centers.",
+                "Airfreight forwarders must reroute priority cargo through secondary hubs in Germany and the Netherlands to bypass stranded airport terminals. The diversion adds high linehaul trucking surcharges and compounds customs documentation delays across cross-border freight routes."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
+            "nextUpTease": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
             "tags": [
-                "Source: https://theloadstar.com/container-spot-rates-set-to-rise-as-carriers-launch-peak-season-surcharges",
-                "Published: 2026-11-27T13:45:00Z",
+                "Source: https://theloadstar.com/air-traffic-strike-disrupts-liege-and-brussels-cargo-ahead-of-black-friday",
+                "Published: 2026-11-27T14:05:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
+            "heading": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
             "paragraphs": [
-                "Pure car and truck carrier operator Sallaum Lines has secured a two-year shipping contract extension valued at $60M with a major American vehicle manufacturer. The maritime deployment commits dual-fuel liquefied natural gas vessels across transatlantic automotive ro-ro corridors to satisfy strict sustainability criteria. Automotive roll-on roll-off capacity remains tightly allocated across key North American and European deepsea ports.",
-                "Automotive supply chain managers face severe long-term roll-on roll-off vessel capacity constraints and elevated charter rate baselines. Securing multi-year ro-ro volume commitments is now critical to ensure export scheduling integrity and insulate OEM margins from spot charter volatility."
+                "J.B. Hunt and competing Class I railroads have formally urged the Surface Transportation Board to block the proposed Union Pacific Norfolk Southern merger. Intermodal operators argue the transaction creates uncompetitive network chokeholds and threatens reciprocal switching access across key Mississippi gateways. Regulatory filings emphasize risks to cross-border Mexican manufacturing corridors.",
+                "Corporate shippers face potential lane consolidations that could eliminate multi-carrier competition across transcontinental freight routes. Logistics executives must evaluate secondary intermodal partnerships to hedge against reduced service frequency and rising long-term accessorial fees."
             ],
             "imageUrl": "",
-            "nextUpTease": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
+            "nextUpTease": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
             "tags": [
-                "Source: https://splash247.com/sallaum-lines-seals-60m-us-shipping-deal",
-                "Published: 2026-11-27T10:20:00Z",
+                "Source: https://www.joc.com/article/rail-rivals-seek-sweeping-intermodal-concessions-over-up-ns-merger",
+                "Published: 2026-11-27T15:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
+            "heading": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
             "paragraphs": [
-                "Fast-fashion retailer Shein recorded a 6% European revenue contraction following the aggressive rollout of customs de minimis compliance reforms and cross-border administrative duties. The European Union regulatory framework has dramatically increased unit processing fees and customs inspection times for direct-to-consumer parcels. Cross-border airfreight consolidators are adjusting volume routing models to absorb heightened scrutiny at destination sorting hubs.",
-                "Cross-border ecommerce operators must restructure cross-border direct-injection supply chains toward centralized customs clearance points to manage clearance delays. Shifting toward localized fulfillment centers within the European single market provides a critical buffer against mounting customs fees."
+                "Transnet Port Terminals has enacted a formal freeze on container cargo dues across commercial ports to mitigate ongoing landside turnaround delays. Severe equipment unreliability and persistent vessel waiting times at Durban and Cape Town continue to disrupt regional shipping schedules. Liner operators maintain selective port omissions to bypass terminal congestion.",
+                "BCOs operating along Southern African trade routes face erratic lead times and elevated vessel congestion surcharges despite the tariff freeze. Exporters must buffer safety inventory levels and contract alternate bonded logistics hubs to maintain delivery commitments."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
+            "nextUpTease": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
             "tags": [
-                "Source: https://www.freightwaves.com/news/shein-feels-impact-of-eu-import-fees-as-revenue-slides-6",
-                "Published: 2026-11-27T09:15:00Z",
+                "Source: https://splash247.com/south-africa-freezes-container-cargo-dues",
+                "Published: 2026-11-28T08:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
+            "heading": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
             "paragraphs": [
-                "Ocean freight benchmarking firm Xeneta has officially launched European trading for four new container freight rate futures contracts across key transpacific and transatlantic routes. The derivative instruments allow BCOs, forwarders, and ocean carriers to hedge severe spot market rate volatility and protect operating margins against sudden lane shifts. Rate fluctuations have intensified as geopolitical reroutings and vessel bottlenecks continually disrupt global ocean capacity.",
-                "Logistics procurement teams can leverage structured freight futures to lock in transport budgets and hedge against sudden peak season rate spikes. Integrating financial derivatives into container procurement programs enables shippers to transition from reactive spot bidding to sophisticated freight rate risk hedging."
+                "Thailand-based Precious Shipping has finalized new joint-venture agreements in Singapore and Malaysia to acquire 5 dry bulk vessels for regional industrial deployment. The fleet expansion targets rising demand for raw mineral and agricultural transport across expanding intra-Asian maritime corridors. Bulk carrier availability remains tight across Southeast Asian dry bulk lanes.",
+                "Industrial commodity shippers face firming charter rate environments and tightening handymax vessel availability. Supply chain managers must secure medium-term contract coverage to protect bulk export economics against charter market volatility."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.joc.com/article/xeneta-container-rate-futures-now-trading-in-europe",
-                "Published: 2026-11-27T15:10:00Z",
+                "Source: https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree",
+                "Published: 2026-11-28T07:45:00Z",
                 "Status: Audited & True"
             ]
         }

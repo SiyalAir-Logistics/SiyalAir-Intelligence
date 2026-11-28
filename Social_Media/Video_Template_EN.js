@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 NATIONS WITH SECTION 301 TARIFFS",
+        "hookTitle": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: USTR PROPOSES 35% TARIFFS",
-                "teaserTitle": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
+                "headline": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
+                "teaserTitle": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative opened Section three oh one investigations against fourteen nations proposing tariffs up to thirty-five percent. Shippers face immediate duty increases across major industrial and consumer import corridors."
+                "narration_line": "Nvidia has suspended advanced artificial intelligence server shipments across Asian markets following new United States export restrictions. Shippers face sudden airfreight capacity cancellations and complex compliance screening along transpacific corridors."
             },
             {
                 "slide_index": 2,
-                "headline": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
-                "teaserTitle": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
+                "headline": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+                "teaserTitle": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "WiseTech Global approached sixteen top freight forwarders to switch CargoWise pricing ahead of mandatory artificial intelligence fees. Forwarding networks must adjust operating budgets to absorb significant digital licensing cost increases."
+                "narration_line": "Pre-holiday operational cutbacks have triggered more than seven thousand six hundred layoffs across domestic trucking and logistics networks. Fleet operators are liquidating excess assets to absorb persistent rate depression and declining contract freight volumes."
             },
             {
                 "slide_index": 3,
-                "headline": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
+                "headline": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+                "teaserTitle": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "C H Robinson agreed to acquire rival RXO in a five point eight billion dollar transaction. The deal creates North America's largest freight brokerage network, concentrating market pricing power."
+                "narration_line": "United States rail intermodal volume surged eight point three percent this week as total carloads expanded by four point seven percent. Shippers are aggressively shifting dry van freight to domestic rail ramps to capture intermodal cost savings."
             },
             {
                 "slide_index": 4,
-                "headline": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
-                "teaserTitle": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
+                "headline": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+                "teaserTitle": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Ocean carriers launched new peak season surcharges lifting Asia to Mediterranean container spot rates. Shippers must secure premium bookings to bypass worsening terminal delays and equipment deficits."
+                "narration_line": "Industrial labor strikes across Brussels and Li\u00e8ge airports have paralyzed scheduled freighter operations ahead of Black Friday ecommerce peak. Air cargo forwarders are rerouting urgent consignments through neighboring European airports to avoid critical ground delays."
             },
             {
                 "slide_index": 5,
-                "headline": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
-                "teaserTitle": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
+                "headline": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+                "teaserTitle": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Sallaum Lines secured a two-year sixty million dollar shipping extension with a major American automaker. Specialized vehicle carrier space remains critically tight across transatlantic roll-on roll-off trade lanes."
+                "narration_line": "Major rail competitors and J.B. Hunt have petitioned federal regulators to reject the proposed Union Pacific Norfolk Southern merger. Intermodal carriers warn that consolidating eastern and western rail networks will severely diminish competitive corridor pricing."
             },
             {
                 "slide_index": 6,
-                "headline": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
-                "teaserTitle": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
+                "headline": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+                "teaserTitle": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Shein reported a six percent European revenue drop following strict customs de minimis compliance crackdowns. Parcel consolidators face longer border clearance checks and escalating European import handling fees."
+                "narration_line": "South African port authorities have frozen container cargo dues to protect maritime export flows amid worsening terminal congestion. Ocean carriers continue to evaluate selective port omission charges to manage vessel turnaround times along regional routes."
             },
             {
                 "slide_index": 7,
-                "headline": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
-                "teaserTitle": "",
+                "headline": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Xeneta launched four ocean container freight rate futures contracts across European financial exchanges. Importers can now hedge volatile ocean shipping rates and protect critical container freight budgets."
+                "narration_line": "Precious Shipping has finalized agreements to acquire five dry bulk vessels through international joint ventures in Singapore and Malaysia. The transaction strengthens dry bulk capacity as global charter markets recalibrate around shifting industrial trade routes."
             },
             {
                 "slide_index": 8,

@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: USTR PROPOSES 35% TARIFFS",
-                "teaserTitle": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
-                "visual_caption": "The USTR launched Section 301 investigations against 14 nations proposing tariffs up to 35%. Shippers face immediate duty increases across major industrial and consumer import corridors."
+                "headline": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
+                "teaserTitle": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+                "visual_caption": "Nvidia has suspended advanced AI server shipments across Asian markets following new US export restrictions. Shippers face sudden airfreight capacity cancellations and complex compliance screening along transpacific corridors."
             },
             {
                 "slide_index": 2,
-                "headline": "SOFTWARE: WISETECH OVERHAULS PRICING MODEL",
-                "teaserTitle": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
-                "visual_caption": "WiseTech Global approached 16 top forwarders to switch CargoWise pricing ahead of mandatory AI fees. Forwarding networks must adjust operating budgets to absorb significant digital licensing cost increases."
+                "headline": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+                "teaserTitle": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+                "visual_caption": "Pre-holiday operational cutbacks have triggered over 7.6K layoffs across domestic trucking and logistics networks. Fleet operators are liquidating excess assets to absorb persistent rate depression and declining contract freight volumes."
             },
             {
                 "slide_index": 3,
-                "headline": "ACQUISITIONS: CH ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
-                "visual_caption": "C.H. Robinson agreed to acquire rival RXO in a $5.8B cash-and-stock consolidation. The deal creates North America's largest freight brokerage network, concentrating market pricing power."
+                "headline": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+                "teaserTitle": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+                "visual_caption": "US rail intermodal volume surged 8.3% this week as total carloads expanded by 4.7%. Shippers are aggressively shifting dry van freight to domestic rail ramps to capture intermodal cost savings."
             },
             {
                 "slide_index": 4,
-                "headline": "OCEAN: CARRIERS PUSH PEAK SEASON SURCHARGES",
-                "teaserTitle": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
-                "visual_caption": "Ocean carriers launched new peak season surcharges lifting Asia to Mediterranean container spot rates. Shippers must secure premium bookings to bypass worsening terminal delays and equipment deficits."
+                "headline": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+                "teaserTitle": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+                "visual_caption": "Industrial labor strikes across Brussels and Li\u00e8ge airports have paralyzed scheduled freighter operations ahead of Black Friday ecommerce peak. Air cargo forwarders are rerouting urgent consignments through neighboring European airports to avoid critical ground delays."
             },
             {
                 "slide_index": 5,
-                "headline": "SHIPPING: SALLAUM SEALS $60M US CARRIER DEAL",
-                "teaserTitle": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
-                "visual_caption": "Sallaum Lines secured a 2-year $60M shipping extension with a major American automaker. Specialized vehicle carrier space remains critically tight across transatlantic ro-ro trade lanes."
+                "headline": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+                "teaserTitle": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+                "visual_caption": "Major rail competitors and J.B. Hunt have petitioned federal regulators to reject the proposed UP-NS merger. Intermodal carriers warn that consolidating eastern and western rail networks will severely diminish competitive corridor pricing."
             },
             {
                 "slide_index": 6,
-                "headline": "ECOMMERCE: SHEIN EU REVENUE SLIDES 6%",
-                "teaserTitle": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
-                "visual_caption": "Shein reported a 6% European revenue drop following strict customs de minimis compliance crackdowns. Parcel consolidators face longer border clearance checks and escalating EU import handling fees."
+                "headline": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+                "teaserTitle": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+                "visual_caption": "South African port authorities have frozen container cargo dues to protect maritime export flows amid worsening terminal congestion. Ocean carriers continue to evaluate selective port omission charges to manage vessel turnaround times along regional routes."
             },
             {
                 "slide_index": 7,
-                "headline": "FINANCE: XENETA LAUNCHES CONTAINER FUTURES",
-                "teaserTitle": "",
-                "visual_caption": "Xeneta launched 4 ocean container freight rate futures contracts across European financial exchanges. Importers can now hedge volatile ocean shipping rates and protect critical container freight budgets."
+                "headline": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Precious Shipping has finalized agreements to acquire 5 dry bulk vessels through international joint ventures in Singapore and Malaysia. The transaction strengthens dry bulk capacity as global charter markets recalibrate around shifting industrial trade routes."
             },
             {
                 "slide_index": 8,
