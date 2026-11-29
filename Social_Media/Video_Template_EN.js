@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN TARIFFS",
+        "hookTitle": "TRUMP REBUILDS TARIFF WALL WITH NEW IMPORT TAXES",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: TARIFFS UP TO 35%",
-                "teaserTitle": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
+                "headline": "GOVERNMENT: NEW IMPORT TAXES",
+                "teaserTitle": "PORTS: STRIKE AVERTED AT LA AND LONG BEACH",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen trading partners. Proposed import tariffs reaching up to thirty five percent threaten global supply chain margins."
+                "narration_line": "The administration has enacted a refreshed framework of sweeping import taxes. Importers face immediate regulatory scrutiny and rising landed costs."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
-                "teaserTitle": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
+                "headline": "PORTS: STRIKE AVERTED AT LA AND LONG BEACH",
+                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS FORWARDERS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Maritime employers and longshore union local twenty six reached a tentative agreement for port watchmen. The eleventh hour accord successfully averts a disruptive West Coast strike."
+                "narration_line": "Port watchmen reached a tentative labor agreement in Los Angeles and Long Beach. Terminal gates remain fully operational for peak season cargo."
             },
             {
                 "slide_index": 3,
-                "headline": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
-                "teaserTitle": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
+                "headline": "TECHNOLOGY: WISETECH TARGETS FORWARDERS",
+                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "C H Robinson agreed to acquire RXO in a massive five point eight billion dollar transaction. The deal combines asset light brokerage services ahead of early twenty twenty seven closing."
+                "narration_line": "WiseTech Global introduced an early transition plan for major CargoWise customers. Freight forwarders must evaluate new software pricing models."
             },
             {
                 "slide_index": 4,
-                "headline": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
-                "teaserTitle": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
+                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP",
+                "teaserTitle": "RAIL: CPKC UPGRADED TO A MINUS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "European air traffic controller strikes paralyzed cargo hubs in Belgium ahead of peak deliveries. Forwarders are rerouting priority freight through secondary regional airports."
+                "narration_line": "Alta Equipment Group acquired Jackson Group Peterbilt for three hundred ninety-nine million dollars. The deal strengthens western commercial transport corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
-                "teaserTitle": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
+                "headline": "RAIL: CPKC UPGRADED TO A MINUS",
+                "teaserTitle": "MARITIME: RATES DOUBLE YEAR OVER YEAR",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Alta Equipment acquired Jackson Group Peterbilt for three hundred ninety nine million dollars. The purchase strengthens commercial truck maintenance networks across western trade lanes."
+                "narration_line": "Standard and Poor's upgraded CPKC to an A minus credit rating. Growth was driven by strong performance across the cross-border corridor."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
-                "teaserTitle": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
+                "headline": "MARITIME: RATES DOUBLE YEAR OVER YEAR",
+                "teaserTitle": "EQUIPMENT: FRAZIER BUILDS TEXAS PLANT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Global ocean container spot rates remain double last year as congestion idles millions of TEUs. Shippers face persistent transit delays and elevated slot charter costs."
+                "narration_line": "Global ocean container spot freight rates remain double year-ago levels. Vessel congestion continues to sideline millions of TEUs."
             },
             {
                 "slide_index": 7,
-                "headline": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
+                "headline": "EQUIPMENT: FRAZIER BUILDS TEXAS PLANT",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Frazier Industrial is building a twenty million dollar steel rack factory in Texas. The new plant supports regional warehouse automation and reduces equipment lead times."
+                "narration_line": "Frazier Industrial broke ground on a twenty-million-dollar rack plant in Texas. The facility aims to shorten lead times for fulfillment centers."
             },
             {
                 "slide_index": 8,
