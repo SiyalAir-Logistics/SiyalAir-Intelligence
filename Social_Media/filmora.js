@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "GOVERNMENT: NEW IMPORT TAXES",
-                "teaserTitle": "PORTS: STRIKE AVERTED AT LA AND LONG BEACH",
-                "visual_caption": "The administration enacted a refreshed framework of sweeping import taxes. Importers face immediate regulatory scrutiny and rising landed costs."
+                "headline": "GOVERNMENT: USTR TARIFF HIKES",
+                "teaserTitle": "TECHNOLOGY: NVIDIA HALTS SERVER SHIPMENTS",
+                "visual_caption": "USTR targets 14 global trading partners with 35% tariff proposals. Importers face severe margin compression and urgent contract reviews."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: STRIKE AVERTED AT LA AND LONG BEACH",
-                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS FORWARDERS",
-                "visual_caption": "Port watchmen reached a tentative labor agreement in LA and Long Beach. Terminal gates remain fully operational for peak season cargo."
+                "headline": "TECHNOLOGY: NVIDIA HALTS SERVER SHIPMENTS",
+                "teaserTitle": "SHIPPING: HORMUZ TANKER RATES SURGE",
+                "visual_caption": "Nvidia halts server shipments to Asian markets following new export rules. Regional tech supply chains face immediate hardware bottlenecks."
             },
             {
                 "slide_index": 3,
-                "headline": "TECHNOLOGY: WISETECH TARGETS FORWARDERS",
-                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP",
-                "visual_caption": "WiseTech Global introduced an early transition plan for major CargoWise customers. Freight forwarders must evaluate new software pricing models."
+                "headline": "SHIPPING: HORMUZ TANKER RATES SURGE",
+                "teaserTitle": "RENEWABLES: NETHERLANDS WIND TENDERS",
+                "visual_caption": "Strait of Hormuz tanker day rates remain above $1M amid security risks. Energy importers absorb exorbitant spot charter premiums."
             },
             {
                 "slide_index": 4,
-                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP",
-                "teaserTitle": "RAIL: CPKC UPGRADED TO A MINUS",
-                "visual_caption": "Alta Equipment Group acquired Jackson Group Peterbilt for $399M. The deal strengthens western commercial transport corridors."
+                "headline": "RENEWABLES: NETHERLANDS WIND TENDERS",
+                "teaserTitle": "EQUIPMENT: PRECIOUS SHIPPING EXPANDS",
+                "visual_caption": "The Netherlands launches offshore wind tenders backed by a $10.43B budget. Clean energy logistics providers secure multi-year revenue visibility."
             },
             {
                 "slide_index": 5,
-                "headline": "RAIL: CPKC UPGRADED TO A MINUS",
-                "teaserTitle": "MARITIME: RATES DOUBLE YEAR OVER YEAR",
-                "visual_caption": "Standard and Poor's upgraded CPKC to an A- credit rating. Growth was driven by strong performance across the cross-border corridor."
+                "headline": "EQUIPMENT: PRECIOUS SHIPPING EXPANDS",
+                "teaserTitle": "MERGERS: ROBINSON ACQUIRES RXO",
+                "visual_caption": "Precious Shipping lines up 5 new dry bulk vessel acquisitions through joint ventures. Asset owners capture rising demand across international trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: RATES DOUBLE YEAR OVER YEAR",
-                "teaserTitle": "EQUIPMENT: FRAZIER BUILDS TEXAS PLANT",
-                "visual_caption": "Global ocean container spot freight rates remain double year-ago levels. Vessel congestion continues to sideline 3.6M TEUs."
+                "headline": "MERGERS: ROBINSON ACQUIRES RXO",
+                "teaserTitle": "TECHNOLOGY: TRUCK TONNAGE SLIPS",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The mega-merger expands brokerage scale and last-mile delivery reach."
             },
             {
                 "slide_index": 7,
-                "headline": "EQUIPMENT: FRAZIER BUILDS TEXAS PLANT",
+                "headline": "TECHNOLOGY: TRUCK TONNAGE SLIPS",
                 "teaserTitle": "",
-                "visual_caption": "Frazier Industrial broke ground on a $20M rack plant in Texas. The facility aims to shorten lead times for fulfillment centers."
+                "visual_caption": "American Trucking Associations reports a 1.8% drop in truck tonnage. Motor carriers face tightening margins across regional networks."
             },
             {
                 "slide_index": 8,
