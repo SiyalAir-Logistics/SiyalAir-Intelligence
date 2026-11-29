@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "NVIDIA HALTS ASIAN",
-        "titleBlue": "SHIPMENTS",
-        "footerSummary": "Nvidia freezes Asian AI server exports as US trade restrictions tighten cross-border technology flows and airfreight lanes."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN",
+        "titleBlue": "TARRIFS",
+        "footerSummary": "USTR proposes 35% tariffs across 14 trading partners, threatening global supply chain margins and routing costs."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
+            "heading": "USTR: TARIFFS UP TO 35%",
             "paragraphs": [
-                "Nvidia has abruptly halted scheduled server shipments to multiple Asian hubs following newly expanded US export enforcement directives targeting high-density computing clusters. The regulatory intervention has grounded high-value transpacific airfreight blocks and stalled processing at primary freight consolidators. Specialized semiconductor supply chains face immediate border holdups across key transshipment gateways.",
-                "Enterprise logistics planners must immediately re-audit trade compliance classifications and anticipate severe route reallocation. Logistics teams relying on air charter space must hedge against abrupt booking cancellations and stranded equipment liabilities."
+                "The Office of the United States Trade Representative has formally initiated a sweeping Section 301 investigation targeting 14 key U.S. trading partners. Proposed import tariffs reaching up to 35% threaten to destabilize established cross-border sourcing models and inflate landed product costs across international supply chains.",
+                "Supply chain directors must urgently re-evaluate vendor dependencies and calculate tariff exposure to protect operating margins. Forward-looking procurement teams are actively diversifying manufacturing clusters to mitigate impending cost escalation."
             ],
             "imageUrl": "",
-            "nextUpTease": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+            "nextUpTease": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
             "tags": [
-                "Source: https://theloadstar.com/nvidia-halts-server-shipments-to-asian-markets-as-new-us-export-rules-bite",
-                "Published: 2026-11-26T16:20:00Z",
+                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-u.s.-trading-partners-in-section-301-investigation-proposes-tariffs-of-up-to-35",
+                "Published: 2026-11-25T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+            "heading": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
             "paragraphs": [
-                "Pre-holiday staff reductions across trucking, warehousing, and logistics assembly facilities have surged past 7.6K workers as industrial volumes contract. Freight brokerages and domestic motor carriers continue to right-size operational headcounts to withstand sustained freight margin compression. The contraction reflects disciplined capacity shedding across regional fulfillment centers prior to year-end audits.",
-                "Shippers face potential carrier insolvency risks and unexpected spot linehaul service cancellations across secondary freight lanes. Procurement heads must monitor broker financial liquidity and fortify core carrier commitments to preserve transit consistency."
+                "The Pacific Maritime Association and International Longshore and Warehouse Union Local 26 reached a tentative agreement on a new contract for approximately 250 watchmen at the ports of Los Angeles and Long Beach. The eleventh-hour accord successfully averts a disruptive maritime work stoppage that threatened critical pre-holiday container throughput across primary West Coast gateways.",
+                "BCOs and maritime logistics planners can breathe a temporary sigh of relief as terminal gates remain fully operational for peak season cargo. However, supply chain operators must maintain contingency routing frameworks to absorb residual vessel bunching and yard congestion."
             ],
             "imageUrl": "",
-            "nextUpTease": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+            "nextUpTease": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
             "tags": [
-                "Source: https://www.freightwaves.com/news/pre-holiday-layoffs-hit-over-7600-workers-in-trucking-logistics-manufacturing",
-                "Published: 2026-11-27T18:45:00Z",
+                "Source: https://www.inboundlogistics.com",
+                "Published: 2026-11-23T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+            "heading": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
             "paragraphs": [
-                "Total US rail traffic advanced 4.7% week-over-week as domestic and international intermodal volumes posted an aggressive 8.3% expansion. Heightened import throughput at coastal ports paired with shifting inland freight conversions continues to strain rail container depots. Major Class I railroads are deploying additional locomotive capacity across key Midwestern hub corridors.",
-                "Logistics managers are re-evaluating truckload allocations in favor of cost-efficient intermodal routing to beat rising over-the-road contract baselines. Supply chain directors must secure drayage power in advance to avoid chassis surcharges and inland ramp demurrage."
+                "C.H. Robinson has entered into a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock deal designed to consolidate market share across asset-light brokerage and last-mile sectors. The strategic combination significantly expands the enterprise service portfolio with transaction closing anticipated in the first half of 2027.",
+                "Shippers leveraging contracted truckload and specialized freight services must monitor integration milestones for potential service disruptions or carrier rate adjustments. Procurement managers should review multi-vendor logistics contracts to ensure service level continuity during the transition."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+            "nextUpTease": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/weekly-us-rail-freight-climbs-47-as-intermodal-surges-83",
-                "Published: 2026-11-27T17:10:00Z",
+                "Source: https://www.logisticsmgmt.com/news/ch-robinson-agrees-to-acquire-rxo-in-5.8-billion-cash-and-stock-deal",
+                "Published: 2026-11-26T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+            "heading": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
             "paragraphs": [
-                "Coordinated air traffic controller walkouts across Li\u00e8ge and Brussels cargo hubs have severely paralyzed European ecommerce airfreight flows ahead of Black Friday retail delivery deadlines. Scheduled freighter arrivals were forced into holding patterns or diverted across regional gateways, creating severe ramp gridlock. Ground handlers report backlogged sorting facilities across major European parcel sorting centers.",
-                "Airfreight forwarders must reroute priority cargo through secondary hubs in Germany and the Netherlands to bypass stranded airport terminals. The diversion adds high linehaul trucking surcharges and compounds customs documentation delays across cross-border freight routes."
+                "Coordinated air traffic controller strikes across Li\u00e8ge and Brussels cargo airports have severely disrupted European e-commerce airfreight flows right ahead of peak delivery windows. Scheduled freighter rotations faced prolonged delays and forced diversions, triggering widespread ramp gridlock across primary continental sorting facilities.",
+                "Airfreight forwarders are scrambling to reroute high-priority cargo through secondary regional gateways in Germany and the Netherlands to bypass congested terminals. This tactical detour introduces substantial linehaul trucking surcharges and compounds cross-border customs clearance delays."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+            "nextUpTease": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
             "tags": [
-                "Source: https://theloadstar.com/air-traffic-strike-disrupts-liege-and-brussels-cargo-ahead-of-black-friday",
-                "Published: 2026-11-27T14:05:00Z",
+                "Source: https://theloadstar.com/black-friday-or-red-friday-ecommerce-air-hubs-take-a-capacity-hit",
+                "Published: 2026-11-27T11:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+            "heading": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
             "paragraphs": [
-                "J.B. Hunt and competing Class I railroads have formally urged the Surface Transportation Board to block the proposed Union Pacific Norfolk Southern merger. Intermodal operators argue the transaction creates uncompetitive network chokeholds and threatens reciprocal switching access across key Mississippi gateways. Regulatory filings emphasize risks to cross-border Mexican manufacturing corridors.",
-                "Corporate shippers face potential lane consolidations that could eliminate multi-carrier competition across transcontinental freight routes. Logistics executives must evaluate secondary intermodal partnerships to hedge against reduced service frequency and rising long-term accessorial fees."
+                "Alta Equipment Group has aggressively expanded its commercial footprint by acquiring Jackson Group Peterbilt for $399M in capital deployment. The strategic acquisition reinforces regional heavy-duty truck maintenance and parts distribution networks across key western commercial transport corridors.",
+                "Fleet operators utilizing regional equipment networks can expect enhanced service infrastructure and improved parts availability for commercial vehicle maintenance. Capital equipment directors should evaluate localized service level agreements to optimize fleet uptime and lifecycle management."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+            "nextUpTease": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
             "tags": [
-                "Source: https://www.joc.com/article/rail-rivals-seek-sweeping-intermodal-concessions-over-up-ns-merger",
-                "Published: 2026-11-27T15:30:00Z",
+                "Source: https://www.ttnews.com/articles/alta-equipment-buys-jackson-group-peterbilt-399-million",
+                "Published: 2026-11-25T16:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+            "heading": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
             "paragraphs": [
-                "Transnet Port Terminals has enacted a formal freeze on container cargo dues across commercial ports to mitigate ongoing landside turnaround delays. Severe equipment unreliability and persistent vessel waiting times at Durban and Cape Town continue to disrupt regional shipping schedules. Liner operators maintain selective port omissions to bypass terminal congestion.",
-                "BCOs operating along Southern African trade routes face erratic lead times and elevated vessel congestion surcharges despite the tariff freeze. Exporters must buffer safety inventory levels and contract alternate bonded logistics hubs to maintain delivery commitments."
+                "Global ocean container spot freight rates remain double year-ago levels as persistent network congestion sidelines approximately 3.6M TEUs of effective global vessel capacity. Ongoing diversions around transit chokepoints and lingering port bottlenecks continue to constrain container equipment availability across major maritime trade lanes.",
+                "BCOs face prolonged transit schedules and elevated slot costs that heavily impact annual ocean transportation budgets. Shippers must maintain flexible carrier allocations and secure long-term service contracts to insulate supply chains against severe spot market volatility."
             ],
             "imageUrl": "",
-            "nextUpTease": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+            "nextUpTease": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
             "tags": [
-                "Source: https://splash247.com/south-africa-freezes-container-cargo-dues",
-                "Published: 2026-11-28T08:15:00Z",
+                "Source: https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3.6-million-teus",
+                "Published: 2026-11-26T08:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+            "heading": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
             "paragraphs": [
-                "Thailand-based Precious Shipping has finalized new joint-venture agreements in Singapore and Malaysia to acquire 5 dry bulk vessels for regional industrial deployment. The fleet expansion targets rising demand for raw mineral and agricultural transport across expanding intra-Asian maritime corridors. Bulk carrier availability remains tight across Southeast Asian dry bulk lanes.",
-                "Industrial commodity shippers face firming charter rate environments and tightening handymax vessel availability. Supply chain managers must secure medium-term contract coverage to protect bulk export economics against charter market volatility."
+                "Frazier Industrial Company has broken ground on a new $20M structural steel rack manufacturing facility in Texas to meet surging industrial real estate demand. The localized plant expansion aims to shorten lead times for distribution center developers and warehouse operators scaling regional automated fulfillment networks.",
+                "Supply chain infrastructure directors can leverage domestic manufacturing investments to reduce equipment acquisition lead times and project capital expenditures. Logistics real estate planners should integrate local fabrication schedules into facility expansion timelines."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree",
-                "Published: 2026-11-28T07:45:00Z",
+                "Source: https://www.dcvelocity.com/articles/6988-racking-frazier-to-build-20-million-rack-factory-in-texas",
+                "Published: 2026-11-25T12:00:00Z",
                 "Status: Audited & True"
             ]
         }

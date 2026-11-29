@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "EXPORT CONTROLS: NVIDIA HALTS ASIAN SHIPMENTS",
-                "teaserTitle": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
+                "headline": "USTR: TARIFFS UP TO 35%",
+                "teaserTitle": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Nvidia has suspended advanced artificial intelligence server shipments across Asian markets following new United States export restrictions. Shippers face sudden airfreight capacity cancellations and complex compliance screening along transpacific corridors."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen trading partners. Proposed import tariffs reaching up to thirty five percent threaten global supply chain margins."
             },
             {
                 "slide_index": 2,
-                "headline": "LABOR: PRE-HOLIDAY LOGISTICS LAYOFFS TOP 7.6K",
-                "teaserTitle": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
+                "headline": "PORTS: LA AND LONG BEACH STRIKE AVERTED",
+                "teaserTitle": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Pre-holiday operational cutbacks have triggered more than seven thousand six hundred layoffs across domestic trucking and logistics networks. Fleet operators are liquidating excess assets to absorb persistent rate depression and declining contract freight volumes."
+                "narration_line": "Maritime employers and longshore union local twenty six reached a tentative agreement for port watchmen. The eleventh hour accord successfully averts a disruptive West Coast strike."
             },
             {
                 "slide_index": 3,
-                "headline": "INTERMODAL: US RAIL INTERMODAL SURGES 8.3%",
-                "teaserTitle": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
+                "headline": "MERGERS: C.H. ROBINSON ACQUIRES RXO",
+                "teaserTitle": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "United States rail intermodal volume surged eight point three percent this week as total carloads expanded by four point seven percent. Shippers are aggressively shifting dry van freight to domestic rail ramps to capture intermodal cost savings."
+                "narration_line": "C H Robinson agreed to acquire RXO in a massive five point eight billion dollar transaction. The deal combines asset light brokerage services ahead of early twenty twenty seven closing."
             },
             {
                 "slide_index": 4,
-                "headline": "AIRFREIGHT: BELGIAN STRIKES HIT CARGO HUBS",
-                "teaserTitle": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
+                "headline": "AIRFREIGHT: LIEGE AND BRUSSELS HUBS HIT",
+                "teaserTitle": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Industrial labor strikes across Brussels and Li\u00e8ge airports have paralyzed scheduled freighter operations ahead of Black Friday ecommerce peak. Air cargo forwarders are rerouting urgent consignments through neighboring European airports to avoid critical ground delays."
+                "narration_line": "European air traffic controller strikes paralyzed cargo hubs in Belgium ahead of peak deliveries. Forwarders are rerouting priority freight through secondary regional airports."
             },
             {
                 "slide_index": 5,
-                "headline": "RAIL: SHIPPERS CHALLENGE UP-NS MERGER DEAL",
-                "teaserTitle": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+                "headline": "EQUIPMENT: ALTA ACQUIRES PETERBILT DEALER",
+                "teaserTitle": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Major rail competitors and J.B. Hunt have petitioned federal regulators to reject the proposed Union Pacific Norfolk Southern merger. Intermodal carriers warn that consolidating eastern and western rail networks will severely diminish competitive corridor pricing."
+                "narration_line": "Alta Equipment acquired Jackson Group Peterbilt for three hundred ninety nine million dollars. The purchase strengthens commercial truck maintenance networks across western trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
-                "teaserTitle": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
+                "headline": "MARITIME: OCEAN RATES DOUBLE YEAR-OVER-YEAR",
+                "teaserTitle": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "South African port authorities have frozen container cargo dues to protect maritime export flows amid worsening terminal congestion. Ocean carriers continue to evaluate selective port omission charges to manage vessel turnaround times along regional routes."
+                "narration_line": "Global ocean container spot rates remain double last year as congestion idles millions of TEUs. Shippers face persistent transit delays and elevated slot charter costs."
             },
             {
                 "slide_index": 7,
-                "headline": "DRY BULK: PRECIOUS SEALS 5-VESSEL EXPANSION",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "FACILITIES: FRAZIER BUILDS TEXAS RACK PLANT",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Precious Shipping has finalized agreements to acquire five dry bulk vessels through international joint ventures in Singapore and Malaysia. The transaction strengthens dry bulk capacity as global charter markets recalibrate around shifting industrial trade routes."
+                "narration_line": "Frazier Industrial is building a twenty million dollar steel rack factory in Texas. The new plant supports regional warehouse automation and reduces equipment lead times."
             },
             {
                 "slide_index": 8,
