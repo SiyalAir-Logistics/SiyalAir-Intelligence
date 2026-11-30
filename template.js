@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "NYK CLEARS $1B",
-        "titleBlue": "TAKEOVER",
-        "footerSummary": "NYK advances a near $1B takeover of NS United Kaiun as dry bulk consolidation accelerates across Asian maritime trade lanes."
+        "titleWhite": "ROBINSON ACQUIRES RXO IN 5.8B",
+        "titleBlue": "DEAL",
+        "footerSummary": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal, adding expedited and last-mile services ahead of 2027 closing."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
+            "heading": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
             "paragraphs": [
-                "Japanese shipping giant Nippon Yusen Kaisha has cleared the final regulatory hurdles required to launch its near $1B tender offer for dry bulk shipping group NS United Kaiun. The strategic transaction consolidates significant fleet assets under Tokyo-listed ownership, reshaping capacity allocation across regional maritime routes.",
-                "Ocean freight procurement managers must monitor potential service realignment and slot adjustments as major carriers integrate newly acquired tonnage. Shippers relying on long-term dry bulk contracts should review counterparty stability and vessel deployment schedules ahead of finalized merger execution."
+                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. The combined entity significantly expands expedited and last-mile service capabilities across North American freight networks, reshaping brokerage market dynamics.",
+                "Shippers must re-evaluate carrier relationship portfolios and contract terms as the consolidated provider integrates overlapping brokerage operations. Logistics directors should monitor service level agreements and potential pricing adjustments across truckload and middle-mile lanes during the transition."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+            "nextUpTease": "TARIFFS: USTR TARGETS 14 PARTNERS",
             "tags": [
-                "Source: https://splash247.com/nyk-clears-final-hurdles-for-ns-united-takeover/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-11-30T12:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+            "heading": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
             "paragraphs": [
-                "Chinese shipbuilding heavyweight Hengli Heavy Industries is preparing another massive capacity expansion in Dalian, backed by an RMB17B investment equivalent to $2.55B. The capital injection targets surging global demand for specialized vessels, dual-fuel containerships, and offshore energy infrastructure across Asian yards.",
-                "Institutional shipowners and logistics operators secure vital long-term berth slots as global yard delivery schedules remain locked through late 2028. Fleet planners must evaluate capital deployment timings against rising newbuilding asset values and decarbonization delivery windows."
+                "The United States Trade Representative has initiated a broad Section 301 investigation targeting 14 key U.S. trading partners with proposed import tariffs reaching up to 35%. This aggressive trade action aims to rebuild federal import taxes and reshape global sourcing dependencies across multiple economic sectors.",
+                "Importers and procurement heads face substantial margin compression and urgent needs to diversify manufacturing hubs outside targeted jurisdictions. Supply chain planners must model worst-case cost scenarios and adjust landed cost calculations ahead of finalized tariff implementations."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+            "nextUpTease": "ACQUISITION: ALTA BUYS JACKSON GROUP",
             "tags": [
-                "Source: https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-11-30T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+            "heading": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
             "paragraphs": [
-                "Regional maritime security risks escalated after four commercial tankers reportedly struck underwater mines in the Strait of Hormuz over the weekend, leaving vessels immobilized and ablaze off Oman. The reported strikes compound ongoing navigation hazards through critical Middle Eastern energy corridors, forcing immediate vessel diversions.",
-                "Energy importers and maritime carriers face soaring war-risk insurance premiums and extended voyage transit times around restricted chokepoints. Transport directors must recalibrate risk management frameworks and assess alternative overland supply corridors to bypass volatile gulf zones."
+                "Alta Equipment Group has successfully completed its $399M acquisition of Jackson Group Peterbilt, marking its official entry into the commercial truck dealership arena. The strategic purchase broadens regional maintenance networks and parts availability for commercial fleet operators across western territories.",
+                "Fleet directors gain improved access to heavy-duty vehicle service capacity and reduced downtime during routine maintenance cycles. Transport enterprises must integrate dealer partnership frameworks into overall fleet lifecycle management strategies to mitigate equipment repair delays."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+            "nextUpTease": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
             "tags": [
-                "Source: https://splash247.com/iran-claims-fresh-tanker-strikes/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://www.ttnews.com/articles/alta-equipment-buys-jackson-group-peterbilt",
+                "Published: 2026-11-25T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+            "heading": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
             "paragraphs": [
-                "Peru's national port authority has officially launched the public bidding process for a $286M modernization project at the port terminal of Chimbote. The capital initiative upgrades aging multipurpose infrastructure to handle increased containerized agricultural exports and mineral bulk shipments along the South American Pacific corridor.",
-                "Regional logistics operators face temporary berth reallocations during initial terminal demolition and engineering phases. Shippers routing cargo via western South America must balance expanded terminal throughput against short-term congestion surcharges during maritime dock construction."
+                "Ongoing regional maritime security crises in the Strait of Hormuz have driven container shipping spot rates to the U.S. West Coast up by 300% following recent tanker attacks. The severe disruption along critical energy and trade chokepoints has forced immediate vessel diversions and soaring war-risk premiums.",
+                "Ocean cargo shippers face extreme freight budget volatility and extended maritime transit schedules around restricted Middle Eastern corridors. Transport managers must reassess routing strategies and lock down alternative capacity commitments to bypass volatile maritime zones."
             ],
             "imageUrl": "",
-            "nextUpTease": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+            "nextUpTease": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
             "tags": [
-                "Source: https://splash247.com/peru-opens-bidding-process-for-286m-chimbote-port-development/",
-                "Published: 2026-11-29T10:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-11-30T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+            "heading": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
             "paragraphs": [
-                "Alaska Air Group has announced plans to double its dedicated freighter fleet, aiming to unlock constrained cargo growth across Pacific Northwest and regional trade routes. The aircraft acquisition strategy expands mainline air cargo capacity to capture rising e-commerce volumes and time-sensitive express shipments.",
-                "Air freight forwarders gain reliable mainline lift options to bypass congested ground hubs and surface transport bottlenecks. Logistics managers should evaluate regional route integration to optimize expedited distribution schedules ahead of seasonal retail peaks."
+                "Severe vehicle booking system bottlenecks and port delays at London Gateway and Southampton are forcing hauliers to lose valuable work and pay out of pocket for missed slots. Industry stakeholders warn that persistent terminal friction and unmanaged dwell times risk driving smaller trucking operators out of business.",
+                "Supply chain executives utilizing UK gateway terminals must factor in hidden salvage costs and unpredictable landside turnaround times. Distribution planners should establish flexible driver scheduling protocols to absorb terminal congestion without incurring heavy penalty fees."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+            "nextUpTease": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
             "tags": [
-                "Source: https://www.theloadstar.com/alaskas-freighter-expansion-puts-hawaii-cargo-growth-in-focus/",
-                "Published: 2026-11-27T00:00:00Z",
+                "Source: https://theloadstar.com/exclusive-dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/",
+                "Published: 2026-11-30T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+            "heading": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
             "paragraphs": [
-                "Software provider WiseTech Global has approached 16 major CargoWise customers to initiate an early transition to its updated pricing model ahead of upcoming artificial intelligence feature integrations. The revised platform fee structure shifts software operating costs for enterprise freight forwarders managing complex global supply chain networks.",
-                "Forwarding executives must assess technology operating margins and software ROI before committing to accelerated platform licensing renewals. Digital transformation teams should audit current API integrations and data processing workflows to ensure cost efficiency under the new pricing tier."
+                "Air cargo stakeholders in India are reporting severe supply chain friction as freighters divert away from congested Mumbai airport bottlenecks toward alternative hubs. The sudden redirection of aircraft capacity has triggered a sharp spike in regional airfreight spot rates and transit delays.",
+                "Air freight forwarders and shippers managing time-sensitive cargo out of South Asia must secure premium lift commitments early to avoid severe uplift rejections. Enterprise logistics teams should evaluate secondary airport gateways to maintain reliable export flows."
             ],
             "imageUrl": "",
-            "nextUpTease": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+            "nextUpTease": "CONTAINERS: 3M TEU CAPACITY UNAVAILABLE",
             "tags": [
-                "Source: https://www.theloadstar.com/wisetech-targets-big-forwarders-for-cargowise-price-switch-ahead-of-ai-fee/",
-                "Published: 2026-11-27T00:00:00Z",
+                "Source: https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/",
+                "Published: 2026-11-30T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+            "heading": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
             "paragraphs": [
-                "Alta Equipment Group has completed the acquisition of Jackson Group Peterbilt for $399M, significantly expanding its commercial truck dealership and service footprint. The strategic purchase strengthens regional equipment maintenance networks and parts availability for commercial fleet operators across western territories.",
-                "Fleet directors gain improved access to heavy-duty vehicle service capacity and reduced downtime during routine maintenance cycles. Transport enterprises must integrate dealer partnership frameworks into overall fleet lifecycle management strategies to mitigate equipment repair delays."
+                "New data reveals that nearly 3 million TEU of global containership capacity was effectively unavailable to shippers during October due to worsening port congestion and vessel idling. Ongoing terminal bottlenecks and schedule disruptions continue to tie up active fleet assets across major ocean trade lanes.",
+                "Beneficial cargo owners face tighter slot availability and sustained upward pressure on ocean freight baseline rates despite sluggish demand growth. Logistics procurement managers must build wider operational buffers into annual shipping contracts to withstand persistent capacity constraints."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/alta-equipment-buys-jackson-group-peterbilt",
-                "Published: 2026-11-25T00:00:00Z",
+                "Source: https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/",
+                "Published: 2026-11-30T00:00:00Z",
                 "Status: Audited & True"
             ]
         }

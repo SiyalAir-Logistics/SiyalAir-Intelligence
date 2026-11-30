@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "NYK CLEARS ONE BILLION DOLLAR TAKEOVER",
+        "hookTitle": "ROBINSON ACQUIRES RXO IN 5.8B DEAL",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
-                "teaserTitle": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+                "headline": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
+                "teaserTitle": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Nippon Yusen Kaisha cleared final regulatory hurdles for its nearly one billion dollar takeover of NS United Kaiun. Ocean freight managers must monitor service realignments as major carriers integrate this new tonnage."
+                "narration_line": "C.H. Robinson agrees to acquire RXO in a five point eight billion dollar cash and stock deal. The transaction expands expedited and last mile logistics services ahead of its expected close in twenty twenty seven."
             },
             {
                 "slide_index": 2,
-                "headline": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
-                "teaserTitle": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+                "headline": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
+                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Hengli Heavy Industries is investing two point five five billion dollars to expand shipbuilding capacity in Dalian. Shipowners are securing vital long term berth slots as global yard delivery schedules remain locked."
+                "narration_line": "The United States Trade Representative launched a Section 301 investigation targeting fourteen trading partners. Proposed import tariffs could reach up to thirty five percent across affected economic sectors."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: HORMUZ MINES THREATEN TANKERS",
-                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
+                "teaserTitle": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Four commercial tankers reportedly struck underwater mines in the Strait of Hormuz over the weekend. Energy importers face soaring war risk insurance premiums and extended transit times around restricted chokepoints."
+                "narration_line": "Alta Equipment Group completed a three hundred ninety nine million dollar purchase of Jackson Group Peterbilt. This strategic move marks the company's official entry into the commercial truck dealership arena."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "teaserTitle": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+                "headline": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+                "teaserTitle": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Peru launched bidding for a two hundred eighty six million dollar modernization project at Chimbote port. Regional operators face temporary berth reallocations during initial terminal engineering phases."
+                "narration_line": "Security crises in the Strait of Hormuz have pushed container spot rates to the U.S. West Coast up by three hundred percent. Shippers now face soaring war risk insurance premiums and extended transit times."
             },
             {
                 "slide_index": 5,
-                "headline": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
-                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+                "headline": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+                "teaserTitle": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Alaska Air Group announced plans to double its dedicated freighter fleet to capture rising express demand. Air forwarders gain reliable mainline lift options to bypass congested ground transport hubs."
+                "narration_line": "Severe booking system delays at London Gateway and Southampton are threatening regional hauliers with financial losses. Persistent terminal friction risks driving smaller trucking operators out of business."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
-                "teaserTitle": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+                "headline": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+                "teaserTitle": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "WiseTech Global approached major customers to initiate an early transition to its updated software pricing model. Forwarding executives must assess operating margins before committing to accelerated platform renewals."
+                "narration_line": "Indian air cargo stakeholders report major supply chain disruptions as freighters divert from Mumbai airport. The bottleneck shifts have triggered sharp spot rate increases across regional export lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+                "headline": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Alta Equipment Group acquired Jackson Group Peterbilt for three hundred ninety nine million dollars. Fleet operators gain improved access to commercial truck maintenance networks across western territories."
+                "narration_line": "Nearly three million TEU of containership capacity remained unavailable to shippers in October due to port congestion. Persistent terminal bottlenecks continue to tie up active fleet assets globally."
             },
             {
                 "slide_index": 8,

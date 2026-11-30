@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
-                "teaserTitle": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
-                "visual_caption": "NYK secured regulatory approval for its ~$1B acquisition of NS United Kaiun. Shippers must evaluate vessel deployment schedules as major fleet consolidation reshapes Asian maritime trade lanes."
+                "headline": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
+                "teaserTitle": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The transaction expands expedited and last-mile services ahead of its expected close in H1 2027."
             },
             {
                 "slide_index": 2,
-                "headline": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
-                "teaserTitle": "MARITIME: HORMUZ MINES THREATEN TANKERS",
-                "visual_caption": "Hengli Heavy Industries poured $2.55B into a Dalian shipyard expansion project. Global yard delivery schedules remain locked through late 2028, tightening slot availability for shipowners."
+                "headline": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
+                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
+                "visual_caption": "The USTR launched a Section 301 investigation targeting 14 trading partners. Proposed import tariffs could reach up to 35% across affected economic sectors."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: HORMUZ MINES THREATEN TANKERS",
-                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "visual_caption": "Four tankers struck underwater mines in the Strait of Hormuz over the weekend. Carriers face surging war-risk insurance rates and mandatory voyage diversions around volatile gulf zones."
+                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
+                "teaserTitle": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+                "visual_caption": "Alta Equipment Group completed a $399M purchase of Jackson Group Peterbilt. This strategic move marks the company's debut in the commercial truck dealership arena."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "teaserTitle": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
-                "visual_caption": "Peru opened bidding for a $286M modernization tender at Chimbote port. Terminal upgrades aim to accelerate containerized agricultural exports despite short-term construction congestion."
+                "headline": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+                "teaserTitle": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+                "visual_caption": "Security crises in the Strait of Hormuz have pushed container spot rates to the US West Coast up by 300%. Shippers face soaring war-risk insurance premiums and extended transits."
             },
             {
                 "slide_index": 5,
-                "headline": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
-                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
-                "visual_caption": "Alaska Air Group is doubling its dedicated freighter fleet to capture e-commerce demand. Air freight forwarders gain robust mainline lift capacity to bypass surface transport delays."
+                "headline": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+                "teaserTitle": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+                "visual_caption": "Severe booking system delays at London Gateway and Southampton threaten regional hauliers. Persistent terminal friction risks driving smaller trucking operators out of business."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
-                "teaserTitle": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
-                "visual_caption": "WiseTech Global initiated early contract migration for 16 major CargoWise customers. Freight forwarders must audit platform licensing fees against projected software operating margins."
+                "headline": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+                "teaserTitle": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
+                "visual_caption": "Indian air cargo stakeholders report major supply chain disruptions as freighters divert from Mumbai. The bottleneck shifts have triggered sharp spot rate increases across regional lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+                "headline": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
                 "teaserTitle": "",
-                "visual_caption": "Alta Equipment Group finalized a $399M buyout of Jackson Group Peterbilt. Commercial fleet operators secure expanded repair infrastructure and heavy-duty parts inventory."
+                "visual_caption": "Nearly 3M TEU of containership capacity remained unavailable to shippers in October due to port congestion. Persistent terminal bottlenecks continue to tie up active fleet assets."
             },
             {
                 "slide_index": 8,
