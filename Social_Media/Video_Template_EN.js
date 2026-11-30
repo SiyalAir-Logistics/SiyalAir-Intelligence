@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "HENGLI EXPANDS SHIPBUILDING WITH $2.55B YARD",
+        "hookTitle": "NYK CLEARS ONE BILLION DOLLAR TAKEOVER",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SHIPBUILDING: HENGLI ADDS $2.55B SHIPYARD",
-                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+                "headline": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
+                "teaserTitle": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Hengli Heavy Industries approved two point five five billion dollars to build a massive shipyard complex in Dalian. This expansion aims to capture soaring global demand for dual-fuel vessels and energy structures."
+                "narration_line": "Nippon Yusen Kaisha cleared final regulatory hurdles for its nearly one billion dollar takeover of NS United Kaiun. Ocean freight managers must monitor service realignments as major carriers integrate this new tonnage."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "teaserTitle": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+                "headline": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+                "teaserTitle": "MARITIME: HORMUZ MINES THREATEN TANKERS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Peru launched a two hundred eighty-six million dollar tender to modernize the commercial port of Chimbote. The project aims to expand container throughput and improve mineral export efficiency along the Pacific."
+                "narration_line": "Hengli Heavy Industries is investing two point five five billion dollars to expand shipbuilding capacity in Dalian. Shipowners are securing vital long term berth slots as global yard delivery schedules remain locked."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
-                "teaserTitle": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
+                "headline": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "South Africa frozen container cargo dues across state ports for the upcoming fiscal cycle. The move delivers direct cost relief to shippers navigating ongoing vessel delays and equipment bottlenecks."
+                "narration_line": "Four commercial tankers reportedly struck underwater mines in the Strait of Hormuz over the weekend. Energy importers face soaring war risk insurance premiums and extended transit times around restricted chokepoints."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
-                "teaserTitle": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
+                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+                "teaserTitle": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Xeneta introduced four container rate futures contracts on European financial exchanges today. The new derivative tools allow cargo owners to actively hedge spot market volatility across major trade lanes."
+                "narration_line": "Peru launched bidding for a two hundred eighty six million dollar modernization project at Chimbote port. Regional operators face temporary berth reallocations during initial terminal engineering phases."
             },
             {
                 "slide_index": 5,
-                "headline": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
-                "teaserTitle": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
+                "headline": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Global bottlenecks have locked three point six million twenty-foot equivalent container units at sea. This severe vessel queuing keeps international ocean spot rates more than double last year's baseline."
+                "narration_line": "Alaska Air Group announced plans to double its dedicated freighter fleet to capture rising express demand. Air forwarders gain reliable mainline lift options to bypass congested ground transport hubs."
             },
             {
                 "slide_index": 6,
-                "headline": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
-                "teaserTitle": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
+                "headline": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+                "teaserTitle": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Gulftainer has acquired a major container terminal in Bangkok to expand Southeast Asian links. The acquisition strengthens multimodal trade corridors connecting regional manufacturers directly to Middle Eastern hubs."
+                "narration_line": "WiseTech Global approached major customers to initiate an early transition to its updated software pricing model. Forwarding executives must assess operating margins before committing to accelerated platform renewals."
             },
             {
                 "slide_index": 7,
-                "headline": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
+                "headline": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The Port of Gijon opened an expanded automotive terminal to address severe roll-on roll-off congestion. The facility adds dedicated staging acreage and improved rail access for European vehicle distribution."
+                "narration_line": "Alta Equipment Group acquired Jackson Group Peterbilt for three hundred ninety nine million dollars. Fleet operators gain improved access to commercial truck maintenance networks across western territories."
             },
             {
                 "slide_index": 8,

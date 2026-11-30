@@ -1,35 +1,65 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "HENGLI ADDS $2.55B",
-        "titleBlue": "SHIPYARD",
-        "footerSummary": "Hengli pours $2.55B into shipyard expansion as global bottlenecks idle 3.6M TEUs, tightening slot availability and reshaping trade vessel supply."
+        "titleWhite": "NYK CLEARS $1B",
+        "titleBlue": "TAKEOVER",
+        "footerSummary": "NYK advances a near $1B takeover of NS United Kaiun as dry bulk consolidation accelerates across Asian maritime trade lanes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "SHIPBUILDING: HENGLI ADDS $2.55B SHIPYARD",
+            "heading": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
             "paragraphs": [
-                "Chinese industrial conglomerate Hengli Heavy Industries has approved a RMB17B investment, equivalent to $2.55B, to construct a massive shipbuilding complex in Dalian. The new manufacturing facility targets surging demand for dual-fuel containerships, bulk carriers, and offshore energy structures across Asian yards.",
-                "Ocean carriers and institutional shipowners secure vital long-term berth slots as global yard delivery schedules remain locked through late 2028. Fleet planners must evaluate capital deployment timings against rising newbuilding asset values and decarbonization delivery windows."
+                "Japanese shipping giant Nippon Yusen Kaisha has cleared the final regulatory hurdles required to launch its near $1B tender offer for dry bulk shipping group NS United Kaiun. The strategic transaction consolidates significant fleet assets under Tokyo-listed ownership, reshaping capacity allocation across regional maritime routes.",
+                "Ocean freight procurement managers must monitor potential service realignment and slot adjustments as major carriers integrate newly acquired tonnage. Shippers relying on long-term dry bulk contracts should review counterparty stability and vessel deployment schedules ahead of finalized merger execution."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+            "nextUpTease": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
             "tags": [
-                "Source: https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
-                "Published: 2026-11-30T09:00:00Z",
+                "Source: https://splash247.com/nyk-clears-final-hurdles-for-ns-united-takeover/",
+                "Published: 2026-11-30T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
+            "heading": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+            "paragraphs": [
+                "Chinese shipbuilding heavyweight Hengli Heavy Industries is preparing another massive capacity expansion in Dalian, backed by an RMB17B investment equivalent to $2.55B. The capital injection targets surging global demand for specialized vessels, dual-fuel containerships, and offshore energy infrastructure across Asian yards.",
+                "Institutional shipowners and logistics operators secure vital long-term berth slots as global yard delivery schedules remain locked through late 2028. Fleet planners must evaluate capital deployment timings against rising newbuilding asset values and decarbonization delivery windows."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+            "tags": [
+                "Source: https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
+                "Published: 2026-11-30T00:00:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 3,
+            "heading": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+            "paragraphs": [
+                "Regional maritime security risks escalated after four commercial tankers reportedly struck underwater mines in the Strait of Hormuz over the weekend, leaving vessels immobilized and ablaze off Oman. The reported strikes compound ongoing navigation hazards through critical Middle Eastern energy corridors, forcing immediate vessel diversions.",
+                "Energy importers and maritime carriers face soaring war-risk insurance premiums and extended voyage transit times around restricted chokepoints. Transport directors must recalibrate risk management frameworks and assess alternative overland supply corridors to bypass volatile gulf zones."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+            "tags": [
+                "Source: https://splash247.com/iran-claims-fresh-tanker-strikes/",
+                "Published: 2026-11-30T00:00:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 4,
             "heading": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
             "paragraphs": [
-                "Peru's national port authority has officially launched the public bidding process for a $286M modernization of the port terminal of Chimbote. The initiative modernizes aging multipurpose infrastructure to handle increased containerized agricultural exports and mineral bulk shipments along the South American Pacific corridor.",
+                "Peru's national port authority has officially launched the public bidding process for a $286M modernization project at the port terminal of Chimbote. The capital initiative upgrades aging multipurpose infrastructure to handle increased containerized agricultural exports and mineral bulk shipments along the South American Pacific corridor.",
                 "Regional logistics operators face temporary berth reallocations during initial terminal demolition and engineering phases. Shippers routing cargo via western South America must balance expanded terminal throughput against short-term congestion surcharges during maritime dock construction."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
+            "nextUpTease": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
             "tags": [
                 "Source: https://splash247.com/peru-opens-bidding-process-for-286m-chimbote-port-development/",
                 "Published: 2026-11-29T10:00:00Z",
@@ -37,77 +67,47 @@ const dailyData = {
             ]
         },
         {
-            "id": 3,
-            "heading": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
-            "paragraphs": [
-                "South Africa's Ports Regulator has frozen standard container cargo dues for the upcoming fiscal cycle across all state-managed ocean gateways. The regulatory decision provides direct tariff relief for shippers navigating persistent operational delays and equipment bottlenecks at Durban and Cape Town terminals.",
-                "Cargo owners recover short-term margin buffer following severe landed cost escalation driven by extended vessel queuing and carrier terminal surcharges. Transport directors must maintain alternative air and overland contingency corridors as structural landside crane productivity issues persist."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
-            "tags": [
-                "Source: https://splash247.com/south-africa-freezes-container-cargo-dues/",
-                "Published: 2026-11-28T14:00:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
-            "id": 4,
-            "heading": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
-            "paragraphs": [
-                "Freight benchmarking platform Xeneta has launched four container rate futures contracts on European exchanges covering the Asia-Europe, Transpacific, and Transatlantic trade lanes. The exchange-cleared derivative tools allow freight forwarders and shippers to hedge spot volatility against real-time contract settlement indexes.",
-                "BCO procurement teams gain direct exposure management against extreme spot index fluctuations without relying solely on rigid carrier volume commitments. Financial risk managers must calibrate margin collateral requirements before incorporating index-linked freight derivatives into annual ocean transport budgets."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
-            "tags": [
-                "Source: https://www.joc.com/article/xeneta-container-rate-futures-now-trading-in-europe",
-                "Published: 2026-11-29T11:30:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
             "id": 5,
-            "heading": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
+            "heading": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
             "paragraphs": [
-                "Global port congestion and operational reroutings have effectively immobilized 3.6M TEUs of container capacity, holding ocean freight spot rates at more than double last year's baseline. Bottlenecks across Mediterranean transit hubs and Southeast Asian transshipment centers continue to absorb active liner tonnage.",
-                "Supply chain planners face extended transit schedules and erratic vessel blankings ahead of early pre-holiday manufacturing deadlines. Shippers must determine whether paying elevated spot premiums or committing to multi-tier carrier contract tiers delivers reliable factory-to-shelf predictability."
+                "Alaska Air Group has announced plans to double its dedicated freighter fleet, aiming to unlock constrained cargo growth across Pacific Northwest and regional trade routes. The aircraft acquisition strategy expands mainline air cargo capacity to capture rising e-commerce volumes and time-sensitive express shipments.",
+                "Air freight forwarders gain reliable mainline lift options to bypass congested ground hubs and surface transport bottlenecks. Logistics managers should evaluate regional route integration to optimize expedited distribution schedules ahead of seasonal retail peaks."
             ],
             "imageUrl": "",
-            "nextUpTease": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
+            "nextUpTease": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3-6-million-teus",
-                "Published: 2026-11-29T13:00:00Z",
+                "Source: https://www.theloadstar.com/alaskas-freighter-expansion-puts-hawaii-cargo-growth-in-focus/",
+                "Published: 2026-11-27T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
+            "heading": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
             "paragraphs": [
-                "Global port operator Gulftainer has finalized the acquisition of a major terminal facility in Bangkok, expanding direct multimodal links between Southeast Asia and Middle Eastern trade lanes. The terminal integration enhances feedering connectivity into regional manufacturing clusters and accelerates container turnarounds.",
-                "International freight forwarders secure dedicated berth windows and specialized container handling access across competitive intra-Asia maritime loops. Logistics managers should assess route consolidation options to leverage combined terminal handling agreements and avoid high feeder demurrage exposure."
+                "Software provider WiseTech Global has approached 16 major CargoWise customers to initiate an early transition to its updated pricing model ahead of upcoming artificial intelligence feature integrations. The revised platform fee structure shifts software operating costs for enterprise freight forwarders managing complex global supply chain networks.",
+                "Forwarding executives must assess technology operating margins and software ROI before committing to accelerated platform licensing renewals. Digital transformation teams should audit current API integrations and data processing workflows to ensure cost efficiency under the new pricing tier."
             ],
             "imageUrl": "",
-            "nextUpTease": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
+            "nextUpTease": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
             "tags": [
-                "Source: https://www.joc.com/article/gulftainer-acquires-bangkok-terminal-expands-china-gulf-links",
-                "Published: 2026-11-29T08:45:00Z",
+                "Source: https://www.theloadstar.com/wisetech-targets-big-forwarders-for-cargowise-price-switch-ahead-of-ai-fee/",
+                "Published: 2026-11-27T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
+            "heading": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
             "paragraphs": [
-                "The Port of Gij\u00f3n has inaugurated an expanded automotive terminal to alleviate chronic yard dwell pressure across European ro-ro vehicle handling hubs. The infrastructure expansion adds dedicated staging acreage and upgraded intermodal rail ramps to service growing automotive export and import volumes.",
-                "Automotive logistics directors gain relief from landside finished-vehicle bottlenecks that have congested northern European marine terminals for consecutive quarters. Shippers must coordinate vessel berthing schedules with European overland carriers to prevent localized chassis shortages at newly opened compound gates."
+                "Alta Equipment Group has completed the acquisition of Jackson Group Peterbilt for $399M, significantly expanding its commercial truck dealership and service footprint. The strategic purchase strengthens regional equipment maintenance networks and parts availability for commercial fleet operators across western territories.",
+                "Fleet directors gain improved access to heavy-duty vehicle service capacity and reduced downtime during routine maintenance cycles. Transport enterprises must integrate dealer partnership frameworks into overall fleet lifecycle management strategies to mitigate equipment repair delays."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/gijon-adds-vehicle-terminal-amid-pressure-on-european-port-capacity/",
-                "Published: 2026-11-28T16:30:00Z",
+                "Source: https://www.ttnews.com/articles/alta-equipment-buys-jackson-group-peterbilt",
+                "Published: 2026-11-25T00:00:00Z",
                 "Status: Audited & True"
             ]
         }

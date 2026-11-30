@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SHIPBUILDING: HENGLI ADDS $2.55B SHIPYARD",
-                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "visual_caption": "Hengli Heavy Industries approved $2.55B to construct a massive shipyard complex in Dalian. This expansion aims to capture soaring global demand for dual-fuel vessels and energy structures."
+                "headline": "ACQUISITION: NYK CLEARS $1B TAKEOVER",
+                "teaserTitle": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+                "visual_caption": "NYK secured regulatory approval for its ~$1B acquisition of NS United Kaiun. Shippers must evaluate vessel deployment schedules as major fleet consolidation reshapes Asian maritime trade lanes."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
-                "teaserTitle": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
-                "visual_caption": "Peru launched a $286M tender to modernize the commercial port terminal of Chimbote. The project aims to expand container throughput and improve mineral export efficiency along the Pacific."
+                "headline": "SHIPBUILDING: HENGLI EXPANDS $2.55B CAPACITY",
+                "teaserTitle": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+                "visual_caption": "Hengli Heavy Industries poured $2.55B into a Dalian shipyard expansion project. Global yard delivery schedules remain locked through late 2028, tightening slot availability for shipowners."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
-                "teaserTitle": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
-                "visual_caption": "South Africa froze container cargo dues across state ports for the upcoming fiscal cycle. The move delivers direct cost relief to shippers navigating ongoing vessel delays and equipment bottlenecks."
+                "headline": "MARITIME: HORMUZ MINES THREATEN TANKERS",
+                "teaserTitle": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+                "visual_caption": "Four tankers struck underwater mines in the Strait of Hormuz over the weekend. Carriers face surging war-risk insurance rates and mandatory voyage diversions around volatile gulf zones."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
-                "teaserTitle": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
-                "visual_caption": "Xeneta introduced 4 container rate futures contracts on European financial exchanges today. The new derivative tools allow cargo owners to actively hedge spot market volatility across major trade lanes."
+                "headline": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
+                "teaserTitle": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+                "visual_caption": "Peru opened bidding for a $286M modernization tender at Chimbote port. Terminal upgrades aim to accelerate containerized agricultural exports despite short-term construction congestion."
             },
             {
                 "slide_index": 5,
-                "headline": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
-                "teaserTitle": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
-                "visual_caption": "Global bottlenecks have locked 3.6M TEUs of container capacity at sea. This severe vessel queuing keeps international ocean spot rates more than double last year's baseline."
+                "headline": "AVIATION: ALASKA DOUBLES FREIGHTER FLEET",
+                "teaserTitle": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+                "visual_caption": "Alaska Air Group is doubling its dedicated freighter fleet to capture e-commerce demand. Air freight forwarders gain robust mainline lift capacity to bypass surface transport delays."
             },
             {
                 "slide_index": 6,
-                "headline": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
-                "teaserTitle": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
-                "visual_caption": "Gulftainer has acquired a major container terminal in Bangkok to expand Southeast Asian links. The acquisition strengthens multimodal trade corridors connecting regional manufacturers directly to Middle Eastern hubs."
+                "headline": "TECHNOLOGY: WISETECH TARGETS PRICING SHIFT",
+                "teaserTitle": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
+                "visual_caption": "WiseTech Global initiated early contract migration for 16 major CargoWise customers. Freight forwarders must audit platform licensing fees against projected software operating margins."
             },
             {
                 "slide_index": 7,
-                "headline": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
+                "headline": "LOGISTICS: ALTA BUYS DEALERSHIP FOR $399M",
                 "teaserTitle": "",
-                "visual_caption": "The Port of Gij\u00f3n opened an expanded automotive terminal to address severe ro-ro congestion. The facility adds dedicated staging acreage and improved rail access for European vehicle distribution."
+                "visual_caption": "Alta Equipment Group finalized a $399M buyout of Jackson Group Peterbilt. Commercial fleet operators secure expanded repair infrastructure and heavy-duty parts inventory."
             },
             {
                 "slide_index": 8,
