@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS WITH TARIFF",
-        "titleBlue": "HIKES",
-        "footerSummary": "USTR targets 14 global trading partners with 35% tariff proposals, disrupting international supply chain sourcing and landed import costs."
+        "titleWhite": "HENGLI ADDS $2.55B",
+        "titleBlue": "SHIPYARD",
+        "footerSummary": "Hengli pours $2.55B into shipyard expansion as global bottlenecks idle 3.6M TEUs, tightening slot availability and reshaping trade vessel supply."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "GOVERNMENT: USTR TARIFF HIKES",
+            "heading": "SHIPBUILDING: HENGLI ADDS $2.55B SHIPYARD",
             "paragraphs": [
-                "The Office of the United States Trade Representative has formally targeted 14 international trading partners under a sweeping Section 301 investigation. Proposed import tariffs of up to 35% aim to reshape cross-border trade flows and protect domestic manufacturing sectors from foreign competition.",
-                "Importers face severe margin compression and urgent compliance reviews as landed product costs escalate across major trade lanes. Supply chain directors must immediately audit supplier contracts and evaluate alternative sourcing corridors to mitigate financial exposure."
+                "Chinese industrial conglomerate Hengli Heavy Industries has approved a RMB17B investment, equivalent to $2.55B, to construct a massive shipbuilding complex in Dalian. The new manufacturing facility targets surging demand for dual-fuel containerships, bulk carriers, and offshore energy structures across Asian yards.",
+                "Ocean carriers and institutional shipowners secure vital long-term berth slots as global yard delivery schedules remain locked through late 2028. Fleet planners must evaluate capital deployment timings against rising newbuilding asset values and decarbonization delivery windows."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: NVIDIA HALTS SERVER SHIPMENTS",
+            "nextUpTease": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-11-28T08:00:00Z",
+                "Source: https://splash247.com/hengli-pours-billions-more-into-chinese-shipbuilding-capacity/",
+                "Published: 2026-11-30T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "TECHNOLOGY: NVIDIA HALTS SERVER SHIPMENTS",
+            "heading": "PORTS: PERU OPENS $286M CHIMBOTE TENDER",
             "paragraphs": [
-                "Nvidia has abruptly halted high-end server shipments to key Asian markets in direct response to tightening U.S. export regulations. The sudden regulatory clampdown creates immediate technology bottlenecks for regional data center deployment and enterprise infrastructure upgrades.",
-                "Logistics planners managing high-value tech cargo must adjust routing schedules and navigate complex compliance frameworks to avoid costly border delays. IT procurement teams face extended lead times as hardware availability contracts across international distribution hubs."
+                "Peru's national port authority has officially launched the public bidding process for a $286M modernization of the port terminal of Chimbote. The initiative modernizes aging multipurpose infrastructure to handle increased containerized agricultural exports and mineral bulk shipments along the South American Pacific corridor.",
+                "Regional logistics operators face temporary berth reallocations during initial terminal demolition and engineering phases. Shippers routing cargo via western South America must balance expanded terminal throughput against short-term congestion surcharges during maritime dock construction."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPPING: HORMUZ TANKER RATES SURGE",
+            "nextUpTease": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
             "tags": [
-                "Source: https://theloadstar.com/nvidia-halts-server-shipments-to-asian-markets-as-new-us-export-rules-bite/",
-                "Published: 2026-11-26T09:00:00Z",
+                "Source: https://splash247.com/peru-opens-bidding-process-for-286m-chimbote-port-development/",
+                "Published: 2026-11-29T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "SHIPPING: HORMUZ TANKER RATES SURGE",
+            "heading": "PORTS: SOUTH AFRICA FREEZES CARGO DUES",
             "paragraphs": [
-                "Global shipping broker Gibson reports that crude tanker day rates for transits through the Strait of Hormuz remain firmly above $1M. Heightened regional security risks and maritime blacklists targeting local tugboats are severely restricting vessel transit efficiency.",
-                "Energy importers and maritime operators absorb exorbitant spot charter premiums that heavily inflate voyage overhead and operating expenses. Chartering managers must optimize fleet deployment strategies and secure long-term coverage to insulate operating budgets against extreme volatility."
+                "South Africa's Ports Regulator has frozen standard container cargo dues for the upcoming fiscal cycle across all state-managed ocean gateways. The regulatory decision provides direct tariff relief for shippers navigating persistent operational delays and equipment bottlenecks at Durban and Cape Town terminals.",
+                "Cargo owners recover short-term margin buffer following severe landed cost escalation driven by extended vessel queuing and carrier terminal surcharges. Transport directors must maintain alternative air and overland contingency corridors as structural landside crane productivity issues persist."
             ],
             "imageUrl": "",
-            "nextUpTease": "RENEWABLES: NETHERLANDS WIND TENDERS",
+            "nextUpTease": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-11-27T10:00:00Z",
+                "Source: https://splash247.com/south-africa-freezes-container-cargo-dues/",
+                "Published: 2026-11-28T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "RENEWABLES: NETHERLANDS WIND TENDERS",
+            "heading": "MARITIME: XENETA LAUNCHES FREIGHT FUTURES",
             "paragraphs": [
-                "The Netherlands Enterprise Agency has officially opened competitive tenders for 2GW of new offshore wind farm development capacity. The ambitious infrastructure project is backed by a substantial maximum subsidy budget of nearly \u20ac9.5B, equivalent to $10.43B.",
-                "Clean energy logistics providers and specialized installation contractors gain multi-year revenue visibility across North Sea maritime development corridors. Project developers must coordinate heavy-lift vessel scheduling early to meet strict construction milestones and capital expenditure targets."
+                "Freight benchmarking platform Xeneta has launched four container rate futures contracts on European exchanges covering the Asia-Europe, Transpacific, and Transatlantic trade lanes. The exchange-cleared derivative tools allow freight forwarders and shippers to hedge spot volatility against real-time contract settlement indexes.",
+                "BCO procurement teams gain direct exposure management against extreme spot index fluctuations without relying solely on rigid carrier volume commitments. Financial risk managers must calibrate margin collateral requirements before incorporating index-linked freight derivatives into annual ocean transport budgets."
             ],
             "imageUrl": "",
-            "nextUpTease": "EQUIPMENT: PRECIOUS SHIPPING EXPANDS",
+            "nextUpTease": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
             "tags": [
-                "Source: https://splash247.com/netherlands-opens-2gw-offshore-wind-tender/",
-                "Published: 2026-11-27T11:00:00Z",
+                "Source: https://www.joc.com/article/xeneta-container-rate-futures-now-trading-in-europe",
+                "Published: 2026-11-29T11:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "EQUIPMENT: PRECIOUS SHIPPING EXPANDS",
+            "heading": "CAPACITY: GLOBAL CONGESTION IDLES 3.6M TEUS",
             "paragraphs": [
-                "Thailand-based Precious Shipping is executing a strategic 5-vessel dry bulk acquisition spree through new joint ventures with regional partners. The fleet expansion initiative is designed to capture rising demand across international bulk commodity transport corridors.",
-                "Asset owners benefit from modernized vessel capacity and improved operational efficiency across competitive dry cargo trade lanes. Fleet directors should evaluate vessel asset values and charter market liquidity to optimize long-term capital deployment returns."
+                "Global port congestion and operational reroutings have effectively immobilized 3.6M TEUs of container capacity, holding ocean freight spot rates at more than double last year's baseline. Bottlenecks across Mediterranean transit hubs and Southeast Asian transshipment centers continue to absorb active liner tonnage.",
+                "Supply chain planners face extended transit schedules and erratic vessel blankings ahead of early pre-holiday manufacturing deadlines. Shippers must determine whether paying elevated spot premiums or committing to multi-tier carrier contract tiers delivers reliable factory-to-shelf predictability."
             ],
             "imageUrl": "",
-            "nextUpTease": "MERGERS: ROBINSON ACQUIRES RXO",
+            "nextUpTease": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
             "tags": [
-                "Source: https://splash247.com/precious-shipping-lines-up-five-ship-buying-spree/",
-                "Published: 2026-11-28T08:30:00Z",
+                "Source: https://www.freightwaves.com/news/ocean-rates-still-double-last-year-as-congestion-idles-3-6-million-teus",
+                "Published: 2026-11-29T13:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "MERGERS: ROBINSON ACQUIRES RXO",
+            "heading": "TERMINALS: GULFTAINER ACQUIRES BANGKOK PORT",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The mega-deal significantly expands the combined entity's brokerage scale, expedited transport capabilities, and last-mile delivery network footprint.",
-                "Shippers navigating domestic freight markets must prepare for evolving broker service levels and potential contract renegotiations ahead of transaction closure. Transportation executives should monitor market consolidation trends to maintain diversified carrier relationships and competitive pricing."
+                "Global port operator Gulftainer has finalized the acquisition of a major terminal facility in Bangkok, expanding direct multimodal links between Southeast Asia and Middle Eastern trade lanes. The terminal integration enhances feedering connectivity into regional manufacturing clusters and accelerates container turnarounds.",
+                "International freight forwarders secure dedicated berth windows and specialized container handling access across competitive intra-Asia maritime loops. Logistics managers should assess route consolidation options to leverage combined terminal handling agreements and avoid high feeder demurrage exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: TRUCK TONNAGE SLIPS",
+            "nextUpTease": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-11-26T12:00:00Z",
+                "Source: https://www.joc.com/article/gulftainer-acquires-bangkok-terminal-expands-china-gulf-links",
+                "Published: 2026-11-29T08:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "TECHNOLOGY: TRUCK TONNAGE SLIPS",
+            "heading": "LOGISTICS: GIJON EXPANDS VEHICLE TERMINAL",
             "paragraphs": [
-                "American Trucking Associations reports that for-hire truck tonnage declined 1.8% in October, pulling back following September gains. The contraction reflects shifting freight volumes and cautious inventory management among industrial shippers ahead of the holiday season.",
-                "Motor carriers face tightening revenue margins and fluctuating freight demand across regional dry van and refrigerated networks. Fleet operators must leverage advanced analytics and dynamic pricing tools to protect asset utilization and maintain operational profitability."
+                "The Port of Gij\u00f3n has inaugurated an expanded automotive terminal to alleviate chronic yard dwell pressure across European ro-ro vehicle handling hubs. The infrastructure expansion adds dedicated staging acreage and upgraded intermodal rail ramps to service growing automotive export and import volumes.",
+                "Automotive logistics directors gain relief from landside finished-vehicle bottlenecks that have congested northern European marine terminals for consecutive quarters. Shippers must coordinate vessel berthing schedules with European overland carriers to prevent localized chassis shortages at newly opened compound gates."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/imports-bolster-october-freight-market-flows",
-                "Published: 2026-11-24T14:00:00Z",
+                "Source: https://splash247.com/gijon-adds-vehicle-terminal-amid-pressure-on-european-port-capacity/",
+                "Published: 2026-11-28T16:30:00Z",
                 "Status: Audited & True"
             ]
         }
