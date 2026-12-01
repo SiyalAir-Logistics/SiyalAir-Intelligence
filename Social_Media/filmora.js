@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
-                "teaserTitle": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
-                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The transaction expands expedited and last-mile services ahead of its expected close in H1 2027."
+                "headline": "REGULATORY: IMO DELAYS NET ZERO FRAMEWORK INTO 2027",
+                "teaserTitle": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
+                "visual_caption": "The International Maritime Organization postponed Net Zero Framework decisions into 2027. This regulatory delay leaves global carriers without finalized carbon pricing mandates."
             },
             {
                 "slide_index": 2,
-                "headline": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
-                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
-                "visual_caption": "The USTR launched a Section 301 investigation targeting 14 trading partners. Proposed import tariffs could reach up to 35% across affected economic sectors."
+                "headline": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
+                "teaserTitle": "SECURITY: US FORCES STRIKE HORMUZ MINES",
+                "visual_caption": "Yang Ming Marine approved plans to build 6 ultra large container vessels. Each new ship features a massive capacity of 24K TEU."
             },
             {
                 "slide_index": 3,
-                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
-                "teaserTitle": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
-                "visual_caption": "Alta Equipment Group completed a $399M purchase of Jackson Group Peterbilt. This strategic move marks the company's debut in the commercial truck dealership arena."
+                "headline": "SECURITY: US FORCES STRIKE HORMUZ MINES",
+                "teaserTitle": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
+                "visual_caption": "U.S. forces destroyed an unmanned vessel planting sea mines in the Strait of Hormuz. Ocean carriers continue facing elevated security risks and soaring war risk insurance."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
-                "teaserTitle": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
-                "visual_caption": "Security crises in the Strait of Hormuz have pushed container spot rates to the US West Coast up by 300%. Shippers face soaring war-risk insurance premiums and extended transits."
+                "headline": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
+                "teaserTitle": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
+                "visual_caption": "CargoNet warns that criminals are exploiting carrier hiring practices to steal freight. Supply chain directors must tighten onboarding verification protocols immediately."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
-                "teaserTitle": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
-                "visual_caption": "Severe booking system delays at London Gateway and Southampton threaten regional hauliers. Persistent terminal friction risks driving smaller trucking operators out of business."
+                "headline": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
+                "teaserTitle": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
+                "visual_caption": "Nordic American Tankers agreed to sell an aging suezmax for leaseback financing. The restructuring optimizes liquidity across tanker asset portfolios."
             },
             {
                 "slide_index": 6,
-                "headline": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
-                "teaserTitle": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
-                "visual_caption": "Indian air cargo stakeholders report major supply chain disruptions as freighters divert from Mumbai. The bottleneck shifts have triggered sharp spot rate increases across regional lanes."
+                "headline": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
+                "teaserTitle": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
+                "visual_caption": "Wisdom Marine committed $84M to order 2 kamsarmax bulk carriers. This investment expands the operator's modern dry bulk transport capacity."
             },
             {
                 "slide_index": 7,
-                "headline": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
+                "headline": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
                 "teaserTitle": "",
-                "visual_caption": "Nearly 3M TEU of containership capacity remained unavailable to shippers in October due to port congestion. Persistent terminal bottlenecks continue to tie up active fleet assets."
+                "visual_caption": "Ningbo Ocean Shipping finalized a $62M contract for 2 feeder containerships. The vessels will bolster intra-Asia box throughput and connectivity."
             },
             {
                 "slide_index": 8,

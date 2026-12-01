@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "ROBINSON ACQUIRES RXO IN 5.8B",
-        "titleBlue": "DEAL",
-        "footerSummary": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal, adding expedited and last-mile services ahead of 2027 closing."
+        "titleWhite": "IMO DELAYS NET ZERO FRAMEWORK INTO",
+        "titleBlue": "2027",
+        "footerSummary": "Global shipping faces another year of regulatory uncertainty as IMO delegates postpone Net Zero Framework decisions into 2027."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
+            "heading": "REGULATORY: IMO DELAYS NET ZERO FRAMEWORK INTO 2027",
             "paragraphs": [
-                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. The combined entity significantly expands expedited and last-mile service capabilities across North American freight networks, reshaping brokerage market dynamics.",
-                "Shippers must re-evaluate carrier relationship portfolios and contract terms as the consolidated provider integrates overlapping brokerage operations. Logistics directors should monitor service level agreements and potential pricing adjustments across truckload and middle-mile lanes during the transition."
+                "Shipping faces another year of regulatory uncertainty as delegates at the International Maritime Organization agreed not to reconvene the extraordinary session, effectively halting the adoption of the Net Zero Framework this year. The postponement leaves ocean carriers and beneficial cargo owners without finalized global decarbonization mandates or structured carbon pricing guidelines for 2026.",
+                "Logistics enterprises must recalibrate long-term sustainability compliance models and factor extended regulatory transitional periods into fleet operational strategies. Transport procurement teams should monitor upcoming committee discussions to anticipate future carbon levy structures impacting ocean freight lane economics."
             ],
             "imageUrl": "",
-            "nextUpTease": "TARIFFS: USTR TARGETS 14 PARTNERS",
+            "nextUpTease": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-11-30T12:00:00Z",
+                "Source: https://splash247.com/imo-kicks-net-zero-framework-decision-into-2027/",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
+            "heading": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
             "paragraphs": [
-                "The United States Trade Representative has initiated a broad Section 301 investigation targeting 14 key U.S. trading partners with proposed import tariffs reaching up to 35%. This aggressive trade action aims to rebuild federal import taxes and reshape global sourcing dependencies across multiple economic sectors.",
-                "Importers and procurement heads face substantial margin compression and urgent needs to diversify manufacturing hubs outside targeted jurisdictions. Supply chain planners must model worst-case cost scenarios and adjust landed cost calculations ahead of finalized tariff implementations."
+                "Taiwan-based Yang Ming Marine has surprised the industry by approving board plans to build and operate six ultra-large container vessels, each featuring a massive capacity of 24,000 TEU. While the carrier has steadily modernized its fleet, this strategic move marks its inaugural entry into the ultra-large vessel segment to enhance customer operations and secure scale.",
+                "Ocean freight procurement managers must evaluate how incoming mega-vessel capacity will impact slot availability, string rotations, and alliance pricing dynamics across major Asia-Europe trade lanes. Shippers should review contract allocations to leverage mega-ship economies of scale while guarding against localized port congestion risks."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: ALTA BUYS JACKSON GROUP",
+            "nextUpTease": "SECURITY: US FORCES STRIKE HORMUZ MINES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-11-30T10:00:00Z",
+                "Source: https://maritime-executive.com/article/yang-ming-surprises-industry-with-plans-for-ultra-large-container-vessels",
+                "Published: 2026-11-30T16:01:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
+            "heading": "SECURITY: US FORCES STRIKE HORMUZ MINES",
             "paragraphs": [
-                "Alta Equipment Group has successfully completed its $399M acquisition of Jackson Group Peterbilt, marking its official entry into the commercial truck dealership arena. The strategic purchase broadens regional maintenance networks and parts availability for commercial fleet operators across western territories.",
-                "Fleet directors gain improved access to heavy-duty vehicle service capacity and reduced downtime during routine maintenance cycles. Transport enterprises must integrate dealer partnership frameworks into overall fleet lifecycle management strategies to mitigate equipment repair delays."
+                "United States military forces have demonstrated decisive resolve by destroying an unmanned surface vessel attempting to plant hostile sea mines in the critical Strait of Hormuz chokepoint. This targeted kinetic action aims to secure maritime transit lanes and prevent Iranian-backed disruptions along vital energy and container shipping corridors.",
+                "Ocean carriers transiting Middle Eastern waters continue to face elevated security threat levels, soaring war risk insurance premiums, and extended transit detours around the Cape of Good Hope. Freight forwarders must factor persistent chokepoint volatility into landed cost forecasts and vessel routing contingencies."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+            "nextUpTease": "FREIGHT FRAUD: CRIMINALS EXPLOIT HIRING",
             "tags": [
-                "Source: https://www.ttnews.com/articles/alta-equipment-buys-jackson-group-peterbilt",
-                "Published: 2026-11-25T00:00:00Z",
+                "Source: https://maritime-executive.com/article/u-s-strikes-unmanned-vessel-laying-mines-in-the-strait-of-hormuz",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+            "heading": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
             "paragraphs": [
-                "Ongoing regional maritime security crises in the Strait of Hormuz have driven container shipping spot rates to the U.S. West Coast up by 300% following recent tanker attacks. The severe disruption along critical energy and trade chokepoints has forced immediate vessel diversions and soaring war-risk premiums.",
-                "Ocean cargo shippers face extreme freight budget volatility and extended maritime transit schedules around restricted Middle Eastern corridors. Transport managers must reassess routing strategies and lock down alternative capacity commitments to bypass volatile maritime zones."
+                "CargoNet has issued an urgent warning that criminal syndicates are increasingly posing as truck drivers and dispatchers to exploit legitimate carrier hiring practices and steal cargo. These sophisticated identity-hijacking schemes are proliferating rapidly during peak holiday staffing shortages, exposing vulnerable supply chains to cargo theft.",
+                "Supply chain security directors must tighten broker-carrier onboarding verification protocols, mandate multi-factor authentication, and conduct rigorous direct phone checks before tendering loads. Shippers risk severe cargo loss liabilities and reputational damage if compromised transport partners infiltrate freight networks."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+            "nextUpTease": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-11-30T08:00:00Z",
+                "Source: https://www.freightwaves.com/news/cargo-net-warns-cargo-thieves-are-getting-hired-by-trucking-companies-to-steal-freight",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+            "heading": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
             "paragraphs": [
-                "Severe vehicle booking system bottlenecks and port delays at London Gateway and Southampton are forcing hauliers to lose valuable work and pay out of pocket for missed slots. Industry stakeholders warn that persistent terminal friction and unmanaged dwell times risk driving smaller trucking operators out of business.",
-                "Supply chain executives utilizing UK gateway terminals must factor in hidden salvage costs and unpredictable landside turnaround times. Distribution planners should establish flexible driver scheduling protocols to absorb terminal congestion without incurring heavy penalty fees."
+                "Nordic American Tankers has agreed to sell another aging suezmax vessel while simultaneously preparing to buy back a quartet of ships financed through sale-and-leaseback arrangements with Ocean Yield. The New York-listed tanker owner is actively restructuring its fleet asset portfolio to optimize liquidity and maintain capital flexibility.",
+                "Energy logistics managers and oil shippers should monitor how fleet turnover and leaseback financing structures influence global tanker charter rates and vessel availability. Fleet operators must assess asset valuation trends to secure reliable spot and term capacity in shifting charter markets."
             ],
             "imageUrl": "",
-            "nextUpTease": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+            "nextUpTease": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
             "tags": [
-                "Source: https://theloadstar.com/exclusive-dp-world-delays-and-rising-charges-could-put-hauliers-out-of-business/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://splash247.com/nordic-american-tankers-sells-suezmax-and-moves-on-leased-quartet/",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+            "heading": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
             "paragraphs": [
-                "Air cargo stakeholders in India are reporting severe supply chain friction as freighters divert away from congested Mumbai airport bottlenecks toward alternative hubs. The sudden redirection of aircraft capacity has triggered a sharp spike in regional airfreight spot rates and transit delays.",
-                "Air freight forwarders and shippers managing time-sensitive cargo out of South Asia must secure premium lift commitments early to avoid severe uplift rejections. Enterprise logistics teams should evaluate secondary airport gateways to maintain reliable export flows."
+                "Taiwanese dry bulk heavyweight Wisdom Marine has lined up another pair of kamsarmax bulk carriers at Tsuneishi Shipbuilding, committing up to $84M to expand its modern operational fleet. The Taipei-listed owner approved the acquisition of two 82,000 dwt bulkers to strengthen its position in regional commodity transport markets.",
+                "Commodity traders and agricultural exporters must factor modern fleet additions and regional dry bulk capacity trends into long-term ocean freight procurement strategies. Fleet investment activity signals sustained confidence in medium-size bulk asset utilization heading into the 2027 fiscal cycle."
             ],
             "imageUrl": "",
-            "nextUpTease": "CONTAINERS: 3M TEU CAPACITY UNAVAILABLE",
+            "nextUpTease": "PORTS: NINGBO OCEAN BUYS FEEDER SHIPS",
             "tags": [
-                "Source: https://theloadstar.com/mumbai-airfreight-rates-soar-as-freighters-divert-from-airport-bottlenecks/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://splash247.com/wisdom-marine-heads-back-to-tsuneishi-for-84m-bulker-double/",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
+            "heading": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
             "paragraphs": [
-                "New data reveals that nearly 3 million TEU of global containership capacity was effectively unavailable to shippers during October due to worsening port congestion and vessel idling. Ongoing terminal bottlenecks and schedule disruptions continue to tie up active fleet assets across major ocean trade lanes.",
-                "Beneficial cargo owners face tighter slot availability and sustained upward pressure on ocean freight baseline rates despite sluggish demand growth. Logistics procurement managers must build wider operational buffers into annual shipping contracts to withstand persistent capacity constraints."
+                "China's Ningbo Ocean Shipping has exercised options for two additional feeder containerships at CSSC's Wuchang Shipbuilding in a domestic transaction valued at RMB416M, equivalent to $62M. The two wholly owned Shanghai-listed subsidiaries signed formal contracts to bolster regional feeder connectivity and container throughput capacity.",
+                "Intra-Asia supply chain operators and regional forwarders gain enhanced vessel turnaround reliability and expanded box intake capacity across feeder trade corridors. Logistics planners should leverage improved feeder density to streamline transshipment schedules and mitigate local port congestion bottlenecks."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/three-million-teu-of-box-ship-capacity-unavailable-to-shippers-last-month/",
-                "Published: 2026-11-30T00:00:00Z",
+                "Source: https://splash247.com/ningbo-ocean-firms-up-62m-feeder-double-at-wuchang/",
+                "Published: 2026-12-01T00:00:00Z",
                 "Status: Audited & True"
             ]
         }

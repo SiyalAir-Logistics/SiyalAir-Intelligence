@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "ROBINSON ACQUIRES RXO IN 5.8B DEAL",
+        "hookTitle": "IMO DELAYS NET ZERO FRAMEWORK INTO 2027",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MERGERS: ROBINSON ACQUIRES RXO IN 5.8B DEAL",
-                "teaserTitle": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
+                "headline": "REGULATORY: IMO DELAYS NET ZERO FRAMEWORK INTO 2027",
+                "teaserTitle": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson agrees to acquire RXO in a five point eight billion dollar cash and stock deal. The transaction expands expedited and last mile logistics services ahead of its expected close in twenty twenty seven."
+                "narration_line": "The International Maritime Organization has postponed Net Zero Framework decisions into twenty twenty seven. This delay leaves global carriers without finalized carbon pricing mandates."
             },
             {
                 "slide_index": 2,
-                "headline": "TARIFFS: USTR TARGETS 14 TRADING PARTNERS",
-                "teaserTitle": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
+                "headline": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
+                "teaserTitle": "SECURITY: US FORCES STRIKE HORMUZ MINES",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The United States Trade Representative launched a Section 301 investigation targeting fourteen trading partners. Proposed import tariffs could reach up to thirty five percent across affected economic sectors."
+                "narration_line": "Yang Ming Marine has approved board plans to build six ultra large container vessels. Each new ship will feature a massive capacity of twenty four thousand TEU."
             },
             {
                 "slide_index": 3,
-                "headline": "EQUIPMENT: ALTA BUYS JACKSON GROUP FOR 399M",
-                "teaserTitle": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
+                "headline": "SECURITY: US FORCES STRIKE HORMUZ MINES",
+                "teaserTitle": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Alta Equipment Group completed a three hundred ninety nine million dollar purchase of Jackson Group Peterbilt. This strategic move marks the company's official entry into the commercial truck dealership arena."
+                "narration_line": "United States military forces destroyed an unmanned vessel planting sea mines in the Strait of Hormuz. Ocean carriers continue facing elevated security risks and insurance premiums."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: HORMUZ CRISIS TRIPLES RATES",
-                "teaserTitle": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
+                "headline": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
+                "teaserTitle": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Security crises in the Strait of Hormuz have pushed container spot rates to the U.S. West Coast up by three hundred percent. Shippers now face soaring war risk insurance premiums and extended transit times."
+                "narration_line": "CargoNet warns that criminal syndicates are exploiting trucking hiring practices to steal freight. Supply chain directors must tighten carrier onboarding verification protocols immediately."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: DP WORLD DELAYS THREATEN HAULIERS",
-                "teaserTitle": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
+                "headline": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
+                "teaserTitle": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Severe booking system delays at London Gateway and Southampton are threatening regional hauliers with financial losses. Persistent terminal friction risks driving smaller trucking operators out of business."
+                "narration_line": "Nordic American Tankers agreed to sell another aging suezmax vessel for leaseback financing. The asset restructuring optimizes liquidity across tanker transport portfolios."
             },
             {
                 "slide_index": 6,
-                "headline": "AVIATION: MUMBAI RATES SOAR ON BOTTLENECKS",
-                "teaserTitle": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
+                "headline": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
+                "teaserTitle": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Indian air cargo stakeholders report major supply chain disruptions as freighters divert from Mumbai airport. The bottleneck shifts have triggered sharp spot rate increases across regional export lanes."
+                "narration_line": "Wisdom Marine committed eighty four million dollars to order two kamsarmax bulk carriers. This investment expands the operator's modern dry bulk transport capacity."
             },
             {
                 "slide_index": 7,
-                "headline": "CAPACITY: 3M TEU CAPACITY UNAVAILABLE",
+                "headline": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Nearly three million TEU of containership capacity remained unavailable to shippers in October due to port congestion. Persistent terminal bottlenecks continue to tie up active fleet assets globally."
+                "narration_line": "Ningbo Ocean Shipping finalized a sixty two million dollar contract for two feeder containerships. The vessels will bolster intra Asia box throughput and connectivity."
             },
             {
                 "slide_index": 8,
