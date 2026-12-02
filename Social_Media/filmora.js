@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "REGULATORY: IMO DELAYS NET ZERO FRAMEWORK INTO 2027",
-                "teaserTitle": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
-                "visual_caption": "The International Maritime Organization postponed Net Zero Framework decisions into 2027. This regulatory delay leaves global carriers without finalized carbon pricing mandates."
+                "headline": "MARITIME: HORMUZ CRISIS PUSHES CONTAINER RATES UP 300%",
+                "teaserTitle": "ACQUISITIONS: CH ROBINSON AGREES TO ACQUIRE RXO",
+                "visual_caption": "Middle East security threats pushed container spot rates up 300% to US West Coast ports. Carriers are diverting vessels around Africa, significantly extending transit schedules."
             },
             {
                 "slide_index": 2,
-                "headline": "CONTAINERS: YANG MING ENTERS 24K TEU CLUB",
-                "teaserTitle": "SECURITY: US FORCES STRIKE HORMUZ MINES",
-                "visual_caption": "Yang Ming Marine approved plans to build 6 ultra large container vessels. Each new ship features a massive capacity of 24K TEU."
+                "headline": "ACQUISITIONS: CH ROBINSON AGREES TO ACQUIRE RXO",
+                "teaserTitle": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock transaction. The mega deal unites brokerage operations and expands last-mile networks ahead of a 2027 closing."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: US FORCES STRIKE HORMUZ MINES",
-                "teaserTitle": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
-                "visual_caption": "U.S. forces destroyed an unmanned vessel planting sea mines in the Strait of Hormuz. Ocean carriers continue facing elevated security risks and soaring war risk insurance."
+                "headline": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS IN 301 PROBE",
+                "teaserTitle": "TECHNOLOGY: AUGMENT RAISES 100M IN SERIES B",
+                "visual_caption": "The USTR launched a Section 301 investigation targeting 14 major trading partners. Proposed retaliatory import tariffs reaching 35% threaten global inventory margins."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: CARGONET WARNS ON FREIGHT HIRING FRAUD",
-                "teaserTitle": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
-                "visual_caption": "CargoNet warns that criminals are exploiting carrier hiring practices to steal freight. Supply chain directors must tighten onboarding verification protocols immediately."
+                "headline": "TECHNOLOGY: AUGMENT RAISES 100M FOR LOGISTICS AI",
+                "teaserTitle": "REGULATORY: EU EXPANDS SHADOW FLEET CRACKDOWN",
+                "visual_caption": "Augment raised $100M in Series B funding to scale its logistics AI software. The investment reflects surging enterprise demand for automated freight execution tools."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: NAT SELLS SUEZMAX FOR LEASEBACK",
-                "teaserTitle": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
-                "visual_caption": "Nordic American Tankers agreed to sell an aging suezmax for leaseback financing. The restructuring optimizes liquidity across tanker asset portfolios."
+                "headline": "REGULATORY: EU EXPANDS SHADOW FLEET CRACKDOWN",
+                "teaserTitle": "AVIATION: FEDEX BUYS 16 BOEING CARGO JETS",
+                "visual_caption": "The EU boarded its first shadow fleet tanker in the Arabian Sea. Strikes have driven Russian oil refining activity down to historical 1990s lows."
             },
             {
                 "slide_index": 6,
-                "headline": "DRY BULK: WISDOM MARINE ORDERS KAMSARMAX",
-                "teaserTitle": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
-                "visual_caption": "Wisdom Marine committed $84M to order 2 kamsarmax bulk carriers. This investment expands the operator's modern dry bulk transport capacity."
+                "headline": "AVIATION: FEDEX BUYS 16 BOEING CARGO JETS",
+                "teaserTitle": "SAFETY: SCREWWORM CASES TRIPLE IN NOVEMBER",
+                "visual_caption": "FedEx purchased 16 new Boeing cargo jets to replace its aging MD-11 fleet. The multi-billion modernization secures long-term express network reliability."
             },
             {
                 "slide_index": 7,
-                "headline": "CONTAINERS: NINGBO OCEAN BUYS FEEDER SHIPS",
+                "headline": "SAFETY: SCREWWORM CASES TRIPLE IN NOVEMBER",
                 "teaserTitle": "",
-                "visual_caption": "Ningbo Ocean Shipping finalized a $62M contract for 2 feeder containerships. The vessels will bolster intra-Asia box throughput and connectivity."
+                "visual_caption": "Screwworm infestation cases tripled throughout November, triggering agricultural alerts. Tighter border inspections are causing transit bottlenecks for perishable haulers."
             },
             {
                 "slide_index": 8,
