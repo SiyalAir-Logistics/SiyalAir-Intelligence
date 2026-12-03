@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "HORMUZ CRISIS PUSHES CONTAINER SPOT RATES UP 300% TO US WEST",
-        "titleBlue": "COAST",
-        "footerSummary": "Escalating Middle East chokepoint risks drive container spot rates up 300% to US West Coast ports as carriers reroute cargo."
+        "titleWhite": "WERNER FLAGS $9.5M INSURANCE HIT TO Q4",
+        "titleBlue": "EARNINGS",
+        "footerSummary": "Werner reports a $9.5M Q4 insurance settlement hit as rising commercial auto liabilities pressure carrier margins and operating ratios."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: HORMUZ CRISIS PUSHES CONTAINER RATES UP 300%",
+            "heading": "TRUCKLOAD: WERNER FLAGS $9.5M INSURANCE HIT TO Q4",
             "paragraphs": [
-                "Escalating security threats in the Strait of Hormuz and Red Sea corridors have driven container shipping spot rates up by 300% for routes heading toward the US West Coast. Ocean carriers are aggressively rerouting vessels around the Cape of Good Hope to avoid hostile kinetic actions, severely extending transit schedules and tightening effective global box capacity.",
-                "Shippers face soaring spot freight expenditure and unpredictable voyage delivery windows just as pre-Lunar New Year peak season volumes accelerate. Transport procurement managers must immediately reassess contract allocations and secure guaranteed space commitments to insulate supply chain budgets from compounding chokepoint surcharges."
+                "Werner Enterprises has officially announced that a major 2024 claim settlement will negatively impact its fourth-quarter operating results by $9.5M. The severe financial adjustment underscores mounting exposure to skyrocketing commercial motor vehicle liability costs across the domestic trucking sector.",
+                "Fleet operators face persistent margin compression as rising insurance premiums and legal settlements outpace spot rate recoveries. Logistics procurement managers must closely evaluate carrier financial stability and insurance coverage limits to insulate supply chains against sudden carrier distress."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITIONS: CH ROBINSON TO ACQUIRE RXO",
+            "nextUpTease": "COMPLIANCE: BMW PAYS $24M SETTLEMENT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/hormuz-crisis-pushes-container-shipping-spot-rates-up-300-to-us-west-coast",
-                "Published: 2026-12-01T08:00:00Z",
+                "Source: https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4",
+                "Published: 2026-12-02T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ACQUISITIONS: CH ROBINSON AGREES TO ACQUIRE RXO",
+            "heading": "COMPLIANCE: BMW PAYS $24M US TARIFF FRAUD SETTLEMENT",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction that reshapes the third-party logistics landscape. The strategic merger integrates comprehensive truckload brokerage capabilities with expanded expedited and last-mile delivery networks, with closing anticipated in the first half of 2027.",
-                "The combined logistics powerhouse will exert significant influence over domestic freight pricing power, shipper service levels, and carrier routing options. Supply chain executives must evaluate how this consolidation impacts their existing 3PL service agreements, contract rate structures, and operational redundancy plans."
+                "BMW has agreed to pay a substantial $24M settlement to resolve allegations brought under the False Claims Act concerning customs tariff fraud. Federal authorities intensified import compliance auditing to penalize systematic undervaluation and improper classification of incoming automotive goods.",
+                "Importers and multinational shippers face severe financial penalties and heightened regulatory scrutiny if cross-border documentation lacks precision. Trade compliance teams must execute comprehensive audits of historical entry filings and tariff classifications to mitigate severe legal liabilities."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS",
+            "nextUpTease": "MARITIME: NEW US TARIFFS SPARK SHIPPING RUSH",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/news/ch-robinson-agrees-to-acquire-rxo-in-5-8-billion-cash-and-stock-deal",
-                "Published: 2026-12-01T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud",
+                "Published: 2026-12-02T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS IN 301 PROBE",
+            "heading": "MARITIME: NEW US TARIFFS SPARK TRANS-PACIFIC RUSH",
             "paragraphs": [
-                "The Office of the United States Trade Representative has formally initiated a sweeping Section 301 investigation targeting 14 major trading partners for alleged unfair trade practices. The agency has proposed severe retaliatory import tariffs of up to 35% across critical manufacturing, technology, and industrial supply chains.",
-                "Importers and multinational manufacturers face immediate compliance exposure and potential cost spikes that threaten landed inventory margins across upcoming trade cycles. Sourcing leaders must stress-test alternative manufacturing hubs and accelerate supplier diversification strategies before the proposed tariff schedules are finalized."
+                "Pending U.S. import tariffs on Chinese goods have triggered an aggressive trans-Pacific shipping rush as cargo owners rush to pull forward inventory before duties take effect. Ocean carriers are recording surging bookings on major Asian export lanes, tightening available vessel capacity and driving up spot rates.",
+                "Shippers face severe equipment shortages and skyrocketing demurrage fees at major destination ports as inventory surges overwhelm terminal operators. Logistics planners must secure guaranteed space commitments well in advance to prevent costly supply chain bottlenecks and missed delivery schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: AUGMENT RAISES 100M IN SERIES B",
+            "nextUpTease": "GOVERNMENT: HOUSE PASSES PERMITTING REFORM",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-u.s.-trading-partners-in-section-301-investigation-proposes-tarifs",
-                "Published: 2026-12-01T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
+                "Published: 2026-12-02T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TECHNOLOGY: AUGMENT RAISES 100M FOR LOGISTICS AI",
+            "heading": "GOVERNMENT: HOUSE PASSES BAAJA PERMITTING OVERHAUL",
             "paragraphs": [
-                "Augment has successfully secured $100M in Series B venture capital funding to scale its advanced artificial intelligence software tailored specifically for logistics operations. The fresh capital injection highlights surging investor appetite for machine learning platforms capable of automating complex freight workflows and optimizing enterprise supply chains.",
-                "Logistics enterprises are rapidly adopting generative AI tools to mitigate skilled labor shortages and eliminate manual data entry errors across transportation management systems. Technology buyers must scrutinize software ROI metrics and ensure seamless API integration before deploying autonomous agent systems into core freight networks."
+                "The U.S. House of Representatives has passed the Bipartisan American Affordability and Jobs Act, a sweeping legislative package designed to overhaul federal infrastructure permitting processes. The bill now heads to the president's desk for signature, promising to accelerate logistics facility construction and freight corridor expansions.",
+                "Streamlined environmental reviews and reduced bureaucratic delays will significantly lower capital expenditure hurdles for warehouse developers and intermodal terminal operators. Supply chain executives should leverage these regulatory updates to optimize future facility location strategies and regional distribution footprints."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATORY: EU EXPANDS SHADOW FLEET CRACKDOWN",
+            "nextUpTease": "SAFETY: OREGON AND TEXAS SIDELINE 63 TRUCKS",
             "tags": [
-                "Source: https://www.ttnews.com/articles/augment-raises-100-million-logistics-ai-software",
-                "Published: 2026-12-01T00:00:00Z",
+                "Source: https://www.ttnews.com/articles/house-passes-major-bill-to-overhaul-permitting-process",
+                "Published: 2026-12-02T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "REGULATORY: EU EXPANDS SHADOW FLEET CRACKDOWN",
+            "heading": "SAFETY: OREGON AND TEXAS SIDELINE 63 TRUCKS",
             "paragraphs": [
-                "The European Union has significantly escalated its maritime enforcement campaign against illicit Russian oil transport by conducting its first direct boarding and inspection of a shadow tanker in the Arabian Sea. Concurrently, ongoing military disruptions have driven Russian domestic oil refining activity down to historical lows last observed in the 1990s.",
-                "Energy traders and maritime compliance officers must navigate heightened regulatory scrutiny, complex sanctions auditing, and increased vessel detention risks across international trade lanes. Fleet operators running non-compliant tonnage face severe operational bottlenecks and financial liabilities as western coalition forces close enforcement loopholes."
+                "Transportation safety enforcement agencies in Oregon and Texas have aggressively sidelined 63 commercial motor vehicles during coordinated roadside inspections targeting critical mechanical violations. State inspectors focused heavily on brake safety, hours-of-service compliance, and equipment maintenance standards.",
+                "Uncompromising roadside enforcement creates localized capacity constraints and transit delays for regional freight haulers operating non-compliant equipment. Motor carriers must enforce rigorous preventative maintenance schedules to avoid costly vehicle out-of-service orders and severe safety rating downgrades."
             ],
             "imageUrl": "",
-            "nextUpTease": "AVIATION: FEDEX BUYS 16 BOEING CARGO JETS",
+            "nextUpTease": "TECHNOLOGY: WISETECH DENIES SALE RUMORS",
             "tags": [
-                "Source: https://splash247.com/europe-opens-new-front-in-shadow-fleet-crackdown/",
-                "Published: 2026-12-02T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies",
+                "Published: 2026-12-02T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AVIATION: FEDEX BUYS 16 BOEING CARGO JETS",
+            "heading": "TECHNOLOGY: WISETECH DENIES SALE RUMORS AMID TALKS",
             "paragraphs": [
-                "FedEx has finalized a major commercial aircraft acquisition agreement to purchase 16 brand-new Boeing cargo jets designed to systematically replace its aging, less efficient MD-11 freighter fleet. This multi-billion-dollar fleet modernization initiative aims to secure long-term air network reliability and reduce carbon emission intensity across global express routes.",
-                "Air cargo shippers and freight forwarders stand to benefit from improved schedule integrity, expanded payload capacity, and enhanced fuel efficiency on key transcontinental lanes. Logistics procurement teams should monitor how fleet transitions influence carrier operating costs and peak air charter pricing structures."
+                "WiseTech Global has formally denied recent market speculation and media reports claiming the logistics software giant is working with financial advisors on a potential company sale. Management reiterated its commitment to expanding its CargoWise platform and scaling global software deployments across freight forwarding networks.",
+                "Enterprise users of supply chain management software rely heavily on system stability, continuity of vendor support, and uninterrupted product roadmaps. Technology procurement leaders must monitor software vendor corporate developments closely to ensure long-term platform reliability and strategic alignment."
             ],
             "imageUrl": "",
-            "nextUpTease": "SAFETY: SCREWWORM CASES TRIPLE IN NOVEMBER",
+            "nextUpTease": "MARITIME: HORMUZ SECURITY INCIDENTS HIT 150",
             "tags": [
-                "Source: https://www.ttnews.com/articles/fedex-buys-16-boeing-cargo-jets-replace-aging-md-11-fleet",
-                "Published: 2026-12-01T00:00:00Z",
+                "Source: https://theloadstar.com/wisetech-is-not-for-sale-says-spokesman-as-rumours-fly/",
+                "Published: 2026-12-02T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SAFETY: SCREWWORM CASES TRIPLE IN NOVEMBER",
+            "heading": "MARITIME: GULF SECURITY INCIDENTS REACH 150 CASUALTIES",
             "paragraphs": [
-                "Federal agricultural and transportation authorities have issued urgent biosecurity alerts after reported New World screwworm infestation cases tripled throughout November, threatening livestock supply chains and cross-border trucking flows. Heightened inspection protocols at regional agricultural checkpoints are causing localized transit delays for perishable freight haulers.",
-                "Food supply chain operators and agricultural shippers must implement rigorous animal transport sanitation procedures and factor extended border inspection queues into delivery schedules. Failure to comply with emergency agricultural mandates risks severe cargo quarantines and substantial financial penalties."
+                "Maritime security tracking data confirms that total hostile incidents in the Strait of Hormuz and Persian Gulf corridors have surpassed 150 following a recent tanker strike and mine explosion. Ongoing kinetic threats continue to force major ocean carriers to bypass Middle East chokepoints entirely.",
+                "Lingering regional instability guarantees extended voyage times, elevated marine war risk insurance premiums, and permanent capacity friction on key global trade lanes. Shippers must maintain diversified routing options and build flexible logistics buffers into annual budgeting cycles."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/screwworm-cases-tripled-november",
-                "Published: 2026-12-01T00:00:00Z",
+                "Source: https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+                "Published: 2026-12-03T00:00:00Z",
                 "Status: Audited & True"
             ]
         }
