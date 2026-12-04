@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "FMC THREATENS TO FINE MSC ZIM",
-        "titleBlue": "FILINGS",
-        "footerSummary": "The FMC initiates formal enforcement probes against MSC and Zim over defective VSA filings, warning carriers of aggressive regulatory penalties."
+        "titleWhite": "ROBINSON ACQUIRES RXO FOR",
+        "titleBlue": "$5.8B",
+        "footerSummary": "C.H. Robinson's $5.8B RXO acquisition and record Class 8 orders signal a massive Q4 structural shift in North American freight capacity."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: FMC THREATENS TO FINE MSC ZIM OVER FAULTY VSA FILINGS",
+            "heading": "M&A: ROBINSON ACQUIRES RXO FOR $5.8B",
             "paragraphs": [
-                "The Federal Maritime Commission has opened a formal investigation into the vessel-sharing agreement between Mediterranean Shipping Company and Zim due to allegedly defective regulatory filings. Federal maritime regulators stated that recent operational amendments failed to properly disclose critical service changes, blanked sailings, and port rotation adjustments.",
-                "Ocean carriers operating under joint agreements face intense regulatory scrutiny regarding transparency and statutory compliance under U.S. maritime law. Shippers utilizing partner networks must closely monitor carrier scheduling reliability and contingency frameworks to prevent unexpected supply chain disruptions."
+                "C.H. Robinson has entered a definitive agreement to acquire RXO in a $5.8B cash-and-stock transaction. The deal integrates expedited and last-mile services into the Robinson network, with final closure expected in the first half of 2027.",
+                "This massive consolidation alters the competitive landscape for third-party logistics, forcing shippers to re-evaluate brokerage partnerships. Enterprise buyers must analyze how this combined scale will impact contract rate stability and digital freight matching access in a tightening market."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS",
+            "nextUpTease": "AIR CARGO: AI HARDWARE TOPS ECOMMERCE",
             "tags": [
-                "Source: https://www.joc.com/article/fmc-threatens-fine-msc-zim-over-faulty-vsa-filings_20261203.html",
-                "Published: 2026-12-03T10:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c_h_robinson_agrees_to_acquire_rxo_in_5_8_billion_cash_and_stock_deal",
+                "Published: 2026-12-04T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS UNDER SECTION 301",
+            "heading": "AIR CARGO: AI HARDWARE TOPS ECOMMERCE",
             "paragraphs": [
-                "The Office of the United States Trade Representative launched a sweeping Section 301 investigation targeting 14 major trading partners over structural excess capacity and unfair trade practices. The agency has proposed implementing retaliatory import tariffs of up to 35% on specific industrial and manufacturing sectors.",
-                "Importers face severe financial exposure as impending trade penalties threaten to disrupt established sourcing channels and inflate landed product costs. Supply chain leaders must audit supplier geographical footprints immediately to mitigate impending tariff liabilities and secure alternative procurement markets."
+                "AI hardware and infrastructure components have officially overtaken e-commerce as the primary growth engine for global air cargo volumes. High-value chip shipments and server rack assemblies are consuming 15% more widebody freighter capacity than traditional retail parcels.",
+                "Supply chain managers face intensifying competition for space as tech giants outbid traditional shippers for priority uplift. Shippers must secure multi-year block space agreements now to avoid being priced out of critical trans-Pacific corridors by high-yield AI electronics."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: PANAMA CANAL CUTS DRAFT RESTRICTIONS",
+            "nextUpTease": "ECONOMY: TRUCKING SECTOR CUTS 6,000 JOBS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_us_trading_partners_in_section_301_investigation",
-                "Published: 2026-12-03T09:00:00Z",
+                "Source: https://theloadstar.com/air-freights-new-growth-engine-has-a-washington-problem/",
+                "Published: 2026-12-04T07:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: PANAMA CANAL CUTS DRAFT AMID DROUGHT",
+            "heading": "ECONOMY: TRUCKING SECTOR CUTS 6,000 JOBS",
             "paragraphs": [
-                "The Panama Canal Authority has announced fresh vessel draft restrictions following the driest November recorded in the waterway's operational history. The unexpected capacity constraints reverse recent normalization measures and threaten to squeeze container vessel carrying limits across key trans-Pacific trade routes.",
-                "Reduced vessel drafts force ocean carriers to offload cargo weight, leading to container roll-overs and higher spot freight rates for shippers moving goods from Asia to the U.S. East Coast. Logistics planners must factor in lower carrying capacities and adjust cargo volume allocations to avoid severe supply chain delays."
+                "U.S. employers unexpectedly cut 6,000 transportation and warehousing jobs in November as hiring momentum stalled across the domestic logistics sector. This contraction marks the first significant labor dip since Q1 and indicates a strategic pivot toward automation and cost containment.",
+                "Reduced headcount at major carriers suggests a cautious outlook for 2027 freight demand and a focus on operational leanings. Logistics executives should prepare for potential service variability as carriers balance labor reductions against seasonal volume surges."
             ],
             "imageUrl": "",
-            "nextUpTease": "SAFETY: FEDERAL CRACKDOWN REMOVES 5,200 TRUCKERS",
+            "nextUpTease": "PORTS: FRENCH TUG STRIKE DISRUPTS 16 PORTS",
             "tags": [
-                "Source: https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
-                "Published: 2026-12-04T08:00:00Z",
+                "Source: https://www.cnbc.com/2026/12/04/jobs-report-november-2026.html",
+                "Published: 2026-12-04T08:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "SAFETY: FEDERAL CRACKDOWN REMOVES 5,200 TRUCKERS",
+            "heading": "PORTS: FRENCH TUG STRIKE DISRUPTS 16 PORTS",
             "paragraphs": [
-                "A coordinated federal transportation and Homeland Security enforcement initiative has successfully removed nearly 5,200 undocumented commercial motor vehicle operators from domestic roadways. Authorities also purged over 10,000 uncertified CDL training institutions in a sweeping effort to tighten driver qualification standards.",
-                "Aggressive regulatory enforcement deepens localized driver shortages, putting upward pressure on spot motor carrier freight rates across major domestic corridors. Freight procurement teams must vet motor carrier hiring compliance rigorously to prevent service failures and reduce legal liability exposure."
+                "Tugboat operators in 16 major French ports have launched an indefinite strike to defend domestic cabotage regulations against European Union challenges. The labor action has already created significant vessel backups at primary gateways, including Le Havre and Marseille.",
+                "The strike threatens to paralyze European container rotations, leading to port omissions and increased detention surcharges for global shippers. Logistics planners must immediately reroute time-sensitive cargo to Northern European hubs to bypass the deepening French maritime gridlock."
             ],
             "imageUrl": "",
-            "nextUpTease": "BUSINESS: FTC CHALLENGES CINTAS UNIFIRST MERGER",
+            "nextUpTease": "EQUIPMENT: CLASS 8 ORDERS HIT ALL-TIME HIGH",
             "tags": [
-                "Source: https://www.ttnews.com/articles/federal-crackdown-removes-5200-undocumented-truckers",
-                "Published: 2026-12-03T08:00:00Z",
+                "Source: https://maritime-executive.com/article/nationwide-tugboat-strike-starts-in-france-to-defend-cabotage-regulation",
+                "Published: 2026-12-03T18:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "BUSINESS: FTC CHALLENGES CINTAS UNIFIRST MERGER ON ANTITRUST",
+            "heading": "EQUIPMENT: CLASS 8 ORDERS HIT ALL-TIME HIGH",
             "paragraphs": [
-                "The Federal Trade Commission, joined by attorneys general from 8 states and the District of Columbia, has filed an antitrust lawsuit to block the proposed Cintas-UniFirst corporate merger. The regulatory challenge marks the largest anti-competition enforcement action launched by the administration since taking office.",
-                "Corporate consolidation in industrial services and logistics support sectors faces heightened regulatory barriers, complicating long-term M&A valuation strategies. Enterprise buyers must factor in extended antitrust review timelines and potential legal roadblocks when planning strategic supplier acquisitions."
+                "Class 8 truck orders skyrocketed 147% in November, reaching an all-time monthly record as fleets move to replace aging assets before new emissions mandates. ACT Research reports that carriers are front-loading equipment purchases to secure current technology prices.",
+                "A surge in new equipment suggests that carriers are betting on a significant freight market recovery in the coming year. Shippers should anticipate tighter carrier margins as debt-service costs for these new fleets exert upward pressure on contract freight rates."
             ],
             "imageUrl": "",
-            "nextUpTease": "AVIATION: WIDEBODY FREIGHTER LEASES TOP 800K",
+            "nextUpTease": "SECURITY: CARGO THEFT LOSSES REACH $11M",
             "tags": [
-                "Source: https://www.ttnews.com/articles/ftc-challenges-cintas-unifirst-merger-antitrust-grounds",
-                "Published: 2026-12-03T08:00:00Z",
+                "Source: https://www.freightwaves.com/news/class-8-truck-orders-skyrocket-147-in-november-hit-four-year-high",
+                "Published: 2026-12-04T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AVIATION: WIDEBODY FREIGHTER LEASES TOP $800K MONTHLY",
+            "heading": "SECURITY: CARGO THEFT LOSSES REACH $11M",
             "paragraphs": [
-                "Surging global demand for widebody cargo aircraft has pushed monthly dry-lease rates for converted Boeing 777 freighters past the $800K threshold. Persistent air cargo volume growth and constrained commercial widebody availability continue to drive up equipment valuations across major aviation markets.",
-                "High aircraft lease expenses translate directly into elevated air charter rates for shippers moving high-priority or temperature-sensitive freight across international corridors. Supply chain executives must lock in long-term air freight capacity agreements early to insulate transportation budgets from volatile leasing spikes."
+                "High-value cargo theft is undergoing a technical evolution, with single-load losses now exceeding the $11M threshold. Organized crime syndicates are utilizing sophisticated digital identity theft to intercept electronics and pharmaceutical shipments.",
+                "Shippers are responding by embedding rigid security controls and two-factor verification directly into broker contracts. Risk management teams must audit their carrier vetting protocols to ensure protection against increasingly complex fraudulent cargo pickups."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: CHILE APPROVES HAPAG ZIM TAKEOVER",
+            "nextUpTease": "REGULATORY: PARIS TARGETS SHADOW FLEET",
             "tags": [
-                "Source: https://theloadstar.com/widebody-freighters-in-demand-as-777-monthly-dry-lease-rate-tops-800000-a-month/",
-                "Published: 2026-12-03T06:00:00Z",
+                "Source: https://www.inboundlogistics.com/articles/how-high-value-cargo-theft-is-changing-broker-vetting/",
+                "Published: 2026-12-04T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "MARITIME: CHILE APPROVES HAPAG LLOYD ZIM TAKEOVER",
+            "heading": "REGULATORY: PARIS TARGETS SHADOW FLEET",
             "paragraphs": [
-                "Chilean competition authorities have granted unconditional regulatory approval for Hapag-Lloyd\u2019s proposed $4.2B acquisition of Israeli ocean carrier Zim. While the Latin American clearance represents a major milestone, the mega-deal still faces complex regulatory hurdles across other global jurisdictions.",
-                "Consolidation among top ocean carriers alters competitive dynamics, potentially reducing carrier choice and tightening service contract negotiations for beneficial cargo owners. Shippers must evaluate multi-carrier routing strategies carefully to maintain bargaining power and service resiliency."
+                "A major international conference in Paris is coordinating a crackdown on the Russian shadow fleet to enforce maritime safety and oil price caps. The initiative targets the reflagging of aging tankers that pose significant environmental and insurance risks to global trade lanes.",
+                "Increased enforcement against shadow vessels will likely constrain global tanker capacity and inflate insurance premiums for energy-related freight. Energy logistics professionals must factor in higher compliance costs as authorities tighten the net on non-compliant maritime operations."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/chile-approves-hapags-zim-takeover-but-higher-hurdles-remain/",
-                "Published: 2026-12-03T00:00:00Z",
+                "Source: https://splash247.com/paris-talks-target-shadow-fleet-as-russia-fast-tracks-reflagging/",
+                "Published: 2026-12-04T08:45:00Z",
                 "Status: Audited & True"
             ]
         }
