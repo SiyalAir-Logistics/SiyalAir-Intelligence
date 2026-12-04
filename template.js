@@ -1,112 +1,112 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "WERNER FLAGS $9.5M INSURANCE HIT TO Q4",
-        "titleBlue": "EARNINGS",
-        "footerSummary": "Werner reports a $9.5M Q4 insurance settlement hit as rising commercial auto liabilities pressure carrier margins and operating ratios."
+        "titleWhite": "FMC THREATENS TO FINE MSC ZIM",
+        "titleBlue": "FILINGS",
+        "footerSummary": "The FMC initiates formal enforcement probes against MSC and Zim over defective VSA filings, warning carriers of aggressive regulatory penalties."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TRUCKLOAD: WERNER FLAGS $9.5M INSURANCE HIT TO Q4",
+            "heading": "MARITIME: FMC THREATENS TO FINE MSC ZIM OVER FAULTY VSA FILINGS",
             "paragraphs": [
-                "Werner Enterprises has officially announced that a major 2024 claim settlement will negatively impact its fourth-quarter operating results by $9.5M. The severe financial adjustment underscores mounting exposure to skyrocketing commercial motor vehicle liability costs across the domestic trucking sector.",
-                "Fleet operators face persistent margin compression as rising insurance premiums and legal settlements outpace spot rate recoveries. Logistics procurement managers must closely evaluate carrier financial stability and insurance coverage limits to insulate supply chains against sudden carrier distress."
+                "The Federal Maritime Commission has opened a formal investigation into the vessel-sharing agreement between Mediterranean Shipping Company and Zim due to allegedly defective regulatory filings. Federal maritime regulators stated that recent operational amendments failed to properly disclose critical service changes, blanked sailings, and port rotation adjustments.",
+                "Ocean carriers operating under joint agreements face intense regulatory scrutiny regarding transparency and statutory compliance under U.S. maritime law. Shippers utilizing partner networks must closely monitor carrier scheduling reliability and contingency frameworks to prevent unexpected supply chain disruptions."
             ],
             "imageUrl": "",
-            "nextUpTease": "COMPLIANCE: BMW PAYS $24M SETTLEMENT",
+            "nextUpTease": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS",
             "tags": [
-                "Source: https://www.freightwaves.com/news/werner-flags-9-5m-insurance-hit-to-q4",
-                "Published: 2026-12-02T08:00:00Z",
+                "Source: https://www.joc.com/article/fmc-threatens-fine-msc-zim-over-faulty-vsa-filings_20261203.html",
+                "Published: 2026-12-03T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "COMPLIANCE: BMW PAYS $24M US TARIFF FRAUD SETTLEMENT",
+            "heading": "REGULATORY: USTR TARGETS 14 TRADING PARTNERS UNDER SECTION 301",
             "paragraphs": [
-                "BMW has agreed to pay a substantial $24M settlement to resolve allegations brought under the False Claims Act concerning customs tariff fraud. Federal authorities intensified import compliance auditing to penalize systematic undervaluation and improper classification of incoming automotive goods.",
-                "Importers and multinational shippers face severe financial penalties and heightened regulatory scrutiny if cross-border documentation lacks precision. Trade compliance teams must execute comprehensive audits of historical entry filings and tariff classifications to mitigate severe legal liabilities."
+                "The Office of the United States Trade Representative launched a sweeping Section 301 investigation targeting 14 major trading partners over structural excess capacity and unfair trade practices. The agency has proposed implementing retaliatory import tariffs of up to 35% on specific industrial and manufacturing sectors.",
+                "Importers face severe financial exposure as impending trade penalties threaten to disrupt established sourcing channels and inflate landed product costs. Supply chain leaders must audit supplier geographical footprints immediately to mitigate impending tariff liabilities and secure alternative procurement markets."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: NEW US TARIFFS SPARK SHIPPING RUSH",
+            "nextUpTease": "MARITIME: PANAMA CANAL CUTS DRAFT RESTRICTIONS",
             "tags": [
-                "Source: https://www.freightwaves.com/news/bmw-pays-24m-to-settle-us-claim-of-tariff-fraud",
-                "Published: 2026-12-02T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_us_trading_partners_in_section_301_investigation",
+                "Published: 2026-12-03T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: NEW US TARIFFS SPARK TRANS-PACIFIC RUSH",
+            "heading": "MARITIME: PANAMA CANAL CUTS DRAFT AMID DROUGHT",
             "paragraphs": [
-                "Pending U.S. import tariffs on Chinese goods have triggered an aggressive trans-Pacific shipping rush as cargo owners rush to pull forward inventory before duties take effect. Ocean carriers are recording surging bookings on major Asian export lanes, tightening available vessel capacity and driving up spot rates.",
-                "Shippers face severe equipment shortages and skyrocketing demurrage fees at major destination ports as inventory surges overwhelm terminal operators. Logistics planners must secure guaranteed space commitments well in advance to prevent costly supply chain bottlenecks and missed delivery schedules."
+                "The Panama Canal Authority has announced fresh vessel draft restrictions following the driest November recorded in the waterway's operational history. The unexpected capacity constraints reverse recent normalization measures and threaten to squeeze container vessel carrying limits across key trans-Pacific trade routes.",
+                "Reduced vessel drafts force ocean carriers to offload cargo weight, leading to container roll-overs and higher spot freight rates for shippers moving goods from Asia to the U.S. East Coast. Logistics planners must factor in lower carrying capacities and adjust cargo volume allocations to avoid severe supply chain delays."
             ],
             "imageUrl": "",
-            "nextUpTease": "GOVERNMENT: HOUSE PASSES PERMITTING REFORM",
+            "nextUpTease": "SAFETY: FEDERAL CRACKDOWN REMOVES 5,200 TRUCKERS",
             "tags": [
-                "Source: https://www.freightwaves.com/news/new-u-s-tariffs-on-china-goods-sets-up-another-trans-pacific-shipping-rush",
-                "Published: 2026-12-02T08:00:00Z",
+                "Source: https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
+                "Published: 2026-12-04T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "GOVERNMENT: HOUSE PASSES BAAJA PERMITTING OVERHAUL",
+            "heading": "SAFETY: FEDERAL CRACKDOWN REMOVES 5,200 TRUCKERS",
             "paragraphs": [
-                "The U.S. House of Representatives has passed the Bipartisan American Affordability and Jobs Act, a sweeping legislative package designed to overhaul federal infrastructure permitting processes. The bill now heads to the president's desk for signature, promising to accelerate logistics facility construction and freight corridor expansions.",
-                "Streamlined environmental reviews and reduced bureaucratic delays will significantly lower capital expenditure hurdles for warehouse developers and intermodal terminal operators. Supply chain executives should leverage these regulatory updates to optimize future facility location strategies and regional distribution footprints."
+                "A coordinated federal transportation and Homeland Security enforcement initiative has successfully removed nearly 5,200 undocumented commercial motor vehicle operators from domestic roadways. Authorities also purged over 10,000 uncertified CDL training institutions in a sweeping effort to tighten driver qualification standards.",
+                "Aggressive regulatory enforcement deepens localized driver shortages, putting upward pressure on spot motor carrier freight rates across major domestic corridors. Freight procurement teams must vet motor carrier hiring compliance rigorously to prevent service failures and reduce legal liability exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "SAFETY: OREGON AND TEXAS SIDELINE 63 TRUCKS",
+            "nextUpTease": "BUSINESS: FTC CHALLENGES CINTAS UNIFIRST MERGER",
             "tags": [
-                "Source: https://www.ttnews.com/articles/house-passes-major-bill-to-overhaul-permitting-process",
-                "Published: 2026-12-02T08:00:00Z",
+                "Source: https://www.ttnews.com/articles/federal-crackdown-removes-5200-undocumented-truckers",
+                "Published: 2026-12-03T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SAFETY: OREGON AND TEXAS SIDELINE 63 TRUCKS",
+            "heading": "BUSINESS: FTC CHALLENGES CINTAS UNIFIRST MERGER ON ANTITRUST",
             "paragraphs": [
-                "Transportation safety enforcement agencies in Oregon and Texas have aggressively sidelined 63 commercial motor vehicles during coordinated roadside inspections targeting critical mechanical violations. State inspectors focused heavily on brake safety, hours-of-service compliance, and equipment maintenance standards.",
-                "Uncompromising roadside enforcement creates localized capacity constraints and transit delays for regional freight haulers operating non-compliant equipment. Motor carriers must enforce rigorous preventative maintenance schedules to avoid costly vehicle out-of-service orders and severe safety rating downgrades."
+                "The Federal Trade Commission, joined by attorneys general from 8 states and the District of Columbia, has filed an antitrust lawsuit to block the proposed Cintas-UniFirst corporate merger. The regulatory challenge marks the largest anti-competition enforcement action launched by the administration since taking office.",
+                "Corporate consolidation in industrial services and logistics support sectors faces heightened regulatory barriers, complicating long-term M&A valuation strategies. Enterprise buyers must factor in extended antitrust review timelines and potential legal roadblocks when planning strategic supplier acquisitions."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: WISETECH DENIES SALE RUMORS",
+            "nextUpTease": "AVIATION: WIDEBODY FREIGHTER LEASES TOP 800K",
             "tags": [
-                "Source: https://www.freightwaves.com/news/oregon-texas-sideline-63-trucks-as-safety-enforcement-intensifies",
-                "Published: 2026-12-02T08:00:00Z",
+                "Source: https://www.ttnews.com/articles/ftc-challenges-cintas-unifirst-merger-antitrust-grounds",
+                "Published: 2026-12-03T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TECHNOLOGY: WISETECH DENIES SALE RUMORS AMID TALKS",
+            "heading": "AVIATION: WIDEBODY FREIGHTER LEASES TOP $800K MONTHLY",
             "paragraphs": [
-                "WiseTech Global has formally denied recent market speculation and media reports claiming the logistics software giant is working with financial advisors on a potential company sale. Management reiterated its commitment to expanding its CargoWise platform and scaling global software deployments across freight forwarding networks.",
-                "Enterprise users of supply chain management software rely heavily on system stability, continuity of vendor support, and uninterrupted product roadmaps. Technology procurement leaders must monitor software vendor corporate developments closely to ensure long-term platform reliability and strategic alignment."
+                "Surging global demand for widebody cargo aircraft has pushed monthly dry-lease rates for converted Boeing 777 freighters past the $800K threshold. Persistent air cargo volume growth and constrained commercial widebody availability continue to drive up equipment valuations across major aviation markets.",
+                "High aircraft lease expenses translate directly into elevated air charter rates for shippers moving high-priority or temperature-sensitive freight across international corridors. Supply chain executives must lock in long-term air freight capacity agreements early to insulate transportation budgets from volatile leasing spikes."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: HORMUZ SECURITY INCIDENTS HIT 150",
+            "nextUpTease": "MARITIME: CHILE APPROVES HAPAG ZIM TAKEOVER",
             "tags": [
-                "Source: https://theloadstar.com/wisetech-is-not-for-sale-says-spokesman-as-rumours-fly/",
-                "Published: 2026-12-02T00:00:00Z",
+                "Source: https://theloadstar.com/widebody-freighters-in-demand-as-777-monthly-dry-lease-rate-tops-800000-a-month/",
+                "Published: 2026-12-03T06:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "MARITIME: GULF SECURITY INCIDENTS REACH 150 CASUALTIES",
+            "heading": "MARITIME: CHILE APPROVES HAPAG LLOYD ZIM TAKEOVER",
             "paragraphs": [
-                "Maritime security tracking data confirms that total hostile incidents in the Strait of Hormuz and Persian Gulf corridors have surpassed 150 following a recent tanker strike and mine explosion. Ongoing kinetic threats continue to force major ocean carriers to bypass Middle East chokepoints entirely.",
-                "Lingering regional instability guarantees extended voyage times, elevated marine war risk insurance premiums, and permanent capacity friction on key global trade lanes. Shippers must maintain diversified routing options and build flexible logistics buffers into annual budgeting cycles."
+                "Chilean competition authorities have granted unconditional regulatory approval for Hapag-Lloyd\u2019s proposed $4.2B acquisition of Israeli ocean carrier Zim. While the Latin American clearance represents a major milestone, the mega-deal still faces complex regulatory hurdles across other global jurisdictions.",
+                "Consolidation among top ocean carriers alters competitive dynamics, potentially reducing carrier choice and tightening service contract negotiations for beneficial cargo owners. Shippers must evaluate multi-carrier routing strategies carefully to maintain bargaining power and service resiliency."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/gulf-maritime-security-incidents-hit-150/",
+                "Source: https://theloadstar.com/chile-approves-hapags-zim-takeover-but-higher-hurdles-remain/",
                 "Published: 2026-12-03T00:00:00Z",
                 "Status: Audited & True"
             ]
