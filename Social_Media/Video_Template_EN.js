@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "ROBINSON ACQUIRES RXO FOR $5.8B",
+        "hookTitle": "CLASS EIGHT TRUCK ORDERS HIT ALL-TIME HIGH IN NOVEMBER",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "M&A: ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "AIR CARGO: AI HARDWARE TOPS ECOMMERCE",
+                "headline": "EQUIPMENT: CLASS 8 ORDERS SURGE",
+                "teaserTitle": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson is acquiring R-X-O for five point eight billion dollars. This deal integrates expedited and last-mile services to consolidate major third-party logistics power."
+                "narration_line": "Class eight truck orders skyrocketed one hundred forty-seven percent in November to reach record highs. Carriers are aggressively front-loading capital expenditures before upcoming emissions standard changes take effect."
             },
             {
                 "slide_index": 2,
-                "headline": "AIR CARGO: AI HARDWARE TOPS ECOMMERCE",
-                "teaserTitle": "ECONOMY: TRUCKING SECTOR CUTS 6,000 JOBS",
+                "headline": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
+                "teaserTitle": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Artificial intelligence hardware is now the primary growth driver for global air cargo. High-value chip shipments are consuming fifteen percent more widebody capacity than e-commerce."
+                "narration_line": "The Panama Canal Authority has announced fresh draught restrictions following record low November rainfall. These recurring water constraints threaten container rotations and force costly routing diversions."
             },
             {
                 "slide_index": 3,
-                "headline": "ECONOMY: TRUCKING SECTOR CUTS 6,000 JOBS",
-                "teaserTitle": "PORTS: FRENCH TUG STRIKE DISRUPTS 16 PORTS",
+                "headline": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The U.S. logistics sector cut six thousand jobs in November as hiring momentum stalled. This strategic pivot toward automation indicates a cautious outlook for twenty-twenty-seven freight demand."
+                "narration_line": "The United States Trade Representative launched a section three hundred one investigation targeting fourteen trading partners. Regulators are proposing punitive import tariffs of up to thirty-five percent."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: FRENCH TUG STRIKE DISRUPTS 16 PORTS",
-                "teaserTitle": "EQUIPMENT: CLASS 8 ORDERS HIT ALL-TIME HIGH",
+                "headline": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
+                "teaserTitle": "AIR CARGO: AI HARDWARE VOLUME SURGE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Tugboat operators in sixteen French ports have launched an indefinite strike. The labor action is creating significant vessel backups at primary European gateways like Le Havre."
+                "narration_line": "The Federal Maritime Commission opened a federal inquiry into vessel sharing agreements across transpacific trade lanes. Regulators are scrutinizing market alignment practices to ensure competition."
             },
             {
                 "slide_index": 5,
-                "headline": "EQUIPMENT: CLASS 8 ORDERS HIT ALL-TIME HIGH",
-                "teaserTitle": "SECURITY: CARGO THEFT LOSSES REACH $11M",
+                "headline": "AIR CARGO: AI HARDWARE VOLUME SURGE",
+                "teaserTitle": "POLICY: PERMITTING REFORM ACT SIGNED",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Class eight truck orders hit an all-time monthly record this November. Carriers are front-loading equipment purchases to beat upcoming emissions mandates and secure current pricing."
+                "narration_line": "Artificial intelligence hardware shipments have officially surpassed retail parcels as primary air cargo growth drivers. Tech sector demand is squeezing out legacy shippers competing for limited uplift."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: CARGO THEFT LOSSES REACH $11M",
-                "teaserTitle": "REGULATORY: PARIS TARGETS SHADOW FLEET",
+                "headline": "POLICY: PERMITTING REFORM ACT SIGNED",
+                "teaserTitle": "SECURITY: CARGO THEFT LOSSES ESCALATE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Cargo theft losses are hitting record highs with single incidents topping eleven million dollars. Criminal syndicates are using digital identity theft to target high-value electronics and pharmaceuticals."
+                "narration_line": "The newly signed permitting reform act establishes strict one hundred twenty day authorization deadlines for infrastructure projects. Developers can now accelerate capital deployment without fear of reversals."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATORY: PARIS TARGETS SHADOW FLEET",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "SECURITY: CARGO THEFT LOSSES ESCALATE",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "A new international crackdown targets the Russian shadow fleet to enforce maritime safety. These enforcement actions are expected to constrain global tanker capacity and inflate insurance premiums."
+                "narration_line": "Sophisticated criminal syndicates are weaponizing digital identity fraud to push single load cargo theft losses past eleven million dollars. Logistics providers are embedding mandatory two factor authentication."
             },
             {
                 "slide_index": 8,
