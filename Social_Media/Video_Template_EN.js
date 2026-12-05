@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
+        "hookTitle": "SECTION 301 TARIFF HIKE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "M&A: C.H. ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
+                "headline": "TARIFFS: SECTION 301 DUTIES REACH 35%",
+                "teaserTitle": "REGULATION: FMC LAUNCHES MSC-ZIM VSA PROBE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson has agreed to purchase RXO in a deal valued at five point eight billion dollars. This major consolidation will give the combined mega-brokerage unprecedented pricing power across North American freight lanes."
+                "narration_line": "The Office of the United States Trade Representative launched Section three oh one probes against fourteen trade partners, proposing tariffs reaching thirty-five percent. Shippers face significant duty liabilities and must restructure cross-border supplier networks."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
-                "teaserTitle": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
+                "headline": "REGULATION: FMC LAUNCHES MSC-ZIM VSA PROBE",
+                "teaserTitle": "MARITIME: PANAMA CANAL REIMPOSES DRAFT CUTS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "International Maritime Organization climate talks in London have broken down without an emissions agreement. Global carriers now face persistent regulatory uncertainty, deferring mandatory carbon compliance rules until twenty twenty-seven."
+                "narration_line": "The Federal Maritime Commission opened an investigation into vessel-sharing agreements between Mediterranean Shipping Company and Zim Line over unfiled transpacific pacts. Ocean carriers face heavy regulatory fines while cargo owners risk unexpected sailing re-alignments."
             },
             {
                 "slide_index": 3,
-                "headline": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
-                "teaserTitle": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
+                "headline": "MARITIME: PANAMA CANAL REIMPOSES DRAFT CUTS",
+                "teaserTitle": "EQUIPMENT: CLASS 8 TRUCK ORDERS SURGE 147%",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Container spot rates on the Asia-Europe lane surged sharply following successful December carrier price hikes. Early holiday restocking and terminal congestion are squeezing available vessel capacity across major trade hubs."
+                "narration_line": "The Panama Canal Authority reimposed strict draft restrictions after experiencing the driest November on record, depleting primary water reservoirs. Containerships must lower slot allocations, driving canal transit surcharges and diverting tonnage toward longer routes."
             },
             {
                 "slide_index": 4,
-                "headline": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
-                "teaserTitle": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
+                "headline": "EQUIPMENT: CLASS 8 TRUCK ORDERS SURGE 147%",
+                "teaserTitle": "POLICY: PERMITTING REFORM BILL BECOMES LAW",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Gemini Cooperation is eliminating several direct port calls to combat mounting terminal delays worldwide. Shippers must now prepare for added inland drayage expenses and complex feeder transshipment handoffs."
+                "narration_line": "Class eight commercial truck orders surged one hundred forty-seven percent in November to reach four-year highs across North America. Fleets are aggressively purchasing capacity ahead of scheduled emissions rules, driving equipment lead times higher."
             },
             {
                 "slide_index": 5,
-                "headline": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
-                "teaserTitle": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
+                "headline": "POLICY: PERMITTING REFORM BILL BECOMES LAW",
+                "teaserTitle": "COMPLIANCE: FEDS TARGET $725M CARGO FRAUD",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Used Class eight commercial truck prices jumped thirteen percent year-over-year in November. Soaring vehicle replacement expenses are driving up capital costs for independent fleets across the nation."
+                "narration_line": "The White House signed infrastructure permitting reform legislation establishing a strict one hundred twenty-day authorization deadline for key transport projects. Railroads and intermodal terminals gain expedited construction paths to unblock congested inland freight corridors."
             },
             {
                 "slide_index": 6,
-                "headline": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
-                "teaserTitle": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
+                "headline": "COMPLIANCE: FEDS TARGET $725M CARGO FRAUD",
+                "teaserTitle": "CONTRACTS: UBER FREIGHT FORECASTS 12.5% HIKE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Old Dominion Freight Line has launched OD Critical, introducing dedicated expedited shipping across North America. The specialized service guarantees rapid linehauls for high-value industrial and technology freight."
+                "narration_line": "Federal regulators advanced strict broker transparency rules as strategic freight fraud and theft losses reached seven hundred twenty-five million dollars. Intermediaries must implement biometric identity verification to prevent digital carrier impersonation across high-value lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
+                "headline": "CONTRACTS: UBER FREIGHT FORECASTS 12.5% HIKE",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "XPO recorded accelerated less-than-truckload tonnage gains in November behind resilient manufacturing demand. Tightening terminal space and solid industrial volumes are placing upward pressure on upcoming annual contracts."
+                "narration_line": "Uber Freight projected contract truckload freight rates will climb twelve point five percent in twenty twenty-seven due to accelerating carrier attrition. Shippers must secure long-term routing guides now before contractual transportation pricing spikes next year."
             },
             {
                 "slide_index": 8,
