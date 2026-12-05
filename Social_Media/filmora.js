@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: SECTION 301 DUTIES REACH 35%",
-                "teaserTitle": "REGULATION: FMC LAUNCHES MSC-ZIM VSA PROBE",
-                "visual_caption": "USTR launched Section 301 investigations against 14 trade partners, proposing tariffs up to 35%. Shippers face severe duty exposure and must immediately audit cross-border supplier networks."
+                "headline": "M&A: C.H. ROBINSON BUYS RXO FOR $5.8B",
+                "teaserTitle": "SECURITY: CENTCOM STRIKES HORMUZ DRONES",
+                "visual_caption": "C.H. Robinson has agreed to acquire freight brokerage competitor RXO in a $5.8B transaction. The major deal consolidates North American freight brokerage capacity ahead of a projected 2027 close."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: FMC LAUNCHES MSC-ZIM VSA PROBE",
-                "teaserTitle": "MARITIME: PANAMA CANAL REIMPOSES DRAFT CUTS",
-                "visual_caption": "The FMC opened an investigation into vessel-sharing pacts between MSC and Zim Line over unfiled transpacific agreements. Carriers face regulatory fines while cargo owners risk unexpected sailing re-alignments."
+                "headline": "SECURITY: CENTCOM STRIKES HORMUZ DRONES",
+                "teaserTitle": "DECARBONIZATION: IMO DEFERS NET-ZERO PACT",
+                "visual_caption": "U.S. Central Command destroyed a second hostile unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz. Commercial operators face escalating war risk insurance surcharges across critical Middle East corridors."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: PANAMA CANAL REIMPOSES DRAFT CUTS",
-                "teaserTitle": "EQUIPMENT: CLASS 8 TRUCK ORDERS SURGE 147%",
-                "visual_caption": "The Panama Canal reimposed strict draft restrictions after recording its driest November, depleting Gatun Lake water levels. Container lines must reduce box loads, driving vessel surcharges and route diversions."
+                "headline": "DECARBONIZATION: IMO DEFERS NET-ZERO PACT",
+                "teaserTitle": "AIR CARGO: AI HARDWARE SURGE LIFTS RATES",
+                "visual_caption": "The International Maritime Organization ended fractious environmental negotiations without adopting its binding global Net-Zero Framework. The regulatory delay pushes formal maritime greenhouse gas levy discussions into 2027."
             },
             {
                 "slide_index": 4,
-                "headline": "EQUIPMENT: CLASS 8 TRUCK ORDERS SURGE 147%",
-                "teaserTitle": "POLICY: PERMITTING REFORM BILL BECOMES LAW",
-                "visual_caption": "Class 8 commercial truck orders surged 147% in November to reach four-year highs across North America. Fleets are accelerating purchases ahead of emission mandates, pushing out manufacturer lead times."
+                "headline": "AIR CARGO: AI HARDWARE SURGE LIFTS RATES",
+                "teaserTitle": "NETWORKS: GEMINI RESTRUCTURES PORT CALLS",
+                "visual_caption": "Transpacific air freight rates spiked sharply as shipments of AI data center equipment absorbed global freighter space. High-tech shippers face severe capacity constraints and double-digit air charter premiums through December."
             },
             {
                 "slide_index": 5,
-                "headline": "POLICY: PERMITTING REFORM BILL BECOMES LAW",
-                "teaserTitle": "COMPLIANCE: FEDS TARGET $725M CARGO FRAUD",
-                "visual_caption": "The White House signed permitting reform legislation establishing a strict 120-day review deadline for transport projects. Railroads and intermodal terminals gain expedited approval to expand inland network capacity."
+                "headline": "NETWORKS: GEMINI RESTRUCTURES PORT CALLS",
+                "teaserTitle": "PORTS: PARADIP SIGNS $106M ADANI DEAL",
+                "visual_caption": "The Gemini Cooperation alliance announced an immediate overhaul of international port rotations to battle deteriorating gateway terminal congestion. The restructuring forces secondary port cuts and higher container transshipment delays across Europe and Asia."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FEDS TARGET $725M CARGO FRAUD",
-                "teaserTitle": "CONTRACTS: UBER FREIGHT FORECASTS 12.5% HIKE",
-                "visual_caption": "Federal regulators advanced broker transparency rules as cargo fraud losses reached $725M nationwide. Intermediaries must deploy strict identity verification to eliminate digital carrier spoofing across high-value lanes."
+                "headline": "PORTS: PARADIP SIGNS $106M ADANI DEAL",
+                "teaserTitle": "SANCTIONS: RUSSIA ACCELERATES REFLAGGING",
+                "visual_caption": "India's Paradip Port Authority finalized a $106M terminal agreement with Adani Ports. The development expands dry bulk handling capacity to relieve vessel congestion across regional trade lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "CONTRACTS: UBER FREIGHT FORECASTS 12.5% HIKE",
+                "headline": "SANCTIONS: RUSSIA ACCELERATES REFLAGGING",
                 "teaserTitle": "",
-                "visual_caption": "Uber Freight forecasts contract truckload rates will climb 12.5% in 2027 as carrier capacity continues to exit. Shippers must secure primary routing guides now before baseline freight transport costs accelerate."
+                "visual_caption": "Russia signed an executive order expediting sovereign commercial vessel registrations to counter EU maritime shadow fleet sanctions. The decree accelerates tanker reflagging to bypass international maritime enforcement checks and insurance standards."
             },
             {
                 "slide_index": 8,
