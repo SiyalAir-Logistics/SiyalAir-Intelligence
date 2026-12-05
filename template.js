@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "CLASS 8 TRUCK ORDERS HIT ALL-TIME HIGH IN",
-        "titleBlue": "NOVEMBER",
-        "footerSummary": "Class 8 truck orders soar 147% to record highs while Panama Canal drafts shrink, forcing carriers to re-evaluate 2027 fleet strategies."
+        "titleWhite": "C.H. ROBINSON BUYS RXO FOR",
+        "titleBlue": "$5.8B",
+        "footerSummary": "C.H. Robinson agrees to acquire RXO for $5.8B while IMO climate talks collapse, forcing shippers to recalibrate brokerage scale and carrier strategies."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "EQUIPMENT: CLASS 8 ORDERS SURGE",
+            "heading": "M&A: C.H. ROBINSON BUYS RXO FOR $5.8B",
             "paragraphs": [
-                "Class 8 truck orders skyrocketed 147% in November to reach an all-time monthly record as fleets rushed to secure equipment ahead of impending emissions standard changes. ACT Research data confirms that carriers are aggressively front-loading capital expenditures to lock in current vehicle pricing before next-generation manufacturing costs take full effect.",
-                "This massive equipment influx signals that operators are preparing for a robust freight volume recovery while insulating themselves against rising vehicle acquisition expenses. Enterprise shippers must evaluate how carrier debt service tied to these asset expansions will exert upward pressure on contract freight rates throughout 2027."
+                "C.H. Robinson has entered a definitive agreement to acquire competitor RXO in an all-cash and stock transaction valued at $5.8B. The mega-deal directly absorbs RXO's specialized expedited operations and extensive last-mile delivery footprint into C.H. Robinson's massive multimodal brokerage framework ahead of a targeted mid-2027 closing.",
+                "This historic consolidation significantly concentrates North American spot and contract truckload pricing power within a singular mega-brokerage platform. Shippers face immediate vendor consolidation pressures and must review digital freight procurement agreements to protect competitive lane pricing."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
+            "nextUpTease": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
             "tags": [
-                "Source: https://www.ttnews.com/articles/class-8-truck-orders-november-2026",
-                "Published: 2026-12-04T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash-and-stock_deal",
+                "Published: 2026-12-04T16:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
+            "heading": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
             "paragraphs": [
-                "The Panama Canal Authority has announced fresh draught restrictions following the driest November on record across the watershed region. Neopanamax vessel transit limits are tightening once again just weeks after maximum allowable depths had been successfully restored to standard operating levels.",
-                "These recurring water constraints threaten to disrupt container rotations and force costly cargo weight shedding or routing diversions across alternative intermodal corridors. Logistics planners must immediately adjust contingency schedules to bypass potential maritime bottlenecks and mitigate transit delays."
+                "Negotiators at the International Maritime Organization's MEPC 85 session in London adjourned without establishing a finalized text for the Net-Zero Framework. Fractious disputes between petrostates and green trade coalitions ended in a deadlock, leaving mandatory global vessel emissions penalties deferred until 2027.",
+                "The diplomatic stalemate leaves ocean carriers in profound regulatory limbo regarding future dual-fuel vessel investments and carbon-offset billing surcharges. Global shippers must now navigate fragmented regional maritime decarbonization penalties rather than a standardized, predictable worldwide compliance cost structure."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
+            "nextUpTease": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
             "tags": [
-                "Source: https://splash247.com/driest-november-on-record-forces-panama-canal-to-backtrack/",
-                "Published: 2026-12-04T07:15:00Z",
+                "Source: https://splash247.com/imo-climate-talks-go-backwards-as-petrostates-tighten-their-grip/",
+                "Published: 2026-12-04T16:56:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
+            "heading": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
             "paragraphs": [
-                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 major trading partners over structural excess capacity practices. Regulators are actively proposing punitive import tariffs of up to 35% across affected industrial categories to protect domestic manufacturing sectors.",
-                "This aggressive trade policy shift introduces immediate sourcing volatility for importers heavily reliant on foreign components and raw material inputs. Supply chain executives must rapidly audit their bill of materials and diversify supplier networks to absorb potential cost spikes before final tariff implementations."
+                "Container spot freight rates on the Asia-Europe tradelane experienced a sharp December spike as ocean carriers successfully enforced General Rate Increases and FAK hikes. Shippers are aggressively booking space ahead of an earlier Lunar New Year cycle, driving severe congestion across major transit hubs.",
+                "Overlapping vessel schedules between extended Cape of Good Hope routings and fast Suez transits have degraded schedule reliability down to single-digit percentages. Forwarders caution that procurement costs will continue climbing, forcing cargo owners to choose between premium vessel space guarantees and delayed inventories."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
+            "nextUpTease": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation",
-                "Published: 2026-12-04T06:30:00Z",
+                "Source: https://theloadstar.com/shippers-should-brace-for-spot-rate-hikes-and-tighter-space-pre-xmas/",
+                "Published: 2026-12-04T14:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
+            "heading": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
             "paragraphs": [
-                "The Federal Maritime Commission has officially launched a federal inquiry into the operational vessel-sharing agreement maintained by MSC and Zim across transpacific trade lanes. Regulators are scrutinizing market alignment practices and capacity allocations to ensure strict compliance with federal shipping competition statutes.",
-                "An ongoing regulatory probe creates operational uncertainty for beneficial cargo owners relying on these combined carrier loops for regular weekly allocations. Forwarders and shippers should establish flexible backup booking arrangements to maintain schedule integrity should alliance structures face mandatory modifications."
+                "The Gemini Cooperation is overhauling its impending service schedule by cutting direct port calls to counter worsening terminal congestion across primary global hubs. The alliance between Maersk and Hapag-Lloyd is restructuring feeder corridors and hub-and-spoke configurations to preserve its targeted 90% schedule reliability metric.",
+                "Bypassing regional secondary ports shifts additional drayage and feeder transfer costs onto beneficial cargo owners. Shippers utilizing East-West loops must audit final inland delivery milestones and budget for extra feeder handoffs to prevent costly transshipment bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: AI HARDWARE VOLUME SURGE",
+            "nextUpTease": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
             "tags": [
-                "Source: https://theloadstar.com/us-shipping-regulator-launches-probe-into-msc-zim-vsa/",
-                "Published: 2026-12-03T20:00:00Z",
+                "Source: https://www.joc.com/article/gemini-overhaul-port-network-face-worsening-congestion_20261204.html",
+                "Published: 2026-12-04T15:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AIR CARGO: AI HARDWARE VOLUME SURGE",
+            "heading": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
             "paragraphs": [
-                "High-value artificial intelligence hardware components and server racks have officially surpassed retail parcels as the primary volume driver for global air cargo networks. Semiconductor shipments originating from key Asian manufacturing hubs are consuming up to 15% more widebody freighter capacity than traditional seasonal e-commerce traffic.",
-                "This intense demand concentration is driving up spot air freight rates and squeezing out legacy shippers competing for limited transpacific uplift. Supply chain managers must secure multi-year block space agreements immediately to protect critical inventory pipelines from being priced out by tech sector giants."
+                "Used Class 8 truck retail pricing rose 13% year-over-year in November, signaling rapid asset tightening across the secondary commercial equipment market. Fleets unable to access capital for new equipment are turning heavily to low-mileage late-model units, driving auction clearing prices sharply upward.",
+                "Secondary equipment inflation raises entry barriers and operating overhead for independent owner-operators and small regional carriers. Enterprise transportation managers must anticipate rising baseline freight contract rates as carrier capacity replenishment costs accelerate across all road freight segments."
             ],
             "imageUrl": "",
-            "nextUpTease": "POLICY: PERMITTING REFORM ACT SIGNED",
+            "nextUpTease": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
             "tags": [
-                "Source: https://theloadstar.com/air-freights-new-growth-engine-has-a-washington-problem/",
-                "Published: 2026-12-04T05:45:00Z",
+                "Source: https://www.ttnews.com/articles/used-class-8-truck-retail-prices-climb-13-year-over-year",
+                "Published: 2026-12-04T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "POLICY: PERMITTING REFORM ACT SIGNED",
+            "heading": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
             "paragraphs": [
-                "President Donald Trump has formally signed the Bipartisan American Affordability and Jobs Act into law, introducing comprehensive streamlining for national infrastructure project reviews. The legislation establishes strict 120-day authorization deadlines and places significant legal hurdles in the path of challenges targeting priority developments.",
-                "This regulatory certainty provides long-awaited relief for major rail, intermodal, and renewable energy facility construction projects nationwide. Infrastructure developers and logistics providers can now accelerate capital deployment without fearing retroactive environmental permit reversals."
+                "Old Dominion Freight Line has introduced OD Critical, a specialized service vertical offering time-definite, high-value freight delivery nationwide. The initiative deploys dedicated tracking assets and round-the-clock priority handling to capture surging manufacturing and technology freight demand.",
+                "The carrier's strategic expansion outside traditional LTL operations challenges legacy expedite specialists while offering shippers tighter SLA guarantees for sensitive freight. Supply chain directors handling mission-critical shipments can leverage specialized linehauls to mitigate costly production line shutdowns."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: CARGO THEFT LOSSES ESCALATE",
+            "nextUpTease": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
             "tags": [
-                "Source: https://www.freightwaves.com/news/trump-signs-permitting-reform-bill-backed-by-rail-and-intermodal-groups",
-                "Published: 2026-12-03T21:30:00Z",
+                "Source: https://www.ttnews.com/articles/odfl-launches-od-critical-expedited-specialized-service",
+                "Published: 2026-12-03T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SECURITY: CARGO THEFT LOSSES ESCALATE",
+            "heading": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
             "paragraphs": [
-                "Sophisticated criminal syndicates are weaponizing digital identity fraud to infiltrate brokerage networks, pushing single-load cargo theft losses past the $11M mark. Organized theft rings are increasingly targeting high-value electronics and pharmaceutical shipments through falsified carrier credentials during pickup exchanges.",
-                "Logistics providers are responding by embedding mandatory two-factor authentication and strict identity verification protocols directly into carrier onboarding contracts. Risk management teams must continuously audit their digital brokerage pipelines to prevent devastating exposure to fraudulent load interceptions."
+                "XPO recorded accelerated year-over-year LTL tonnage growth in November, driven by consistent manufacturing demand and industrial freight captures across its national network. The carrier reported expanded yields and steady network freight velocity across both regional and long-haul lanes.",
+                "Sustained freight demand in the LTL sector indicates strengthening industrial production cycles and tightening cross-dock capacity throughout primary transit lanes. Shippers must establish clear volume forecasts and partner commitments early to secure critical terminal allocations ahead of 2027 contract renewals."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/how-high-value-cargo-theft-is-changing-broker-vetting/",
-                "Published: 2026-12-04T09:15:00Z",
+                "Source: https://www.freightwaves.com/news/xpo-sees-ltl-tonnage-growth-accelerate-in-november",
+                "Published: 2026-12-04T12:00:00Z",
                 "Status: Audited & True"
             ]
         }

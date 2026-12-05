@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "CLASS EIGHT TRUCK ORDERS HIT ALL-TIME HIGH IN NOVEMBER",
+        "hookTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "EQUIPMENT: CLASS 8 ORDERS SURGE",
-                "teaserTitle": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
+                "headline": "M&A: C.H. ROBINSON BUYS RXO FOR $5.8B",
+                "teaserTitle": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Class eight truck orders skyrocketed one hundred forty-seven percent in November to reach record highs. Carriers are aggressively front-loading capital expenditures before upcoming emissions standard changes take effect."
+                "narration_line": "C.H. Robinson has agreed to purchase RXO in a deal valued at five point eight billion dollars. This major consolidation will give the combined mega-brokerage unprecedented pricing power across North American freight lanes."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATIONS: PANAMA CANAL DRAUGHT CUTS",
-                "teaserTitle": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
+                "headline": "MARITIME: IMO CLIMATE TALKS COLLAPSE",
+                "teaserTitle": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The Panama Canal Authority has announced fresh draught restrictions following record low November rainfall. These recurring water constraints threaten container rotations and force costly routing diversions."
+                "narration_line": "International Maritime Organization climate talks in London have broken down without an emissions agreement. Global carriers now face persistent regulatory uncertainty, deferring mandatory carbon compliance rules until twenty twenty-seven."
             },
             {
                 "slide_index": 3,
-                "headline": "TRADE: USTR SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
+                "headline": "CONTAINER: SPOT RATES SURGE ON ASIA-EUROPE",
+                "teaserTitle": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The United States Trade Representative launched a section three hundred one investigation targeting fourteen trading partners. Regulators are proposing punitive import tariffs of up to thirty-five percent."
+                "narration_line": "Container spot rates on the Asia-Europe lane surged sharply following successful December carrier price hikes. Early holiday restocking and terminal congestion are squeezing available vessel capacity across major trade hubs."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: FMC INVESTIGATES MSC ZIM VSA",
-                "teaserTitle": "AIR CARGO: AI HARDWARE VOLUME SURGE",
+                "headline": "ALLIANCES: GEMINI NETWORK CUTS PORT CALLS",
+                "teaserTitle": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Federal Maritime Commission opened a federal inquiry into vessel sharing agreements across transpacific trade lanes. Regulators are scrutinizing market alignment practices to ensure competition."
+                "narration_line": "The Gemini Cooperation is eliminating several direct port calls to combat mounting terminal delays worldwide. Shippers must now prepare for added inland drayage expenses and complex feeder transshipment handoffs."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR CARGO: AI HARDWARE VOLUME SURGE",
-                "teaserTitle": "POLICY: PERMITTING REFORM ACT SIGNED",
+                "headline": "TRUCKING: USED CLASS 8 TRACTOR PRICES UP 13%",
+                "teaserTitle": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Artificial intelligence hardware shipments have officially surpassed retail parcels as primary air cargo growth drivers. Tech sector demand is squeezing out legacy shippers competing for limited uplift."
+                "narration_line": "Used Class eight commercial truck prices jumped thirteen percent year-over-year in November. Soaring vehicle replacement expenses are driving up capital costs for independent fleets across the nation."
             },
             {
                 "slide_index": 6,
-                "headline": "POLICY: PERMITTING REFORM ACT SIGNED",
-                "teaserTitle": "SECURITY: CARGO THEFT LOSSES ESCALATE",
+                "headline": "EXPEDITED: ODFL LAUNCHES OD CRITICAL SERVICE",
+                "teaserTitle": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The newly signed permitting reform act establishes strict one hundred twenty day authorization deadlines for infrastructure projects. Developers can now accelerate capital deployment without fear of reversals."
+                "narration_line": "Old Dominion Freight Line has launched OD Critical, introducing dedicated expedited shipping across North America. The specialized service guarantees rapid linehauls for high-value industrial and technology freight."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: CARGO THEFT LOSSES ESCALATE",
+                "headline": "LTL: XPO REPORTS ACCELERATED TONNAGE GROWTH",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Sophisticated criminal syndicates are weaponizing digital identity fraud to push single load cargo theft losses past eleven million dollars. Logistics providers are embedding mandatory two factor authentication."
+                "narration_line": "XPO recorded accelerated less-than-truckload tonnage gains in November behind resilient manufacturing demand. Tightening terminal space and solid industrial volumes are placing upward pressure on upcoming annual contracts."
             },
             {
                 "slide_index": 8,
