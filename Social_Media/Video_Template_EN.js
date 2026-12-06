@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "35% TARIFFS ON 14 NATIONS",
+        "hookTitle": "CH ROBINSON ACQUIRES RXO FOR $5.8B",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 35% TARIFFS ON 14 NATIONS",
-                "teaserTitle": "PANAMA CANAL: DROUGHT CUTS TRANSIT DRAFTS",
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "OCEAN NETWORKS: GEMINI OVERHAULS PORT CALLS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one probe proposing tariffs up to thirty-five percent on fourteen partners. Importers must audit critical overseas supply lines immediately."
+                "narration_line": "C.H. Robinson has agreed to purchase RXO in a landmark five point eight billion dollar transaction. Shippers face immediate broker consolidation and shifting contracted freight rates across North America."
             },
             {
                 "slide_index": 2,
-                "headline": "PANAMA CANAL: DROUGHT CUTS TRANSIT DRAFTS",
-                "teaserTitle": "REGULATION: FMC PROBES MSC AND ZIM PACT",
+                "headline": "OCEAN NETWORKS: GEMINI OVERHAULS PORT CALLS",
+                "teaserTitle": "AIR CARGO: AI SERVER DEMAND SPIKES RATES",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Severe drought forced the Panama Canal to cut vessel transit drafts back down to forty-four feet. Shippers face light-loading penalties and higher low-water surcharges through February."
+                "narration_line": "Gemini Cooperation is overhauling global schedules as European port bottlenecks drive reliability to single digits. Importers must brace for widespread port omissions and substantial cargo transit delays."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: FMC PROBES MSC AND ZIM PACT",
-                "teaserTitle": "INFRASTRUCTURE: PERMITTING REFORM SIGNED",
+                "headline": "AIR CARGO: AI SERVER DEMAND SPIKES RATES",
+                "teaserTitle": "MARITIME: IMO DEFERS CARBON RULES TO 2030",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Federal Maritime Commission launched a formal investigation into the vessel-sharing agreement between MSC and ZIM Line. Unapproved operational arrangements risk heavy fines and sailing suspensions."
+                "narration_line": "Heavy demand for artificial intelligence hardware is overwhelming Asian air corridors, pushing freight rates higher. Enterprise shippers must secure dedicated space allocations early to prevent severe freight displacement."
             },
             {
                 "slide_index": 4,
-                "headline": "INFRASTRUCTURE: PERMITTING REFORM SIGNED",
-                "teaserTitle": "TRUCKING: CLASS 8 ORDERS SURGE 147%",
+                "headline": "MARITIME: IMO DEFERS CARBON RULES TO 2030",
+                "teaserTitle": "ENERGY: HORMUZ DISRUPTIONS STRAND BILLIONS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Federal leaders signed a landmark infrastructure bill establishing strict one-hundred-twenty-day permit reviews. The statutory timeline will accelerate intermodal rail terminals and maritime dredging projects nationwide."
+                "narration_line": "The International Maritime Organization deferred carbon levy regulations to twenty thirty after negotiations stalled. Ocean carriers face sustained financing uncertainty regarding multi-million-dollar green vessel procurement."
             },
             {
                 "slide_index": 5,
-                "headline": "TRUCKING: CLASS 8 ORDERS SURGE 147%",
-                "teaserTitle": "CARGO THEFT: LOSSES HIT $725M TARGET",
+                "headline": "ENERGY: HORMUZ DISRUPTIONS STRAND BILLIONS",
+                "teaserTitle": "SANCTIONS: EU CRACKS DOWN ON SHADOW FLEET",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "North American Class eight truck orders surged one-hundred-forty-seven percent in November to reach record levels. Commercial fleets are aggressively renewing equipment ahead of tighter emissions mandates."
+                "narration_line": "Strait of Hormuz disruptions have cost energy exporters billions of dollars amid verified sea-mine threats. Commercial vessels face heightened war risk premiums and mandatory detour routing around hazardous corridors."
             },
             {
                 "slide_index": 6,
-                "headline": "CARGO THEFT: LOSSES HIT $725M TARGET",
-                "teaserTitle": "PARCEL: AMAZON ROLLS OUT DELIVERY SURCHARGES",
+                "headline": "SANCTIONS: EU CRACKS DOWN ON SHADOW FLEET",
+                "teaserTitle": "TRUCKING: ODFL EXPANDS TIME-DEFINITE FREIGHT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Federal authorities moved to redefine freight broker regulations after domestic cargo theft reached seven-hundred-twenty-five million dollars. Intermediaries must mandate two-factor identity verification to prevent carrier fraud."
+                "narration_line": "European regulators launched fresh crackdowns against the shadow fleet as Russia enacted fast-track vessel reflagging. Logistics operators must enforce rigorous ownership auditing to prevent severe regulatory penalties."
             },
             {
                 "slide_index": 7,
-                "headline": "PARCEL: AMAZON ROLLS OUT DELIVERY SURCHARGES",
-                "teaserTitle": "",
+                "headline": "TRUCKING: ODFL EXPANDS TIME-DEFINITE FREIGHT",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Amazon introduced heavy package and fulfillment delivery surcharges matching legacy parcel carrier models. Retailers must optimize carton sizes to protect fulfillment margins on oversized goods."
+                "narration_line": "Old Dominion Freight Line launched a dedicated expedited service offering guaranteed time-definite freight delivery windows. Shippers can now deploy premium routing options to bypass tightening national truckload bottlenecks."
             },
             {
                 "slide_index": 8,
