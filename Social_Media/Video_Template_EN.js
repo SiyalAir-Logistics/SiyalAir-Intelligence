@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "CH ROBINSON ACQUIRES RXO FOR $5.8B",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS WITH SECTION 301",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "OCEAN NETWORKS: GEMINI OVERHAULS PORT CALLS",
+                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "FMC LAUNCHES MSC ZIM VSA PROBE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson has agreed to purchase RXO in a landmark five point eight billion dollar transaction. Shippers face immediate broker consolidation and shifting contracted freight rates across North America."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen trading partners. Officials proposed thirty-five percent tariffs on industrial imports to counter structural excess capacity."
             },
             {
                 "slide_index": 2,
-                "headline": "OCEAN NETWORKS: GEMINI OVERHAULS PORT CALLS",
-                "teaserTitle": "AIR CARGO: AI SERVER DEMAND SPIKES RATES",
+                "headline": "FMC: MSC ZIM VSA INVESTIGATION",
+                "teaserTitle": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Gemini Cooperation is overhauling global schedules as European port bottlenecks drive reliability to single digits. Importers must brace for widespread port omissions and substantial cargo transit delays."
+                "narration_line": "The Federal Maritime Commission opened an antitrust probe into MSC and Zim vessel-sharing agreements. Regulators are scrutinizing slot allocations and alliance capacity management practices."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR CARGO: AI SERVER DEMAND SPIKES RATES",
-                "teaserTitle": "MARITIME: IMO DEFERS CARBON RULES TO 2030",
+                "headline": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
+                "teaserTitle": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Heavy demand for artificial intelligence hardware is overwhelming Asian air corridors, pushing freight rates higher. Enterprise shippers must secure dedicated space allocations early to prevent severe freight displacement."
+                "narration_line": "The Panama Canal Authority announced further vessel draft limits due to below-average reservoir levels. Additional transit restrictions will take effect by February, capping maximum container weights."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: IMO DEFERS CARBON RULES TO 2030",
-                "teaserTitle": "ENERGY: HORMUZ DISRUPTIONS STRAND BILLIONS",
+                "headline": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
+                "teaserTitle": "LEGAL: CARGO THEFT LOSSES HIT 725M",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The International Maritime Organization deferred carbon levy regulations to twenty thirty after negotiations stalled. Ocean carriers face sustained financing uncertainty regarding multi-million-dollar green vessel procurement."
+                "narration_line": "Class eight heavy-duty truck orders surged to a four-year monthly high in November. Fleet operators reported a one hundred forty-seven percent year-over-year spike in equipment purchases."
             },
             {
                 "slide_index": 5,
-                "headline": "ENERGY: HORMUZ DISRUPTIONS STRAND BILLIONS",
-                "teaserTitle": "SANCTIONS: EU CRACKS DOWN ON SHADOW FLEET",
+                "headline": "LEGAL: CARGO THEFT LOSSES HIT 725M",
+                "teaserTitle": "PERMITTING: NEW PERMITTING REFORM ENACTED",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Strait of Hormuz disruptions have cost energy exporters billions of dollars amid verified sea-mine threats. Commercial vessels face heightened war risk premiums and mandatory detour routing around hazardous corridors."
+                "narration_line": "Cargo theft losses surpassed seven hundred twenty-five million dollars as strategic thefts escalate. Federal agencies are now seeking to redefine freight brokers to curb rising intercept risks."
             },
             {
                 "slide_index": 6,
-                "headline": "SANCTIONS: EU CRACKS DOWN ON SHADOW FLEET",
-                "teaserTitle": "TRUCKING: ODFL EXPANDS TIME-DEFINITE FREIGHT",
+                "headline": "PERMITTING: NEW PERMITTING REFORM ENACTED",
+                "teaserTitle": "TANKERS: SHADOW FLEET TARGETED",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "European regulators launched fresh crackdowns against the shadow fleet as Russia enacted fast-track vessel reflagging. Logistics operators must enforce rigorous ownership auditing to prevent severe regulatory penalties."
+                "narration_line": "The White House signed a bipartisan permitting reform bill to streamline infrastructure reviews. The statute establishes strict one hundred twenty-day authorization deadlines for major freight projects."
             },
             {
                 "slide_index": 7,
-                "headline": "TRUCKING: ODFL EXPANDS TIME-DEFINITE FREIGHT",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "TANKERS: SHADOW FLEET TARGETED",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Old Dominion Freight Line launched a dedicated expedited service offering guaranteed time-definite freight delivery windows. Shippers can now deploy premium routing options to bypass tightening national truckload bottlenecks."
+                "narration_line": "Coalition nations expanded maritime sanctions to target Russian petroleum product imports. Ship operators face heightened regulatory scrutiny regarding shadow fleet vessel registries."
             },
             {
                 "slide_index": 8,
