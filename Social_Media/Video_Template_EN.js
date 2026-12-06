@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
+        "hookTitle": "35% TARIFFS ON 14 NATIONS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "M&A: C.H. ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "SECURITY: CENTCOM STRIKES HORMUZ DRONES",
+                "headline": "USTR: 35% TARIFFS ON 14 NATIONS",
+                "teaserTitle": "PANAMA CANAL: DROUGHT CUTS TRANSIT DRAFTS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson has agreed to acquire freight brokerage competitor RXO in a five point eight billion dollar transaction. The major deal consolidates North American freight brokerage capacity ahead of a projected twenty twenty-seven close."
+                "narration_line": "The United States Trade Representative launched a Section three oh one probe proposing tariffs up to thirty-five percent on fourteen partners. Importers must audit critical overseas supply lines immediately."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: CENTCOM STRIKES HORMUZ DRONES",
-                "teaserTitle": "DECARBONIZATION: IMO DEFERS NET-ZERO PACT",
+                "headline": "PANAMA CANAL: DROUGHT CUTS TRANSIT DRAFTS",
+                "teaserTitle": "REGULATION: FMC PROBES MSC AND ZIM PACT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "United States Central Command destroyed a second hostile unmanned surface vessel attempting to lay naval mines in the Strait of Hormuz. Commercial operators face escalating war risk insurance surcharges across critical Middle East corridors."
+                "narration_line": "Severe drought forced the Panama Canal to cut vessel transit drafts back down to forty-four feet. Shippers face light-loading penalties and higher low-water surcharges through February."
             },
             {
                 "slide_index": 3,
-                "headline": "DECARBONIZATION: IMO DEFERS NET-ZERO PACT",
-                "teaserTitle": "AIR CARGO: AI HARDWARE SURGE LIFTS RATES",
+                "headline": "REGULATION: FMC PROBES MSC AND ZIM PACT",
+                "teaserTitle": "INFRASTRUCTURE: PERMITTING REFORM SIGNED",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The International Maritime Organization ended fractious environmental negotiations without adopting its binding global Net-Zero Framework. The regulatory delay pushes formal maritime greenhouse gas levy discussions into twenty twenty-seven."
+                "narration_line": "The Federal Maritime Commission launched a formal investigation into the vessel-sharing agreement between MSC and ZIM Line. Unapproved operational arrangements risk heavy fines and sailing suspensions."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: AI HARDWARE SURGE LIFTS RATES",
-                "teaserTitle": "NETWORKS: GEMINI RESTRUCTURES PORT CALLS",
+                "headline": "INFRASTRUCTURE: PERMITTING REFORM SIGNED",
+                "teaserTitle": "TRUCKING: CLASS 8 ORDERS SURGE 147%",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Transpacific air freight rates spiked sharply as shipments of artificial intelligence data center equipment absorbed global freighter space. High-tech shippers face severe capacity constraints and double-digit air charter premiums through December."
+                "narration_line": "Federal leaders signed a landmark infrastructure bill establishing strict one-hundred-twenty-day permit reviews. The statutory timeline will accelerate intermodal rail terminals and maritime dredging projects nationwide."
             },
             {
                 "slide_index": 5,
-                "headline": "NETWORKS: GEMINI RESTRUCTURES PORT CALLS",
-                "teaserTitle": "PORTS: PARADIP SIGNS $106M ADANI DEAL",
+                "headline": "TRUCKING: CLASS 8 ORDERS SURGE 147%",
+                "teaserTitle": "CARGO THEFT: LOSSES HIT $725M TARGET",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Gemini Cooperation alliance announced an immediate overhaul of international port rotations to battle deteriorating gateway terminal congestion. The restructuring forces secondary port cuts and higher container transshipment delays across Europe and Asia."
+                "narration_line": "North American Class eight truck orders surged one-hundred-forty-seven percent in November to reach record levels. Commercial fleets are aggressively renewing equipment ahead of tighter emissions mandates."
             },
             {
                 "slide_index": 6,
-                "headline": "PORTS: PARADIP SIGNS $106M ADANI DEAL",
-                "teaserTitle": "SANCTIONS: RUSSIA ACCELERATES REFLAGGING",
+                "headline": "CARGO THEFT: LOSSES HIT $725M TARGET",
+                "teaserTitle": "PARCEL: AMAZON ROLLS OUT DELIVERY SURCHARGES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "India's Paradip Port Authority finalized a one hundred and six million dollar terminal agreement with Adani Ports. The development expands dry bulk handling capacity to relieve vessel congestion across regional trade lanes."
+                "narration_line": "Federal authorities moved to redefine freight broker regulations after domestic cargo theft reached seven-hundred-twenty-five million dollars. Intermediaries must mandate two-factor identity verification to prevent carrier fraud."
             },
             {
                 "slide_index": 7,
-                "headline": "SANCTIONS: RUSSIA ACCELERATES REFLAGGING",
+                "headline": "PARCEL: AMAZON ROLLS OUT DELIVERY SURCHARGES",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Russia signed an executive order expediting sovereign commercial vessel registrations to counter European Union maritime shadow fleet sanctions. The decree accelerates tanker reflagging to bypass international maritime enforcement checks and insurance standards."
+                "narration_line": "Amazon introduced heavy package and fulfillment delivery surcharges matching legacy parcel carrier models. Retailers must optimize carton sizes to protect fulfillment margins on oversized goods."
             },
             {
                 "slide_index": 8,
