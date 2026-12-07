@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS WITH SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR proposes 35% tariffs across 14 trading partners while FMC launches a formal antitrust probe into MSC and Zim vessel-sharing agreements."
+        "titleWhite": "TRANSNET DECLARES FORCE",
+        "titleBlue": "MAJEURE",
+        "footerSummary": "Transnet halts 5 container gateways after cyberattack while C.H. Robinson seals a $5.8B buyout of RXO."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF PROPOSALS",
+            "heading": "PORTS: TRANSNET DECLARES FORCE MAJEURE",
             "paragraphs": [
-                "The Office of the United States Trade Representative initiated a sweeping Section 301 investigation targeting 14 major trading partners over structural excess capacity. Officials have proposed punitive tariffs reaching up to 35% on key imported industrial categories to counter foreign market distortion.",
-                "Importers face immediate landed cost volatility and urgent customs classification reviews across affected supply chains. Trade compliance teams must model various duty escalation scenarios and audit supplier country-of-origin documentation before final rulings take effect."
+                "South Africa's port authority Transnet declared force majeure across 5 major container terminals following a catastrophic cybersecurity breach. Critical cargo processing systems were crippled at key maritime hubs including Durban, Cape Town, Ngqura, and Port Elizabeth. Vessel berthing schedules and inland gate moves have ground to a dead halt.",
+                "Ocean carriers are already executing emergency vessel diversions away from South African hubs to avoid multi-week dwell times. Global shippers moving automotive, agricultural, and retail imports face severe inventory write-downs and secondary demurrage exposure. Contingency planners must immediately reroute regional feedering networks to alternate African gateway terminals."
             ],
             "imageUrl": "",
-            "nextUpTease": "FMC LAUNCHES MSC ZIM VSA PROBE",
+            "nextUpTease": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u_s_trading_partners_in_section_301_investigation",
-                "Published: 2026-12-06T10:00:00Z",
+                "Source: https://splash247.com/transnet-declares-force-majeure-after-cyberattack-hits-five-terminals/",
+                "Published: 2026-12-07T08:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "FMC: MSC ZIM VSA INVESTIGATION",
+            "heading": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
             "paragraphs": [
-                "The Federal Maritime Commission formally opened an antitrust investigation into the operational vessel-sharing agreement between MSC and Zim Line. Regulators are scrutinizing alliance slot allocations and capacity management practices within the transpacific and US east coast trade lanes.",
-                "Ocean shippers relying on carrier alliance loops face potential service restructuring and schedule disruptions if regulatory penalties are imposed. Logistics directors should diversify carrier allocations and review service contract default clauses to mitigate alliance volatility."
+                "C.H. Robinson finalized a definitive agreement to acquire freight broker RXO in an aggressive $5.8B cash-and-stock consolidation transaction. The landmark acquisition absorbs extensive asset-light brokerage capacity, expedited linehaul services, and final-mile distribution networks across North America. Closing is formally scheduled for the first half of 2027.",
+                "The combination triggers massive pricing power concentration across domestic truckload and specialized brokerage sectors. Mid-market shippers face contract renegotiations and shifting account management hierarchies as overlapping carrier routing books consolidate. Procurement executives should audit baseline rate parity and diversify freight broker panels immediately."
             ],
             "imageUrl": "",
-            "nextUpTease": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
+            "nextUpTease": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
             "tags": [
-                "Source: https://theloadstar.com/us-shipping-regulator-launches-probe-into-msc-zim-vsa/",
-                "Published: 2026-12-03T14:30:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ch_robinson_rxo_deal",
+                "Published: 2026-12-06T15:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
+            "heading": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
             "paragraphs": [
-                "The Panama Canal Authority announced further vessel draft limitations as below-average December rainfall severely depresses Gatun Lake water levels. Current hydrological projections indicate additional transit restrictions will take effect by February, capping maximum container weights.",
-                "Transpacific and Gulf Coast supply chains face constrained vessel capacity and rising slot charter surcharges as heavy boxships lighten loads. Cargo owners must evaluate intermodal land-bridge alternatives or adjust container weight thresholds to bypass draft penalties."
+                "Air cargo space has tightened severely on transpacific and transatlantic lanes as artificial intelligence hardware deliveries eclipse e-commerce volumes. Massive shipments of high-density graphic processors and liquid-cooled data center racks out of Taiwan and South Korea are absorbing scheduled freighter allocations. Spot rates have surged sharply as carriers prioritize ultra-high-yield tech charters.",
+                "General cargo shippers are experiencing extended terminal wait times and forced offloading of lower-tier freight. Logistics directors managing seasonal consumer goods must choose between paying unprecedented air spot premiums or deferring critical inventory arrivals. Securing guaranteed blocked-space agreements is rapidly becoming mandatory to preserve transpacific continuity."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
+            "nextUpTease": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
             "tags": [
-                "Source: https://www.joc.com/article/panama-canal-again-cutting-draft-limit-as-reservoir-levels-sink-anew",
-                "Published: 2026-12-06T09:15:00Z",
+                "Source: https://theloadstar.com/air-freights-new-growth-engine-has-a-washington-problem/",
+                "Published: 2026-12-06T12:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
+            "heading": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
             "paragraphs": [
-                "Class 8 heavy-duty truck orders surged to a four-year monthly high in November, fueled by fleet replacement cycles and expanding freight demand. Equipment manufacturers reported a 147% year-over-year order spike as major carriers secure upcoming delivery slots despite rising retail asset prices.",
-                "Capital expenditure requirements for motor carriers are climbing sharply as equipment replacement costs increase across fleets. Fleet managers must optimize asset utilization and lock in long-term maintenance contracts to offset mounting depreciation pressures."
+                "International Maritime Organization delegates concluded intensive regulatory sessions in London without establishing a binding carbon price framework for maritime shipping. The policy deadlock leaves vessel operators and capital financiers without a clear regulatory roadmap for dual-fuel vessel investments ahead of 2028. Deep divisions between developing and industrial trade blocs prevented any formal consensus.",
+                "Ocean carriers face volatile capital expenditure exposure as investments in methanol and ammonia propulsion assets proceed without standardized international subsidies. Cargo owners attempting to decarbonize maritime scopes must navigate fragmented, conflicting regional carbon levies across European and Asian corridors. Corporate ESG directors should prepare for wide variance in ocean carrier green bunker surcharges."
             ],
             "imageUrl": "",
-            "nextUpTease": "LEGAL: CARGO THEFT LOSSES HIT 725M",
+            "nextUpTease": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
             "tags": [
-                "Source: https://www.ttnews.com/articles/class-8-truck-orders-hit-all-time-high-in-november-act-says",
-                "Published: 2026-12-04T08:00:00Z",
+                "Source: https://www.ttnews.com/articles/talks-end-without-deal-carbon-rules-shipping",
+                "Published: 2026-12-06T17:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "LEGAL: CARGO THEFT LOSSES HIT 725M",
+            "heading": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
             "paragraphs": [
-                "Federal transportation authorities and law enforcement agencies are pushing to legally reclassify freight brokers as cargo theft losses surpass $725M nationwide. Sophisticated strategic cargo thefts have driven per-incident losses higher, with individual stolen loads frequently exceeding $11M in value.",
-                "Shippers face severe financial exposure and liability risks when compromised broker networks experience high-value interception events. Supply chain security officers must implement mandatory two-factor broker verification protocols and tighten carrier vetting standards immediately."
+                "Naples-based Grimaldi Group signed a newbuilding contract valued over $600M with Guangzhou Shipyard International for 5 mega car carriers. These state-of-the-art pure car and truck carriers represent the world's largest roll-on/roll-off designs, engineered specifically for expanding global electric vehicle trade lanes. The contract expands Grimaldi's capital deployment for high-capacity maritime fleet modernization.",
+                "The aggressive fleet expansion signals strong long-term carrier confidence in intercontinental automotive supply chains despite evolving international trade friction. However, new vessel deliveries scheduled through 2028 risk creating sudden ro-ro capacity gluts if import tariff walls tighten across destination markets. Automotive OEMs should utilize upcoming fleet additions to lock in favorable multi-year volume commitments."
             ],
             "imageUrl": "",
-            "nextUpTease": "PERMITTING: NEW REFORM LAW ENACTED",
+            "nextUpTease": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
             "tags": [
-                "Source: https://www.freightwaves.com/news/feds-want-to-redefine-freight-brokers-as-cargo-theft-losses-hit-725-million",
-                "Published: 2026-12-05T11:20:00Z",
+                "Source: https://splash247.com/grimaldi-firms-up-massive-car-carrier-order-in-china/",
+                "Published: 2026-12-07T07:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "PERMITTING: NEW REFORM LAW ENACTED",
+            "heading": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
             "paragraphs": [
-                "Federal officials formally signed sweeping permitting reform legislation designed to streamline environmental reviews for critical infrastructure projects. The new statute establishes strict 120-day authorization deadlines and limits legal challenges delaying intermodal and rail expansions.",
-                "Industrial developers and logistics real estate firms gain greater regulatory certainty for upcoming distribution center and terminal construction projects. Supply chain planners should recalibrate long-term facility expansion timelines to leverage accelerated federal approval windows."
+                "Peru's megaport of Chancay completed 323 commercial vessel operations and handled 340K TEU during the initial 9 months of 2026, marking a 47% annual throughput surge. Terminal operator Cosco formally announced major Phase 2 expansion plans to add automated berths and deep-water container storage yards. The gateway is successfully establishing direct transpacific liner connectivity that circumvents traditional North American hubs.",
+                "South American agricultural and mineral exporters are trimming Pacific transit times by up to 12 days compared to historical transshipment paths. Shippers benefit from reduced vessel voyage costs, but concentration of transpacific freight at a single terminal amplifies local feeder dependency. Logistics managers should model dual-gateway contingency routings to hedge against potential regional infrastructure bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "TANKERS: SHADOW FLEET TARGETED",
+            "nextUpTease": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/white_house_formally_signs_bipartisan_american_affordability_and_jobs_act_into_law",
-                "Published: 2026-12-03T16:45:00Z",
+                "Source: https://maritime-executive.com/article/cosco-announces-further-expansion-plans-at-chancay-port",
+                "Published: 2026-12-06T14:55:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "TANKERS: SHADOW FLEET TARGETED",
+            "heading": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
             "paragraphs": [
-                "Coalition nations backing international sanctions against Russian energy exports agreed to implement coordinated restrictions targeting petroleum product imports. Concurrently, major ship management firms are exploring acquisitions of blacklisted supertankers to reintroduce them into mainstream commercial trades.",
-                "Global vessel operators and maritime insurers face heightened compliance scrutiny regarding vessel ownership registries and secondary trade sanctions. Risk management teams must execute rigorous vessel tracking audits to prevent accidental contract exposure with blacklisted fleets."
+                "Federal transportation safety authorities removed 5,200 commercial drivers from active interstate service following a nationwide enforcement blitz against non-domiciled CDL irregularities. Audits conducted alongside state enforcement divisions uncovered fraudulent licensing credentials and invalid testing records. Disqualified drivers were immediately placed out-of-service across cross-border freight corridors.",
+                "Long-haul motor carriers operating in southern border states face sudden capacity constraints and surging spot dispatch rates. Fleet operators must execute urgent compliance reviews on non-resident CDL endorsements to prevent severe carrier liability penalties. Shippers relying on expedited cross-border lanes should verify carrier driver qualification files to prevent roadside load impoundments."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/shadow-fleet-crackdown-turns-to-russian-oil-imports/",
-                "Published: 2026-12-07T08:00:00Z",
+                "Source: https://www.ttnews.com/articles/federal-crackdown-has-removed-5200-undocumented-truckers",
+                "Published: 2026-12-06T16:10:00Z",
                 "Status: Audited & True"
             ]
         }

@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "FMC LAUNCHES MSC ZIM VSA PROBE",
-                "visual_caption": "USTR targets 14 trading partners in a Section 301 investigation. Proposed tariffs reach up to 35% on key imported industrial categories."
+                "headline": "PORTS: TRANSNET DECLARES FORCE MAJEURE",
+                "teaserTitle": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
+                "visual_caption": "Transnet declared force majeure across 5 South African container terminals following a crippling cyberattack. Ocean carriers are diverting vessels to bypass multi-week terminal congestion."
             },
             {
                 "slide_index": 2,
-                "headline": "FMC: MSC ZIM VSA INVESTIGATION",
-                "teaserTitle": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
-                "visual_caption": "FMC opens a formal antitrust probe into MSC and Zim vessel-sharing agreements. Regulators scrutinize alliance slot allocations."
+                "headline": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
+                "teaserTitle": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
+                "visual_caption": "C.H. Robinson finalized a $5.8B agreement to acquire RXO in a major freight consolidation deal. The acquisition centralizes North American truckload and last-mile freight brokerage."
             },
             {
                 "slide_index": 3,
-                "headline": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
-                "teaserTitle": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
-                "visual_caption": "Panama Canal cuts draft limits further as reservoir levels sink anew. Additional restrictions take effect by February."
+                "headline": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
+                "teaserTitle": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
+                "visual_caption": "Surging AI hardware shipments from Asia have tightened transpacific freighter capacity. General cargo shippers face booking delays as tech manufacturers command premium charter space."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
-                "teaserTitle": "LEGAL: CARGO THEFT LOSSES HIT 725M",
-                "visual_caption": "Class 8 truck orders skyrocket 147% in November to a 4-year high. Retail asset prices climb 13% year over year."
+                "headline": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
+                "teaserTitle": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
+                "visual_caption": "IMO talks concluded without setting a binding carbon price framework for maritime shipping. The regulatory impasse leaves carriers without clear dual-fuel investment rules before 2028."
             },
             {
                 "slide_index": 5,
-                "headline": "LEGAL: CARGO THEFT LOSSES HIT 725M",
-                "teaserTitle": "PERMITTING: NEW PERMITTING REFORM ENACTED",
-                "visual_caption": "Cargo theft losses hit $725M as feds push to redefine freight brokers. Single stolen loads now frequently exceed $11M."
+                "headline": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
+                "teaserTitle": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
+                "visual_caption": "Grimaldi Group ordered 5 massive car carriers in China valued over $600M. The vessels will expand high-capacity roll-on/roll-off shipping across global electric vehicle lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "PERMITTING: NEW PERMITTING REFORM ENACTED",
-                "teaserTitle": "TANKERS: SHADOW FLEET TARGETED",
-                "visual_caption": "White House signs permitting reform law establishing 120-day deadlines. Environmental reviews for infrastructure are streamlined."
+                "headline": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
+                "teaserTitle": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
+                "visual_caption": "Peru's Chancay port handled 340K TEU as annual container volume surged 47%. Cosco confirmed Phase 2 expansion to add automated deep-water container berths."
             },
             {
                 "slide_index": 7,
-                "headline": "TANKERS: SHADOW FLEET TARGETED",
-                "teaserTitle": "",
-                "visual_caption": "Shadow fleet crackdown turns to Russian oil product import restrictions. Coalition nations coordinate enforcement measures."
+                "headline": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Federal authorities disqualified 5,200 commercial truck drivers after uncovering widespread CDL testing fraud. Motor carriers in border states face immediate driver deficits and higher spot rates."
             },
             {
                 "slide_index": 8,

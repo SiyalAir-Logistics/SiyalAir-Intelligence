@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS WITH SECTION 301",
+        "hookTitle": "TRANSNET DECLARES FORCE MAJEURE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "FMC LAUNCHES MSC ZIM VSA PROBE",
+                "headline": "PORTS: TRANSNET DECLARES FORCE MAJEURE",
+                "teaserTitle": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen trading partners. Officials proposed thirty-five percent tariffs on industrial imports to counter structural excess capacity."
+                "narration_line": "Transnet declared force majeure across five South African container ports after a critical cyberattack shut down terminal gates. Ocean carriers are diverting vessels to avoid multi-week dwell times."
             },
             {
                 "slide_index": 2,
-                "headline": "FMC: MSC ZIM VSA INVESTIGATION",
-                "teaserTitle": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
+                "headline": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
+                "teaserTitle": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The Federal Maritime Commission opened an antitrust probe into MSC and Zim vessel-sharing agreements. Regulators are scrutinizing slot allocations and alliance capacity management practices."
+                "narration_line": "C H Robinson agreed to purchase freight broker R X O in a massive five point eight billion dollar deal. The merger consolidates market power across North American truckload networks."
             },
             {
                 "slide_index": 3,
-                "headline": "PANAMA CANAL: DRAFT RESTRICTIONS RETURN",
-                "teaserTitle": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
+                "headline": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
+                "teaserTitle": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Panama Canal Authority announced further vessel draft limits due to below-average reservoir levels. Additional transit restrictions will take effect by February, capping maximum container weights."
+                "narration_line": "Surging air shipments of artificial intelligence hardware have tightened transpacific freighter capacity. General cargo shippers face severe booking delays as tech giants book dedicated aircraft."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: CLASS 8 ORDERS HIT PEAK",
-                "teaserTitle": "LEGAL: CARGO THEFT LOSSES HIT 725M",
+                "headline": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
+                "teaserTitle": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Class eight heavy-duty truck orders surged to a four-year monthly high in November. Fleet operators reported a one hundred forty-seven percent year-over-year spike in equipment purchases."
+                "narration_line": "International Maritime Organization delegates concluded London climate negotiations without establishing a global carbon pricing rule. Vessel operators now face regulatory uncertainty for clean fuel fleet investments."
             },
             {
                 "slide_index": 5,
-                "headline": "LEGAL: CARGO THEFT LOSSES HIT 725M",
-                "teaserTitle": "PERMITTING: NEW PERMITTING REFORM ENACTED",
+                "headline": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
+                "teaserTitle": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Cargo theft losses surpassed seven hundred twenty-five million dollars as strategic thefts escalate. Federal agencies are now seeking to redefine freight brokers to curb rising intercept risks."
+                "narration_line": "Grimaldi Group ordered five giant car carriers in China valued over six hundred million dollars. The new pure car carriers are engineered to support surging electric vehicle trade."
             },
             {
                 "slide_index": 6,
-                "headline": "PERMITTING: NEW PERMITTING REFORM ENACTED",
-                "teaserTitle": "TANKERS: SHADOW FLEET TARGETED",
+                "headline": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
+                "teaserTitle": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The White House signed a bipartisan permitting reform bill to streamline infrastructure reviews. The statute establishes strict one hundred twenty-day authorization deadlines for major freight projects."
+                "narration_line": "Peru's Chancay port handled three hundred forty thousand container units as throughput surged forty-seven percent. Cosco announced major expansion plans to add automated berths."
             },
             {
                 "slide_index": 7,
-                "headline": "TANKERS: SHADOW FLEET TARGETED",
-                "teaserTitle": "",
+                "headline": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Coalition nations expanded maritime sanctions to target Russian petroleum product imports. Ship operators face heightened regulatory scrutiny regarding shadow fleet vessel registries."
+                "narration_line": "Federal regulators removed fifty-two hundred commercial drivers after audits uncovered commercial licensing fraud. Cross-border carriers face immediate driver shortages and elevated spot dispatch rates."
             },
             {
                 "slide_index": 8,
