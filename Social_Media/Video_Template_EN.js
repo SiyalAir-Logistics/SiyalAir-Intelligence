@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "TRANSNET DECLARES FORCE MAJEURE",
+        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS IN SECTION THREE HUNDRED AND ONE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PORTS: TRANSNET DECLARES FORCE MAJEURE",
-                "teaserTitle": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
+                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Transnet declared force majeure across five South African container ports after a critical cyberattack shut down terminal gates. Ocean carriers are diverting vessels to avoid multi-week dwell times."
+                "narration_line": "The United States Trade Representative launched an investigation targeting fourteen trading partners with proposed tariffs of up to thirty-five percent. Shippers must rapidly evaluate cost exposure and restructure supplier contracts before implementation."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON BUYS RXO FOR 5.8B",
-                "teaserTitle": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
+                "headline": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
+                "teaserTitle": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C H Robinson agreed to purchase freight broker R X O in a massive five point eight billion dollar deal. The merger consolidates market power across North American truckload networks."
+                "narration_line": "The global containership orderbook has reached fifty percent of existing fleet capacity. Strong cargo growth may fail to prevent vessel demand contraction next year."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR FREIGHT: AI HARDWARE CAPACITY SQUEEZE",
-                "teaserTitle": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
+                "headline": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
+                "teaserTitle": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Surging air shipments of artificial intelligence hardware have tightened transpacific freighter capacity. General cargo shippers face severe booking delays as tech giants book dedicated aircraft."
+                "narration_line": "The Environmental Protection Agency exempted specific transport refrigeration units from leak repair rules, saving businesses four hundred ninety million dollars. Cold chain fleets gain immediate relief from costly mechanical maintenance."
             },
             {
                 "slide_index": 4,
-                "headline": "REGULATION: IMO STALLS GLOBAL CARBON RULES",
-                "teaserTitle": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
+                "headline": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
+                "teaserTitle": "PORTS: SAUDI LAUNCHES GIANT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "International Maritime Organization delegates concluded London climate negotiations without establishing a global carbon pricing rule. Vessel operators now face regulatory uncertainty for clean fuel fleet investments."
+                "narration_line": "Class eight truck orders surged to fifty thousand units in November, marking a four-year monthly high. Motor fleets are aggressively upgrading aging over-the-road equipment."
             },
             {
                 "slide_index": 5,
-                "headline": "OCEAN FLEET: GRIMALDI ORDERS 600M CARRIERS",
-                "teaserTitle": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
+                "headline": "PORTS: SAUDI LAUNCHES GIANT",
+                "teaserTitle": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Grimaldi Group ordered five giant car carriers in China valued over six hundred million dollars. The new pure car carriers are engineered to support surging electric vehicle trade."
+                "narration_line": "Saudi Arabia launched a major ports enterprise targeting thirteen billion dollars in infrastructure investment. The initiative expands throughput capacity and modernizes regional maritime gateways."
             },
             {
                 "slide_index": 6,
-                "headline": "INFRASTRUCTURE: CHANCAY PORT VOLUMES SOAR",
-                "teaserTitle": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
+                "headline": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
+                "teaserTitle": "RAIL: ROAD MIX SHIFT ACCELERATES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Peru's Chancay port handled three hundred forty thousand container units as throughput surged forty-seven percent. Cosco announced major expansion plans to add automated berths."
+                "narration_line": "Global air cargo spot rates climbed as artificial intelligence hardware shipments absorb freighter space. General cargo shippers face severe terminal congestion and higher spot premiums."
             },
             {
                 "slide_index": 7,
-                "headline": "LABOR: CRACKDOWN DISQUALIFIES 5200 DRIVERS",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "RAIL: ROAD MIX SHIFT ACCELERATES",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Federal regulators removed fifty-two hundred commercial drivers after audits uncovered commercial licensing fraud. Cross-border carriers face immediate driver shortages and elevated spot dispatch rates."
+                "narration_line": "Major freight railroads are capturing measurable volume growth from highway shippers. Intermodal networks offer vital relief against soaring over-the-road operating costs."
             },
             {
                 "slide_index": 8,
