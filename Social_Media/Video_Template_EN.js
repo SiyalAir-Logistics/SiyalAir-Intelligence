@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS IN SECTION THREE HUNDRED AND ONE",
+        "hookTitle": "MARITIME REGULATOR PROBES MSC ZIM CAPACITY DEAL",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
+                "headline": "MARITIME: MSC ZIM CAPACITY PROBE",
+                "teaserTitle": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched an investigation targeting fourteen trading partners with proposed tariffs of up to thirty-five percent. Shippers must rapidly evaluate cost exposure and restructure supplier contracts before implementation."
+                "narration_line": "The Federal Maritime Commission is investigating the vessel sharing agreement between MSC and Zim. Investigators are reviewing blank sailing reports to ensure fair ocean market competition."
             },
             {
                 "slide_index": 2,
-                "headline": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
-                "teaserTitle": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
+                "headline": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+                "teaserTitle": "RAIL: DOJ DELAYS MERGER DECISION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The global containership orderbook has reached fifty percent of existing fleet capacity. Strong cargo growth may fail to prevent vessel demand contraction next year."
+                "narration_line": "Guarulhos Airport suspended international dry cargo arrivals due to severe terminal congestion. Forwarders are actively diverting shipments to alternative regional hubs."
             },
             {
                 "slide_index": 3,
-                "headline": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
-                "teaserTitle": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
+                "headline": "RAIL: DOJ DELAYS MERGER DECISION",
+                "teaserTitle": "MARITIME: SUEZ ROUTING TRANSITION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Environmental Protection Agency exempted specific transport refrigeration units from leak repair rules, saving businesses four hundred ninety million dollars. Cold chain fleets gain immediate relief from costly mechanical maintenance."
+                "narration_line": "The Department of Justice delayed public comments on the Union Pacific and Norfolk Southern merger until January fifteen. Regulators are carefully evaluating the merger's market impact."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
-                "teaserTitle": "PORTS: SAUDI LAUNCHES GIANT",
+                "headline": "MARITIME: SUEZ ROUTING TRANSITION",
+                "teaserTitle": "COMPLIANCE: CBP TIGHTENS RULES",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Class eight truck orders surged to fifty thousand units in November, marking a four-year monthly high. Motor fleets are aggressively upgrading aging over-the-road equipment."
+                "narration_line": "Carriers are rapidly shifting Asia-Europe services back through the Suez Canal by late December. This transition aims to shorten ocean transit times across major trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: SAUDI LAUNCHES GIANT",
-                "teaserTitle": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
+                "headline": "COMPLIANCE: CBP TIGHTENS RULES",
+                "teaserTitle": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Saudi Arabia launched a major ports enterprise targeting thirteen billion dollars in infrastructure investment. The initiative expands throughput capacity and modernizes regional maritime gateways."
+                "narration_line": "Customs and Border Protection is moving quickly to tighten compliance rules for commercial importers. Industry groups have raised concerns over the rapid pace of regulatory enforcement."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
-                "teaserTitle": "RAIL: ROAD MIX SHIFT ACCELERATES",
+                "headline": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+                "teaserTitle": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Global air cargo spot rates climbed as artificial intelligence hardware shipments absorb freighter space. General cargo shippers face severe terminal congestion and higher spot premiums."
+                "narration_line": "Motor fleets face growing warnings regarding staged truck crashes along major freight corridors. National diesel price averages continue their downward trend to help carrier costs."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: ROAD MIX SHIFT ACCELERATES",
+                "headline": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Major freight railroads are capturing measurable volume growth from highway shippers. Intermodal networks offer vital relief against soaring over-the-road operating costs."
+                "narration_line": "Market analysts predict strong expansion for autonomous last-mile delivery equipment across supply chains. Facilities are adopting automated assets to counter persistent labor shortages."
             },
             {
                 "slide_index": 8,

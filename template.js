@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR targets 14 trade partners with 35% tariffs, while boxship orderbooks swell to 50% of the active global fleet."
+        "titleWhite": "MARITIME REGULATOR PROBES MSC ZIM CAPACITY",
+        "titleBlue": "DEAL",
+        "footerSummary": "US maritime regulators probe MSC-Zim vessel sharing, while container spot markets react to tight seasonal pre-Xmas capacity."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF PROPOSALS",
+            "heading": "MARITIME: MSC ZIM CAPACITY PROBE",
             "paragraphs": [
-                "The Office of the United States Trade Representative launched a broad Section 301 investigation targeting 14 international trading partners over structural excess capacity. Regulators have proposed punitive import tariffs of up to 35% on goods originating from nations identified as engaging in distortive industrial practices. This aggressive trade policy shift signals immediate friction for supply chains dependent on affected manufacturing corridors.",
-                "Importers must rapidly assess commodity exposure and model landed cost increases across multi-country sourcing networks. Supply chain executives face compressed timelines to restructure supplier contracts before final tariff implementation takes effect. Procuring alternative sourcing options outside the targeted jurisdictions is now critical to protecting gross operating margins."
+                "The Federal Maritime Commission has officially launched an inquiry into the operational vessel-sharing agreement between Mediterranean Shipping Company and Zim Integrated Shipping Services. Maritime investigators are scrutinizing blank-sailing reports and capacity allocations to ensure fair competition across vital international trade lanes. This regulatory review highlights growing oversight of major carrier alliances and their impact on market capacity.",
+                "Ocean freight forwarders and shippers must monitor alliance adjustments closely to anticipate potential service disruptions or schedule shifts. Increased regulatory scrutiny could alter slot availability and alter contract rate negotiations heading into the new shipping quarter. Proactive carrier diversification remains essential for maintaining supply chain resilience."
             ],
             "imageUrl": "",
-            "nextUpTease": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
+            "nextUpTease": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-07T10:00:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
-            "id": 2,
-            "heading": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
-            "paragraphs": [
-                "The global containership orderbook has expanded to reach the equivalent of 50% of the existing fleet's total capacity. Fresh maritime research indicates that even exceptionally strong cargo demand growth may prove insufficient to prevent vessel capacity supply from outstripping demand next year. This massive influx of new tonnage threatens to upend current ocean freight rate stability.",
-                "Carriers will face intense pressure to manage capacity through disciplined blank sailings and slow steaming to prevent severe freight rate erosion. Shippers should leverage the expanding vessel supply to negotiate favorable long-term contract rates while maintaining rigorous carrier performance oversight. Navigating this upcoming tonnage glut requires strategic flexibility across all maritime logistics channels."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
-            "tags": [
-                "Source: https://splash247.com/boxship-orderbook-swells-to-50-of-existing-fleet/",
+                "Source: https://www.freightwaves.com",
                 "Published: 2026-12-08T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
-            "id": 3,
-            "heading": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
+            "id": 2,
+            "heading": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
             "paragraphs": [
-                "The Environmental Protection Agency issued a final rule exempting specific transport refrigeration units from stringent hydrofluorocarbon leak repair requirements. This regulatory adjustment is officially projected to save commercial transport businesses $490M in compliance and maintenance expenditures. Fleets operating temperature-controlled trailers gain immediate relief from costly mechanical mandates.",
-                "Fleet operators can reallocate capital previously earmarked for exhaustive regulatory retrofits toward core equipment modernization and driver retention programs. Cold chain logistics providers should review the updated EPA compliance guidelines to maximize applicable exemptions across their active trailer pools. Ensuring internal maintenance protocols align with the new exemptions will eliminate unnecessary administrative overhead."
+                "S\u00e3o Paulo\u2019s Guarulhos International Airport has suspended all international dry cargo arrivals through Friday night due to severe terminal congestion. Freight forwarders are actively diverting shipments to Viracopos and alternative regional hubs, creating immediate bottlenecks across South American supply chains. The sudden disruption has overwhelmed surrounding logistics infrastructure and delayed air cargo clearances.",
+                "Airlines and shippers face unexpected rerouting costs, extended transit times, and potential spot rate spikes for expedited air charter services. Managing cargo flows through congested gateway markets requires agile transport planning and close coordination with local ground handlers. Shippers should evaluate alternative routing options to bypass saturated South American import facilities."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
+            "nextUpTease": "RAIL: DOJ DELAYS MERGER DECISION",
             "tags": [
-                "Source: https://www.ttnews.com/articles/epa-exempts-some-trus-costly-requirements",
-                "Published: 2026-12-07T09:00:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-08T08:30:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 3,
+            "heading": "RAIL: DOJ DELAYS MERGER DECISION",
+            "paragraphs": [
+                "The Department of Justice has formally delayed its public comment period regarding the high-stakes Union Pacific and Norfolk Southern railroad merger until January 15. The extended review window gives regulatory bodies additional time to evaluate the immense competitive implications of uniting two Class I rail networks. Industry stakeholders are aggressively preparing testimonies on how the proposed merger will affect intermodal pricing and service reliability.",
+                "Rail shippers must factor potential regulatory delays and post-merger integration risks into their long-term logistics budgets and route planning. Anticipating structural shifts in rail connectivity is vital for maintaining efficient cross-country freight movement. Supply chain directors should engage legal and operational teams to assess how consolidated rail networks will impact their distribution footprints."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "MARITIME: SUEZ ROUTING TRANSITION",
+            "tags": [
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-08T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
+            "heading": "MARITIME: SUEZ ROUTING TRANSITION",
             "paragraphs": [
-                "Preliminary Class 8 truck net orders reached 50,100 units in November, marking a staggering 240% increase from October and a 147% surge year over year. FTR data confirms this order volume represents a four-year monthly high as motor fleets aggressively upgrade aging over-the-road equipment. Fleet buyers are capitalizing on improved capital availability and manufacturer delivery slots.",
-                "This heavy equipment acquisition wave signals strong carrier confidence but increases short-term capital expenditure burdens for mid-sized motor carriers. Shippers should monitor regional fleet capacity additions to gauge potential linehaul rate stability heading into the new contract cycle. Fleet maintenance directors must coordinate closely with OEMs to ensure timely delivery of ordered chassis and power units."
+                "Ocean carriers are rapidly accelerating their return to Suez Canal routing, with Sea-Intelligence projecting that 80% of Asia-North Europe services and 90% of Asia-Mediterranean loops will utilize the canal by late December. This operational shift shortens transit times significantly compared to the longer voyage around the Cape of Good Hope. However, the transition is generating vessel bunching and severe schedule bunching at European import gateways.",
+                "Logistics planners must navigate overlapping vessel arrivals as faster Suez-routed ships catch up with slower vessels taking the southern African route. Managing terminal dwell times and drayage capacity will be critical to avoiding costly demurrage and detention charges during this transition. Shippers should review port schedule reliability metrics to adjust downstream inventory staging schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: SAUDI LAUNCHES GIANT",
+            "nextUpTease": "COMPLIANCE: CBP TIGHTENS RULES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-07T11:00:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
-            "id": 5,
-            "heading": "PORTS: SAUDI LAUNCHES GIANT",
-            "paragraphs": [
-                "Saudi Arabia has officially launched a major ports development enterprise targeting $13.2B in strategic infrastructure investment. The ambitious initiative aims to expand container throughput capacity, automate terminal handling systems, and establish the kingdom as a dominant global logistics hub. State-backed capital deployment is accelerating the modernization of key Red Sea and Arabian Gulf maritime gateways.",
-                "Regional supply chain networks will benefit from enhanced vessel turnaround times and expanded intermodal connectivity across the Middle East. Shippers utilizing Middle Eastern transshipment corridors can anticipate improved cargo velocity and reduced port congestion risks over the medium term. Logistics planners should evaluate positioning regional distribution centers near these newly upgraded Saudi port facilities."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
-            "tags": [
-                "Source: https://splash247.com/saudi-arabia-launches-ports-giant-targeting-13-2bn-in-investment/",
+                "Source: https://www.joc.com",
                 "Published: 2026-12-08T07:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
-            "id": 6,
-            "heading": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
+            "id": 5,
+            "heading": "COMPLIANCE: CBP TIGHTENS RULES",
             "paragraphs": [
-                "Global air cargo spot rates continued to climb through November despite a general cooling in overall volume growth and the absence of traditional holiday surges. Surging transpacific demand for artificial intelligence hardware, including advanced semiconductors and servers from Taiwan and South Korea, is absorbing available freighter capacity. Airlines are prioritizing high-yield tech charters, leaving general cargo shippers exposed to severe space constraints.",
-                "Supply chain directors managing time-sensitive retail and industrial goods face steep spot market premiums and extended terminal dwell times. Securing guaranteed block-space agreements is now essential to protect delivery schedules across critical trade lanes. Shippers must proactively evaluate multimodal alternatives to bypass congested gateway airports during peak shipping windows."
+                "Under intense administrative pressure, U.S. Customs and Border Protection is moving aggressively to tighten operational rules and compliance standards for commercial importers. Industry groups, including the US Airforwarders Association, have pushed back against the rapid pace of regulatory changes affecting C-TPAT participants and entry filing protocols. Enhanced enforcement actions are increasing administrative burdens for cross-border logistics operators.",
+                "Importers failing to update their customs compliance frameworks risk costly shipment delays, heightened inspection rates, and potential regulatory penalties. Strengthening internal data auditing and broker verification procedures is now essential to maintaining smooth border clearance. Supply chain leaders must collaborate closely with customs brokers to adapt swiftly to evolving federal enforcement mandates."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: ROAD MIX SHIFT ACCELERATES",
+            "nextUpTease": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
             "tags": [
-                "Source: https://theloadstar.com/hi-tech-still-soaking-up-airfreight-capacity-ahead-of-supply-demand-imbalance/",
-                "Published: 2026-12-07T12:00:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-08T08:00:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 6,
+            "heading": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+            "paragraphs": [
+                "Motor carriers operating across eastern freight corridors face mounting safety warnings from state police regarding sophisticated staged truck crashes targeting commercial fleets. Concurrently, national diesel price averages continue their downward trend, offering a welcome operational cost relief for over-the-road fleets. However, security risks and insurance premiums continue to pressure operating margins for mid-sized trucking companies.",
+                "Fleet safety directors must enhance driver awareness training and deploy advanced dashcam monitoring systems to mitigate fraudulent liability claims. Balancing lower fuel expenses against rising insurance and security overhead requires rigorous risk management protocols. Shippers should partner exclusively with carriers demonstrating robust safety and anti-fraud verification measures."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+            "tags": [
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-08T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RAIL: ROAD MIX SHIFT ACCELERATES",
+            "heading": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
             "paragraphs": [
-                "Major U.S. freight railroads including Union Pacific, Norfolk Southern, and CSX are capturing measurable volume growth as shippers actively recalibrate their road and rail mix. Persistent trucking service disruptions and soaring operational over-the-road costs have driven freight owners to shift long-haul volume onto intermodal rail networks. Class I railroads are successfully capitalizing on these highway capacity constraints.",
-                "Shippers optimizing their intermodal transport mix achieve significant linehaul cost reductions while mitigating exposure to truckload driver shortages. However, managing transit time variability requires tighter coordination between rail ramps and local drayage providers. Logistics executives should audit current modal splits to capture maximum cost efficiencies before intermodal demand tightens network capacity."
+                "Market intelligence firms project rapid expansion for autonomous last-mile delivery equipment as retail supply chains seek scalable solutions to labor shortages. Distribution centers and fulfillment hubs are increasingly adopting automated yard trucks and delivery robots to streamline facility movements. This technological integration is transforming baseline operational efficiency across domestic logistics networks.",
+                "Adopting automation requires significant upfront capital investment but yields long-term labor cost reductions and improved order fulfillment velocity. Logistics executives must evaluate pilot program results to determine the optimal integration of autonomous assets within existing warehouse footprints. Scaling these technologies successfully will dictate competitive advantage in high-density delivery markets."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-07T14:00:00Z",
+                "Source: https://www.dcvelocity.com",
+                "Published: 2026-12-08T06:00:00Z",
                 "Status: Audited & True"
             ]
         }

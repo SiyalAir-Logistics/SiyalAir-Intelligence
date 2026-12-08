@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
-                "visual_caption": "USTR targets 14 trading partners under Section 301 with proposed tariffs up to 35%. Importers must model landed cost increases and restructure supplier contracts."
+                "headline": "MARITIME: MSC ZIM CAPACITY PROBE",
+                "teaserTitle": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+                "visual_caption": "The FMC launched an inquiry into the MSC and Zim vessel-sharing agreement. Investigators are scrutinizing blank-sailing reports and capacity allocations."
             },
             {
                 "slide_index": 2,
-                "headline": "CONTAINERS: ORDERBOOK SWELLS TO 50%",
-                "teaserTitle": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
-                "visual_caption": "The global boxship orderbook has swelled to 50% of the existing fleet capacity. Strong cargo growth may not prevent vessel demand contraction next year."
+                "headline": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+                "teaserTitle": "RAIL: DOJ DELAYS MERGER DECISION",
+                "visual_caption": "Guarulhos Airport suspended international dry cargo arrivals due to severe terminal congestion. Forwarders are diverting shipments to Viracopos and alternative hubs."
             },
             {
                 "slide_index": 3,
-                "headline": "EQUIPMENT: EPA EXEMPTS TRU REQUIREMENTS",
-                "teaserTitle": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
-                "visual_caption": "EPA exempts select TRUs from HFC leak repair rules, saving businesses $490M. Cold chain fleets gain immediate relief from costly maintenance mandates."
+                "headline": "RAIL: DOJ DELAYS MERGER DECISION",
+                "teaserTitle": "MARITIME: SUEZ ROUTING TRANSITION",
+                "visual_caption": "The DOJ delayed its railroad merger review comments until Jan 15. Stakeholders are evaluating intermodal pricing and service reliability impacts."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKLOAD: NOVEMBER ORDERS SURGE",
-                "teaserTitle": "PORTS: SAUDI LAUNCHES GIANT",
-                "visual_caption": "Class 8 truck orders hit 50,100 units in November, marking a 147% annual surge. Motor fleets are aggressively upgrading aging over-the-road equipment."
+                "headline": "MARITIME: SUEZ ROUTING TRANSITION",
+                "teaserTitle": "COMPLIANCE: CBP TIGHTENS RULES",
+                "visual_caption": "Ocean carriers are shifting 80% of Asia-Europe loops back through the Suez Canal. The routing change shortens transit times but creates port gateway bunching."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: SAUDI LAUNCHES GIANT",
-                "teaserTitle": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
-                "visual_caption": "Saudi Arabia launches a port enterprise targeting $13.2B in infrastructure investment. State-backed capital is modernizing key regional maritime gateways."
+                "headline": "COMPLIANCE: CBP TIGHTENS RULES",
+                "teaserTitle": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+                "visual_caption": "CBP is tightening compliance standards and operational rules for commercial importers. Industry groups continue pushing back against rapid regulatory changes."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR FREIGHT: CAPACITY TIGHTENS FURTHER",
-                "teaserTitle": "RAIL: ROAD MIX SHIFT ACCELERATES",
-                "visual_caption": "Air freight rates climb as AI hardware shipments absorb available freighter capacity. General cargo shippers face severe space constraints and spot premium hikes."
+                "headline": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+                "teaserTitle": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+                "visual_caption": "Motor fleets face warnings over staged truck crashes on freight corridors. National diesel averages fell, providing temporary relief for carrier operating margins."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: ROAD MIX SHIFT ACCELERATES",
+                "headline": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
                 "teaserTitle": "",
-                "visual_caption": "Major U.S. railroads capture volume growth as shippers shift freight from highways. Intermodal networks offer vital relief against soaring over-the-road costs."
+                "visual_caption": "Autonomous last-mile delivery equipment markets are projected to expand rapidly. Facilities are deploying automated yard trucks to combat labor constraints."
             },
             {
                 "slide_index": 8,
