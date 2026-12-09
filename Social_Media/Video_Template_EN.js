@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SECTION 301 TARIFF PROBE TARGETS 14 TRADING PARTNERS",
+        "hookTitle": "TRANSNET CYBERATTACK PARALYZES PORTS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: SECTION 301 TARIFF PROBE",
-                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
+                "headline": "CYBER: TRANSNET PORT ATTACK CHAOS",
+                "teaserTitle": "OCEAN: ASIA-EUROPE CAPACITY INFLUX",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen partner nations with tariffs up to thirty-five percent. Importers face substantial landed cost surges and must immediately re-audit core overseas manufacturing agreements."
+                "narration_line": "A severe cyber strike knocked out operational systems across South African container terminals, stranding thousands of import loads. Factories are grinding to a halt as terminal operators struggle with emergency manual workarounds."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
-                "teaserTitle": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
+                "headline": "OCEAN: ASIA-EUROPE CAPACITY INFLUX",
+                "teaserTitle": "FLEET: CHINA MERCHANTS $749M EXPANSION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C H Robinson agreed to acquire broker R X O in a landmark five point eight billion dollar transaction. This historic combination reshapes freight brokerage leverage and concentrates full truckload market pricing nationwide."
+                "narration_line": "Ocean carriers expanded deployed slot space on Asia to Europe loops by ten point five percent year over year. This sudden vessel influx risks severe container yard saturation across congested European discharge ports."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
-                "teaserTitle": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
+                "headline": "FLEET: CHINA MERCHANTS $749M EXPANSION",
+                "teaserTitle": "RAIL: UP-NS MERGER REGULATORY REVIEW",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "A hydrogen pipeline rupture and fire forced an emergency shutdown across container terminals at the Port of Rotterdam. Shippers face immediate European supply chain delays and container rollover risks at regional gateways."
+                "narration_line": "China Merchants Energy Shipping approved seven hundred forty-nine million dollars to construct nine state-of-the-art container vessels. This fleet expansion significantly increases competitive pressure across high-density East Asian feeder corridors."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
-                "teaserTitle": "OCEAN: GEMINI OVERHAULS PORT CALLS",
+                "headline": "RAIL: UP-NS MERGER REGULATORY REVIEW",
+                "teaserTitle": "AUTOMOTIVE: SAIC ANJI RECORD CAR CARRIERS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Surging US demand for artificial intelligence hardware and semiconductors has sharply tightened transpacific air cargo capacity. Airfreight spot rates are spiking as tech giants consume available freighter block space."
+                "narration_line": "The Surface Transportation Board set January public hearings to review environmental impacts of the Union Pacific and Norfolk Southern merger. Intermodal shippers must monitor potential regulatory concessions that could alter key rail routing gateways."
             },
             {
                 "slide_index": 5,
-                "headline": "OCEAN: GEMINI OVERHAULS PORT CALLS",
-                "teaserTitle": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
+                "headline": "AUTOMOTIVE: SAIC ANJI RECORD CAR CARRIERS",
+                "teaserTitle": "SANCTIONS: TREASURY SCRAPPED TANKER PURGE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Gemini Cooperation is overhauling international port rotations to mitigate severe schedule delays across European container terminals. Ocean shippers must prepare for altered feeder connections and revised direct port calls."
+                "narration_line": "SAIC Anji ordered two record-setting eleven thousand car capacity pure car carriers to support growing electric vehicle exports. These mega-vessels will provide scale but risk overloading specialized automotive roll-on terminals."
             },
             {
                 "slide_index": 6,
-                "headline": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
-                "teaserTitle": "REGULATION: EPA EXEMPTS REEFER LEAKS",
+                "headline": "SANCTIONS: TREASURY SCRAPPED TANKER PURGE",
+                "teaserTitle": "BROKERAGE: SHIPPER TRINITY THEFT RULING",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The Port of Savannah achieved a record November as container throughput surged thirteen point six percent year over year. Southeastern intermodal networks face elevated chassis demand as import velocity accelerates."
+                "narration_line": "The United States Treasury removed eight scrapped tankers from its active sanctions registry during an enforcement modernization update. The clean-up eliminates false-positive compliance screening delays for global energy charterers."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATION: EPA EXEMPTS REEFER LEAKS",
+                "headline": "BROKERAGE: SHIPPER TRINITY THEFT RULING",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "A final E P A regulatory ruling exempts refrigerated transport units from costly chemical leak repair mandates. The administrative decision will save temperature-controlled motor carriers four hundred ninety million dollars in compliance overhead."
+                "narration_line": "A federal judge allowed a shipper to pursue broker Trinity Logistics over a one hundred seventy-eight thousand dollar copper load theft. The critical decision increases legal liability risks for freight intermediaries managing high-value cargo."
             },
             {
                 "slide_index": 8,

@@ -1,27 +1,27 @@
-🌐 SECTION 301 TARIFF PROBE
+🌐 TRANSNET PORT ATTACK CHAOS
 
 Global supply chain architecture is shifting toward deep transactional autonomy, freight infrastructure decoupling, and real-time cross-border compliance frameworks. Decode today’s primary logistics signals:
 
-01 / TRADE: SECTION 301 TARIFF PROBE
-USTR targets 14 global trading partners under Section 301 with proposed tariffs up to 35% on structural excess capacity.
+01 / CYBER: TRANSNET PORT ATTACK CHAOS
+A severe cyberattack crippled Transnet marine container terminals, paralyzing assembly plants and stranding regional export freight.
 
-02 / M&A: CH ROBINSON ACQUIRES RXO
-C.H. Robinson agrees to acquire freight brokerage competitor RXO in a $5.8B mega-deal to consolidate domestic truckload and last-mile freight networks.
+02 / OCEAN: ASIA-EUROPE CAPACITY INFLUX
+Carriers expanded Asia-Europe container capacity by 10.5% year over year, threatening major berth congestion across European gateways.
 
-03 / PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN
-A hydrogen pipeline fire forces an emergency operational halt across major container terminals at the Port of Rotterdam Maasvlakte.
+03 / FLEET: CHINA MERCHANTS $749M EXPANSION
+China Merchants Energy Shipping committed $749M for 9 new container ships to dominate high-density intra-Asia shipping routes.
 
-04 / AIR FREIGHT: AI SERVER CAPACITY CRUNCH
-Unprecedented US data center demand for AI servers and semiconductors spikes transpacific air cargo spot rates out of Asia.
+04 / RAIL: UP-NS MERGER REGULATORY REVIEW
+The STB set January environmental review hearings on the Union Pacific-Norfolk Southern merger, increasing antitrust scrutiny.
 
-05 / OCEAN: GEMINI OVERHAULS PORT CALLS
-The Gemini Cooperation restructures European port rotations and drops secondary calls to defend vessel schedule reliability amidst terminal gridlock.
+05 / AUTOMOTIVE: SAIC ANJI RECORD CAR CARRIERS
+SAIC Anji ordered 2 record-breaking 11,000 CEU dual-fuel car carriers to secure dedicated export capacity for electric vehicles.
 
-06 / PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE
-The Port of Savannah reports a record November as inbound container throughput surges 13.6% year over year.
+06 / SANCTIONS: TREASURY SCRAPPED TANKER PURGE
+The US Treasury removed 8 scrapped tankers from its sanctions registry to eliminate false-positive screening delays for charterers.
 
-07 / REGULATION: EPA EXEMPTS REEFER LEAKS
-A final EPA regulatory determination exempts commercial transport refrigeration units from HFC leak repair rules, saving motor carriers $490M.
+07 / BROKERAGE: SHIPPER TRINITY THEFT RULING
+A federal judge cleared a shipper's contract lawsuit against Trinity Logistics over a $178K metal theft, elevating broker liability.
 
 ✦ ━━━━━━ ARCHIVE ACCESS ━━━━━━ ✦
 Stay ahead of the global freight pulse. We decode high-signal logistics developments as they happen, every hour.
@@ -32,4 +32,4 @@ For inquiries, contact us at +1 862 425 6741.
 [ LIKE • SHARE • FOLLOW ]
 For hourly decoded freight and global logistics signals across the globe.
 
-#SupplyChain #GlobalTrade #FreightForwarding #LogisticsManagement #Tariffs #AirCargo #MaritimeShipping #MomentumPoint
+#CyberSecurity #OceanFreight #Transnet #IntermodalRail #FleetExpansion #MaritimeLogistics #SupplyChainDisruption #MomentumPoint
