@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "MARITIME REGULATOR PROBES MSC ZIM CAPACITY",
-        "titleBlue": "DEAL",
-        "footerSummary": "US maritime regulators probe MSC-Zim vessel sharing, while container spot markets react to tight seasonal pre-Xmas capacity."
+        "titleWhite": "SECTION 301 TARIFF",
+        "titleBlue": "PROBE",
+        "footerSummary": "USTR targets 14 trading partners with up to 35% duties, sparking urgent supply chain audits across key US import lanes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: MSC ZIM CAPACITY PROBE",
+            "heading": "TRADE: SECTION 301 TARIFF PROBE",
             "paragraphs": [
-                "The Federal Maritime Commission has officially launched an inquiry into the operational vessel-sharing agreement between Mediterranean Shipping Company and Zim Integrated Shipping Services. Maritime investigators are scrutinizing blank-sailing reports and capacity allocations to ensure fair competition across vital international trade lanes. This regulatory review highlights growing oversight of major carrier alliances and their impact on market capacity.",
-                "Ocean freight forwarders and shippers must monitor alliance adjustments closely to anticipate potential service disruptions or schedule shifts. Increased regulatory scrutiny could alter slot availability and alter contract rate negotiations heading into the new shipping quarter. Proactive carrier diversification remains essential for maintaining supply chain resilience."
+                "The Office of the United States Trade Representative launched a Section 301 investigation targeting 14 key trade partners over structural industrial excess capacity. The administrative filing proposes punitive tariffs of up to 35% across targeted manufactured goods and critical materials. Trade enforcement officials are preparing formal public docket hearings to establish initial enforcement schedules.",
+                "Importers with exposure to targeted manufacturing zones face steep landed cost escalation and abrupt margin contraction on upcoming purchase orders. Procurement teams must audit multi-origin sourcing contracts immediately to structure defensive tariff classifications before final determinations take effect. Logistics networks must also prepare for front-loading cargo surges as enterprise shippers accelerate inbound import cycles."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+            "nextUpTease": "M&A: CH ROBINSON ACQUIRES RXO",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-08T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-08T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+            "heading": "M&A: CH ROBINSON ACQUIRES RXO",
             "paragraphs": [
-                "S\u00e3o Paulo\u2019s Guarulhos International Airport has suspended all international dry cargo arrivals through Friday night due to severe terminal congestion. Freight forwarders are actively diverting shipments to Viracopos and alternative regional hubs, creating immediate bottlenecks across South American supply chains. The sudden disruption has overwhelmed surrounding logistics infrastructure and delayed air cargo clearances.",
-                "Airlines and shippers face unexpected rerouting costs, extended transit times, and potential spot rate spikes for expedited air charter services. Managing cargo flows through congested gateway markets requires agile transport planning and close coordination with local ground handlers. Shippers should evaluate alternative routing options to bypass saturated South American import facilities."
+                "C.H. Robinson has entered into a definitive merger agreement to acquire broker RXO in a $5.8B cash-and-stock transaction. The acquisition consolidates extensive domestic truckload brokerages while expanding specialized expedited freight and last-mile delivery services nationwide. Regulatory closing procedures are projected for completion during the first half of 2027.",
+                "The consolidation creates unprecedented market pricing concentration across North American full truckload and brokerage asset pools. Shippers must evaluate carrier allocation models and rebalance contracted freight volumes across mid-tier logistics providers. Corporate transportation managers should review volume discount thresholds to maintain routing leverage against this newly consolidated brokerage giant."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: DOJ DELAYS MERGER DECISION",
+            "nextUpTease": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-08T08:30:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-08T17:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "RAIL: DOJ DELAYS MERGER DECISION",
+            "heading": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
             "paragraphs": [
-                "The Department of Justice has formally delayed its public comment period regarding the high-stakes Union Pacific and Norfolk Southern railroad merger until January 15. The extended review window gives regulatory bodies additional time to evaluate the immense competitive implications of uniting two Class I rail networks. Industry stakeholders are aggressively preparing testimonies on how the proposed merger will affect intermodal pricing and service reliability.",
-                "Rail shippers must factor potential regulatory delays and post-merger integration risks into their long-term logistics budgets and route planning. Anticipating structural shifts in rail connectivity is vital for maintaining efficient cross-country freight movement. Supply chain directors should engage legal and operational teams to assess how consolidated rail networks will impact their distribution footprints."
+                "A major hydrogen pipeline rupture and fire forced an emergency operational shutdown across container terminals at the Port of Rotterdam Maasvlakte complex. Port authorities and utility Gasunie halted surrounding terminal gates and deep-sea vessel movements during extensive nitrogen purging protocols. Terminal quay cranes and gate operations remained idle for several operational shifts before containment was achieved.",
+                "Ocean carriers and European intermodal operators face immediate terminal dwell time spikes and export gate cutoffs across Northern Europe. Logistics planners must anticipate severe feeder delays and yard congestion spilling into neighboring Antwerp and Hamburg facilities. Forwarders should verify vessel berthing priority schedules to prevent container rollover penalties on high-priority outbound freight."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: SUEZ ROUTING TRANSITION",
+            "nextUpTease": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-08T09:00:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-08T16:52:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "MARITIME: SUEZ ROUTING TRANSITION",
+            "heading": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
             "paragraphs": [
-                "Ocean carriers are rapidly accelerating their return to Suez Canal routing, with Sea-Intelligence projecting that 80% of Asia-North Europe services and 90% of Asia-Mediterranean loops will utilize the canal by late December. This operational shift shortens transit times significantly compared to the longer voyage around the Cape of Good Hope. However, the transition is generating vessel bunching and severe schedule bunching at European import gateways.",
-                "Logistics planners must navigate overlapping vessel arrivals as faster Suez-routed ships catch up with slower vessels taking the southern African route. Managing terminal dwell times and drayage capacity will be critical to avoiding costly demurrage and detention charges during this transition. Shippers should review port schedule reliability metrics to adjust downstream inventory staging schedules."
+                "Transpacific air cargo spot rates surged this week as heavy US demand for AI data center equipment depleted available widebody capacity out of Taiwan and South Korea. Bulk bookings of high-density servers, cooling infrastructure, and advanced semiconductors have consumed block-space allocations across major scheduled cargo flights. Commercial airfreight carriers are turning away general freight tenders to prioritize high-yield tech infrastructure payloads.",
+                "Enterprise electronics shippers face soaring air charter premiums and extended staging delays at primary transpacific gateways. Logistics directors must evaluate whether to absorb premium spot rate charges or shift secondary inventory lines to ocean expedited corridors. Securing dedicated freighter charter agreements will remain necessary through late Q1 to safeguard mission-critical hardware deployments."
             ],
             "imageUrl": "",
-            "nextUpTease": "COMPLIANCE: CBP TIGHTENS RULES",
+            "nextUpTease": "OCEAN: GEMINI OVERHAULS PORT CALLS",
             "tags": [
                 "Source: https://www.joc.com",
-                "Published: 2026-12-08T07:30:00Z",
+                "Published: 2026-12-08T15:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "COMPLIANCE: CBP TIGHTENS RULES",
+            "heading": "OCEAN: GEMINI OVERHAULS PORT CALLS",
             "paragraphs": [
-                "Under intense administrative pressure, U.S. Customs and Border Protection is moving aggressively to tighten operational rules and compliance standards for commercial importers. Industry groups, including the US Airforwarders Association, have pushed back against the rapid pace of regulatory changes affecting C-TPAT participants and entry filing protocols. Enhanced enforcement actions are increasing administrative burdens for cross-border logistics operators.",
-                "Importers failing to update their customs compliance frameworks risk costly shipment delays, heightened inspection rates, and potential regulatory penalties. Strengthening internal data auditing and broker verification procedures is now essential to maintaining smooth border clearance. Supply chain leaders must collaborate closely with customs brokers to adapt swiftly to evolving federal enforcement mandates."
+                "The Gemini Cooperation announced a comprehensive restructuring of its operational port rotation schedules to counter persistent container terminal congestion at European gateways. Carrier leadership confirmed that specific secondary port calls are being eliminated to protect mainline vessel schedule reliability before deployment. Network coordinators are finalizing revised hub-and-spoke transit networks across major east-west ocean loops.",
+                "BCOs and freight forwarders face truncated direct ocean service rotations, requiring increased reliance on short-sea feeder relays and inland rail corridors. Bypassing congested primary ports will shorten transit variability but introduce intermediate transshipment handling costs and cargo damage risks. Supply chain managers must audit updated carrier rotation maps to determine direct discharge reliability for core European distribution hubs."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+            "nextUpTease": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-08T08:00:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-08T14:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+            "heading": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
             "paragraphs": [
-                "Motor carriers operating across eastern freight corridors face mounting safety warnings from state police regarding sophisticated staged truck crashes targeting commercial fleets. Concurrently, national diesel price averages continue their downward trend, offering a welcome operational cost relief for over-the-road fleets. However, security risks and insurance premiums continue to pressure operating margins for mid-sized trucking companies.",
-                "Fleet safety directors must enhance driver awareness training and deploy advanced dashcam monitoring systems to mitigate fraudulent liability claims. Balancing lower fuel expenses against rising insurance and security overhead requires rigorous risk management protocols. Shippers should partner exclusively with carriers demonstrating robust safety and anti-fraud verification measures."
+                "The Port of Savannah posted a record November container throughput, processing volumes that jumped 13.6% year over year. Inbound retail shipments and front-loaded manufacturing components drove high container turn ratios across Garden City Terminal. Terminal automation upgrades and extended gate hours enabled local operators to process elevated import volumes without triggering vessel anchor delays.",
+                "East Coast importers must assess chassis pool availability and intermodal rail car allocations as southeastern cargo volumes test terminal dwell boundaries. Maintaining high throughput velocity prevents maritime detention penalties, but regional warehouse absorption rates remain constrained across Georgia distribution centers. Logistics teams should optimize inland depot handoffs to mitigate localized drayage fee surges during heavy cargo influxes."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+            "nextUpTease": "REGULATION: EPA EXEMPTS REEFER LEAKS",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-08T09:15:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-08T13:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+            "heading": "REGULATION: EPA EXEMPTS REEFER LEAKS",
             "paragraphs": [
-                "Market intelligence firms project rapid expansion for autonomous last-mile delivery equipment as retail supply chains seek scalable solutions to labor shortages. Distribution centers and fulfillment hubs are increasingly adopting automated yard trucks and delivery robots to streamline facility movements. This technological integration is transforming baseline operational efficiency across domestic logistics networks.",
-                "Adopting automation requires significant upfront capital investment but yields long-term labor cost reductions and improved order fulfillment velocity. Logistics executives must evaluate pilot program results to determine the optimal integration of autonomous assets within existing warehouse footprints. Scaling these technologies successfully will dictate competitive advantage in high-density delivery markets."
+                "The Environmental Protection Agency issued a final regulatory exemption relieving transport refrigeration units from complex hydrofluorocarbon leak repair mandates. Industry economic assessments confirm the rule modification will eliminate roughly $490M in compliance overhead and maintenance testing for commercial reefer carriers. The regulatory shift clarifies maintenance liability for temperature-controlled motor carriers operating intermodal cold-chain equipment nationwide.",
+                "Cold-chain fleets gain immediate operational cost relief by bypassing mandatory diagnostic shutdowns and specialized refrigerant leak certifications. Shippers of perishable goods can expect improved reefer capacity availability as refrigerated trailers spend fewer operational hours in compliance maintenance bays. Enterprise freight brokers should adjust carrier qualification scorecards to reflect these revised environmental equipment standards."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.dcvelocity.com",
-                "Published: 2026-12-08T06:00:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-07T21:00:00Z",
                 "Status: Audited & True"
             ]
         }

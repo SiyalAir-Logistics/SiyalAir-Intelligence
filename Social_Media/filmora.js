@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: MSC ZIM CAPACITY PROBE",
-                "teaserTitle": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
-                "visual_caption": "The FMC launched an inquiry into the MSC and Zim vessel-sharing agreement. Investigators are scrutinizing blank-sailing reports and capacity allocations."
+                "headline": "TRADE: SECTION 301 TARIFF PROBE",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
+                "visual_caption": "The USTR launched a Section 301 investigation proposing tariffs up to 35% across 14 trading partners. Importers face steep landed cost increases and must audit core overseas supplier contracts immediately."
             },
             {
                 "slide_index": 2,
-                "headline": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
-                "teaserTitle": "RAIL: DOJ DELAYS MERGER DECISION",
-                "visual_caption": "Guarulhos Airport suspended international dry cargo arrivals due to severe terminal congestion. Forwarders are diverting shipments to Viracopos and alternative hubs."
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
+                "teaserTitle": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
+                "visual_caption": "C.H. Robinson has agreed to acquire freight broker RXO in a $5.8B cash-and-stock transaction. The consolidation reshapes freight brokerage leverage and concentrates US truckload pricing power."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: DOJ DELAYS MERGER DECISION",
-                "teaserTitle": "MARITIME: SUEZ ROUTING TRANSITION",
-                "visual_caption": "The DOJ delayed its railroad merger review comments until Jan 15. Stakeholders are evaluating intermodal pricing and service reliability impacts."
+                "headline": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
+                "teaserTitle": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
+                "visual_caption": "A hydrogen pipeline fire forced an emergency shutdown of container terminals at the Port of Rotterdam. Shippers face immediate European supply chain delays and container rollover risks at regional gateways."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SUEZ ROUTING TRANSITION",
-                "teaserTitle": "COMPLIANCE: CBP TIGHTENS RULES",
-                "visual_caption": "Ocean carriers are shifting 80% of Asia-Europe loops back through the Suez Canal. The routing change shortens transit times but creates port gateway bunching."
+                "headline": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
+                "teaserTitle": "OCEAN: GEMINI OVERHAULS PORT CALLS",
+                "visual_caption": "Heavy US demand for AI servers and semiconductors has tightened transpacific air cargo space out of Asia. Airfreight spot rates are spiking as tech conglomerates absorb major freighter capacity allocations."
             },
             {
                 "slide_index": 5,
-                "headline": "COMPLIANCE: CBP TIGHTENS RULES",
-                "teaserTitle": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
-                "visual_caption": "CBP is tightening compliance standards and operational rules for commercial importers. Industry groups continue pushing back against rapid regulatory changes."
+                "headline": "OCEAN: GEMINI OVERHAULS PORT CALLS",
+                "teaserTitle": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
+                "visual_caption": "The Gemini Cooperation is overhauling port schedules to bypass worsening container terminal congestion in Europe. Ocean shippers must navigate dropped port calls and adapt to revised short-sea feeder relays."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
-                "teaserTitle": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
-                "visual_caption": "Motor fleets face warnings over staged truck crashes on freight corridors. National diesel averages fell, providing temporary relief for carrier operating margins."
+                "headline": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
+                "teaserTitle": "REGULATION: EPA EXEMPTS REEFER LEAKS",
+                "visual_caption": "The Port of Savannah processed record November volumes with container throughput jumping 13.6% year over year. High import velocity continues to strain regional chassis pools and warehouse staging capacity across Georgia."
             },
             {
                 "slide_index": 7,
-                "headline": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+                "headline": "REGULATION: EPA EXEMPTS REEFER LEAKS",
                 "teaserTitle": "",
-                "visual_caption": "Autonomous last-mile delivery equipment markets are projected to expand rapidly. Facilities are deploying automated yard trucks to combat labor constraints."
+                "visual_caption": "A final EPA rule exempts transport refrigeration units from costly refrigerant leak repair rules. The regulatory decision saves cold-chain trucking operators an estimated $490M in compliance overhead."
             },
             {
                 "slide_index": 8,

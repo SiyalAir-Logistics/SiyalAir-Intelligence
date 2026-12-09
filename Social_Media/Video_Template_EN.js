@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "MARITIME REGULATOR PROBES MSC ZIM CAPACITY DEAL",
+        "hookTitle": "SECTION 301 TARIFF PROBE TARGETS 14 TRADING PARTNERS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: MSC ZIM CAPACITY PROBE",
-                "teaserTitle": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
+                "headline": "TRADE: SECTION 301 TARIFF PROBE",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The Federal Maritime Commission is investigating the vessel sharing agreement between MSC and Zim. Investigators are reviewing blank sailing reports to ensure fair ocean market competition."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen partner nations with tariffs up to thirty-five percent. Importers face substantial landed cost surges and must immediately re-audit core overseas manufacturing agreements."
             },
             {
                 "slide_index": 2,
-                "headline": "AIR FREIGHT: GUARULHOS AIRPORT SUSPENDS IMPORTS",
-                "teaserTitle": "RAIL: DOJ DELAYS MERGER DECISION",
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
+                "teaserTitle": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Guarulhos Airport suspended international dry cargo arrivals due to severe terminal congestion. Forwarders are actively diverting shipments to alternative regional hubs."
+                "narration_line": "C H Robinson agreed to acquire broker R X O in a landmark five point eight billion dollar transaction. This historic combination reshapes freight brokerage leverage and concentrates full truckload market pricing nationwide."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: DOJ DELAYS MERGER DECISION",
-                "teaserTitle": "MARITIME: SUEZ ROUTING TRANSITION",
+                "headline": "PORTS: ROTTERDAM TERMINAL FIRE SHUTDOWN",
+                "teaserTitle": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Department of Justice delayed public comments on the Union Pacific and Norfolk Southern merger until January fifteen. Regulators are carefully evaluating the merger's market impact."
+                "narration_line": "A hydrogen pipeline rupture and fire forced an emergency shutdown across container terminals at the Port of Rotterdam. Shippers face immediate European supply chain delays and container rollover risks at regional gateways."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SUEZ ROUTING TRANSITION",
-                "teaserTitle": "COMPLIANCE: CBP TIGHTENS RULES",
+                "headline": "AIR FREIGHT: AI SERVER CAPACITY CRUNCH",
+                "teaserTitle": "OCEAN: GEMINI OVERHAULS PORT CALLS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Carriers are rapidly shifting Asia-Europe services back through the Suez Canal by late December. This transition aims to shorten ocean transit times across major trade lanes."
+                "narration_line": "Surging US demand for artificial intelligence hardware and semiconductors has sharply tightened transpacific air cargo capacity. Airfreight spot rates are spiking as tech giants consume available freighter block space."
             },
             {
                 "slide_index": 5,
-                "headline": "COMPLIANCE: CBP TIGHTENS RULES",
-                "teaserTitle": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
+                "headline": "OCEAN: GEMINI OVERHAULS PORT CALLS",
+                "teaserTitle": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Customs and Border Protection is moving quickly to tighten compliance rules for commercial importers. Industry groups have raised concerns over the rapid pace of regulatory enforcement."
+                "narration_line": "The Gemini Cooperation is overhauling international port rotations to mitigate severe schedule delays across European container terminals. Ocean shippers must prepare for altered feeder connections and revised direct port calls."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKLOAD: SEVERE WEATHER AND SAFETY",
-                "teaserTitle": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+                "headline": "PORTS: SAVANNAH CONTAINER THROUGHPUT SURGE",
+                "teaserTitle": "REGULATION: EPA EXEMPTS REEFER LEAKS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Motor fleets face growing warnings regarding staged truck crashes along major freight corridors. National diesel price averages continue their downward trend to help carrier costs."
+                "narration_line": "The Port of Savannah achieved a record November as container throughput surged thirteen point six percent year over year. Southeastern intermodal networks face elevated chassis demand as import velocity accelerates."
             },
             {
                 "slide_index": 7,
-                "headline": "PORTS: AUTONOMOUS DELIVERY EXPANSION",
+                "headline": "REGULATION: EPA EXEMPTS REEFER LEAKS",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Market analysts predict strong expansion for autonomous last-mile delivery equipment across supply chains. Facilities are adopting automated assets to counter persistent labor shortages."
+                "narration_line": "A final E P A regulatory ruling exempts refrigerated transport units from costly chemical leak repair mandates. The administrative decision will save temperature-controlled motor carriers four hundred ninety million dollars in compliance overhead."
             },
             {
                 "slide_index": 8,
