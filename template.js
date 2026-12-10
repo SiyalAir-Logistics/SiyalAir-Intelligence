@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "TRANSNET PORT ATTACK",
-        "titleBlue": "CHAOS",
-        "footerSummary": "Severe cyber strike cripples Transnet terminals, halting manufacturing plants and stranding export containers across major southern African corridors."
+        "titleWhite": "USTR TARGETS 14 PARTNERS WITH 35%",
+        "titleBlue": "TARIFFS",
+        "footerSummary": "USTR launches a sweeping Section 301 investigation targeting 14 trading partners with prospective 35% tariffs, driving immediate contract risk reviews."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "CYBER: TRANSNET PORT ATTACK CHAOS",
+            "heading": "USTR: SECTION 301 TARIFF INVESTIGATION",
             "paragraphs": [
-                "A major operational technology cyberattack struck South African state logistics operator Transnet, triggering critical system shutdowns across key marine container terminals. Terminal operating systems and automated gate interfaces were immediately disabled, stranding thousands of import containers and halting local manufacturing assembly lines nationwide. Port authorities instituted emergency manual processing protocols as technical recovery teams initiated digital isolation procedures.",
-                "Cargo owners face severe maritime dwell penalties and critical production stoppages as intermodal rail corridors grind to a complete standstill. Enterprise supply chain managers must reroute high-priority regional freight through alternate African ports or secure air charter bridge capacity to avoid downstream assembly shutdowns. Shippers should anticipate rolling demurrage liabilities and extended transit disruptions lasting well into next week."
+                "The Office of the United States Trade Representative formally initiated a Section 301 trade investigation targeting 14 international trading partners over structural excess capacity concerns. Regulators have proposed sweeping punitive tariffs of up to 35% across key industrial sectors, threatening to upend established sourcing corridors. Shippers are facing acute regulatory uncertainty as administrative review timelines accelerate heading into next year.",
+                "Importers must immediately integrate robust contract exit clauses and tariff mitigation strategies into their global procurement agreements to protect margins. The looming threat of sudden duty hikes requires logistics directors to evaluate alternate manufacturing hubs and secure bonded warehousing options. Managing inventory exposure ahead of potential trade enforcement actions is paramount for cost control."
             ],
             "imageUrl": "",
-            "nextUpTease": "OCEAN: ASIA-EUROPE CAPACITY INFLUX",
+            "nextUpTease": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
             "tags": [
-                "Source: https://theloadstar.com/factories-standing-still-after-cyber-hit-at-transnet-brings-cargo-chaos-to-ports/",
-                "Published: 2026-12-09T08:30:00Z",
+                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-u.s.-trading-partners-in-section-301-investigation-proposes-tariffs-of-up-to-35%/",
+                "Published: 2026-12-10T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "OCEAN: ASIA-EUROPE CAPACITY INFLUX",
+            "heading": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
             "paragraphs": [
-                "Global ocean carriers deployed significant extra vessel capacity on the Asia-Europe trade lane, expanding deployed slot space by 10.5% year over year. Container lines injected larger megamax tonnage and revived suspended seasonal loops to capture resilient pre-holiday consumer volume across European distribution networks. The massive capacity injection coincides with persistent container bottlenecks and worsening berth congestion at premier Northern European import gateways.",
-                "Importers must navigate extreme spot rate volatility as carriers actively shift between Cape of Good Hope routings and accelerated Suez voyages. The sudden structural influx of ultra-large container ships risks severe yard saturation and export container rollover at primary transshipment hubs. Logistics directors should lock in dual-lane carrier volume allocations to protect delivery predictability against regional schedule unreliability."
+                "The Federal Motor Carrier Safety Administration expanded its broker transparency rulemaking by formally proposing to incorporate load boards under the regulatory definition of a broker. The updated administrative framework aims to mandate comprehensive transaction data sharing among freight brokers, shipping enterprises, and motor carriers. This regulatory push is designed to curb rampant freight fraud and enhance financial accountability across digital spot markets.",
+                "Intermediaries and third-party logistics providers must overhaul their compliance reporting systems to comply with upcoming data transparency mandates or face severe administrative penalties. Shippers gain greater visibility into underlying carrier rates and load assignments, though smaller brokerages face substantial compliance overhead costs. Procurement teams should audit digital broker platforms to ensure complete transactional transparency."
             ],
             "imageUrl": "",
-            "nextUpTease": "FLEET: CHINA MERCHANTS $749M EXPANSION",
+            "nextUpTease": "AIR: BRAZILIAN AIR FREIGHT SURGE",
             "tags": [
-                "Source: https://theloadstar.com/carriers-pour-in-capacity-as-asia-europe-container-trade-increases/",
-                "Published: 2026-12-09T07:45:00Z",
+                "Source: https://www.joc.com/article/us-regulators-expand-broker-transparency-proposal-to-include-load-boards_20261209.html",
+                "Published: 2026-12-09T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "FLEET: CHINA MERCHANTS $749M EXPANSION",
+            "heading": "AIR: BRAZILIAN AIR FREIGHT SURGE",
             "paragraphs": [
-                "China Merchants Energy Shipping formally approved an aggressive $749M fleet expansion program covering nine cutting-edge container vessels through its subsidiary Antong Holdings. The heavy capital expenditure commits the Chinese shipping conglomerate to multi-stage shipyard builds aimed at consolidating control over East Asian regional container networks. Initial shipyard fabrication slots are scheduled to deliver operational tonnage in staggered phases beginning in 2027.",
-                "This capital deployment escalates intra-Asia liner competition by introducing modern, fuel-efficient feeder capacity into high-density industrial coastal routes. Shippers operating Asian supply lines will gain access to lower slot costs, though regional mid-tier forwarders will face tightened commercial margin compression. Logistics directors must benchmark multi-year carrier service agreements against this incoming wave of state-backed container capacity."
+                "Severe operational disruptions at S\u00e3o Paulo Guarulhos International Airport have severely hampered Brazilian export flows while driving local air freight spot rates sharply higher. The ongoing cargo curbs forced carriers to divert shipments to alternative regional gateways, creating severe backlogs and terminal congestion. Exporters are scrambling for limited available uplift capacity as transit delays ripple across South American supply chains.",
+                "Supply chain directors managing Latin American trade must absorb surging air freight surcharges or pivot to alternative regional consolidation centers. The capacity squeeze at primary Brazilian hubs highlights the fragility of regional air infrastructure during peak shipping cycles. Shippers should establish multi-airport routing contingencies to maintain export delivery schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: UP-NS MERGER REGULATORY REVIEW",
+            "nextUpTease": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
             "tags": [
-                "Source: https://splash247.com/china-merchants-plots-750m-boxship-expansion/",
-                "Published: 2026-12-09T06:15:00Z",
+                "Source: https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/",
+                "Published: 2026-12-09T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "RAIL: UP-NS MERGER REGULATORY REVIEW",
+            "heading": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
             "paragraphs": [
-                "The Surface Transportation Board finalized scheduling for formal environmental review public meetings in January regarding the proposed Union Pacific and Norfolk Southern rail merger. Federal regulators are examining rail network environmental impacts, crossing blockages, and localized interchange congestion along contested midwestern rail arteries. The regulatory timetable signals heightened administrative scrutiny over transcontinental rail consolidation and market competition.",
-                "Intermodal shippers face long-term rail pricing recalibration and potential routing changes if federal regulators mandate aggressive divestiture concessions. Corporate logistics planners must evaluate single-line rail efficiency gains against the risk of diminished competitive interchange options in major interchange hubs like Chicago. Contracting teams should prepare flexible multi-modal routing contingencies prior to the close of STB public hearings."
+                "Cargo throughput across Russian-controlled ports in the Sea of Azov experienced a catastrophic traffic collapse following an intensive campaign of targeted regional strikes. According to provincial governance data, overall port call volumes plummeted by 94% between August and October, effectively halting commercial maritime operations. Regional shipping lanes remain virtually deserted as vessel operators refuse to accept high-risk charters in the conflict zone.",
+                "Maritime carriers and regional grain exporters are forced to deploy costly overland rail alternatives or shift tonnage to safer Black Sea terminals. The complete closure of Sea of Azov maritime arteries permanently alters regional agricultural and bulk commodity trade flows. Logistics planners must recalculate long-term transportation budgets and eliminate northern corridor vessel deployments."
             ],
             "imageUrl": "",
-            "nextUpTease": "AUTOMOTIVE: SAIC ANJI RECORD CAR CARRIERS",
+            "nextUpTease": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
             "tags": [
-                "Source: https://www.freightwaves.com/news/stb-slates-january-environmental-review-meetings-for-union-pacific-norfolk-southern-rail-merger",
-                "Published: 2026-12-08T22:10:00Z",
+                "Source: https://maritime-executive.com/article/traffic-at-sea-of-azov-ports-has-collapsed-due-to-chinese-strikes",
+                "Published: 2026-12-09T17:02:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AUTOMOTIVE: SAIC ANJI RECORD CAR CARRIERS",
+            "heading": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
             "paragraphs": [
-                "SAIC Anji Logistics signed a definitive construction contract with China Merchants Jinling Shipyard for two 11,000 CEU dual-fuel car carriers, representing the largest pure car and truck carriers ever ordered. The LNG-powered mega-vessels are designed to service surging global electric vehicle export flows across long-haul Eurasian and American shipping lanes. Shipyard delivery terms slate these massive vessels for commercial deployment starting in late 2027.",
-                "Automotive original equipment manufacturers gain massive block-space scale, helping relieve multi-year vehicle carrier capacity crunches and high charter rate premiums. However, discharging 11,000 vehicles in single port calls will severely strain specialized automotive roll-on roll-off terminals and local vehicle processing centers. Automotive supply chain managers must overhaul hinterland car-hauler dispatch models to avoid prolonged vehicle holding dwell."
+                "United States border enforcement authorities deployed advanced biometric exit tools at northern and southern land ports of entry amid an intensified cross-border cabotage crackdown. Tensions have escalated significantly as commercial truck drivers, particularly Mexican operators, report wrongful cabotage accusations linked to visa overstay disputes. Federal agencies are leveraging automated tracking systems to enforce strict commercial transport compliance.",
+                "Cross-border motor carriers face extended border wait times and heightened risks of administrative vehicle impoundments during routine customs clearance. Fleet operators must audit driver visa documentation and ensure strict adherence to international cabotage operating limits. Shippers utilizing cross-border trucking services must build schedule buffers to absorb potential border delays."
             ],
             "imageUrl": "",
-            "nextUpTease": "SANCTIONS: TREASURY SCRAPPED TANKER PURGE",
+            "nextUpTease": "OFFSHORE: NORTH SEA DECOM FAILURES",
             "tags": [
-                "Source: https://splash247.com/saic-anji-picks-china-merchants-yard-for-supersized-car-carrier-pair/",
-                "Published: 2026-12-09T05:30:00Z",
+                "Source: https://www.ttnews.com/articles/cbp-adds-biometric-exit-tool-amid-cabotage-crackdown",
+                "Published: 2026-12-09T11:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SANCTIONS: TREASURY SCRAPPED TANKER PURGE",
+            "heading": "OFFSHORE: NORTH SEA DECOM FAILURES",
             "paragraphs": [
-                "The US Department of the Treasury issued an administrative update to its maritime sanctions registry, removing eight commercial tankers confirmed to have been fully scrapped. The regulatory action modernizes federal enforcement databases and eliminates administrative deadweight tracking while enforcement teams concentrate on active shadow fleet operations. Federal compliance officials confirmed the purge was part of ongoing sanctions enforcement modernization protocols.",
-                "Maritime operators and energy traders receive immediate operational clarity, reducing erroneous compliance flags and false-positive screening delays during vessel charter vetting. Energy supply chain teams must maintain rigorous tracking of active tanker assets to comply with tightening price-cap enforcement frameworks. Compliance officers should update automated sanctions-screening engines to reflect the revised OFAC registry."
+                "The United Kingdom North Sea Transition Authority formally reprimanded major energy operators EnQuest and Ithaca Energy over deteriorating compliance with offshore well decommissioning mandates. More than 100 inactive oil and gas wells across the UK continental shelf have missed strict regulatory removal deadlines. Regulatory authorities initiated formal performance assessments as environmental scrutiny on aging offshore infrastructure intensifies.",
+                "Energy logistics providers face mounting regulatory penalties and increased financial bonding requirements for late-stage asset retirement projects. Upstream operators must reallocate capital reserves to accelerate plugging and abandonment schedules or face severe operational restrictions. Supply chain managers must secure specialized decommissioning vessel capacity well in advance."
             ],
             "imageUrl": "",
-            "nextUpTease": "BROKERAGE: SHIPPER TRINITY THEFT RULING",
+            "nextUpTease": "AIR CARGO: AIRBUS A350F DEBUT",
             "tags": [
-                "Source: https://maritime-executive.com/article/us-treasury-removes-old-tankers-in-sanctions-modernization-effort",
-                "Published: 2026-12-08T17:28:00Z",
+                "Source: https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/",
+                "Published: 2026-12-09T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "BROKERAGE: SHIPPER TRINITY THEFT RULING",
+            "heading": "AIR CARGO: AIRBUS A350F DEBUT",
             "paragraphs": [
-                "A federal district court judge permitted a commercial shipper to proceed with breach of contract claims against Trinity Logistics concerning the $178K theft of 44,000 pounds of copper. While the court dismissed common-law negligence claims under federal preemption rules, it ruled the freight broker may be held legally liable if it contractually undertook carrier responsibilities. The decision sets a crucial legal precedent regarding freight intermediary liability for cargo losses.",
-                "Freight brokers face heightened financial liability exposure when drafting standardized brokerage-shipper agreements and managing high-value commodity movements. Shippers of high-theft metals and electronics must scrutinize broker service contracts to verify whether cargo liability terms ensure direct compensation for stolen freight. Third-party logistics providers must re-evaluate sub-contractor vetting procedures and contractual insurance terms immediately."
+                "Airbus successfully completed the inaugural test flight of its purpose-built A350F widebody freighter, challenging legacy passenger-to-freighter conversions in the heavy cargo market. Featuring advanced composite construction and high-efficiency fuel burn metrics, the new aircraft aims to capture surging long-haul industrial freight demand. The milestone marks a major step toward commercial delivery as cargo airlines seek modern fleet replacements.",
+                "Air cargo operators gain access to significantly lower operating costs and expanded payload capacities on major intercontinental trade lanes. Freight forwarders must evaluate charter rate economics and container compatibility for the incoming widebody tonnage. Logistics directors should factor next-generation aircraft performance into multi-year air freight procurement strategies."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com/news/judge-lets-shipper-pursue-trinity-logistics-over-178k-copper-theft",
-                "Published: 2026-12-08T19:40:00Z",
+                "Source: https://www.inboundlogistics.com/articles/airbus-a350f-completes-first-flight-what-it-means-for-air-cargo/",
+                "Published: 2026-12-07T10:00:00Z",
                 "Status: Audited & True"
             ]
         }
