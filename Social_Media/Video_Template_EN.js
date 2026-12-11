@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "TQL HIT BY $396M VERDICT AS BROKER LIABILITY ESCALATES",
+        "hookTitle": "35% EXCESS CAPACITY TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "BROKERAGE: $396M NUCLEAR VERDICT",
-                "teaserTitle": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
+                "headline": "USTR: 35% EXCESS CAPACITY TARIFFS",
+                "teaserTitle": "M&A: $5.8B CH ROBINSON RXO DEAL",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "A jury slammed brokerage giant TQL with a three hundred ninety-six million dollar verdict over a double-brokered crash. Intermediaries must immediately overhaul onboarding systems to eliminate catastrophic vicarious liability risks."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation proposing tariffs up to thirty-five percent on fourteen trading partners. Shippers face sudden customs duty liabilities across key industrial component supply chains."
             },
             {
                 "slide_index": 2,
-                "headline": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
-                "teaserTitle": "FLEET: $1.7B CONTAINER EXPANSION",
+                "headline": "M&A: $5.8B CH ROBINSON RXO DEAL",
+                "teaserTitle": "REGULATION: FMCSA BROKER AUDIT RULES",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Container dwell at the Port of Los Angeles reached nearly thirty percent for nine-day cargo delays due to acute railcar shortages. Shippers face surging demurrage fees unless they reroute inland containers to off-dock yards."
+                "narration_line": "C H Robinson entered a definitive agreement to acquire RXO in a five point eight billion dollar freight transaction. The massive buyout combines North American brokerage power with nationwide last mile and expedited delivery services."
             },
             {
                 "slide_index": 3,
-                "headline": "FLEET: $1.7B CONTAINER EXPANSION",
-                "teaserTitle": "PORT SECURITY: VALENCIA UNION ARRESTS",
+                "headline": "REGULATION: FMCSA BROKER AUDIT RULES",
+                "teaserTitle": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Ocean liner OOCL finalized a one point seven billion dollar order for twelve new containerships with Chinese shipbuilders. This massive injection of tonnage promises expanded global capacity but increases blank sailing disruptions."
+                "narration_line": "Federal safety regulators issued strict recordkeeping rules to enforce broker transparency and crack down on fraudulent double brokering. Transportation intermediaries face direct operating license revocations for failing to provide complete transaction logs."
             },
             {
                 "slide_index": 4,
-                "headline": "PORT SECURITY: VALENCIA UNION ARRESTS",
-                "teaserTitle": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
+                "headline": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
+                "teaserTitle": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Spanish federal authorities arrested forty individuals at the Port of Valencia, including a senior longshore labor union leader. Cargo managers should prepare for customs clearance holds and immediate transshipment bottlenecks."
+                "narration_line": "The Panama Canal Authority qualified the top three international container lines to compete for new transshipment terminal concessions. The upcoming port concessions will significantly boost regional container capacity and eliminate chronic waterway vessel delays."
             },
             {
                 "slide_index": 5,
-                "headline": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
-                "teaserTitle": "AIR CARGO: AI SERVER FREIGHT SURGE",
+                "headline": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
+                "teaserTitle": "MARITIME: IRAN HORMUZ PASSAGE BAN",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "CMA CGM secured a twenty-five year operating concession to control terminal operations at Brazil's Port of Fortaleza. The acquisition enhances South American maritime throughput while tightening carrier leverage over local port fees."
+                "narration_line": "Chinese Maritime Transport placed a three hundred twenty-six million dollar order for four newcastlemax bulk carriers with Beihai Shipbuilding. The fleet expansion injects substantial raw material transport capacity into transpacific dry bulk trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: AI SERVER FREIGHT SURGE",
-                "teaserTitle": "REGULATION: VEHICLE SECURITY ACT",
+                "headline": "MARITIME: IRAN HORMUZ PASSAGE BAN",
+                "teaserTitle": "SECURITY: $14M PATROL DRONE FLEET",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Surging transpacific demand for artificial intelligence servers and advanced microchips pushed air cargo spot rates up fourteen percent. Electronics manufacturers must lock in blocked space agreements to prevent severe distribution delays."
+                "narration_line": "Iranian maritime officials announced a two-year transit ban through the Strait of Hormuz for merchant ships calling at Israel. Global vessel operators face escalating war risk insurance rates and heightened cargo detention risks across the Gulf."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATION: VEHICLE SECURITY ACT",
+                "headline": "SECURITY: $14M PATROL DRONE FLEET",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The House passed the Connected Vehicle Security Act, restricting foreign-sourced telematics hardware across commercial trucking fleets. Motor carriers must audit electronic logging devices and onboard sensors to avoid federal equipment disqualification."
+                "narration_line": "The Port of Constanta deployed four autonomous patrol drones in a fourteen million dollar contract to secure Black Sea shipping. The unmanned surface vessels will safeguard critical commercial bulk traffic against regional maritime sabotage threats."
             },
             {
                 "slide_index": 8,
