@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF INVESTIGATION",
-                "teaserTitle": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
-                "visual_caption": "USTR initiated a Section 301 investigation targeting 14 trading partners with up to 35% tariffs. Shippers must integrate contract exit clauses to mitigate severe procurement risks."
+                "headline": "BROKERAGE: $396M NUCLEAR VERDICT",
+                "teaserTitle": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
+                "visual_caption": "A jury ordered TQL to pay $396M over a crash tied to unauthorized double-brokering. Intermediaries must immediately tighten carrier vetting to curb catastrophic corporate liability exposure."
             },
             {
                 "slide_index": 2,
-                "headline": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
-                "teaserTitle": "AIR: BRAZILIAN AIR FREIGHT SURGE",
-                "visual_caption": "FMCSA proposed incorporating load boards under broker definitions to mandate transaction data sharing. Intermediaries must overhaul compliance systems to prevent freight fraud."
+                "headline": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
+                "teaserTitle": "FLEET: $1.7B CONTAINER EXPANSION",
+                "visual_caption": "LA port container dwell hit 29.7% for 9+ days as railcar shortages snarled on-dock railyards. Shippers must route inland freight to off-dock yards to avoid runaway storage penalties."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR: BRAZILIAN AIR FREIGHT SURGE",
-                "teaserTitle": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
-                "visual_caption": "Cargo curbs at S\u00e3o Paulo GRU Airport surged air freight spot rates amid severe export bottlenecks. Shippers should establish multi-airport routing contingencies immediately."
+                "headline": "FLEET: $1.7B CONTAINER EXPANSION",
+                "teaserTitle": "PORT SECURITY: VALENCIA UNION ARRESTS",
+                "visual_caption": "OOCL committed $1.7B to build 12 new containerships for delivery starting in 2028. The massive capacity injection will accelerate long-term vessel supply while increasing alliance blank sailings."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
-                "teaserTitle": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
-                "visual_caption": "Port traffic across the Sea of Azov collapsed by 94% following intense regional strikes. Vessel operators are shifting tonnage to alternative terminals."
+                "headline": "PORT SECURITY: VALENCIA UNION ARRESTS",
+                "teaserTitle": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
+                "visual_caption": "Spanish police arrested 40 people, including a top union leader, in a Port of Valencia corruption probe. Shippers face sudden customs inspections and gateway cargo delays across Mediterranean corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
-                "teaserTitle": "OFFSHORE: NORTH SEA DECOM FAILURES",
-                "visual_caption": "Border authorities deployed biometric exit tools amid a strict commercial vehicle cabotage crackdown. Cross-border fleets face extended customs clearance delays."
+                "headline": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
+                "teaserTitle": "AIR CARGO: AI SERVER FREIGHT SURGE",
+                "visual_caption": "CMA CGM won a 25-year concession to control and modernize terminal operations at Brazil's Port of Fortaleza. The deal expands regional infrastructure while strengthening carrier control over local terminal charges."
             },
             {
                 "slide_index": 6,
-                "headline": "OFFSHORE: NORTH SEA DECOM FAILURES",
-                "teaserTitle": "AIR CARGO: AIRBUS A350F DEBUT",
-                "visual_caption": "UK regulators reprimanded energy operators over 100+ delayed offshore well decommissioning compliance. Upstream firms must secure specialized vessel capacity."
+                "headline": "AIR CARGO: AI SERVER FREIGHT SURGE",
+                "teaserTitle": "REGULATION: VEHICLE SECURITY ACT",
+                "visual_caption": "Surging outbound shipments of AI data center servers drove transpacific air cargo spot rates up 14%. Tech manufacturers must secure blocked space agreements to safeguard critical delivery schedules."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR CARGO: AIRBUS A350F DEBUT",
+                "headline": "REGULATION: VEHICLE SECURITY ACT",
                 "teaserTitle": "",
-                "visual_caption": "Airbus completed the inaugural test flight of its new A350F widebody cargo aircraft. Operators gain lower operating costs and expanded intercontinental payload capacity."
+                "visual_caption": "The U.S. House passed the Connected Vehicle Security Act, barring foreign telematics in commercial fleets. Fleet operators must audit telematics hardware within 18 months to avoid administrative grounding."
             },
             {
                 "slide_index": 8,

@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 PARTNERS WITH 35%",
-        "titleBlue": "TARIFFS",
-        "footerSummary": "USTR launches a sweeping Section 301 investigation targeting 14 trading partners with prospective 35% tariffs, driving immediate contract risk reviews."
+        "titleWhite": "$396M NUCLEAR",
+        "titleBlue": "VERDICT",
+        "footerSummary": "A $396M jury verdict against TQL escalates broker vicarious liability risks, forcing immediate tightening of carrier vetting and cargo insurance thresholds."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF INVESTIGATION",
+            "heading": "BROKERAGE: $396M NUCLEAR VERDICT",
             "paragraphs": [
-                "The Office of the United States Trade Representative formally initiated a Section 301 trade investigation targeting 14 international trading partners over structural excess capacity concerns. Regulators have proposed sweeping punitive tariffs of up to 35% across key industrial sectors, threatening to upend established sourcing corridors. Shippers are facing acute regulatory uncertainty as administrative review timelines accelerate heading into next year.",
-                "Importers must immediately integrate robust contract exit clauses and tariff mitigation strategies into their global procurement agreements to protect margins. The looming threat of sudden duty hikes requires logistics directors to evaluate alternate manufacturing hubs and secure bonded warehousing options. Managing inventory exposure ahead of potential trade enforcement actions is paramount for cost control."
+                "A New Mexico state court jury returned a massive $396M verdict against freight broker Total Quality Logistics in connection with a catastrophic crash involving unauthorized double-brokering. The landmark ruling represents the second-largest nuclear verdict against a freight intermediary since the Supreme Court declined to review broker tort liability limits. Federal safety registries revealed the dispatched carrier operated without active authority, bypassing standard onboarding filters.",
+                "Freight intermediaries now face severe legal exposure under expanding negligent-hiring doctrines that pierce traditional corporate boundaries. Shippers and third-party logistics firms must implement automated, real-time carrier compliance monitoring to verify operating certificates and insurance endorsements prior to tendering loads. Failure to eliminate blind re-brokering creates immediate, enterprise-level balance sheet exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
+            "nextUpTease": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-u.s.-trading-partners-in-section-301-investigation-proposes-tariffs-of-up-to-35%/",
-                "Published: 2026-12-10T08:00:00Z",
+                "Source: https://www.freightwaves.com/news/nuclear-verdict-for-tql-says-it-was-hit-by-double-brokering",
+                "Published: 2026-12-10T19:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "FMCSA: BROKER TRANSPARENCY AND LOAD BOARDS",
+            "heading": "INTERMODAL: 29.7% RAIL DWELL SPIKE",
             "paragraphs": [
-                "The Federal Motor Carrier Safety Administration expanded its broker transparency rulemaking by formally proposing to incorporate load boards under the regulatory definition of a broker. The updated administrative framework aims to mandate comprehensive transaction data sharing among freight brokers, shipping enterprises, and motor carriers. This regulatory push is designed to curb rampant freight fraud and enhance financial accountability across digital spot markets.",
-                "Intermediaries and third-party logistics providers must overhaul their compliance reporting systems to comply with upcoming data transparency mandates or face severe administrative penalties. Shippers gain greater visibility into underlying carrier rates and load assignments, though smaller brokerages face substantial compliance overhead costs. Procurement teams should audit digital broker platforms to ensure complete transactional transparency."
+                "Container dwell times at the Port of Los Angeles surged to 29.7% for boxes lingering nine or more days, driven by acute railcar shortages across interior intermodal networks. Compounding import volumes from pre-holiday cargo runs have overwhelmed on-dock railyards, pushing average container dwell past 5.4 days across Southern California terminals. Marine terminal operators are warning of severe berth bottlenecks as rail ramps exhaust available chassis equipment.",
+                "Intermodal logistics coordinators must redirect inland discretionary volumes toward off-dock container yards or inland drayage hubs to avoid escalating terminal demurrage penalties. Protracted box dwell ties up container assets and generates secondary chassis split fees that erode landed margins. Shippers must negotiate extended free time provisions while expanding local transloading alternatives."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR: BRAZILIAN AIR FREIGHT SURGE",
+            "nextUpTease": "FLEET: $1.7B CONTAINER EXPANSION",
             "tags": [
-                "Source: https://www.joc.com/article/us-regulators-expand-broker-transparency-proposal-to-include-load-boards_20261209.html",
-                "Published: 2026-12-09T14:30:00Z",
+                "Source: https://www.freightwaves.com/news/port-of-los-angeles-container-dwell-hits-29-7-at-9-days-as-rail-backlog-builds",
+                "Published: 2026-12-10T18:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "AIR: BRAZILIAN AIR FREIGHT SURGE",
+            "heading": "FLEET: $1.7B CONTAINER EXPANSION",
             "paragraphs": [
-                "Severe operational disruptions at S\u00e3o Paulo Guarulhos International Airport have severely hampered Brazilian export flows while driving local air freight spot rates sharply higher. The ongoing cargo curbs forced carriers to divert shipments to alternative regional gateways, creating severe backlogs and terminal congestion. Exporters are scrambling for limited available uplift capacity as transit delays ripple across South American supply chains.",
-                "Supply chain directors managing Latin American trade must absorb surging air freight surcharges or pivot to alternative regional consolidation centers. The capacity squeeze at primary Brazilian hubs highlights the fragility of regional air infrastructure during peak shipping cycles. Shippers should establish multi-airport routing contingencies to maintain export delivery schedules."
+                "Hong Kong liner Orient Overseas Container Line finalized a $1.686B capital expenditure agreement with Hudong-Zhonghua Shipbuilding for 12 ultra-modern containerships. The maritime carrier also secured long-term operating charters for another four newbuild vessels, targeting scheduled deliveries starting in 2028. This fleet expansion reinforces structural capacity across core transpacific and Asia-Europe arterial trade lanes.",
+                "Global shippers must prepare for sustained structural fleet overcapacity as mega-vessel deliveries accelerate through the next three fiscal years. While incoming newbuild tonnage promises expanded base capacity, ocean alliances will counter rate degradation with widespread blank sailings and slow steaming strategies. Freight procurement teams should leverage this capital surge to lock in favorable multi-year volume commitments."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
+            "nextUpTease": "PORT SECURITY: VALENCIA UNION ARRESTS",
             "tags": [
-                "Source: https://theloadstar.com/guarulhos-cargo-curbs-swamp-viracopos-as-brazil-air-freight-rates-surge/",
-                "Published: 2026-12-09T09:15:00Z",
+                "Source: https://splash247.com/oocl-splashes-1-7bn-on-boxship-dozen/",
+                "Published: 2026-12-11T04:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "MARITIME: SEA OF AZOV TRAFFIC COLLAPSE",
+            "heading": "PORT SECURITY: VALENCIA UNION ARRESTS",
             "paragraphs": [
-                "Cargo throughput across Russian-controlled ports in the Sea of Azov experienced a catastrophic traffic collapse following an intensive campaign of targeted regional strikes. According to provincial governance data, overall port call volumes plummeted by 94% between August and October, effectively halting commercial maritime operations. Regional shipping lanes remain virtually deserted as vessel operators refuse to accept high-risk charters in the conflict zone.",
-                "Maritime carriers and regional grain exporters are forced to deploy costly overland rail alternatives or shift tonnage to safer Black Sea terminals. The complete closure of Sea of Azov maritime arteries permanently alters regional agricultural and bulk commodity trade flows. Logistics planners must recalculate long-term transportation budgets and eliminate northern corridor vessel deployments."
+                "Spanish national police detained 40 individuals at the Port of Valencia, including a senior stevedores union leader, during an extensive maritime anti-corruption and contraband sweep. The judicial investigation centers on systemic infiltration within the Centro Portuario de Empleo, the labor pool managing longshore terminal staffing. Terminal operations experienced targeted customs inspections and severe gate delays as federal agents executed search warrants.",
+                "Supply chain managers routing commercial freight through Mediterranean transshipment gateways face immediate customs clearance holds and localized handling slowdowns. The vulnerability of European waterfront labor syndicates to organized disruption highlights the imperative of dual-port routing strategies. Shippers must review cargo custody transfer protocols and require high-security seals across all Mediterranean container corridors."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
+            "nextUpTease": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
             "tags": [
-                "Source: https://maritime-executive.com/article/traffic-at-sea-of-azov-ports-has-collapsed-due-to-chinese-strikes",
-                "Published: 2026-12-09T17:02:00Z",
+                "Source: https://maritime-executive.com/article/spanish-police-arrest-top-union-leader-in-valencia-drug-smuggling-case",
+                "Published: 2026-12-10T14:51:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "TRUCKING: BIOMETRIC EXIT AND CABOTAGE",
+            "heading": "INFRASTRUCTURE: 25-YEAR CONCESSION DEAL",
             "paragraphs": [
-                "United States border enforcement authorities deployed advanced biometric exit tools at northern and southern land ports of entry amid an intensified cross-border cabotage crackdown. Tensions have escalated significantly as commercial truck drivers, particularly Mexican operators, report wrongful cabotage accusations linked to visa overstay disputes. Federal agencies are leveraging automated tracking systems to enforce strict commercial transport compliance.",
-                "Cross-border motor carriers face extended border wait times and heightened risks of administrative vehicle impoundments during routine customs clearance. Fleet operators must audit driver visa documentation and ensure strict adherence to international cabotage operating limits. Shippers utilizing cross-border trucking services must build schedule buffers to absorb potential border delays."
+                "French ocean carrier CMA CGM secured a definitive 25-year operating concession for the Port of Fortaleza, substantially strengthening its terminal logistics footprint across South America. The concession agreement, approved by Brazil's National Water Transport Agency, mandates immediate capital upgrades to berth infrastructure, container yard automation, and cold-chain capacity. Terminal enhancements aim to double regional export velocity for agricultural and industrial commodities.",
+                "Shippers operating along the Atlantic coast gain access to streamlined feeder connectivity and standardized terminal handling procedures under direct ocean carrier governance. However, growing terminal vertical integration allows global liners to exert tighter commercial pricing leverage over local drayage and container storage. Cargo owners must audit terminal service tariffs to verify cost transparency across Brazilian maritime trade."
             ],
             "imageUrl": "",
-            "nextUpTease": "OFFSHORE: NORTH SEA DECOM FAILURES",
+            "nextUpTease": "AIR CARGO: AI SERVER FREIGHT SURGE",
             "tags": [
-                "Source: https://www.ttnews.com/articles/cbp-adds-biometric-exit-tool-amid-cabotage-crackdown",
-                "Published: 2026-12-09T11:00:00Z",
+                "Source: https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
+                "Published: 2026-12-10T11:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "OFFSHORE: NORTH SEA DECOM FAILURES",
+            "heading": "AIR CARGO: AI SERVER FREIGHT SURGE",
             "paragraphs": [
-                "The United Kingdom North Sea Transition Authority formally reprimanded major energy operators EnQuest and Ithaca Energy over deteriorating compliance with offshore well decommissioning mandates. More than 100 inactive oil and gas wells across the UK continental shelf have missed strict regulatory removal deadlines. Regulatory authorities initiated formal performance assessments as environmental scrutiny on aging offshore infrastructure intensifies.",
-                "Energy logistics providers face mounting regulatory penalties and increased financial bonding requirements for late-stage asset retirement projects. Upstream operators must reallocate capital reserves to accelerate plugging and abandonment schedules or face severe operational restrictions. Supply chain managers must secure specialized decommissioning vessel capacity well in advance."
+                "Global air cargo rates jumped sharply across transpacific routes as surging shipments of artificial intelligence data center hardware and high-grade semiconductors strained outbound East Asian uplift capacity. Server manufacturers in Taiwan and South Korea absorbed available widebody freighter allocations, crowding out traditional retail peak season volumes. Charter spot rates rose by over 14% on major lanes to West Coast airports within 72 hours.",
+                "High-tech electronics manufacturers and retail cargo owners must compete directly for limited aircraft main-deck space, pushing air freight expenditure significantly above budget targets. The rapid hardware deployment cycles demanded by hyperscale cloud operators leave little room for deferred transit schedules. Logistics directors should negotiate dedicated blocked space agreements or pivot time-sensitive shipments to deferred sea-air transit models."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: AIRBUS A350F DEBUT",
+            "nextUpTease": "REGULATION: VEHICLE SECURITY ACT",
             "tags": [
-                "Source: https://splash247.com/enquest-and-ithaca-under-fire-over-north-sea-well-decom-failures/",
-                "Published: 2026-12-09T08:00:00Z",
+                "Source: https://www.joc.com/article/air-freight-rates-spike-as-peak-season-ai-demand-tighten-capacity_20261210.html",
+                "Published: 2026-12-10T16:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "AIR CARGO: AIRBUS A350F DEBUT",
+            "heading": "REGULATION: VEHICLE SECURITY ACT",
             "paragraphs": [
-                "Airbus successfully completed the inaugural test flight of its purpose-built A350F widebody freighter, challenging legacy passenger-to-freighter conversions in the heavy cargo market. Featuring advanced composite construction and high-efficiency fuel burn metrics, the new aircraft aims to capture surging long-haul industrial freight demand. The milestone marks a major step toward commercial delivery as cargo airlines seek modern fleet replacements.",
-                "Air cargo operators gain access to significantly lower operating costs and expanded payload capacities on major intercontinental trade lanes. Freight forwarders must evaluate charter rate economics and container compatibility for the incoming widebody tonnage. Logistics directors should factor next-generation aircraft performance into multi-year air freight procurement strategies."
+                "The United States House of Representatives passed the Connected Vehicle Security Act with broad bipartisan backing, establishing strict regulatory barriers against foreign-sourced automotive telematics and electronic sensors. The statute mandates rigorous federal audits of vehicle supply chains and bars telematics hardware manufactured by designated foreign adversaries from commercial freight fleets. Enforcement guidelines mandate compliance deadlines within 18 months of enactment.",
+                "Commercial fleet operators and truckload carriers face substantial capital expenditures to inspect, recertify, or replace non-compliant telematics devices, cameras, and onboard electronic logging units. Shippers face potential capacity constraints as trucking companies ground non-compliant tractors during required technology overhauls. Supply chain executives must demand verified telematics compliance statements from all core carrier partners."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/airbus-a350f-completes-first-flight-what-it-means-for-air-cargo/",
-                "Published: 2026-12-07T10:00:00Z",
+                "Source: https://www.ttnews.com/articles/connected-vehicle-security-act-passes-house",
+                "Published: 2026-12-10T21:05:00Z",
                 "Status: Audited & True"
             ]
         }
