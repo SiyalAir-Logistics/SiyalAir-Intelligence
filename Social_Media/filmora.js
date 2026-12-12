@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 35% EXCESS CAPACITY TARIFFS",
-                "teaserTitle": "M&A: $5.8B CH ROBINSON RXO DEAL",
-                "visual_caption": "The USTR launched a Section 301 investigation proposing tariffs up to 35% on 14 trading partners. Shippers face sudden customs duty liabilities across key industrial component supply chains."
+                "headline": "FLEET: $4.2B OOCL CONTAINER ORDER",
+                "teaserTitle": "PORTS: CMA CGM FORTALEZA EXPANSION",
+                "visual_caption": "OOCL signed contracts for 27 new container ships totaling $4.2B in fleet expansion. This massive order guarantees sustained East-West capacity while capping ocean contract rates for years to come."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: $5.8B CH ROBINSON RXO DEAL",
-                "teaserTitle": "REGULATION: FMCSA BROKER AUDIT RULES",
-                "visual_caption": "C.H. Robinson entered a definitive agreement to acquire RXO in a $5.8B freight transaction. The massive buyout combines North American brokerage power with nationwide last-mile and expedited delivery services."
+                "headline": "PORTS: CMA CGM FORTALEZA EXPANSION",
+                "teaserTitle": "DIPLOMACY: US CHINA TRADE TRUCE",
+                "visual_caption": "CMA CGM secured a 25-year concession to operate Brazil's strategic Port of Fortaleza. Shippers gain expanded regional connectivity while facing inevitable landside terminal handling tariff revisions during facility upgrades."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: FMCSA BROKER AUDIT RULES",
-                "teaserTitle": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
-                "visual_caption": "Federal safety regulators issued strict recordkeeping rules to enforce broker transparency and eliminate double-brokering. Transportation intermediaries face direct operating license revocations for failing to provide complete transaction logs."
+                "headline": "DIPLOMACY: US CHINA TRADE TRUCE",
+                "teaserTitle": "DISRUPTIONS: CAPE TOWN PORT GRIDLOCK",
+                "visual_caption": "Trade negotiators agreed to extend the US-China trade truce past the Jan 10 deadline. The temporary reprieve allows importers to finalize shipments without facing immediate tariff spikes across transpacific lanes."
             },
             {
                 "slide_index": 4,
-                "headline": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
-                "teaserTitle": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
-                "visual_caption": "The Panama Canal Authority qualified the top 3 international container lines to compete for new transshipment terminal concessions. The upcoming port concessions will significantly boost regional container capacity and eliminate chronic waterway vessel delays."
+                "headline": "DISRUPTIONS: CAPE TOWN PORT GRIDLOCK",
+                "teaserTitle": "CROSS-BORDER: $103.7B US MEXICO TRADE",
+                "visual_caption": "Cape Town marine terminals suffered major operating system outages creating 3-day trucker queues. Perishable exporters face significant spoilage liabilities as ocean carriers divert vessels to alternate South African ports."
             },
             {
                 "slide_index": 5,
-                "headline": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
-                "teaserTitle": "MARITIME: IRAN HORMUZ PASSAGE BAN",
-                "visual_caption": "Chinese Maritime Transport placed a $326M order for 4 newcastlemax bulk carriers with Beihai Shipbuilding. The fleet expansion injects substantial raw material transport capacity into transpacific dry bulk trade lanes."
+                "headline": "CROSS-BORDER: $103.7B US MEXICO TRADE",
+                "teaserTitle": "CAPACITY: 30% TRANSPACIFIC VESSEL SURGE",
+                "visual_caption": "US-Mexico cross-border trade surged 33% to a record $103.7B monthly benchmark. The nearshoring influx is overwhelming border crossings, driving inspection delays and tightening carrier capacity."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: IRAN HORMUZ PASSAGE BAN",
-                "teaserTitle": "SECURITY: $14M PATROL DRONE FLEET",
-                "visual_caption": "Iranian maritime officials announced a 2-year transit ban through the Strait of Hormuz for merchant ships calling at Israel. Global vessel operators face escalating war risk insurance rates and heightened cargo detention risks across the Gulf."
+                "headline": "CAPACITY: 30% TRANSPACIFIC VESSEL SURGE",
+                "teaserTitle": "CYBERSECURITY: DHL ENTERPRISE BREACH",
+                "visual_caption": "Carriers deployed 30% more weekly container capacity across transpacific corridors to meet demand. The massive tonnage influx risks inland intermodal rail congestion and rising detention fees at West Coast ports."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: $14M PATROL DRONE FLEET",
+                "headline": "CYBERSECURITY: DHL ENTERPRISE BREACH",
                 "teaserTitle": "",
-                "visual_caption": "The Port of Constanta deployed 4 autonomous patrol drones in a $14M contract to secure Black Sea shipping. The unmanned surface vessels will safeguard critical commercial bulk traffic against regional maritime sabotage threats."
+                "visual_caption": "DHL confirmed an unauthorized cyber breach into its enterprise network, forcing system isolation. The incident threatens electronic booking interfaces and highlights the growing need for enhanced supply chain data security."
             },
             {
                 "slide_index": 8,

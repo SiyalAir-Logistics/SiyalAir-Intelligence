@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "35% EXCESS CAPACITY",
-        "titleBlue": "TARIFFS",
-        "footerSummary": "USTR launches Section 301 probe proposing up to 35% tariffs on 14 nations, risking sudden freight lane adjustments and margin compression."
+        "titleWhite": "$4.2B OOCL CONTAINER",
+        "titleBlue": "ORDER",
+        "footerSummary": "OOCL commits $4.2B for 27 boxships while carriers inject 30% more transpacific tonnage, altering long-term capacity and contract leverage."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: 35% EXCESS CAPACITY TARIFFS",
+            "heading": "FLEET: $4.2B OOCL CONTAINER ORDER",
             "paragraphs": [
-                "The Office of the United States Trade Representative initiated a formal Section 301 investigation targeting 14 trading partners over structural industrial excess capacity. The trade action proposes punitive duty assessments reaching up to 35% on critical manufactured goods, industrial materials, and cross-border component imports. Federal dockets establish expedited public comment timelines ahead of anticipated executive duty enforcement.",
-                "Global shippers must immediately recalculate landed cost modeling across exposed Asian and European manufacturing hubs. Importers face abrupt tariff liabilities that threaten contractual purchase orders and demand rapid customs classification audits. Strategic procurement divisions are prioritizing alternative bonded warehousing corridors and nearshoring channels to buffer direct margin erosion."
+                "Orient Overseas Container Line finalized shipbuilding and long-term charter contracts for 27 new containerships representing a cumulative investment of $4.2B. The fleet expansion encompasses ultra-large and mid-tier boxships scheduled for commercial delivery beginning in 2028. Shipyard filings confirm the modern tonnage will be deployed across mainline East-West arterial shipping lanes.",
+                "Enterprise cargo owners must prepare for an altered long-term carrier consolidation landscape as mega-alliances absorb massive new slot allocations. This capital expenditure ensures vessel overcapacity will continue suppressing multi-year ocean contract rates through the decade's end. Shippers must evaluate index-linked ocean freight contracts rather than committing to fixed multi-year rate locks."
             ],
             "imageUrl": "",
-            "nextUpTease": "M&A: $5.8B CH ROBINSON RXO DEAL",
+            "nextUpTease": "PORTS: CMA CGM FORTALEZA EXPANSION",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-11T09:15:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-11T11:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: $5.8B CH ROBINSON RXO DEAL",
+            "heading": "PORTS: CMA CGM FORTALEZA EXPANSION",
             "paragraphs": [
-                "Freight forwarding giant C.H. Robinson entered into a definitive merger agreement to acquire RXO in a cash-and-stock transaction valued at $5.8B. The acquisition consolidates North American freight brokerage market share while integrating expansive expedited freight and e-commerce last-mile delivery networks. Executive filings confirm the mega-transaction is targeted for formal regulatory closing during the first half of 2027.",
-                "The consolidation substantially narrows intermediary carrier competition, creating an unprecedented freight brokerage behemoth with heightened pricing leverage. Mid-market shippers must anticipate shifting brokerage service level agreements, integrated technology platforms, and rationalized carrier tender routing guides. Corporate transportation planners should actively evaluate multi-broker contractual allocations to maintain competitive routing options."
+                "French ocean carrier CMA CGM secured a definitive 25-year concession through its terminal subsidiary to operate the strategic Port of Fortaleza in northeast Brazil. The concession mandates extensive dockside modernization, automated gate infrastructure, and expanded container storage acreage to handle growing regional trade. Maritime authorities in Brazil awarded the asset as part of an aggressive national port privatization drive.",
+                "Shippers moving agricultural and industrial freight through South America gain expanded direct-call connectivity, reducing dependency on congested southern transshipment gateways. However, terminal concessionaires frequently implement structural berth and drayage handling tariff hikes during early construction phases. Supply chain directors must audit landside delivery surcharges across Brazilian supply chains to mitigate margin slippage."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: FMCSA BROKER AUDIT RULES",
+            "nextUpTease": "DIPLOMACY: US CHINA TRADE TRUCE",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-11T08:30:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-10T14:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "REGULATION: FMCSA BROKER AUDIT RULES",
+            "heading": "DIPLOMACY: US CHINA TRADE TRUCE",
             "paragraphs": [
-                "The Federal Motor Carrier Safety Administration published formal regulatory rulemaking imposing stringent financial and transaction recordkeeping mandates on licensed freight brokers. The agency's initiative shifts regulatory enforcement focus toward systematic contract record access, transparent fee reconciliation, and aggressive suppression of unlawful double-brokering rings. Non-compliant intermediaries face immediate civil penalties and operating license revocations.",
-                "Freight brokers must overhaul dispatch software to maintain unalterable digital audit logs for every booked and tendered load. Commercial shippers gain greater visibility into underlying motor carrier settlement rates, altering long-standing margin negotiations with intermediaries. Supply chain compliance directors must verify that contracted 3PLs meet the rigorous federal dispatch transparency criteria."
+                "United States and Chinese trade negotiators reached an operational consensus to extend their bilateral trade truce beyond the critical January 10 deadline. The extension temporarily postpones the implementation of threatened punitive reciprocal tariff schedules on hundreds of billions in bilateral commerce. Official trade communiqu\u00e9s signal that comprehensive multi-sector negotiations will continue through early 2027.",
+                "Transpacific importers receive immediate breathing room to complete pre-Chinese New Year inventory staging without the immediate threat of overnight tariff increases. Nevertheless, supply chain planners must treat this pause as a temporary operational window rather than structural geopolitical resolution. Strategic procurement teams should accelerate dual-sourcing pipelines across Southeast Asia to preserve long-term cost resilience."
             ],
             "imageUrl": "",
-            "nextUpTease": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
+            "nextUpTease": "DISRUPTIONS: CAPE TOWN PORT GRIDLOCK",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-10T22:15:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-10T17:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "CANAL: NEW PANAMA TRANSSHIPMENT HUBS",
+            "heading": "DISRUPTIONS: CAPE TOWN PORT GRIDLOCK",
             "paragraphs": [
-                "The Panama Canal Authority qualified the world\u2019s three largest ocean carrier terminal operators to compete for long-term concessions on new dual-ocean transshipment hubs. The expansion initiative encompasses modern container facilities designed to elevate box throughput and eliminate vessel queuing along the interoceanic isthmus. Bidding consortiums include APM Terminals, CMA Terminals, and Terminal Investment Limited.",
-                "Long-term vessel operators stand to secure direct operational control over critical canal transshipment berths, streamlining container dwell and feeder connections. However, cargo owners face increased terminal handling fees as ocean carrier terminal operators consolidate gate and drayage authority. Logistics planners must audit future waterway routing tariffs as concession terms materialize over the coming quarters."
+                "Transnet Port Terminals reported severe vessel and gate delays at the Port of Cape Town following sustained terminal operating system network outages. Drayage truckers are experiencing staging queues exceeding three days, leaving hundreds of refrigerated export containers stranded outside marine gate entrances. South African freight forwarding associations have raised severe concerns regarding perishable cargo shelf-life degradation.",
+                "Perishable food exporters face millions in localized spoil liabilities and severe ocean carrier blank-sailing notices as ships bypass Cape Town. Ocean liners are diverting container calls toward alternate regional hubs, triggering compounding detention and demurrage disputes. Logistics managers must establish immediate rerouting contingency protocols through Durban or Port Elizabeth to secure export integrity."
             ],
             "imageUrl": "",
-            "nextUpTease": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
+            "nextUpTease": "CROSS-BORDER: $103.7B US MEXICO TRADE",
             "tags": [
                 "Source: https://theloadstar.com",
-                "Published: 2026-12-11T10:45:00Z",
+                "Published: 2026-12-11T13:05:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "FLEET: $326M NEWCASTLEMAX CONTRACTS",
+            "heading": "CROSS-BORDER: $103.7B US MEXICO TRADE",
             "paragraphs": [
-                "Taiwanese dry bulk operator Chinese Maritime Transport finalized shipbuilding contracts with CSSC Qingdao Beihai for four newcastlemax bulk carriers valued at up to $326M. Regulatory disclosures filed in Taipei indicate the modern bulkers will enter global industrial commodity lanes starting in 2027. The order underscores strong capital confidence in long-haul dry bulk mineral transportation across Pacific corridors.",
-                "Industrial commodity charterers face shifting long-term bulk freight capacity as modern, fuel-efficient tonnage displaces aging cape-size vessels. The influx of high-capacity mineral carriers will likely moderate raw material shipping rates for iron ore and coal trades. Mining and manufacturing logistics teams should review forward charter contracts to exploit favorable fleet supply dynamics."
+                "Cross-border freight exchange between the United States and Mexico expanded by 33% year-over-year, setting a historic single-month valuation benchmark of $103.7B. Automotive manufacturing components, advanced electronics, and industrial machinery drove the massive cross-border freight volume acceleration. North American customs processing gateways recorded severe cross-border drayage surges and rail interchange backlogs.",
+                "The unrelenting nearshoring expansion is straining physical customs clearance infrastructure and driver availability at primary commercial border crossings. Cross-border shippers face heightened inspection dwell times, elevated trailer interchange chassis fees, and competitive carrier spot rate increases. Enterprise shippers should secure committed cross-border asset allocations and pre-clearance customs certifications immediately."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: IRAN HORMUZ PASSAGE BAN",
+            "nextUpTease": "CAPACITY: 30% TRANSPACIFIC VESSEL SURGE",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-11T07:20:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-11T12:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "MARITIME: IRAN HORMUZ PASSAGE BAN",
+            "heading": "CAPACITY: 30% TRANSPACIFIC VESSEL SURGE",
             "paragraphs": [
-                "Iranian maritime authorities announced a retaliatory policy imposing a mandatory two-year Strait of Hormuz transit ban on commercial merchant vessels calling at Israeli ports. The unilateral directive threatens immediate vessel interdictions, boardings, and transit seizures across the critical Persian Gulf energy chokepoint. International tanker and container operators are assessing emergency security advisories and vessel rerouting options.",
-                "Global ocean carriers face compounding war risk insurance premiums and costly navigational detours across Middle Eastern maritime lanes. Cargo owners utilizing Persian Gulf feeder hubs risk severe schedule disruption, localized container port congestion, and cargo custody impoundments. Shippers must review bill of lading force majeure terms and implement dynamic port-of-call tracking protocols."
+                "Ocean container lines are deploying up to 30% more weekly vessel capacity along Transpacific trade routes compared to identical historical period volumes. Independent maritime analysis confirms that extended peak-season import flows and accelerated retailer restocking are absorbing deployed vessel tonnage. Port facilities across Los Angeles and Long Beach report elevated yard utilization as container box discharges reach multi-year highs.",
+                "While heightened vessel capacity temporarily restrains spot rate spikes, it threatens severe downstream terminal yard congestion and chassis shortages. Importers face extended rail container dwell times and rising marine terminal demurrage exposure as inland intermodal ramps become backlogged. Freight forwarders must prioritize off-dock container yards and rapid street-turn drayage operations to bypass marine terminal bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: $14M PATROL DRONE FLEET",
+            "nextUpTease": "CYBERSECURITY: DHL ENTERPRISE BREACH",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-11T06:10:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-11T15:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SECURITY: $14M PATROL DRONE FLEET",
+            "heading": "CYBERSECURITY: DHL ENTERPRISE BREACH",
             "paragraphs": [
-                "The Port of Constanta committed $14M from municipal capital reserves to procure four advanced autonomous patrol drones from maritime manufacturer Ocean Aero. The unmanned surface and subsurface surveillance platforms will initiate real-time security monitoring across Romanian commercial waters and Black Sea transit approaches. Port administrators indicated that eight additional drone units will be deployed in subsequent operational phases.",
-                "Commercial merchant operators navigating contested Black Sea grain and bulk routes gain enhanced navigational threat detection and perimeter defense. While automated drone surveillance mitigates localized mine and sabotage risks, it also introduces rigorous harbor security checkpoints and customs verification windows. Shippers moving agricultural cargo through eastern Europe should account for tighter arrival inspection schedules."
+                "Global logistics integrator DHL confirmed an unauthorized external cyber intrusion into its enterprise IT infrastructure, prompting immediate network isolation protocols. The breach compromised critical shipping transaction records and customer data interfaces across multiple regional distribution subsidiaries. Incident response teams have contained the malicious intrusion while conducting comprehensive forensic remediation audits.",
+                "Supply chain enterprises face heightened third-party cyber vulnerability and potential disruptions across automated electronic data interchange booking feeds. The security incident underscores critical risks in API-driven freight tracking and customs clearance system integrations across global supply chains. Logistics executives must enforce strict multi-factor authentication controls and verify third-party supply chain software defenses."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-10T16:39:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-11T16:45:00Z",
                 "Status: Audited & True"
             ]
         }
