@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "35% SECTION 301 PENALTIES",
+        "hookTitle": "$4.2B BOXSHIP EXPANSION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 35% SECTION 301 PENALTIES",
-                "teaserTitle": "M&A: $5.8B ROBINSON RXO MERGER",
+                "headline": "FLEET: $4.2B BOXSHIP EXPANSION",
+                "teaserTitle": "PORTS: CMA CGM FORTALEZA CONCESSION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched Section three oh one investigations against fourteen trade partners, proposing tariffs up to thirty-five percent. Shippers face sudden landed cost inflation across industrial manufacturing inputs and finished goods."
+                "narration_line": "OOCL has confirmed a four point two billion dollar investment for twenty-seven new containerships starting in twenty-eight. This modernized capacity will reshape transpacific alliance slot allocations and future rate stability."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: $5.8B ROBINSON RXO MERGER",
-                "teaserTitle": "SECURITY: IRAN TWO-YEAR HORMUZ RESTRICTION",
+                "headline": "PORTS: CMA CGM FORTALEZA CONCESSION",
+                "teaserTitle": "AIR: AIRBUS A350F MAIDEN FLIGHT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C H Robinson agreed to acquire competitor R X O in a five point eight billion dollar deal. The combined brokerage network consolidates freight brokerage power and tightens expedited middle-mile capacity across North America."
+                "narration_line": "CMA CGM secured a twenty-five year concession for the Fortaleza port in Brazil. This vertical integration reduces terminal friction but consolidates operational control over regional South American trade corridors."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: IRAN TWO-YEAR HORMUZ RESTRICTION",
-                "teaserTitle": "CANALS: PANAMA TRANSSHIPMENT HUB EXPANSION",
+                "headline": "AIR: AIRBUS A350F MAIDEN FLIGHT",
+                "teaserTitle": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Iran announced a two-year transit ban through the Strait of Hormuz targeting merchant vessels calling at Israeli ports. Tanker and container operators must prepare for escalated maritime war-risk premiums and strategic corridor diversions."
+                "narration_line": "The Airbus A three fifty F freighter completed its maiden test flight with a one hundred and eleven tonne payload. Expect more efficient air cargo cost structures for semiconductors and pharmaceuticals by twenty-twenty-eight."
             },
             {
                 "slide_index": 4,
-                "headline": "CANALS: PANAMA TRANSSHIPMENT HUB EXPANSION",
-                "teaserTitle": "AIR FREIGHT: AI SERVER TONNAGE SURGE",
+                "headline": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
+                "teaserTitle": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Panama Canal Authority qualified three major ocean carrier consortia to construct competitive transshipment hubs along the waterway. Added regional terminal berths will relieve vessel staging bottlenecks and reshape Caribbean feeder routing networks."
+                "narration_line": "Cape Town port expects to clear a three day waiting backlog by Monday following severe weather disruptions. Shippers should anticipate residual congestion surcharges while seasonal fruit and material exports recover."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR FREIGHT: AI SERVER TONNAGE SURGE",
-                "teaserTitle": "COMPLIANCE: FMCSA BROKER FRAUD MANDATE",
+                "headline": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
+                "teaserTitle": "M&A: PASSPORT GLOBAL UK ACQUISITION",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Air cargo freight rates spiked across Asia Pacific corridors fueled by urgent enterprise demand for artificial intelligence server hardware. Transpacific airfreight allocations are absorbing premium bellyhold space, displacing traditional retail holiday inventory."
+                "narration_line": "Stellantis reversed its decision to sell a Canadian assembly plant to retain regional production capacity. This highlights a shift toward reshoring supply chains to mitigate cross-border tariff and transit risks."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FMCSA BROKER FRAUD MANDATE",
-                "teaserTitle": "DRY BULK: $326M CMT VESSEL ORDER",
+                "headline": "M&A: PASSPORT GLOBAL UK ACQUISITION",
+                "teaserTitle": "TERMINALS: VIETNAM 23.4M TEU HUB",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Federal regulators proposed stringent new freight broker rules to eliminate fraudulent double brokering and protect carrier payment flows. Intermediaries must overhaul digital dispatch verifications or risk license revocations under stepped-up enforcement audits."
+                "narration_line": "Passport Global acquired a U K based e-commerce shipper to bolster international delivery networks. The deal integrates advanced tracking and simplifies customs compliance for retail brands expanding across Europe."
             },
             {
                 "slide_index": 7,
-                "headline": "DRY BULK: $326M CMT VESSEL ORDER",
-                "teaserTitle": "",
+                "headline": "TERMINALS: VIETNAM 23.4M TEU HUB",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Taiwan carrier Chinese Maritime Transport finalized a three hundred twenty-six million dollar order for four specialized Newcastlemax dry bulk carriers. The fleet investment secures dedicated long-term vessel capacity across global mineral trade lanes."
+                "narration_line": "Vietnam is advancing a massive twenty-three point four million T E U container port development project. This colossal investment will shift Southeast Asian transshipment dynamics away from traditional shipping hubs."
             },
             {
                 "slide_index": 8,

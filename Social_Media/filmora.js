@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 35% SECTION 301 PENALTIES",
-                "teaserTitle": "M&A: $5.8B ROBINSON RXO MERGER",
-                "visual_caption": "USTR launched Section 301 investigations against 14 trade partners proposing tariffs up to 35%. Importers face immediate landed cost inflation across industrial manufacturing inputs and finished goods."
+                "headline": "FLEET: $4.2B BOXSHIP EXPANSION",
+                "teaserTitle": "PORTS: CMA CGM FORTALEZA CONCESSION",
+                "visual_caption": "OOCL confirmed a $4.2B investment for 27 new containerships starting in 2028. This modernized capacity will reshape transpacific alliance slot allocations and future rate stability."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: $5.8B ROBINSON RXO MERGER",
-                "teaserTitle": "SECURITY: IRAN TWO-YEAR HORMUZ RESTRICTION",
-                "visual_caption": "C.H. Robinson finalized an agreement to acquire competitor RXO in a $5.8B cash-and-stock buyout. The acquisition consolidates brokerage power and tightens expedited middle-mile capacity across North America."
+                "headline": "PORTS: CMA CGM FORTALEZA CONCESSION",
+                "teaserTitle": "AIR: AIRBUS A350F MAIDEN FLIGHT",
+                "visual_caption": "CMA CGM secured a 25-year concession for the Fortaleza port in Brazil. This vertical integration reduces terminal friction but consolidates operational control over regional South American corridors."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: IRAN TWO-YEAR HORMUZ RESTRICTION",
-                "teaserTitle": "CANALS: PANAMA TRANSSHIPMENT HUB EXPANSION",
-                "visual_caption": "Iran enacted a 2-year Hormuz transit ban targeting ships calling at Israeli ports. Tanker and container operators face surging war-risk premiums and strategic corridor diversions."
+                "headline": "AIR: AIRBUS A350F MAIDEN FLIGHT",
+                "teaserTitle": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
+                "visual_caption": "The Airbus A350F freighter completed its maiden test flight with a 111-tonne payload capacity. Expect more efficient air cargo cost structures for semiconductors and pharmaceuticals by 2028."
             },
             {
                 "slide_index": 4,
-                "headline": "CANALS: PANAMA TRANSSHIPMENT HUB EXPANSION",
-                "teaserTitle": "AIR FREIGHT: AI SERVER TONNAGE SURGE",
-                "visual_caption": "Panama Canal Authority qualified 3 major carrier consortia to build competing transshipment terminals. Added regional terminal berths will relieve vessel staging bottlenecks and reshape Caribbean feeder routing networks."
+                "headline": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
+                "teaserTitle": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
+                "visual_caption": "Cape Town port expects to clear a 3-day waiting backlog by Monday following severe weather disruptions. Shippers should anticipate residual congestion surcharges while seasonal fruit and material exports recover."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR FREIGHT: AI SERVER TONNAGE SURGE",
-                "teaserTitle": "COMPLIANCE: FMCSA BROKER FRAUD MANDATE",
-                "visual_caption": "Airfreight spot rates jumped across transpacific corridors driven by urgent enterprise shipments of AI server infrastructure. Surging tech hardware volume is absorbing premium bellyhold space, displacing conventional retail holiday inventory."
+                "headline": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
+                "teaserTitle": "M&A: PASSPORT GLOBAL UK ACQUISITION",
+                "visual_caption": "Stellantis reversed its decision to sell a Canadian assembly plant to retain regional production capacity. This highlights a shift toward reshoring supply chains to mitigate cross-border tariff risks."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FMCSA BROKER FRAUD MANDATE",
-                "teaserTitle": "DRY BULK: $326M CMT VESSEL ORDER",
-                "visual_caption": "FMCSA proposed strict new freight broker regulations targeting illegal double-brokering and rate opacity. Intermediaries must overhaul digital dispatch compliance or face license revocations under stepped-up audits."
+                "headline": "M&A: PASSPORT GLOBAL UK ACQUISITION",
+                "teaserTitle": "TERMINALS: VIETNAM 23.4M TEU HUB",
+                "visual_caption": "Passport Global acquired a UK e-commerce shipper to bolster international delivery networks. The deal integrates advanced tracking and simplifies customs compliance for retail brands expanding across Europe."
             },
             {
                 "slide_index": 7,
-                "headline": "DRY BULK: $326M CMT VESSEL ORDER",
-                "teaserTitle": "",
-                "visual_caption": "Chinese Maritime Transport ordered 4 Newcastlemax bulkers in a $326M contract at CSSC Qingdao Beihai. The fleet investment secures dedicated long-term bulk capacity across international mineral lanes."
+                "headline": "TERMINALS: VIETNAM 23.4M TEU HUB",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Vietnam is advancing a massive 23.4M TEU container port development project. This colossal investment will shift Southeast Asian transshipment dynamics away from traditional shipping hubs."
             },
             {
                 "slide_index": 8,
