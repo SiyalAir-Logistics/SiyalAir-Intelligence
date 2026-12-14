@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "$4.2B BOXSHIP",
-        "titleBlue": "EXPANSION",
-        "footerSummary": "OOCL orders 27 boxships in a $4.2B fleet drive while CMA CGM secures a 25-year Brazil port concession to lock down global capacity."
+        "titleWhite": "SECTION 301",
+        "titleBlue": "INVESTIGATION",
+        "footerSummary": "USTR launches Section 301 probes proposing up to 35% tariffs across 14 trading partners while C.H. Robinson agrees to a $5.8B RXO acquisition."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "FLEET: $4.2B BOXSHIP EXPANSION",
+            "heading": "TRADE: SECTION 301 INVESTIGATION",
             "paragraphs": [
-                "OOCL confirmed a massive $4.2B investment strategy to acquire 27 new containerships with deliveries scheduled to begin in 2028. The expansion utilizes a combination of direct newbuild orders and long-term lease structures to modernize their global service network. These vessels are designed to meet upcoming international decarbonization standards while significantly increasing total fleet capacity.",
-                "This massive injection of tonnage signals a long-term strategic play for market share despite current volatility in transpacific freight rates. Logistics planners must evaluate how this modernized capacity will alter alliance slot allocations and impact future rate stability for high-volume contract shippers. Enterprise cargo owners should prepare for shifting carrier service rotations as these larger vessels enter mainline trade loops."
+                "The Office of the United States Trade Representative launched a formal investigation under Section 301 targeting 14 foreign trading partners over alleged industrial excess capacity. The administrative proceeding proposes punitive tariffs reaching up to 35% on targeted manufacturing sectors to address persistent trade imbalances. Importers face immediate procedural deadlines to submit formal comments before final determinations take effect.",
+                "Enterprise supply chain planners must conduct thorough vulnerability assessments across affected tariff categories and alternative sourcing regions. A duty increase of 35% would severely undermine margins for high-volume consumer goods and industrial components reliant on cross-border supply networks. Organizations should prepare alternate bonded logistics strategies and explore tariff classification reviews to mitigate potential financial exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: CMA CGM FORTALEZA CONCESSION",
+            "nextUpTease": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
             "tags": [
-                "Source: https://www.joc.com/article/oocl-signs-newbuild-lease-contracts-27-ships-delivery-starting-2028",
-                "Published: 2026-12-11T14:30:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-14T11:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PORTS: CMA CGM FORTALEZA CONCESSION",
+            "heading": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
             "paragraphs": [
-                "CMA CGM secured a 25-year concession agreement to operate the Fortaleza port in Brazil through its specialized terminal operating subsidiary. The agreement expands the carrier's footprint in the South American trade corridor, integrating dedicated terminal operations with their existing maritime shipping strings. This move follows a competitive bidding process managed by Brazil's national water transport agency.",
-                "Vertical integration by major ocean liners reduces third-party terminal friction but consolidates operational control over regional cargo throughput. Shippers utilizing East Coast South America routes should monitor potential shifts in berth priority and the introduction of integrated terminal-to-door logistics services. Freight architects must assess how this terminal dominance affects local drayage options and detention and demurrage fee structures."
+                "C.H. Robinson finalized a definitive agreement to acquire freight brokerage competitor RXO in a $5.8B cash-and-stock transaction. The acquisition consolidates substantial domestic freight volumes and substantially expands the combined company's expedited and last-mile logistics infrastructure. The mega-transaction is slated to officially close during the first half of 2027 following regulatory approvals.",
+                "This massive 3PL consolidation alters carrier pricing dynamics across full truckload and specialized freight brokerage markets. Shippers must analyze routing guide performance and contract commitments to prevent over-reliance on a dominant consolidated freight intermediary. Procurement leaders should diversify carrier panels to maintain leverage and control domestic freight expenditure."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR: AIRBUS A350F MAIDEN FLIGHT",
+            "nextUpTease": "CANALS: PANAMA TRANSSHIPMENT TENDER",
             "tags": [
-                "Source: https://theloadstar.com/cma-cgm-wins-25-year-concession-to-operate-brazils-fortaleza-port/",
-                "Published: 2026-12-11T09:45:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-14T09:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "AIR: AIRBUS A350F MAIDEN FLIGHT",
+            "heading": "CANALS: PANAMA TRANSSHIPMENT TENDER",
             "paragraphs": [
-                "The Airbus A350F, a purpose-built main-deck freighter with a 111-tonne payload capacity, successfully completed its inaugural test flight. This aircraft is designed to replace aging widebody fleets and challenge the current dominance of passenger-to-freighter conversions in the long-haul market. Flight testing will continue through 2027 to ensure the airframe meets strict global efficiency and noise regulation benchmarks.",
-                "Enhanced fuel efficiency and higher payload density from next-generation freighters will redefine air cargo cost structures across transcontinental lanes by 2028. Air freight managers should analyze how these technical specifications will improve reliability and transit times for high-value semiconductor and pharmaceutical cargo. Shippers must evaluate if the introduction of more efficient purpose-built aircraft will lead to more stable spot rate pricing during peak seasons."
+                "The Panama Canal Authority officially qualified three major ocean liner operators, including APM Terminals, Terminal Investment Limited, and CMA Terminals, to compete for new transshipment concessions. The infrastructure initiative seeks to develop deep-water container facilities to accommodate growing post-panamax vessel traffic across the isthmus. Terminal concessions will grant winning operators long-term operational control over strategic Pacific and Atlantic cargo transfer nodes.",
+                "Securing captive terminal real estate allows major liner alliances to dictate regional transshipment priority and optimize container turnaround times. Cargo owners relying on neutral transshipment hubs must evaluate how carrier-controlled infrastructure could affect transshipment dwell times and feeder availability. Shippers should review maritime service contracts to ensure competitive slot access as alliance-dedicated terminals reshape regional schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
+            "nextUpTease": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/airbus-a350f-completes-first-flight-what-it-means-for-air-cargo/",
-                "Published: 2026-12-11T11:20:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-11T16:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
+            "heading": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
             "paragraphs": [
-                "Transnet Port Terminals expects the Port of Cape Town to return to full operational status by Monday following severe equipment bottlenecks and weather disruptions. Harbour carriers have reported waiting times of up to 3 days for vessel berthing and truck processing, leading to significant inland logistics delays. Authorities are currently prioritizing the backlog of refrigerated containers to minimize impact on seasonal agricultural exports.",
-                "Temporary port closures in South Africa create a cascading effect that disrupts global fruit and raw material supply cycles. Shippers must anticipate residual congestion surcharges and prioritize time-sensitive cargo to avoid inventory loss during the terminal recovery phase. Logistics teams should explore alternative feeder ports in the region to mitigate the risk of future infrastructure failures at major hubs."
+                "The Gemini Cooperation announced a comprehensive restructuring of its global port calling network to counteract worsening berth delays and vessel bunching. Carrier executives confirmed that service rotations will be adjusted, leading to dropped calls and reshuffled hub connections across Asian and European trade lanes. The alliance aims to improve sub-optimal schedule reliability metrics that have plagued key maritime trade routes throughout 2026.",
+                "Strategic hub eliminations force cargo owners to navigate longer transit times and rely heavily on secondary feeder operations. Logistics directors must re-engineer lead-time buffers and audit demurrage risk at newly designated alliance hub ports. Companies with strict just-in-time manufacturing schedules should re-evaluate carrier allocations to safeguard inbound production lines from sudden port omission disruptions."
             ],
             "imageUrl": "",
-            "nextUpTease": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
+            "nextUpTease": "REGULATION: FMCSA BROKER TRANSPARENCY",
             "tags": [
-                "Source: https://theloadstar.com/transnet-eyes-capetown-port-back-online-monday-as-trucker-anger-grows/",
-                "Published: 2026-12-11T13:15:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-11T17:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
+            "heading": "REGULATION: FMCSA BROKER TRANSPARENCY",
             "paragraphs": [
-                "Stellantis reversed its previous decision to sell an idled Canadian automotive assembly plant, choosing instead to retain the asset for future production requirements. This strategic pivot reflects evolving expectations for North American manufacturing demand and shifting cross-border trade policy environments. The facility is expected to be integrated into future electric vehicle production plans as the company reevaluates its regional manufacturing footprint.",
-                "Retaining domestic production capacity highlights a growing trend toward regionalizing supply chains to mitigate international tariff and transit risks. Logistics directors must analyze how localized production shifts will alter Tier-1 supplier logistics and inbound parts flow across the US-Canada border. Companies should assess if these capacity reversals signal a broader trend of reshoring manufacturing to ensure long-term supply chain resilience."
+                "The Federal Motor Carrier Safety Administration published a proposed rulemaking designed to enforce strict transparency requirements on freight brokers. The initiative responds to industry-wide complaints regarding rate opacity and the rampant expansion of double-brokering schemes costing motor carriers millions in unrecovered freight charges. Under the proposed framework, brokers must provide verifiable transactional records and rate disclosures upon carrier request.",
+                "Stricter broker transparency mandates will compress margins for non-asset intermediaries relying on opaque fee structures and transactional spreads. Freight shippers must audit their third-party broker compliance protocols to ensure that carrier vetting standards meet incoming federal transparency thresholds. Shippers and brokers who fail to adapt risk increased exposure to cargo fraud claims and contentious carrier payment disputes."
             ],
             "imageUrl": "",
-            "nextUpTease": "M&A: PASSPORT GLOBAL UK ACQUISITION",
+            "nextUpTease": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
             "tags": [
-                "Source: https://www.ttnews.com/articles/stellantis-canadian-auto-plant",
-                "Published: 2026-12-11T15:40:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-10T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "M&A: PASSPORT GLOBAL UK ACQUISITION",
+            "heading": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
             "paragraphs": [
-                "E-commerce shipping platform Passport Global announced the acquisition of a UK-based logistics provider to strengthen its international delivery and customs network. The acquisition is intended to streamline cross-border shipping for retail brands expanding their digital presence in the European and British markets. The deal integrates advanced tracking technology and localized distribution centers into Passport's existing logistics architecture.",
-                "Consolidation in the e-commerce logistics sector typically results in more standardized customs compliance protocols and improved last-mile visibility. Retailers must verify if these mergers will lead to simplified Delivered Duty Paid (DDP) workflows or increased service fees for specialized parcel handling. Shippers should evaluate the impact on transit times and the potential for bundled international shipping rates through the newly integrated network."
+                "DHL disclosed an unauthorized network security breach after outside threat actors compromised internal logistics information systems. The global integrator initiated defensive network partitioning and containment protocols to protect transactional integrity across customer fulfillment networks. Threat mitigation teams are conducting forensic reviews to establish the scope of potential shipment routing and tracking data exposure.",
+                "Cyberattacks targeting core logistics networks highlight the vulnerability of real-time supply chain tracking systems and critical electronic data interchanges. Shippers must immediately test and deploy auxiliary verification protocols to prevent data interception or unauthorized carrier assignment redirects. Supply chain security officers should evaluate vendor API boundaries to protect sensitive customer manifests and corporate proprietary shipment schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "TERMINALS: VIETNAM 23.4M TEU HUB",
+            "nextUpTease": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/passport-global-to-acquire-uk-e-commerce-shipper",
-                "Published: 2026-12-11T12:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-11T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "TERMINALS: VIETNAM 23.4M TEU HUB",
+            "heading": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
             "paragraphs": [
-                "Vietnam has advanced development plans for a massive container port project with a projected throughput capacity of 23.4M TEUs. This colossal terminal is designed to cement Vietnam's status as a premier global manufacturing and transshipment hub in Southeast Asia. The project involves multi-billion dollar infrastructure investments in deep-water berths and automated terminal handling equipment over the next decade.",
-                "This vast increase in regional capacity will inevitably shift the center of gravity for Southeast Asian transshipment away from traditional ports. Supply chain architects should begin modeling future hub-and-spoke networks that leverage Vietnam's growing dominance in the global export market. Shippers must evaluate long-term contract commitments with carriers that are prioritizing new service strings to these emerging Vietnamese gateways."
+                "U.S. Customs and Border Protection launched an automated biometric exit tracking system at commercial border crossings to enforce federal cabotage regulations. The surveillance program targets unauthorized domestic freight movements executed by foreign carriers and drivers operating beyond their statutory visa permissions. Initial deployment data indicates stricter outbound inspections and mandatory identity checks for cross-border drayage operators.",
+                "Heightened regulatory scrutiny on cross-border motor carriers threatens to tighten driver availability and induce border crossing delays along critical US-Mexico trade corridors. Shippers moving high volumes across southern ports of entry must verify carrier operating authorities and ensure strict compliance with bilateral cabotage laws. Failure to confirm compliant cross-border trucking partners could trigger severe shipment impoundments and costly border transit delays."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/vietnam-advances-plans-for-colossal-23-4m-teu-container-port/",
-                "Published: 2026-12-11T10:30:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-09T19:30:00Z",
                 "Status: Audited & True"
             ]
         }

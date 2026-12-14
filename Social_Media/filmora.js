@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "FLEET: $4.2B BOXSHIP EXPANSION",
-                "teaserTitle": "PORTS: CMA CGM FORTALEZA CONCESSION",
-                "visual_caption": "OOCL confirmed a $4.2B investment for 27 new containerships starting in 2028. This modernized capacity will reshape transpacific alliance slot allocations and future rate stability."
+                "headline": "TRADE: SECTION 301 INVESTIGATION",
+                "teaserTitle": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
+                "visual_caption": "The USTR initiated a Section 301 investigation into 14 trading partners, proposing tariffs reaching 35%. Shippers must audit landed cost models before statutory duties reshape transpacific supply chains."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: CMA CGM FORTALEZA CONCESSION",
-                "teaserTitle": "AIR: AIRBUS A350F MAIDEN FLIGHT",
-                "visual_caption": "CMA CGM secured a 25-year concession for the Fortaleza port in Brazil. This vertical integration reduces terminal friction but consolidates operational control over regional South American corridors."
+                "headline": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
+                "teaserTitle": "CANALS: PANAMA TRANSSHIPMENT TENDER",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock deal to expand last-mile freight operations. Freight managers must evaluate carrier options as brokerage consolidation impacts domestic truckload pricing."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR: AIRBUS A350F MAIDEN FLIGHT",
-                "teaserTitle": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
-                "visual_caption": "The Airbus A350F freighter completed its maiden test flight with a 111-tonne payload capacity. Expect more efficient air cargo cost structures for semiconductors and pharmaceuticals by 2028."
+                "headline": "CANALS: PANAMA TRANSSHIPMENT TENDER",
+                "teaserTitle": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
+                "visual_caption": "The Panama Canal Authority shortlisted three global liner operators for major transshipment terminal concessions. Logistics directors should model route changes as carrier-controlled canal terminals shift regional transshipment velocity."
             },
             {
                 "slide_index": 4,
-                "headline": "INFRASTRUCTURE: CAPE TOWN PORT RECOVERY",
-                "teaserTitle": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
-                "visual_caption": "Cape Town port expects to clear a 3-day waiting backlog by Monday following severe weather disruptions. Shippers should anticipate residual congestion surcharges while seasonal fruit and material exports recover."
+                "headline": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
+                "teaserTitle": "REGULATION: FMCSA BROKER TRANSPARENCY",
+                "visual_caption": "Gemini Cooperation confirmed an overhaul of its port network to mitigate persistent terminal congestion. Shippers face schedule revisions and feeder diversions as carrier alliances restructure core port calls."
             },
             {
                 "slide_index": 5,
-                "headline": "AUTOMOTIVE: STELLANTIS PLANT SALE REVERSAL",
-                "teaserTitle": "M&A: PASSPORT GLOBAL UK ACQUISITION",
-                "visual_caption": "Stellantis reversed its decision to sell a Canadian assembly plant to retain regional production capacity. This highlights a shift toward reshoring supply chains to mitigate cross-border tariff risks."
+                "headline": "REGULATION: FMCSA BROKER TRANSPARENCY",
+                "teaserTitle": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
+                "visual_caption": "FMCSA proposed stringent freight broker transparency standards to curb widespread carrier fraud and double-brokering. Freight teams must update intermediary contracts to prepare for mandatory rate and margin disclosures."
             },
             {
                 "slide_index": 6,
-                "headline": "M&A: PASSPORT GLOBAL UK ACQUISITION",
-                "teaserTitle": "TERMINALS: VIETNAM 23.4M TEU HUB",
-                "visual_caption": "Passport Global acquired a UK e-commerce shipper to bolster international delivery networks. The deal integrates advanced tracking and simplifies customs compliance for retail brands expanding across Europe."
+                "headline": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
+                "teaserTitle": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+                "visual_caption": "DHL disclosed an unauthorized systems breach impacting external logistics network infrastructure. Shippers must review third-party supply chain IT access to safeguard critical freight visibility data."
             },
             {
                 "slide_index": 7,
-                "headline": "TERMINALS: VIETNAM 23.4M TEU HUB",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Vietnam is advancing a massive 23.4M TEU container port development project. This colossal investment will shift Southeast Asian transshipment dynamics away from traditional shipping hubs."
+                "headline": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+                "teaserTitle": "",
+                "visual_caption": "CBP deployed biometric tracking technology to intensify enforcement of cross-border cabotage regulations. Fleet operators must audit border driver logs to eliminate inspection delays and severe compliance fines."
             },
             {
                 "slide_index": 8,
