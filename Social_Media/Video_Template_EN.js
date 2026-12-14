@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR SECTION 301 TARIFF PROBE",
+        "hookTitle": "$4.2B HAPAG ZIM BID",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: SECTION 301 INVESTIGATION",
-                "teaserTitle": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
+                "headline": "SHIPPING: $4.2B HAPAG ZIM BID",
+                "teaserTitle": "SECURITY: BLACK SEA DRONE STRIKES",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative opened a Section three oh one inquiry targeting fourteen partner nations for tariffs reaching thirty-five percent. Shippers must reassess landed product costs before trade lanes face new statutory duties."
+                "narration_line": "Hapag-Lloyd has bolstered its four point two billion dollar bid for ZIM by securing official German state guarantees. This public-private backing seeks to satisfy regulatory terms while dramatically expanding the ocean carrier's Mediterranean fleet footprint."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
-                "teaserTitle": "CANALS: PANAMA TRANSSHIPMENT TENDER",
+                "headline": "SECURITY: BLACK SEA DRONE STRIKES",
+                "teaserTitle": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C H Robinson announced a five point eight billion dollar acquisition of RXO to absorb specialized freight brokerage and last-mile operations. Shippers must evaluate carrier routing options as freight brokerage consolidation alters domestic capacity pricing."
+                "narration_line": "Repeated drone strikes have damaged three commercial freighters operating along key Black Sea maritime trade corridors. Commercial vessel operators face severe hull insurance premium escalations and mounting delays across regional agricultural transport routes."
             },
             {
                 "slide_index": 3,
-                "headline": "CANALS: PANAMA TRANSSHIPMENT TENDER",
-                "teaserTitle": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
+                "headline": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
+                "teaserTitle": "COMPLIANCE: MARAD CHINESE SHIP BAN",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Three global ocean carrier groups qualified to bid for new transshipment terminal concessions along the Panama Canal. Shippers face long-term routing adjustments as dedicated carrier terminal hubs transform Central American transit velocity."
+                "narration_line": "Britoil Offshore has finalized a five hundred two million dollar buyout of United States vessel operator Seacor Marine. The mega merger establishes a consolidated international support fleet of more than one hundred vessels across prime offshore sectors."
             },
             {
                 "slide_index": 4,
-                "headline": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
-                "teaserTitle": "REGULATION: FMCSA BROKER TRANSPARENCY",
+                "headline": "COMPLIANCE: MARAD CHINESE SHIP BAN",
+                "teaserTitle": "PARCEL: 5.9% CARRIER RATE HIKE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Gemini Cooperation announced an operational overhaul of its global port network to counteract worsening terminal bottlenecks. Supply chain managers must restructure transit buffers as alliance route omissions and feeder reorganizations take effect."
+                "narration_line": "The Maritime Administration has formally prohibited Chinese built vessels from participating in the federal Tanker Security Program. International fleet operators must immediately reconfigure commercial vessel allocations to maintain lucrative defense department charter eligibility."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: FMCSA BROKER TRANSPARENCY",
-                "teaserTitle": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
+                "headline": "PARCEL: 5.9% CARRIER RATE HIKE",
+                "teaserTitle": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Federal regulators proposed stricter freight broker transparency rules to combat surging double-brokering fraud across commercial trucking corridors. Logistics directors must review carrier onboarding contracts to ensure absolute compliance with mandatory transaction disclosures."
+                "narration_line": "Escalating carrier accessorial surcharges will push small parcel shipping rate adjustments well past five point nine percent in twenty twenty-seven. Enterprise shippers must re-evaluate annual contract structures to contain unexpected delivery fee inflation."
             },
             {
                 "slide_index": 6,
-                "headline": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
-                "teaserTitle": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+                "headline": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
+                "teaserTitle": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "DHL confirmed unauthorized systems access following an intrusion into its logistics data network. Enterprise shippers must verify supply chain tracking integrity and enforce secondary protocols to prevent data-driven routing compromises."
+                "narration_line": "Federal transportation authorities have launched extensive enforcement actions targeting commercial driver licensing fraud and non-compliant motor carriers. Transport companies face aggressive auditing and heightened operational exposure across cross-border freight corridors."
             },
             {
                 "slide_index": 7,
-                "headline": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+                "headline": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "United States Customs deployed biometric exit tracking tools to enforce strict cabotage rules against foreign motor carriers. Cross-border operators face elevated border inspections and driver compliance penalties on commercial freight corridors."
+                "narration_line": "Kodiak Robotics has commenced daily autonomous freight operations for IKEA across a two hundred nineteen mile Texas highway route. Supply chain leaders are deploying autonomous linehaul solutions to mitigate persistent driver availability constraints."
             },
             {
                 "slide_index": 8,

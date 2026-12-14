@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SECTION 301",
-        "titleBlue": "INVESTIGATION",
-        "footerSummary": "USTR launches Section 301 probes proposing up to 35% tariffs across 14 trading partners while C.H. Robinson agrees to a $5.8B RXO acquisition."
+        "titleWhite": "$4.2B HAPAG ZIM",
+        "titleBlue": "BID",
+        "footerSummary": "Hapag-Lloyd enlists German state backing for its $4.2B ZIM acquisition while drone strikes disrupt Black Sea shipping routes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TRADE: SECTION 301 INVESTIGATION",
+            "heading": "SHIPPING: $4.2B HAPAG ZIM BID",
             "paragraphs": [
-                "The Office of the United States Trade Representative launched a formal investigation under Section 301 targeting 14 foreign trading partners over alleged industrial excess capacity. The administrative proceeding proposes punitive tariffs reaching up to 35% on targeted manufacturing sectors to address persistent trade imbalances. Importers face immediate procedural deadlines to submit formal comments before final determinations take effect.",
-                "Enterprise supply chain planners must conduct thorough vulnerability assessments across affected tariff categories and alternative sourcing regions. A duty increase of 35% would severely undermine margins for high-volume consumer goods and industrial components reliant on cross-border supply networks. Organizations should prepare alternate bonded logistics strategies and explore tariff classification reviews to mitigate potential financial exposure."
+                "Hapag-Lloyd enhanced its $4.2B acquisition bid for ZIM Integrated Shipping Services by securing official German federal government guarantees. The revised transaction structure commits to expanding the Israeli operating fleet and injects substantial capital to overcome domestic regulatory opposition. The combined maritime entity would significantly expand consolidated liner capacity across transpacific, Atlantic, and Mediterranean shipping loops.",
+                "Enterprise cargo shippers must evaluate alliance slot access and impending carrier market concentration as liner consolidation accelerates. Merging ZIM's specialized asset base into Hapag-Lloyd will alter contract negotiations, spot allocation pricing, and regional vessel deployments. Freight procurement directors should audit existing carrier commitments to mitigate potential route rationalization and reduced competitive bidding leverage."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
+            "nextUpTease": "SECURITY: BLACK SEA DRONE STRIKES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-14T11:00:00Z",
+                "Source: https://splash247.com/hapag-lloyd-sweetens-4-2bn-zim-deal-with-german-state-backing/",
+                "Published: 2026-12-14T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ACQUISITIONS: $5.8B CH ROBINSON RXO DEAL",
+            "heading": "SECURITY: BLACK SEA DRONE STRIKES",
             "paragraphs": [
-                "C.H. Robinson finalized a definitive agreement to acquire freight brokerage competitor RXO in a $5.8B cash-and-stock transaction. The acquisition consolidates substantial domestic freight volumes and substantially expands the combined company's expedited and last-mile logistics infrastructure. The mega-transaction is slated to officially close during the first half of 2027 following regulatory approvals.",
-                "This massive 3PL consolidation alters carrier pricing dynamics across full truckload and specialized freight brokerage markets. Shippers must analyze routing guide performance and contract commitments to prevent over-reliance on a dominant consolidated freight intermediary. Procurement leaders should diversify carrier panels to maintain leverage and control domestic freight expenditure."
+                "Hostile drone attacks struck 3 commercial cargo vessels in the Black Sea, injuring 3 maritime crew members and causing structural damage. The targeted freighters, including the general cargo vessel Mira and container feeder Aurelia, were transiting regional agricultural lanes out of Samsun. Regional port authorities have escalated navigational warning levels as hostilities extend beyond designated conflict zones into commercial transit corridors.",
+                "Marine underwriters are adjusting war risk insurance premiums across Black Sea routing options, adding thousands of dollars per single voyage transit. Shippers moving bulk agricultural products and regional feeder freight must account for steep transit delays and potential vessel abandonment scenarios. Logistics planners should evaluate multimodal rail bypasses through Eastern Europe to safeguard time-sensitive shipments from severe maritime disruption."
             ],
             "imageUrl": "",
-            "nextUpTease": "CANALS: PANAMA TRANSSHIPMENT TENDER",
+            "nextUpTease": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-14T09:30:00Z",
+                "Source: https://maritime-executive.com/article/three-turkish-freighters-hit-by-drone-attacks-in-black-sea",
+                "Published: 2026-12-13T22:44:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "CANALS: PANAMA TRANSSHIPMENT TENDER",
+            "heading": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
             "paragraphs": [
-                "The Panama Canal Authority officially qualified three major ocean liner operators, including APM Terminals, Terminal Investment Limited, and CMA Terminals, to compete for new transshipment concessions. The infrastructure initiative seeks to develop deep-water container facilities to accommodate growing post-panamax vessel traffic across the isthmus. Terminal concessions will grant winning operators long-term operational control over strategic Pacific and Atlantic cargo transfer nodes.",
-                "Securing captive terminal real estate allows major liner alliances to dictate regional transshipment priority and optimize container turnaround times. Cargo owners relying on neutral transshipment hubs must evaluate how carrier-controlled infrastructure could affect transshipment dwell times and feeder availability. Shippers should review maritime service contracts to ensure competitive slot access as alliance-dedicated terminals reshape regional schedules."
+                "Singapore-based Britoil Offshore Services entered a definitive agreement to acquire US vessel operator Seacor Marine in a $502M transaction. The buyout integrates specialized offshore support vessels to build a global operating fleet exceeding 100 commercial workboats. The consolidated operator will expand support operations across Latin America, the Middle East, and West African offshore infrastructure projects.",
+                "Offshore logistics procurement teams must anticipate tightening platform support vessel availability as fleet assets undergo operational repositioning. Carrier consolidation limits spot charter options and strengthens operator pricing power for specialized heavy equipment transfers. Shippers managing maritime project logistics should lock in medium-term charter commitments to insulate operational budgets from escalating daily vessel rates."
             ],
             "imageUrl": "",
-            "nextUpTease": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
+            "nextUpTease": "COMPLIANCE: MARAD CHINESE SHIP BAN",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-11T16:00:00Z",
+                "Source: https://splash247.com/britoil-swoops-for-seacor-marine-in-502m-takeover/",
+                "Published: 2026-12-15T06:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "ALLIANCES: GEMINI PORT HUB OVERHAUL",
+            "heading": "COMPLIANCE: MARAD CHINESE SHIP BAN",
             "paragraphs": [
-                "The Gemini Cooperation announced a comprehensive restructuring of its global port calling network to counteract worsening berth delays and vessel bunching. Carrier executives confirmed that service rotations will be adjusted, leading to dropped calls and reshuffled hub connections across Asian and European trade lanes. The alliance aims to improve sub-optimal schedule reliability metrics that have plagued key maritime trade routes throughout 2026.",
-                "Strategic hub eliminations force cargo owners to navigate longer transit times and rely heavily on secondary feeder operations. Logistics directors must re-engineer lead-time buffers and audit demurrage risk at newly designated alliance hub ports. Companies with strict just-in-time manufacturing schedules should re-evaluate carrier allocations to safeguard inbound production lines from sudden port omission disruptions."
+                "The US Maritime Administration issued a final directive prohibiting commercial vessels constructed or retrofitted in nations under US arms embargoes from enrolling in the federal Tanker Security Program. The regulatory mandate directly excludes Chinese-built tanker tonnage from receiving annual federal fleet stipends. Participating tanker owners face immediate compliance screening requirements to verify shipyard origins and structural overhaul documentation.",
+                "Tanker operators must restructure international flag registrations and asset capital expenditure schedules to preserve access to government defense freight charters. This statutory exclusion bifurcates commercial tanker asset valuations and restricts deployment optionality across transatlantic and transpacific liquid fuel lanes. Energy logistics managers must verify vessel construction pedigree to avoid regulatory non-compliance during federal terminal transfers."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: FMCSA BROKER TRANSPARENCY",
+            "nextUpTease": "PARCEL: 5.9% CARRIER RATE HIKE",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-11T17:15:00Z",
+                "Source: https://maritime-executive.com/article/marad-bans-chinese-built-ships-from-enrolling-in-tanker-security-program",
+                "Published: 2026-12-14T17:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "REGULATION: FMCSA BROKER TRANSPARENCY",
+            "heading": "PARCEL: 5.9% CARRIER RATE HIKE",
             "paragraphs": [
-                "The Federal Motor Carrier Safety Administration published a proposed rulemaking designed to enforce strict transparency requirements on freight brokers. The initiative responds to industry-wide complaints regarding rate opacity and the rampant expansion of double-brokering schemes costing motor carriers millions in unrecovered freight charges. Under the proposed framework, brokers must provide verifiable transactional records and rate disclosures upon carrier request.",
-                "Stricter broker transparency mandates will compress margins for non-asset intermediaries relying on opaque fee structures and transactional spreads. Freight shippers must audit their third-party broker compliance protocols to ensure that carrier vetting standards meet incoming federal transparency thresholds. Shippers and brokers who fail to adapt risk increased exposure to cargo fraud claims and contentious carrier payment disputes."
+                "Supply chain benchmark data reveals that announced 5.9% general rate increases from major parcel carriers will exceed 8% for enterprise shippers after secondary accessorial surcharges. Expanded demand surcharges, residential delivery fees, and dimensional weight adjustments represent an increasing share of overall parcel shipping costs. Major carriers like UPS and FedEx are systematically shifting tariff structures toward high-density B2C network charges.",
+                "Enterprise retail shippers face severe margin erosion across direct-to-consumer distribution channels unless fulfillment footprints are aggressively regionalized. Procurement executives must negotiate contractual surcharge caps and optimize packaging dimensions to mitigate punitive dimensional weight fees. Bypassing national parcel hubs through zone-skipping and regional carrier injection represents the primary strategic hedge against compounding delivery surcharges."
             ],
             "imageUrl": "",
-            "nextUpTease": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
+            "nextUpTease": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-10T18:00:00Z",
+                "Source: https://www.dcvelocity.com/articles/61208-report-shippers-will-pay-more-than-the-59-rate-increase-posted-by-fedex-ups-dhl-and-usps",
+                "Published: 2026-12-14T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "CYBERSECURITY: DHL NETWORK SYSTEM BREACH",
+            "heading": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
             "paragraphs": [
-                "DHL disclosed an unauthorized network security breach after outside threat actors compromised internal logistics information systems. The global integrator initiated defensive network partitioning and containment protocols to protect transactional integrity across customer fulfillment networks. Threat mitigation teams are conducting forensic reviews to establish the scope of potential shipment routing and tracking data exposure.",
-                "Cyberattacks targeting core logistics networks highlight the vulnerability of real-time supply chain tracking systems and critical electronic data interchanges. Shippers must immediately test and deploy auxiliary verification protocols to prevent data interception or unauthorized carrier assignment redirects. Supply chain security officers should evaluate vendor API boundaries to protect sensitive customer manifests and corporate proprietary shipment schedules."
+                "Federal transportation authorities expanded nationwide enforcement sweeps targeting fraudulent commercial driver licensing schools and unlicensed truck operators. Joint law enforcement task forces identified hundreds of drivers operating commercial motor vehicles without legitimate testing credentials, triggering immediate vehicle impoundments. Targeted motor carriers face administrative operating suspensions and intensified road inspections across key freight junctions.",
+                "Shippers and freight brokers face heightened vicarious liability and cargo insurance exposure if contracting non-compliant motor carriers. Heightened roadside enforcement is constraining spot capacity along high-volume regional freight corridors as authorities revoke fraudulent credentials. Supply chain risk officers must mandate rigorous digital driver validation protocols within carrier vetting workflows to prevent costly shipment seizures."
             ],
             "imageUrl": "",
-            "nextUpTease": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+            "nextUpTease": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-11T14:00:00Z",
+                "Source: https://www.ttnews.com/articles/cdl-fraud-enforcement",
+                "Published: 2026-12-14T15:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "BORDER: CBP BIOMETRIC CABOTAGE AUDIT",
+            "heading": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
             "paragraphs": [
-                "U.S. Customs and Border Protection launched an automated biometric exit tracking system at commercial border crossings to enforce federal cabotage regulations. The surveillance program targets unauthorized domestic freight movements executed by foreign carriers and drivers operating beyond their statutory visa permissions. Initial deployment data indicates stricter outbound inspections and mandatory identity checks for cross-border drayage operators.",
-                "Heightened regulatory scrutiny on cross-border motor carriers threatens to tighten driver availability and induce border crossing delays along critical US-Mexico trade corridors. Shippers moving high volumes across southern ports of entry must verify carrier operating authorities and ensure strict compliance with bilateral cabotage laws. Failure to confirm compliant cross-border trucking partners could trigger severe shipment impoundments and costly border transit delays."
+                "Autonomous trucking firm Kodiak Robotics commenced daily driverless linehaul operations carrying commercial freight for IKEA along a 219-mile highway corridor between Dallas and Houston. The commercial rollout marks the carrier's transition from supervised development to fully autonomous operations on public interstate highways. The system operates around the clock to support distribution center inventory balancing without driver hours-of-service constraints.",
+                "Commercial deployment of autonomous heavy trucks validates a scalable solution for chronic long-haul driver shortages and rising overland freight costs. Logistics directors evaluating contract carriage must weigh autonomous equipment reliability and route constraints against legacy driver-based billing models. Incorporating autonomous highway legs enables shippers to improve equipment utilization and compress inter-facility transit cycles."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-09T19:30:00Z",
+                "Source: https://www.freightwaves.com/news/kodiak-launches-first-driverless-highway-service-with-ikea",
+                "Published: 2026-12-14T13:45:00Z",
                 "Status: Audited & True"
             ]
         }
