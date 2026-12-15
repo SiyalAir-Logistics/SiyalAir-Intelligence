@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "$4.2B HAPAG ZIM BID",
+        "hookTitle": "PREMIER ALLIANCE NETWORK",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SHIPPING: $4.2B HAPAG ZIM BID",
-                "teaserTitle": "SECURITY: BLACK SEA DRONE STRIKES",
+                "headline": "SHIPPING: PREMIER ALLIANCE NETWORK",
+                "teaserTitle": "RATES: ASIA-EUROPE FREIGHT SURGE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Hapag-Lloyd has bolstered its four point two billion dollar bid for ZIM by securing official German state guarantees. This public-private backing seeks to satisfy regulatory terms while dramatically expanding the ocean carrier's Mediterranean fleet footprint."
+                "narration_line": "The Premier Alliance has unveiled its new 2027 vessel sharing schedule. This update aims to stabilize routing against global port congestion and capacity shifts."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: BLACK SEA DRONE STRIKES",
-                "teaserTitle": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
+                "headline": "RATES: ASIA-EUROPE FREIGHT SURGE",
+                "teaserTitle": "AIR: DATA CENTER DEMAND SPIKE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Repeated drone strikes have damaged three commercial freighters operating along key Black Sea maritime trade corridors. Commercial vessel operators face severe hull insurance premium escalations and mounting delays across regional agricultural transport routes."
+                "narration_line": "Spot rates for Asia-Europe trade lanes have hit a two year high. Terminal bottlenecks are constraining capacity and driving up costs for global shippers."
             },
             {
                 "slide_index": 3,
-                "headline": "OFFSHORE: $502M SEACOR MARINE BUYOUT",
-                "teaserTitle": "COMPLIANCE: MARAD CHINESE SHIP BAN",
+                "headline": "AIR: DATA CENTER DEMAND SPIKE",
+                "teaserTitle": "OFFSHORE: BRITOIL SEACOR BUYOUT",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Britoil Offshore has finalized a five hundred two million dollar buyout of United States vessel operator Seacor Marine. The mega merger establishes a consolidated international support fleet of more than one hundred vessels across prime offshore sectors."
+                "narration_line": "Air freight demand is spiking as tech companies rush to import server hardware. Rates are surging due to limited capacity during the peak season."
             },
             {
                 "slide_index": 4,
-                "headline": "COMPLIANCE: MARAD CHINESE SHIP BAN",
-                "teaserTitle": "PARCEL: 5.9% CARRIER RATE HIKE",
+                "headline": "OFFSHORE: BRITOIL SEACOR BUYOUT",
+                "teaserTitle": "ECONOMIC: WHOLESALE PRICE SHIFT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Maritime Administration has formally prohibited Chinese built vessels from participating in the federal Tanker Security Program. International fleet operators must immediately reconfigure commercial vessel allocations to maintain lucrative defense department charter eligibility."
+                "narration_line": "Britoil Offshore Services is acquiring Seacor Marine for over five hundred million dollars. This move consolidates the offshore vessel support market significantly."
             },
             {
                 "slide_index": 5,
-                "headline": "PARCEL: 5.9% CARRIER RATE HIKE",
-                "teaserTitle": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
+                "headline": "ECONOMIC: WHOLESALE PRICE SHIFT",
+                "teaserTitle": "SECURITY: TRUCK CARGO THEFT RISK",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Escalating carrier accessorial surcharges will push small parcel shipping rate adjustments well past five point nine percent in twenty twenty-seven. Enterprise shippers must re-evaluate annual contract structures to contain unexpected delivery fee inflation."
+                "narration_line": "Core wholesale prices rose by zero point four percent in November. Inflationary pressure remains embedded in the broader supply chain cost structure."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKING: FEDERAL CDL FRAUD SWEEP",
-                "teaserTitle": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
+                "headline": "SECURITY: TRUCK CARGO THEFT RISK",
+                "teaserTitle": "FLEET: MEXICAN EXPORT GROWTH",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Federal transportation authorities have launched extensive enforcement actions targeting commercial driver licensing fraud and non-compliant motor carriers. Transport companies face aggressive auditing and heightened operational exposure across cross-border freight corridors."
+                "narration_line": "Criminal syndicates are targeting trucks carrying artificial intelligence and crypto hardware. Carriers are now deploying advanced cameras to secure high value shipments."
             },
             {
                 "slide_index": 7,
-                "headline": "AUTONOMOUS: KODIAK IKEA FREIGHT RUN",
+                "headline": "FLEET: MEXICAN EXPORT GROWTH",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Kodiak Robotics has commenced daily autonomous freight operations for IKEA across a two hundred nineteen mile Texas highway route. Supply chain leaders are deploying autonomous linehaul solutions to mitigate persistent driver availability constraints."
+                "narration_line": "Mexican heavy duty truck exports to the US surged nineteen percent in November. This growth helps offset capacity constraints for domestic transport operators."
             },
             {
                 "slide_index": 8,
