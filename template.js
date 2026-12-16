@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "PREMIER ALLIANCE VESSEL",
-        "titleBlue": "NETWORK",
-        "footerSummary": "Global shipping lines adjust 2027 schedules as congestion impacts reliability and capacity, forcing shippers to reassess contract risks."
+        "titleWhite": "TRIMBLE TO SELL TRANSPORT",
+        "titleBlue": "UNITS",
+        "footerSummary": "Trimble agrees to sell its core logistics technology units for more than $2B, triggering a major restructure across enterprise supply chain software."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "SHIPPING: PREMIER ALLIANCE NETWORK",
+            "heading": "TECHNOLOGY: TRIMBLE TRANSPORT SALE",
             "paragraphs": [
-                "The Premier Alliance has unveiled its 2027 vessel sharing network, marking the first major carrier cooperation to release formal schedules amid ongoing global supply chain volatility. The new pro forma routing aims to offset chronic port congestion by phasing in updated transit cycles across major East-West trade corridors.",
-                "Shippers must evaluate these new schedules to anticipate potential disruptions in transpacific and Asia-Europe service reliability. With vessel bunching and schedule delays lingering, logistics planners should diversify carrier portfolios to mitigate the impact of reconfigured port rotations and capacity shifts on their 2027 freight procurement."
+                "Trimble has officially agreed to sell its transportation technology units for more than $2B following unsolicited buyer approaches and a comprehensive strategic review. The transaction marks a massive restructuring within the digital logistics sector as major software portfolios consolidate under private equity and enterprise conglomerates.",
+                "Supply chain technology buyers must re-evaluate their software vendor ecosystems as product roadmaps and platform integrations shift ownership. Procurement leaders should monitor potential service disruptions and licensing changes as the multi-billion-dollar divestment moves toward completion in early 2027."
             ],
             "imageUrl": "",
-            "nextUpTease": "RATES: ASIA-EUROPE FREIGHT SURGE",
+            "nextUpTease": "TRADE: USTR SECTION TARIFFS",
             "tags": [
-                "Source: https://theloadstar.com/premier-alliance-unveils-2027-network-while-gemini-teases-changes/",
+                "Source: https://www.ttnews.com/articles/trimble-to-sell-transport-tech-units-for-more-than-2b",
                 "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "RATES: ASIA-EUROPE FREIGHT SURGE",
+            "heading": "REGULATION: USTR SECTION TARIFFS",
             "paragraphs": [
-                "Spot rates on major ex-Asia lanes have reached a 2-year peak as terminal bottlenecks and vessel bunching constrain available capacity. Carriers are struggling to maintain schedule integrity, with reliability metrics falling into single digits at key European import gateways.",
-                "The combination of faster Suez transits and lingering delays has created erratic vessel arrival patterns, complicating inventory management for global importers. Procurement directors should factor these sustained high-rate environments into their year-end budget forecasts, as spot-market volatility threatens to undermine fixed-contract stability."
+                "The Office of the United States Trade Representative has targeted 14 trading partners under Section 301, proposing aggressive import tariffs of up to 35% to counter structural excess capacity. The sweeping trade enforcement action covers critical manufacturing inputs and finished goods across multiple global export corridors.",
+                "Importers face severe margin compression and immediate supply chain disruption as compliance verification timelines accelerate heading into next year. Logistics directors must audit sourcing exposure across the impacted 14 trading nations and build flexible cost-mitigation strategies into upcoming contract negotiations."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR: DATA CENTER DEMAND SPIKE",
+            "nextUpTease": "M&A: ROBIN RXO ACQUISITION",
             "tags": [
-                "Source: https://theloadstar.com/bottlenecks-fuel-surge-in-freight-rates-across-ex-asia-lanes/",
+                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-us-trading-partners-in-section-301-investigation",
                 "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "AIR: DATA CENTER DEMAND SPIKE",
+            "heading": "M&A: ROBIN RXO ACQUISITION",
             "paragraphs": [
-                "Air freight rates are surging globally, driven by a traditional year-end peak coupled with aggressive US demand for data center semiconductors and server hardware. Transpacific lanes from Taiwan and South Korea are reporting extreme capacity tightness as tech shippers prioritize air-bridge availability.",
-                "High-value hardware importers face significant price escalations and potential cargo roll-overs through December as belly-cargo capacity fails to keep pace with demand. Supply chain managers should secure block-space agreements immediately to bypass the spot-rate premiums expected to persist until the end of the fiscal quarter."
+                "C.H. Robinson has entered into a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction designed to expand combined expedited and last-mile service networks. The landmark merger is slated to close in the first half of 2027, creating an expanded freight brokerage titan with dominant North American scale.",
+                "Shippers and 3PL partners must analyze how this massive consolidation will alter carrier routing options, spot-rate dynamics, and contractual service level agreements. Logistics procurement teams should diversify their transportation partner portfolios to maintain competitive rate structures during the multi-quarter integration period."
             ],
             "imageUrl": "",
-            "nextUpTease": "OFFSHORE: BRITOIL SEACOR BUYOUT",
+            "nextUpTease": "SECURITY: STOLEN CHIPS RECOVERY",
             "tags": [
-                "Source: https://www.joc.com/article/air-freight-rates-spike-peak-season-ai-demand-tighten-capacity_20261215.html",
+                "Source: https://www.logisticsmgmt.com/news/ch-robinson-agrees-to-acquire-rxo-in-5-8-billion-cash-and-stock-deal",
                 "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "OFFSHORE: BRITOIL SEACOR BUYOUT",
+            "heading": "SECURITY: STOLEN CHIPS RECOVERY",
             "paragraphs": [
-                "Singapore-based Britoil Offshore Services has entered a definitive agreement to acquire American vessel operator Seacor Marine, signaling a new wave of consolidation in the maritime support sector. The transaction significantly expands Britoil\u2019s fleet, adding 20 crewboats and 15 platform supply vessels to its global operations.",
-                "Offshore logistics procurement teams must anticipate tightening vessel availability as the merged entity integrates its fleet and optimizes vessel deployments. Shippers managing maritime project operations should re-examine long-term charter commitments to insulate their budgets from the reduced competitive landscape and likely upward pressure on daily support rates."
+                "California law enforcement agencies have successfully recovered more than $200M in stolen NVIDIA microchips and arrested multiple suspects following an extensive cargo crime investigation. The high-value semiconductor heists highlight the extreme vulnerability of tech supply chains as organized crime syndicates increasingly target high-density hardware shipments.",
+                "Cargo insurance underwriters are tightening risk assessment requirements and raising premiums for high-value tech transit corridors across western distribution hubs. Shippers must mandate end-to-end telemetry, armed escort protocols, and vetted driver verification to protect multi-million-dollar inventory movements from organized hijackings."
             ],
             "imageUrl": "",
-            "nextUpTease": "ECONOMIC: WHOLESALE PRICE SHIFT",
+            "nextUpTease": "MARITIME: HAPAG ZIM BID",
             "tags": [
-                "Source: https://maritime-executive.com/article/britoil-offshore-services-agrees-to-buy-seacor-marine",
-                "Published: 2026-12-14T19:13:00Z",
+                "Source: https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+                "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "ECONOMIC: WHOLESALE PRICE SHIFT",
+            "heading": "MARITIME: HAPAG ZIM BID",
             "paragraphs": [
-                "Latest US wholesale price data shows a 0.1% decline in November, though core figures excluding volatile food and energy costs rose by 0.4%. The mixed economic indicator suggests that inflationary pressures remain embedded in the broader supply chain cost structure despite lower energy inputs.",
-                "Logistics leaders should interpret these metrics as a warning that operational service costs\u2014such as labor and warehousing\u2014will continue to face upward pressure despite cooling headline indices. Financial planning teams must adjust budget models to accommodate persistent core-cost growth in regional distribution and last-mile operations."
+                "Hapag-Lloyd has submitted an improved $4.2B acquisition bid for Zim, bolstered by a formal financial guarantee from the German government to secure the cross-border maritime merger. The aggressive takeover maneuver aims to consolidate container shipping market share as global carriers navigate persistent Red Sea diversions and terminal congestion.",
+                "Ocean freight procurement managers must evaluate how a combined Hapag-Zim entity will restructure alliance deployments, vessel string allocations, and slot availability. Shippers should review long-term service contracts to insulate their supply chains from potential capacity rationalization on major trade lanes."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: TRUCK CARGO THEFT RISK",
+            "nextUpTease": "AIR: CARGO WAGE VIOLATION",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november.html",
+                "Source: https://www.freightwaves.com/news/hapag-lloyd-improves-4-2b-zim-bid-with-german-government-guarantee",
                 "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SECURITY: TRUCK CARGO THEFT RISK",
+            "heading": "AIR: CARGO WAGE VIOLATION",
             "paragraphs": [
-                "Sophisticated criminal syndicates are increasingly targeting trucks carrying high-value AI components and crypto-mining hardware, necessitating enhanced load-tracking protocols. Motor carriers are responding by deploying AI-enabled cameras and implementing stricter driver verification standards to thwart these rising theft incidents.",
-                "Cargo insurance premiums for tech-heavy loads are expected to rise as insurers recalibrate their risk models in response to this trend. Shippers must mandate comprehensive, real-time visibility tools within their 3PL contracts to maintain cargo security and avoid significant financial exposure during the final transit leg."
+                "Major air cargo handling agent AGI has agreed to pay a $1.8M settlement following federal investigations into extensive wage theft and severe OSHA safety violations. The penalty underscores mounting regulatory scrutiny over labor practices and warehouse safety standards across vital airport cargo facilities.",
+                "Air freight forwarders and airline operators must conduct rigorous compliance audits of ground handling partners to avoid operational disruptions and secondary liability risks. Supply chain managers should verify that contracted logistics providers maintain strict adherence to labor laws and workplace safety regulations."
             ],
             "imageUrl": "",
-            "nextUpTease": "FLEET: MEXICAN EXPORT GROWTH",
+            "nextUpTease": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
             "tags": [
-                "Source: https://www.ttnews.com/articles/thieves-increasingly-target-trucks-carrying-ai-crypto-gear",
+                "Source: https://www.freightwaves.com/news/air-airline-cargo-agent-agi-to-pay-1-8m-for-wage-violations",
                 "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "FLEET: MEXICAN EXPORT GROWTH",
+            "heading": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
             "paragraphs": [
-                "Heavy-duty truck exports from Mexico to the US increased by 19% in November, reaching 12,330 units compared to 10,367 during the same period last year. Manufacturers are leveraging expanded production capacity in Mexico to meet the robust cross-border equipment demand and replace aging US fleets.",
-                "This increase in cross-border equipment availability provides a potential hedge against domestic US capacity constraints, though it places increased pressure on cross-border logistics infrastructure. Freight brokers and carriers should prepare for higher equipment throughput at major border crossings, factoring in potential customs delays for new chassis and tractor unit deliveries."
+                "Autonomous trucking pioneer Kodiak has successfully launched its first commercial driverless highway service in partnership with retail giant IKEA. The deployment represents a major milestone in scaling Level 4 autonomous freight operations across dedicated commercial transport corridors.",
+                "Fleet operators and supply chain executives must assess the long-term cost-reduction potential and regulatory framework governing driverless linehaul logistics. Integrating autonomous trucking lanes into regional distribution networks will require updated terminal transfer protocols and refined risk management frameworks."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/mexican-heavy-duty-truck-exports-us-continue-rise",
-                "Published: 2026-12-14T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/kodiak-launches-first-driverless-highway-service-with-ikea",
+                "Published: 2026-12-15T00:00:00Z",
                 "Status: Audited & True"
             ]
         }

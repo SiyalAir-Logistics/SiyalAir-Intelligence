@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "PREMIER ALLIANCE NETWORK",
+        "hookTitle": "TRIMBLE TO SELL TRANSPORT UNITS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SHIPPING: PREMIER ALLIANCE NETWORK",
-                "teaserTitle": "RATES: ASIA-EUROPE FREIGHT SURGE",
+                "headline": "TECHNOLOGY: TRIMBLE TRANSPORT SALE",
+                "teaserTitle": "TRADE: USTR SECTION TARIFFS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The Premier Alliance has unveiled its new 2027 vessel sharing schedule. This update aims to stabilize routing against global port congestion and capacity shifts."
+                "narration_line": "Trimble agreed to sell its transportation technology units for over two billion dollars following unsolicited buyer interest. Supply chain software buyers must evaluate vendor roadmaps as platform ownership shifts."
             },
             {
                 "slide_index": 2,
-                "headline": "RATES: ASIA-EUROPE FREIGHT SURGE",
-                "teaserTitle": "AIR: DATA CENTER DEMAND SPIKE",
+                "headline": "REGULATION: USTR SECTION TARIFFS",
+                "teaserTitle": "M&A: ROBIN RXO ACQUISITION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Spot rates for Asia-Europe trade lanes have hit a two year high. Terminal bottlenecks are constraining capacity and driving up costs for global shippers."
+                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three oh one with tariffs up to thirty-five percent. Importers face severe margin compression and accelerated compliance verification timelines."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR: DATA CENTER DEMAND SPIKE",
-                "teaserTitle": "OFFSHORE: BRITOIL SEACOR BUYOUT",
+                "headline": "M&A: ROBIN RXO ACQUISITION",
+                "teaserTitle": "SECURITY: STOLEN CHIPS RECOVERY",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Air freight demand is spiking as tech companies rush to import server hardware. Rates are surging due to limited capacity during the peak season."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash-and-stock deal closing in early twenty twenty-seven. Logistics procurement teams must diversify partner portfolios to maintain competitive rates."
             },
             {
                 "slide_index": 4,
-                "headline": "OFFSHORE: BRITOIL SEACOR BUYOUT",
-                "teaserTitle": "ECONOMIC: WHOLESALE PRICE SHIFT",
+                "headline": "SECURITY: STOLEN CHIPS RECOVERY",
+                "teaserTitle": "MARITIME: HAPAG ZIM BID",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Britoil Offshore Services is acquiring Seacor Marine for over five hundred million dollars. This move consolidates the offshore vessel support market significantly."
+                "narration_line": "California police recovered over two hundred million dollars in stolen NVIDIA chips and arrested multiple suspects. Cargo underwriters are tightening risk requirements for high-value tech transit corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "ECONOMIC: WHOLESALE PRICE SHIFT",
-                "teaserTitle": "SECURITY: TRUCK CARGO THEFT RISK",
+                "headline": "MARITIME: HAPAG ZIM BID",
+                "teaserTitle": "AIR: CARGO WAGE VIOLATION",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Core wholesale prices rose by zero point four percent in November. Inflationary pressure remains embedded in the broader supply chain cost structure."
+                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar bid for Zim backed by government guarantees. Shippers should review long-term contracts to insulate supply chains from capacity changes."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: TRUCK CARGO THEFT RISK",
-                "teaserTitle": "FLEET: MEXICAN EXPORT GROWTH",
+                "headline": "AIR: CARGO WAGE VIOLATION",
+                "teaserTitle": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Criminal syndicates are targeting trucks carrying artificial intelligence and crypto hardware. Carriers are now deploying advanced cameras to secure high value shipments."
+                "narration_line": "Air cargo agent AGI agreed to pay one point eight million dollars for wage theft and OSHA violations. Forwarders must conduct rigorous compliance audits of ground handling partners to avoid disruption."
             },
             {
                 "slide_index": 7,
-                "headline": "FLEET: MEXICAN EXPORT GROWTH",
+                "headline": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Mexican heavy duty truck exports to the US surged nineteen percent in November. This growth helps offset capacity constraints for domestic transport operators."
+                "narration_line": "Kodiak launched its first commercial driverless highway service in partnership with retail giant IKEA. Fleet executives must assess long-term cost reductions and regulatory frameworks for autonomous freight."
             },
             {
                 "slide_index": 8,
