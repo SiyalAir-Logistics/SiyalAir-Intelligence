@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TECHNOLOGY: TRIMBLE TRANSPORT SALE",
-                "teaserTitle": "TRADE: USTR SECTION TARIFFS",
-                "visual_caption": "Trimble agreed to sell its transport tech units for >$2B following unsolicited buyer interest. Supply chain software buyers must evaluate vendor roadmaps as platform ownership shifts."
+                "headline": "MARITIME: GEMINI NETWORK OVERHAUL",
+                "teaserTitle": "COMPLIANCE: CBP BROKER RULE SUIT",
+                "visual_caption": "Maersk and Hapag-Lloyd overhauled their Gemini network to combat port congestion. Global container schedule reliability fell to 22%, driving leaner rotations."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: USTR SECTION TARIFFS",
-                "teaserTitle": "M&A: ROBIN RXO ACQUISITION",
-                "visual_caption": "The USTR targeted 14 trading partners under Section 301 with tariffs up to 35%. Importers face severe margin compression and accelerated compliance verification timelines."
+                "headline": "COMPLIANCE: CBP BROKER RULE SUIT",
+                "teaserTitle": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+                "visual_caption": "Customs brokers filed an emergency court challenge against CBP importer rules. Industry leaders warn the Jan. 5 mandate threatens established broker relationships and port clearance."
             },
             {
                 "slide_index": 3,
-                "headline": "M&A: ROBIN RXO ACQUISITION",
-                "teaserTitle": "SECURITY: STOLEN CHIPS RECOVERY",
-                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock deal closing in H1 2027. Logistics procurement teams must diversify partner portfolios to maintain competitive rates."
+                "headline": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+                "teaserTitle": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+                "visual_caption": "FedEx and Atlas Air agreed to support Vietnam Airlines with expanded air cargo operations. The partnership addresses a 400% surge in US-bound AI hardware airfreight."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: STOLEN CHIPS RECOVERY",
-                "teaserTitle": "MARITIME: HAPAG ZIM BID",
-                "visual_caption": "California police recovered >$200M in stolen NVIDIA chips and arrested multiple suspects. Cargo underwriters are tightening risk requirements for high-value tech transit corridors."
+                "headline": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+                "teaserTitle": "CHIPS: SAMSUNG $133B EXPANSION",
+                "visual_caption": "Sysco completed its $29B acquisition of Restaurant Depot. The deal consolidates cold chain warehousing and wholesale distribution assets across North America."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: HAPAG ZIM BID",
-                "teaserTitle": "AIR: CARGO WAGE VIOLATION",
-                "visual_caption": "Hapag-Lloyd submitted an improved $4.2B bid for Zim backed by government guarantees. Shippers should review long-term contracts to insulate supply chains from capacity changes."
+                "headline": "CHIPS: SAMSUNG $133B EXPANSION",
+                "teaserTitle": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+                "visual_caption": "Samsung expanded its Texas semiconductor capital commitment to $133B. Three new chip fabrication facilities will sharply increase regional heavy-haul freight demand."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR: CARGO WAGE VIOLATION",
-                "teaserTitle": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
-                "visual_caption": "Air cargo agent AGI agreed to pay $1.8M for wage theft and OSHA violations. Forwarders must conduct rigorous compliance audits of ground handling partners to avoid disruption."
+                "headline": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+                "teaserTitle": "SECURITY: $4.2M RAIL THEFT BUST",
+                "visual_caption": "The Chinese port operator for Gwadar Port relocated operations to Karachi due to regional instability. The withdrawal disrupts key logistics links within the $60B CPEC corridor."
             },
             {
                 "slide_index": 7,
-                "headline": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
+                "headline": "SECURITY: $4.2M RAIL THEFT BUST",
                 "teaserTitle": "",
-                "visual_caption": "Kodiak launched its first commercial driverless highway service in partnership with IKEA. Fleet executives must assess long-term cost reductions and regulatory frameworks for autonomous freight."
+                "visual_caption": "Law enforcement recovered $4.2M in stolen rail cargo tied to organized cartels. Shippers are upgrading intermodal tracking to curb high-value rail yard losses."
             },
             {
                 "slide_index": 8,

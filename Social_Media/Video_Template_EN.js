@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "TRIMBLE TO SELL TRANSPORT UNITS",
+        "hookTitle": "GEMINI NETWORK OVERHAUL SHAKES OCEAN FREIGHT",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TECHNOLOGY: TRIMBLE TRANSPORT SALE",
-                "teaserTitle": "TRADE: USTR SECTION TARIFFS",
+                "headline": "MARITIME: GEMINI NETWORK OVERHAUL",
+                "teaserTitle": "COMPLIANCE: CBP BROKER RULE SUIT",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Trimble agreed to sell its transportation technology units for over two billion dollars following unsolicited buyer interest. Supply chain software buyers must evaluate vendor roadmaps as platform ownership shifts."
+                "narration_line": "Maersk and Hapag-Lloyd have overhauled their shared Gemini network to combat port congestion. This operational shakeup comes as global container schedule reliability fell to twenty-two percent."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: USTR SECTION TARIFFS",
-                "teaserTitle": "M&A: ROBIN RXO ACQUISITION",
+                "headline": "COMPLIANCE: CBP BROKER RULE SUIT",
+                "teaserTitle": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three oh one with tariffs up to thirty-five percent. Importers face severe margin compression and accelerated compliance verification timelines."
+                "narration_line": "Customs brokers filed an emergency court challenge against impending federal importer rules. Industry leaders warn that the January mandate threatens established broker relationships and normal clearance speeds."
             },
             {
                 "slide_index": 3,
-                "headline": "M&A: ROBIN RXO ACQUISITION",
-                "teaserTitle": "SECURITY: STOLEN CHIPS RECOVERY",
+                "headline": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+                "teaserTitle": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash-and-stock deal closing in early twenty twenty-seven. Logistics procurement teams must diversify partner portfolios to maintain competitive rates."
+                "narration_line": "FedEx and Atlas Air agreed to support Vietnam Airlines with expanded air cargo operations. The strategic partnership addresses a fourfold surge in airfreight exports bound for the United States."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: STOLEN CHIPS RECOVERY",
-                "teaserTitle": "MARITIME: HAPAG ZIM BID",
+                "headline": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+                "teaserTitle": "CHIPS: SAMSUNG $133B EXPANSION",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "California police recovered over two hundred million dollars in stolen NVIDIA chips and arrested multiple suspects. Cargo underwriters are tightening risk requirements for high-value tech transit corridors."
+                "narration_line": "Sysco officially completed its twenty-nine billion dollar acquisition of Restaurant Depot. The massive transaction consolidates North American wholesale cold chain facilities and urban distribution hubs."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: HAPAG ZIM BID",
-                "teaserTitle": "AIR: CARGO WAGE VIOLATION",
+                "headline": "CHIPS: SAMSUNG $133B EXPANSION",
+                "teaserTitle": "PORTS: GWADAR OPERATOR WITHDRAWAL",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar bid for Zim backed by government guarantees. Shippers should review long-term contracts to insulate supply chains from capacity changes."
+                "narration_line": "Samsung expanded its Texas semiconductor manufacturing investment to one hundred thirty-three billion dollars. The construction of three additional fabrication facilities will trigger significant demand for heavy-haul transport."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR: CARGO WAGE VIOLATION",
-                "teaserTitle": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
+                "headline": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+                "teaserTitle": "SECURITY: $4.2M RAIL THEFT BUST",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Air cargo agent AGI agreed to pay one point eight million dollars for wage theft and OSHA violations. Forwarders must conduct rigorous compliance audits of ground handling partners to avoid disruption."
+                "narration_line": "The Chinese port operator running Pakistan's deepwater Gwadar Port has relocated operations away from the region. The move introduces major operational friction for the sixty billion dollar economic corridor."
             },
             {
                 "slide_index": 7,
-                "headline": "TECHNOLOGY: KODIAK DRIVERLESS RUN",
+                "headline": "SECURITY: $4.2M RAIL THEFT BUST",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Kodiak launched its first commercial driverless highway service in partnership with retail giant IKEA. Fleet executives must assess long-term cost reductions and regulatory frameworks for autonomous freight."
+                "narration_line": "Law enforcement recovered four point two million dollars in stolen rail freight tied to organized theft cartels. Intermodal shippers are tightening inland transit verification to protect cargo across container yards."
             },
             {
                 "slide_index": 8,
