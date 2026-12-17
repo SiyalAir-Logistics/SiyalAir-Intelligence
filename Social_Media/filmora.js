@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: GEMINI NETWORK OVERHAUL",
-                "teaserTitle": "COMPLIANCE: CBP BROKER RULE SUIT",
-                "visual_caption": "Maersk and Hapag-Lloyd overhauled their Gemini network to combat port congestion. Global container schedule reliability fell to 22%, driving leaner rotations."
+                "headline": "USTR: SECTION 301 TARIFFS",
+                "teaserTitle": "ACQUISITION: CH ROBINSON RXO",
+                "visual_caption": "The USTR targeted 14 trading partners under Section 301. Importers face up to 35% tariffs, requiring immediate sourcing redesigns."
             },
             {
                 "slide_index": 2,
-                "headline": "COMPLIANCE: CBP BROKER RULE SUIT",
-                "teaserTitle": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
-                "visual_caption": "Customs brokers filed an emergency court challenge against CBP importer rules. Industry leaders warn the Jan. 5 mandate threatens established broker relationships and port clearance."
+                "headline": "ACQUISITION: CH ROBINSON RXO",
+                "teaserTitle": "MARITIME: HAPAG LLOYD ZIM",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B deal. The merger expands last-mile networks and requires carrier redundancy audits."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
-                "teaserTitle": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
-                "visual_caption": "FedEx and Atlas Air agreed to support Vietnam Airlines with expanded air cargo operations. The partnership addresses a 400% surge in US-bound AI hardware airfreight."
+                "headline": "MARITIME: HAPAG LLOYD ZIM",
+                "teaserTitle": "SECURITY: $200M CHIP HEIST",
+                "visual_caption": "Hapag-Lloyd submitted a $4.2B acquisition bid for Zim. Ocean freight managers must diversify vessel allocations to mitigate risk."
             },
             {
                 "slide_index": 4,
-                "headline": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
-                "teaserTitle": "CHIPS: SAMSUNG $133B EXPANSION",
-                "visual_caption": "Sysco completed its $29B acquisition of Restaurant Depot. The deal consolidates cold chain warehousing and wholesale distribution assets across North America."
+                "headline": "SECURITY: $200M CHIP HEIST",
+                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
+                "visual_caption": "California police recovered $200M in stolen NVIDIA chips. Tech shippers must mandate enhanced GPS monitoring for sensitive freight."
             },
             {
                 "slide_index": 5,
-                "headline": "CHIPS: SAMSUNG $133B EXPANSION",
-                "teaserTitle": "PORTS: GWADAR OPERATOR WITHDRAWAL",
-                "visual_caption": "Samsung expanded its Texas semiconductor capital commitment to $133B. Three new chip fabrication facilities will sharply increase regional heavy-haul freight demand."
+                "headline": "REGULATION: BROKER TRANSPARENCY",
+                "teaserTitle": "TECHNOLOGY: TRIMBLE TECH SALE",
+                "visual_caption": "Regulators face pushback over proposed broker transparency rules. Logistics providers must review third-party contract clauses."
             },
             {
                 "slide_index": 6,
-                "headline": "PORTS: GWADAR OPERATOR WITHDRAWAL",
-                "teaserTitle": "SECURITY: $4.2M RAIL THEFT BUST",
-                "visual_caption": "The Chinese port operator for Gwadar Port relocated operations to Karachi due to regional instability. The withdrawal disrupts key logistics links within the $60B CPEC corridor."
+                "headline": "TECHNOLOGY: TRIMBLE TECH SALE",
+                "teaserTitle": "AIR CARGO: FEDEX VIETNAM EXPANSION",
+                "visual_caption": "Trimble is selling its transport tech units for over $2.2B. Fleet operators should evaluate software roadmap updates immediately."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: $4.2M RAIL THEFT BUST",
+                "headline": "AIR CARGO: FEDEX VIETNAM EXPANSION",
                 "teaserTitle": "",
-                "visual_caption": "Law enforcement recovered $4.2M in stolen rail cargo tied to organized cartels. Shippers are upgrading intermodal tracking to curb high-value rail yard losses."
+                "visual_caption": "FedEx and Atlas Air partnered with Vietnam Airlines for air freight. Shippers must secure long-term cargo allocations to bypass limits."
             },
             {
                 "slide_index": 8,

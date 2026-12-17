@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "GEMINI NETWORK",
-        "titleBlue": "OVERHAUL",
-        "footerSummary": "Maersk and Hapag-Lloyd slash direct port calls as schedule reliability sinks to 22%, forcing cargo owners to reconfigure 2027 booking strategies."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS WITH SECTION",
+        "titleBlue": "301",
+        "footerSummary": "USTR proposes up to 35% tariffs across 14 trading partners, threatening global supply chain margins and forcing immediate sourcing reviews."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: GEMINI NETWORK OVERHAUL",
+            "heading": "USTR: SECTION 301 TARIFFS",
             "paragraphs": [
-                "Maersk and Hapag-Lloyd have officially overhauled their East-West Gemini Cooperation network, cutting major European direct port calls to counter chronic hub congestion. The structural recalibration arrives as global container vessel schedule reliability plummeted to 22%, marking its lowest operational performance tier since June 2022.",
-                "Ocean freight buyers face concentrated feeder transshipment bottlenecks and extended lead times across secondary discharge terminals heading into Q1. Supply chain leaders must audit carrier routing configurations and build protective dwell-time buffers into direct Asia-to-Europe service agreements."
+                "The Office of the United States Trade Representative has formally targeted 14 international trading partners under Section 301 of the Trade Act of 1974. The sweeping investigation focuses heavily on structural excess capacity and aggressive trade policies that distort global pricing benchmarks.",
+                "Enterprise importers face potential new tariff rates of up to 35% on critical industrial imports heading into the new operating year. Procurement leaders must urgently evaluate supply chain exposure and redesign sourcing frameworks to mitigate impending landed cost inflation."
             ],
             "imageUrl": "",
-            "nextUpTease": "COMPLIANCE: CBP BROKER RULE SUIT",
+            "nextUpTease": "ACQUISITION: CH ROBINSON RXO",
             "tags": [
-                "Source: https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/",
-                "Published: 2026-12-16T08:30:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-16T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "COMPLIANCE: CBP BROKER RULE SUIT",
+            "heading": "ACQUISITION: CH ROBINSON RXO",
             "paragraphs": [
-                "The National Customs Brokers and Forwarders Association has filed for an emergency court injunction against U.S. Customs and Border Protection over pending importer regulations set for January 5 enforcement. The legal challenge warns that the mandate fundamentally compromises traditional broker-importer contracts and threatens severe procedural clearance gridlock.",
-                "Enterprise importers face immediate administrative vulnerability and potential customs entry suspensions if the regulatory transition proceeds without operational relief. Cross-border compliance teams must review power-of-attorney protocols and verify direct filing readiness before the impending January deadline."
+                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. The high-stakes combination aggressively expands the combined entity's last-mile delivery footprint and specialized expedited freight network.",
+                "Shippers utilizing third-party logistics partners must anticipate significant market consolidation and potential shifts in contract rate structures. Logistics executives should proactively review carrier redundancy and service level agreements to protect operational performance margins."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+            "nextUpTease": "ACQUISITION: HAPAG LLOYD ZIM",
             "tags": [
-                "Source: https://www.joc.com/article/us-customs-brokers-warn-of-losses-as-group-challenges-cbp-importer-rule-20261216.html",
-                "Published: 2026-12-16T10:15:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-16T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+            "heading": "MARITIME: HAPAG LLOYD ZIM",
             "paragraphs": [
-                "FedEx and Atlas Air have entered formal agreements to build out Vietnam Airlines' dedicated freight network as Trans-Pacific high-tech exports surge. The strategic capacity expansion follows an unprecedented 400% annual spike in Vietnam-origin artificial intelligence hardware airborne shipments bound for the United States.",
-                "High-tech shippers must secure dedicated space allocations early to insulate electronics supply chains from impending lift constraints and volatile air spot rates. Cargo procurement teams should evaluate blended charter programs across Southeast Asian manufacturing hubs to maintain schedule predictability."
+                "Hapag-Lloyd has submitted a revised and enhanced acquisition bid for Zim in a determined push to finalize a $4.2B buyout deal. The strategic maneuver underscores carrier efforts to build massive global scale and secure dominant market share alongside fast-growing container shipping competitors.",
+                "Ocean freight procurement managers must monitor alliance stability and potential service loop realignments across major global trade lanes. Cargo owners should diversify vessel carrier allocations to insulate international supply chains from post-merger integration disruptions."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+            "nextUpTease": "SECURITY: $200M CHIP HEIST",
             "tags": [
-                "Source: https://theloadstar.com/us-cargo-giants-eye-vietnams-booming-ai-exports-as-local-airlines-play-catch-up/",
-                "Published: 2026-12-16T09:45:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-16T10:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+            "heading": "SECURITY: $200M CHIP HEIST",
             "paragraphs": [
-                "Foodservice distribution giant Sysco has formally closed its $29B acquisition of Restaurant Depot, establishing an unprecedented wholesale logistics network across North America. The multi-billion-dollar combination secures massive commercial cold chain assets, specialized reefer fleets, and key metropolitan cash-and-carry fulfillment terminals.",
-                "Cold chain suppliers face substantial operational consolidation and heightened pricing leverage from the combined wholesale entity across primary freight corridors. Procurement executives must reassess regional distribution agreements to protect wholesale product margins and avoid vendor concentration risks."
+                "Law enforcement authorities in Southern California have successfully recovered an estimated $200M in stolen NVIDIA computing chips following a high-speed tractor-trailer pursuit. The unprecedented cargo recovery exposes severe security vulnerabilities targeting high-value technology freight moving through regional transport corridors.",
+                "Technology shippers and logistics providers must immediately upgrade transit tracking protocols and mandate armed or GPS-monitored escort services for sensitive microchip shipments. Supply chain risk officers should audit regional transport security compliance to deter multi-million-dollar cargo thefts."
             ],
             "imageUrl": "",
-            "nextUpTease": "CHIPS: SAMSUNG $133B EXPANSION",
+            "nextUpTease": "REGULATION: BROKER TRANSPARENCY",
             "tags": [
-                "Source: https://www.ttnews.com/articles/sysco-closes-29b-restaurant-depot-acquisition",
+                "Source: https://www.ttnews.com",
                 "Published: 2026-12-16T11:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "CHIPS: SAMSUNG $133B EXPANSION",
+            "heading": "REGULATION: BROKER TRANSPARENCY",
             "paragraphs": [
-                "Samsung Electronics has expanded its domestic semiconductor manufacturing capital commitment to $133B, confirming construction on three additional fabrication facilities in Texas. The mega-scale industrial development reshapes regional freight demand, requiring immense logistical support for ultra-clean industrial inputs and specialized tooling transport.",
-                "Industrial logistics directors must prepare for tightening heavy-haul specialized flatbed capacity and escalating transport rates across the Gulf Coast industrial corridor. Supply chain teams supporting advanced technology manufacturing must secure forward carrier contracts to lock in high-precision freight assets."
+                "Federal motor carrier regulators are facing intense pushback from freight intermediaries regarding a proposed rule designed to mandate strict broker transparency. Freight brokers argue that the current regulatory text is overly expansive, misdirected, and structurally burdensome for independent logistics providers.",
+                "Intermediaries and enterprise shippers must prepare for increased administrative oversight and potential shifts in how transactional brokerage margins are reported. Compliance teams should review third-party contract transparency clauses ahead of upcoming federal enforcement rulings."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+            "nextUpTease": "AUTOMATION: TRIMBLE TECH SALE",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/16/samsung-ups-texas-investment-to-133-billion-three-more-chip-fabs.html",
-                "Published: 2026-12-16T07:20:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-16T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+            "heading": "TECHNOLOGY: TRIMBLE TECH SALE",
             "paragraphs": [
-                "The Chinese port operating consortium managing Pakistan's strategic deepwater Gwadar Port has relocated its administrative operations to Karachi due to escalating regional security concerns. The withdrawal creates severe friction for the $60B China-Pakistan Economic Corridor, stalling intermodal container transfer targets connecting the Arabian Sea to inland industrial zones.",
-                "Global trade planners must re-evaluate alternative overland Eurasian transit paths and maritime routes linking Central Asian trade flows to global ocean carriers. Shippers navigating western Indian Ocean hubs should account for redirected cargo flows and adjust regional marine transit contingencies accordingly."
+                "Trimble has finalized an agreement to divest its core transportation technology business units to private buyers in a transaction valued at over $2.2B. The strategic sell-off highlights ongoing portfolio optimization among enterprise software providers catering to the commercial trucking and logistics sectors.",
+                "Fleet operators utilizing Trimble technology platforms must evaluate potential product roadmap changes, software support updates, and vendor integration milestones. Transportation IT directors should engage account representatives to ensure seamless data continuity during the ownership transition."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: $4.2M RAIL THEFT BUST",
+            "nextUpTease": "AIR CARGO: FEDEX VIETNAM EXPANSION",
             "tags": [
-                "Source: https://maritime-executive.com/article/chinese-operator-has-withdrawn-from-gwadar-port-due-to-insurgency",
-                "Published: 2026-12-15T22:33:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-16T12:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SECURITY: $4.2M RAIL THEFT BUST",
+            "heading": "AIR CARGO: FEDEX VIETNAM EXPANSION",
             "paragraphs": [
-                "Law enforcement authorities have dismantled a transnational cargo theft ring, recovering $4.2M in stolen rail freight and arresting four individuals tied to organized cartels. The intermodal network targeted high-value consumer goods transiting intermodal rail yards, exposing systemic security lapses across regional rail transfer hubs.",
-                "Intermodal shippers must implement strict secondary security protocols and real-time container tracking to insulate high-value freight from coordinated rail yard targeting. Logistics risk managers should mandate vetted rail yard staging procedures and review inland marine cargo liability policies."
+                "FedEx and Atlas Air have established formal operational partnerships with Vietnam Airlines to scale dedicated air cargo capacity across Trans-Pacific routes. The infrastructure push comes as artificial intelligence hardware exports originating from Vietnam surge by over 400% year-over-year.",
+                "High-tech electronics manufacturers must secure long-term air freight allocations early to bypass regional lift constraints and volatile spot market rates. Logistics planners should incorporate multi-carrier air charters to maintain reliable delivery schedules into North American markets."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
-                "Published: 2026-12-16T12:00:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-16T12:30:00Z",
                 "Status: Audited & True"
             ]
         }

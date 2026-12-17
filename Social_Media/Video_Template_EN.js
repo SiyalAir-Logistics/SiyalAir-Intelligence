@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "GEMINI NETWORK OVERHAUL SHAKES OCEAN FREIGHT",
+        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS WITH SECTION THREE HUNDRED AND ONE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: GEMINI NETWORK OVERHAUL",
-                "teaserTitle": "COMPLIANCE: CBP BROKER RULE SUIT",
+                "headline": "USTR: SECTION 301 TARIFFS",
+                "teaserTitle": "ACQUISITION: CH ROBINSON RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Maersk and Hapag-Lloyd have overhauled their shared Gemini network to combat port congestion. This operational shakeup comes as global container schedule reliability fell to twenty-two percent."
+                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three hundred and one investigations. Importers face potential thirty-five percent tariffs, requiring immediate supply chain sourcing redesigns."
             },
             {
                 "slide_index": 2,
-                "headline": "COMPLIANCE: CBP BROKER RULE SUIT",
-                "teaserTitle": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
+                "headline": "ACQUISITION: CH ROBINSON RXO",
+                "teaserTitle": "MARITIME: HAPAG LLOYD ZIM",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Customs brokers filed an emergency court challenge against impending federal importer rules. Industry leaders warn that the January mandate threatens established broker relationships and normal clearance speeds."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock transaction. The deal expands last-mile networks, forcing shippers to audit carrier redundancy."
             },
             {
                 "slide_index": 3,
-                "headline": "AIR CARGO: VIETNAM TRANS-PACIFIC EXPANSION",
-                "teaserTitle": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
+                "headline": "MARITIME: HAPAG LLOYD ZIM",
+                "teaserTitle": "SECURITY: $200M CHIP HEIST",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "FedEx and Atlas Air agreed to support Vietnam Airlines with expanded air cargo operations. The strategic partnership addresses a fourfold surge in airfreight exports bound for the United States."
+                "narration_line": "Hapag-Lloyd submitted a revised four point two billion dollar acquisition bid for Zim. Ocean freight managers must diversify vessel allocations to mitigate alliance integration risks."
             },
             {
                 "slide_index": 4,
-                "headline": "ACQUISITIONS: SYSCO CLOSES RESTAURANT DEPOT",
-                "teaserTitle": "CHIPS: SAMSUNG $133B EXPANSION",
+                "headline": "SECURITY: $200M CHIP HEIST",
+                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Sysco officially completed its twenty-nine billion dollar acquisition of Restaurant Depot. The massive transaction consolidates North American wholesale cold chain facilities and urban distribution hubs."
+                "narration_line": "California law enforcement recovered two hundred million dollars in stolen NVIDIA computing chips. Technology shippers must mandate enhanced GPS monitoring for sensitive microchip freight."
             },
             {
                 "slide_index": 5,
-                "headline": "CHIPS: SAMSUNG $133B EXPANSION",
-                "teaserTitle": "PORTS: GWADAR OPERATOR WITHDRAWAL",
+                "headline": "REGULATION: BROKER TRANSPARENCY",
+                "teaserTitle": "TECHNOLOGY: TRIMBLE TECH SALE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Samsung expanded its Texas semiconductor manufacturing investment to one hundred thirty-three billion dollars. The construction of three additional fabrication facilities will trigger significant demand for heavy-haul transport."
+                "narration_line": "Motor carrier regulators face heavy pushback over proposed broker transparency mandates. Logistics providers must review third-party contract clauses ahead of upcoming enforcement."
             },
             {
                 "slide_index": 6,
-                "headline": "PORTS: GWADAR OPERATOR WITHDRAWAL",
-                "teaserTitle": "SECURITY: $4.2M RAIL THEFT BUST",
+                "headline": "TECHNOLOGY: TRIMBLE TECH SALE",
+                "teaserTitle": "AIR CARGO: FEDEX VIETNAM EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The Chinese port operator running Pakistan's deepwater Gwadar Port has relocated operations away from the region. The move introduces major operational friction for the sixty billion dollar economic corridor."
+                "narration_line": "Trimble agreed to sell its transportation technology business units for over two billion dollars. Fleet operators should evaluate software roadmap updates during ownership transitions."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: $4.2M RAIL THEFT BUST",
+                "headline": "AIR CARGO: FEDEX VIETNAM EXPANSION",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Law enforcement recovered four point two million dollars in stolen rail freight tied to organized theft cartels. Intermodal shippers are tightening inland transit verification to protect cargo across container yards."
+                "narration_line": "FedEx and Atlas Air partnered with Vietnam Airlines to scale Trans-Pacific air freight. Shippers must secure long-term cargo allocations to bypass regional capacity constraints."
             },
             {
                 "slide_index": 8,
