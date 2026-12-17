@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS WITH TARIFFS",
+        "hookTitle": "HAPAG-LLOYD BIDS $4.2B FOR ZIM",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: TARIFFS",
-                "teaserTitle": "ROBINSON ACQUIRES RXO",
+                "headline": "ACQUISITION: HAPAG-LLOYD $4.2B ZIM BID",
+                "teaserTitle": "$1B PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative targeted fourteen international trading partners with proposed tariffs reaching thirty-five percent. Importers must restructure their sourcing strategies immediately to mitigate severe duty exposure."
+                "narration_line": "Hapag-Lloyd has submitted a four point two billion dollar bid to acquire ocean carrier Zim. The consolidation aims to scale transpacific vessel capacity while reducing spot pricing competition."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: ROBINSON RXO DEAL",
-                "teaserTitle": "MARITIME: CONTAINER SURGE",
+                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
+                "teaserTitle": "MSC ENDS DIRECT ROUTING",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock transaction. The mega merger expands last mile delivery services ahead of deal closure in early twenty twenty seven."
+                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion for Pier three hundred. The project will expand container throughput by thirty percent by twenty thirty."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: CONTAINER SURGE",
-                "teaserTitle": "LEGAL: TQL VERDICT DISPUTE",
+                "headline": "TRANSATLANTIC: MSC ENDS DIRECT ROUTING",
+                "teaserTitle": "FORTO FILES FOR BANKRUPTCY",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "U.S. container imports surged ten point three percent year over year to reach two point four million TEUs in November. West Coast ports face severe railcar shortages and terminal congestion exceeding pandemic levels."
+                "narration_line": "MSC has terminated all direct United Kingdom to United States transatlantic container services. Shippers now face routing delays of up to seven days through European feeder ports."
             },
             {
                 "slide_index": 4,
-                "headline": "LEGAL: TQL VERDICT DISPUTE",
-                "teaserTitle": "BUSINESS: UPS FLEET EXPANSION",
+                "headline": "INSOLVENCY: FORTO FILES FOR BANKRUPTCY",
+                "teaserTitle": "UNIUNI SUSPENDS US OPERATIONS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Total Quality Logistics formally disputed a three hundred ninety-six million dollar nuclear verdict in a fatal crash lawsuit. The ruling intensifies widespread anxiety across freight brokerages regarding third-party liability."
+                "narration_line": "Digital freight forwarder Forto has filed for insolvency after burning through operational capital. Importers face immediate container release delays and carrier liens across European trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "BUSINESS: UPS FLEET EXPANSION",
-                "teaserTitle": "OFFSHORE: DAMEN SUES GERMANY",
+                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+                "teaserTitle": "FMCSA REVOKES 10 ELDS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "UPS announced a major fleet investment agreement to purchase twenty Boeing seven seventy-seven freighter aircraft. This acquisition significantly expands dedicated long-haul capacity across global air freight networks."
+                "narration_line": "Parcel carrier UniUni has suspended merchant pickups across the United States due to sorting hub backlogs. Retailers are diverting peak holiday shipments to legacy carriers at premium costs."
             },
             {
                 "slide_index": 6,
-                "headline": "OFFSHORE: DAMEN SUES GERMANY",
-                "teaserTitle": "COMPLIANCE: CHINA VEHICLE BAN",
+                "headline": "COMPLIANCE: FMCSA REVOKES 10 ELDS",
+                "teaserTitle": "$200M NVIDIA CHIP HEIST",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Dutch shipbuilder Damen filed a two point five billion dollar lawsuit against the German government over a canceled frigate contract. The legal action seeks compensation for unpaid suppliers impacted by the project suspension."
+                "narration_line": "Federal regulators have removed ten electronic logging devices from the official registry for technical non-compliance. Motor carriers have sixty days to replace the hardware or face roadside shutdowns."
             },
             {
                 "slide_index": 7,
-                "headline": "COMPLIANCE: CHINA VEHICLE BAN",
+                "headline": "CARGO THEFT: $200M NVIDIA CHIP HEIST",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Congress passed comprehensive legislation banning connected vehicles containing Chinese hardware and software from domestic markets. Automotive suppliers must audit electronic components to prevent severe supply chain disruptions."
+                "narration_line": "California police intercepted a stolen tractor-trailer, recovering two hundred million dollars in advanced Nvidia computing chips. The heist highlights mounting security vulnerabilities across domestic semiconductor supply chains."
             },
             {
                 "slide_index": 8,
