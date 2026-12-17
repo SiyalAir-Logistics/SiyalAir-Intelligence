@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: SAUDI TANKER SINKING",
-                "teaserTitle": "PARCEL: UNIUNI PICKUP HALT",
-                "visual_caption": "A Saudi-linked tanker has been sunk off Djibouti, leaving 4 seafarers missing in the Red Sea. Shippers must prepare for immediate spikes in war-risk insurance and vessel surcharges."
+                "headline": "MARITIME: MSC TRANSATLANTIC EXIT",
+                "teaserTitle": "CARGO: $200M CHIP SEIZURE",
+                "visual_caption": "MSC is ending direct UK-US container routes. This shift forces shippers into complex transshipment models, impacting 2027 delivery schedules."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UNIUNI PICKUP HALT",
-                "teaserTitle": "ALLIANCE: GEMINI PORT REDUCTION",
-                "visual_caption": "Delivery firm UniUni has halted U.S. parcel pickups due to a critical driver shortage before Christmas. Retailers must pivot to national carriers at significant peak-season premiums."
+                "headline": "SECURITY: $200M CHIP SEIZURE",
+                "teaserTitle": "GOVERNMENT: NDAA FUNDING STALL",
+                "visual_caption": "Police recovered $200M in stolen NVIDIA chips from a hijacked truck. High-value cargo theft losses are now exceeding $10M per incident."
             },
             {
                 "slide_index": 3,
-                "headline": "ALLIANCE: GEMINI PORT REDUCTION",
-                "teaserTitle": "ACQUISITION: $29B SYSCO DEAL",
-                "visual_caption": "The Gemini alliance is cutting European port calls to reach a 90% reliability target. This shift toward hub-and-spoke models will likely increase handling costs for importers."
+                "headline": "GOVERNMENT: NDAA FUNDING STALL",
+                "teaserTitle": "TRADE: TARIFF REFUND DISPUTE",
+                "visual_caption": "The House struggles to pass the $1.15T defense bill. This delay threatens $60B in Navy shipbuilding and vital maritime capacity projects."
             },
             {
                 "slide_index": 4,
-                "headline": "ACQUISITION: $29B SYSCO DEAL",
-                "teaserTitle": "LEGAL: TARIFF REFUND DISPUTE",
-                "visual_caption": "Sysco has closed a $29B acquisition of Restaurant Depot, massively consolidating food logistics. Expect a dominant competitor with unprecedented procurement leverage across the cold-chain."
+                "headline": "LEGAL: TARIFF REFUND DISPUTE",
+                "teaserTitle": "AIR CARGO: CAPACITY SQUEEZE",
+                "visual_caption": "Legal battles over Section 301 tariff refunds remain deadlocked. Importers must document all duty payments to secure potential future cash recoveries."
             },
             {
                 "slide_index": 5,
-                "headline": "LEGAL: TARIFF REFUND DISPUTE",
-                "teaserTitle": "TECHNOLOGY: AI FLEET ACCESS",
-                "visual_caption": "U.S. courts are currently debating the authority to issue refunds for Trump-era Section 301 tariffs. Importers should track these rulings for multi-billion-dollar recovery opportunities."
+                "headline": "AIR CARGO: CAPACITY SQUEEZE",
+                "teaserTitle": "TECHNOLOGY: AI CARGO DATA",
+                "visual_caption": "Air cargo faces a severe capacity crunch in Q1 2027. Forwarders must secure forward-booking agreements now to mitigate peak pricing surges."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: AI FLEET ACCESS",
-                "teaserTitle": "MANUFACTURING: $133B SAMSUNG PLAN",
-                "visual_caption": "The One Net platform is now integrating real-time fleet data with AI assistants for predictive routing. This allows logistics managers to identify failures and bottlenecks through natural language."
+                "headline": "TECHNOLOGY: AI CARGO DATA",
+                "teaserTitle": "OFFSHORE: $68M GAS DEAL",
+                "visual_caption": "New AI tools are slashing customs brokerage time by 90%. Firms adopting these automated compliance platforms are gaining significant margin advantages."
             },
             {
                 "slide_index": 7,
-                "headline": "MANUFACTURING: $133B SAMSUNG PLAN",
+                "headline": "OFFSHORE: $68M GAS DEAL",
                 "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Samsung is investing $133B into U.S. chip operations to stabilize the microchip supply chain. Logistics architects should prepare for a surge in domestic high-tech freight capacity."
+                "visual_caption": "Wood secured a $68M contract for East Irish Sea gas field operations. This ensures continued energy support for vital logistics infrastructure."
             },
             {
                 "slide_index": 8,

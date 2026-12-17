@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SAUDI TANKER",
-        "titleBlue": "SINKING",
-        "footerSummary": "Fresh Red Sea attacks sink a Saudi-linked tanker and leave 4 seafarers missing, driving immediate war-risk insurance premiums higher for all transit lanes."
+        "titleWhite": "MSC EXITS TRANSATLANTIC",
+        "titleBlue": "ROUTE",
+        "footerSummary": "MSC ends direct UK-US box services, forcing shippers to manage increased transshipment complexity and potential transit delays in 2027."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: SAUDI TANKER SINKING",
+            "heading": "MARITIME: MSC TRANSATLANTIC EXIT",
             "paragraphs": [
-                "The Dominica-flagged, 5,581 gt tanker Lilac has been sunk off the coast of Djibouti following a targeted strike in the Red Sea corridor. Search operations are currently underway for 4 missing crew members as maritime security alerts reach critical levels across the Gulf of Aden.",
-                "Cargo owners must anticipate a secondary wave of carrier surcharges and intensified war-risk insurance premiums for all transits involving the Suez Canal. Shippers should immediately evaluate alternative routing via the Cape of Good Hope to avoid catastrophic vessel and inventory loss."
+                "MSC, the world's largest container shipping line, is officially terminating its direct westbound transatlantic container shipping connection between the UK and the United States. This strategic pivot signals a contraction in direct service lanes as carriers increasingly favor hub-and-spoke models.",
+                "Logistics managers must prepare for shifting carrier capacity and potential bottlenecks as volume is forced into transshipment flows. Shippers should audit current transit contracts immediately to assess the impact on scheduled delivery windows and inventory replenishment timelines."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI PICKUP HALT",
+            "nextUpTease": "CARGO: $200M CHIP SEIZURE",
             "tags": [
-                "Source: https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/",
-                "Published: 2026-12-17T09:00:00Z",
+                "Source: https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
+                "Published: 2026-12-17T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PARCEL: UNIUNI PICKUP HALT",
+            "heading": "SECURITY: $200M CHIP SEIZURE",
             "paragraphs": [
-                "Last-mile delivery firm UniUni has officially suspended U.S. parcel pickups just days before the Christmas delivery deadline due to severe driver shortages. This operational pause leaves major e-commerce retailers without a primary fulfillment channel during the year's highest-volume shipping week.",
-                "Retail logistics managers must pivot to national carriers like FedEx or UPS, likely incurring significant peak-season premiums for expedited service. The breakdown highlights the extreme volatility of gig-economy delivery models during critical seasonal demand spikes."
+                "California law enforcement authorities have successfully recovered an estimated $200M in stolen NVIDIA computing chips following a high-stakes pursuit of a stolen tractor-trailer. The incident highlights the escalating risk profile for high-value micro-electronics moving through regional transit corridors.",
+                "Supply chain security teams must enhance driver vetting and cargo tracking protocols to mitigate rising theft losses that now frequently exceed $10M per incident. Risk managers should evaluate high-value lane insurance and mandatory real-time monitoring for all high-tech assets."
             ],
             "imageUrl": "",
-            "nextUpTease": "ALLIANCE: GEMINI PORT REDUCTION",
+            "nextUpTease": "REGULATION: NDAA FUNDING STALL",
             "tags": [
-                "Source: https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
-                "Published: 2026-12-17T08:30:00Z",
+                "Source: https://www.ttnews.com/articles/stolen-truck-leads-police-200-million-nvidia-chips",
+                "Published: 2026-12-16T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "ALLIANCE: GEMINI PORT REDUCTION",
+            "heading": "GOVERNMENT: NDAA FUNDING STALL",
             "paragraphs": [
-                "The Gemini Cooperation, led by Maersk and Hapag-Lloyd, is aggressively trimming European port calls to achieve a 90% schedule reliability target for 2027. This strategy shifts the network toward a hub-and-spoke model, prioritizing high-efficiency transshipment points over direct-to-port loops.",
-                "Importers will face longer transit times and increased handling costs as cargo is funneled through central transshipment hubs. Logistics directors must recalibrate safety stock levels to account for the reduced frequency of direct vessel arrivals at secondary European ports."
+                "The U.S. House of Representatives faces a critical impasse as leadership struggles to secure votes for the $1.15T National Defense Authorization Act before year-end. This stalling threatens a $60B investment in Navy shipbuilding, including a pivotal $1B down payment on Defiant-class battleships.",
+                "Logistics infrastructure planners must account for potential delays in naval modernization and the associated maritime capacity upgrades. If the bill transitions to a new congress, significant budget trimming could force major disruptions to planned defense-logistics capital projects."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: $29B SYSCO DEAL",
+            "nextUpTease": "TRADE: TARIFF REFUND DISPUTE",
             "tags": [
-                "Source: https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/",
-                "Published: 2026-12-16T14:00:00Z",
+                "Source: https://maritime-executive.com/article/congress-may-not-pass-ndaa-before-year-s-end-teeing-up-cuts-next-year",
+                "Published: 2026-12-16T18:06:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "ACQUISITION: $29B SYSCO DEAL",
+            "heading": "LEGAL: TARIFF REFUND DISPUTE",
             "paragraphs": [
-                "Global food distributor Sysco has finalized a massive $29B acquisition of Restaurant Depot, significantly consolidating the wholesale supply chain market. The deal integrates expansive cold-chain infrastructure and cash-and-carry locations into Sysco\u2019s existing enterprise logistics network.",
-                "Logistics providers in the food and beverage sector must prepare for a dominant competitor with unprecedented procurement leverage and scale. Shippers should review contract terms as this consolidation reduces competitive options for temperature-controlled distribution services."
+                "New legal disputes have emerged surrounding the judiciary's authority to mandate refunds for Section 301 tariffs, intensifying uncertainty for enterprise importers. Government attorneys are actively challenging the court's mandate to issue retroactive payouts on previously collected duty payments.",
+                "Compliance officers should maintain precise documentation of tariff payments to safeguard potential balance sheet recoveries. The outcome of these legal battles will serve as a critical catalyst for future cash flow adjustments for importers navigating the 2027 regulatory environment."
             ],
             "imageUrl": "",
-            "nextUpTease": "LEGAL: TARIFF REFUND DISPUTE",
+            "nextUpTease": "AIR CARGO: CAPACITY SQUEEZE",
             "tags": [
-                "Source: https://www.ttnews.com/articles/sysco-restaurant-depot",
-                "Published: 2026-12-16T15:45:00Z",
+                "Source: https://www.ttnews.com/articles/trump-tariff-refunds-spark-disputes-over-court-authority",
+                "Published: 2026-12-16T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "LEGAL: TARIFF REFUND DISPUTE",
+            "heading": "AIR CARGO: CAPACITY SQUEEZE",
             "paragraphs": [
-                "Major legal disputes have emerged regarding the authority of U.S. courts to mandate refunds for Trump-era Section 301 tariffs. Importers are fighting for the return of billions in paid duties, while government attorneys argue that specific court jurisdictions lack the mandate for retroactive payouts.",
-                "Enterprise compliance teams must monitor these rulings closely as they directly impact potential cash-flow recoveries and balance sheet adjustments for 2027. Procurement officers should maintain rigorous documentation of all tariff payments to capitalize on any favorable judicial resolutions."
+                "Air cargo operators are bracing for a severe capacity crunch in early 2027 due to an unprecedented triple holiday overlap. As demand for rapid fulfillment persists, intense competition for limited air-bridge slots is expected to drive spot rate volatility.",
+                "Forwarders must proactively secure forward-booking agreements to avoid the peak-season pricing surges likely to characterize the first quarter. Logistics managers should evaluate hybrid modal strategies to offset the high costs of exclusive air-freight reliance during this compression window."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: AI FLEET ACCESS",
+            "nextUpTease": "TECHNOLOGY: AI CARGO DATA",
             "tags": [
-                "Source: https://www.ttnews.com/articles/tariff-refunds-court-authority",
-                "Published: 2026-12-16T11:30:00Z",
+                "Source: https://theloadstar.com/triple-holiday-overlap-may-spark-new-year-air-cargo-capacity-squeeze/",
+                "Published: 2026-12-17T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TECHNOLOGY: AI FLEET ACCESS",
+            "heading": "TECHNOLOGY: AI CARGO DATA",
             "paragraphs": [
-                "The One Net platform has successfully integrated real-time fleet data with autonomous AI assistants to provide predictive maintenance and routing insights. This deployment enables logistics managers to interface with global fleet metrics using natural language queries for the first time.",
-                "Fleet operators can now identify potential mechanical failures and congestion bottlenecks before they disrupt the supply chain. Shippers utilizing tech-forward carriers will see improved on-time performance and reduced operational friction through these AI-enhanced visibility tools."
+                "Logistics tech providers are increasingly deploying purpose-built AI to automate customs brokerage, reducing processing times from minutes to mere seconds. This shift utilizes official trade databases to ensure compliance while streamlining complex line-item resolution for enterprise shippers.",
+                "Companies that fail to integrate AI-driven brokerage solutions risk falling behind competitors in speed-to-market and operational cost efficiency. Supply chain leaders should transition from legacy manual processes to automated compliance platforms to secure long-term margin advantages."
             ],
             "imageUrl": "",
-            "nextUpTease": "MANUFACTURING: $133B SAMSUNG PLAN",
+            "nextUpTease": "OFFSHORE: $68M GAS DEAL",
             "tags": [
-                "Source: https://splash247.com/one-net-opens-fleet-data-to-ai-assistants/",
-                "Published: 2026-12-17T07:15:00Z",
+                "Source: https://www.inboundlogistics.com/articles/where-is-ai-delivering-measurable-results-in-supply-chains/",
+                "Published: 2026-12-17T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "MANUFACTURING: $133B SAMSUNG PLAN",
+            "heading": "OFFSHORE: $68M GAS DEAL",
             "paragraphs": [
-                "Samsung has unveiled a massive $133B expansion plan for its semiconductor manufacturing operations within the United States. This investment aims to stabilize the microchip supply chain and reduce reliance on long-distance maritime transport from East Asian production hubs.",
-                "Supply chain architects should prepare for a significant shift in regional freight patterns toward domestic microchip corridors. Logistics leaders must evaluate long-term capacity requirements for specialized high-tech transport as domestic chip production scales through 2027."
+                "Engineering firm Wood has secured a new $68M contract with Spirit Energy to support operations across three gas fields in the East Irish Sea. The award covers critical maintenance for the terminal processing facilities, ensuring continuous energy output for regional infrastructure.",
+                "Energy logistics planners must monitor the operational cadence of these key gas fields to maintain supply chain consistency for temperature-controlled and energy-dependent facilities. Stable energy flow is vital for minimizing volatility in downstream industrial logistics costs."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/samsung-us-chip-operations",
-                "Published: 2026-12-16T12:00:00Z",
+                "Source: https://splash247.com/wood-secures-fresh-work-on-three-irish-sea-gas-fields/",
+                "Published: 2026-12-17T00:00:00Z",
                 "Status: Audited & True"
             ]
         }
