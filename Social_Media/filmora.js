@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFFS",
-                "teaserTitle": "ACQUISITION: CH ROBINSON RXO",
-                "visual_caption": "The USTR targeted 14 trading partners under Section 301. Importers face up to 35% tariffs, requiring immediate sourcing redesigns."
+                "headline": "MARITIME: SAUDI TANKER SINKING",
+                "teaserTitle": "PARCEL: UNIUNI PICKUP HALT",
+                "visual_caption": "A Saudi-linked tanker has been sunk off Djibouti, leaving 4 seafarers missing in the Red Sea. Shippers must prepare for immediate spikes in war-risk insurance and vessel surcharges."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: CH ROBINSON RXO",
-                "teaserTitle": "MARITIME: HAPAG LLOYD ZIM",
-                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B deal. The merger expands last-mile networks and requires carrier redundancy audits."
+                "headline": "PARCEL: UNIUNI PICKUP HALT",
+                "teaserTitle": "ALLIANCE: GEMINI PORT REDUCTION",
+                "visual_caption": "Delivery firm UniUni has halted U.S. parcel pickups due to a critical driver shortage before Christmas. Retailers must pivot to national carriers at significant peak-season premiums."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: HAPAG LLOYD ZIM",
-                "teaserTitle": "SECURITY: $200M CHIP HEIST",
-                "visual_caption": "Hapag-Lloyd submitted a $4.2B acquisition bid for Zim. Ocean freight managers must diversify vessel allocations to mitigate risk."
+                "headline": "ALLIANCE: GEMINI PORT REDUCTION",
+                "teaserTitle": "ACQUISITION: $29B SYSCO DEAL",
+                "visual_caption": "The Gemini alliance is cutting European port calls to reach a 90% reliability target. This shift toward hub-and-spoke models will likely increase handling costs for importers."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: $200M CHIP HEIST",
-                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
-                "visual_caption": "California police recovered $200M in stolen NVIDIA chips. Tech shippers must mandate enhanced GPS monitoring for sensitive freight."
+                "headline": "ACQUISITION: $29B SYSCO DEAL",
+                "teaserTitle": "LEGAL: TARIFF REFUND DISPUTE",
+                "visual_caption": "Sysco has closed a $29B acquisition of Restaurant Depot, massively consolidating food logistics. Expect a dominant competitor with unprecedented procurement leverage across the cold-chain."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: BROKER TRANSPARENCY",
-                "teaserTitle": "TECHNOLOGY: TRIMBLE TECH SALE",
-                "visual_caption": "Regulators face pushback over proposed broker transparency rules. Logistics providers must review third-party contract clauses."
+                "headline": "LEGAL: TARIFF REFUND DISPUTE",
+                "teaserTitle": "TECHNOLOGY: AI FLEET ACCESS",
+                "visual_caption": "U.S. courts are currently debating the authority to issue refunds for Trump-era Section 301 tariffs. Importers should track these rulings for multi-billion-dollar recovery opportunities."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: TRIMBLE TECH SALE",
-                "teaserTitle": "AIR CARGO: FEDEX VIETNAM EXPANSION",
-                "visual_caption": "Trimble is selling its transport tech units for over $2.2B. Fleet operators should evaluate software roadmap updates immediately."
+                "headline": "TECHNOLOGY: AI FLEET ACCESS",
+                "teaserTitle": "MANUFACTURING: $133B SAMSUNG PLAN",
+                "visual_caption": "The One Net platform is now integrating real-time fleet data with AI assistants for predictive routing. This allows logistics managers to identify failures and bottlenecks through natural language."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR CARGO: FEDEX VIETNAM EXPANSION",
-                "teaserTitle": "",
-                "visual_caption": "FedEx and Atlas Air partnered with Vietnam Airlines for air freight. Shippers must secure long-term cargo allocations to bypass limits."
+                "headline": "MANUFACTURING: $133B SAMSUNG PLAN",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Samsung is investing $133B into U.S. chip operations to stabilize the microchip supply chain. Logistics architects should prepare for a surge in domestic high-tech freight capacity."
             },
             {
                 "slide_index": 8,

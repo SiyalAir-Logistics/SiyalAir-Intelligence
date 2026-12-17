@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS WITH SECTION THREE HUNDRED AND ONE",
+        "hookTitle": "SAUDI TANKER SINKING",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFFS",
-                "teaserTitle": "ACQUISITION: CH ROBINSON RXO",
+                "headline": "MARITIME: SAUDI TANKER SINKING",
+                "teaserTitle": "PARCEL: UNIUNI PICKUP HALT",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three hundred and one investigations. Importers face potential thirty-five percent tariffs, requiring immediate supply chain sourcing redesigns."
+                "narration_line": "A Saudi linked tanker has been sunk off Djibouti, leaving four seafarers missing in the Red Sea. Shippers must prepare for immediate spikes in war risk insurance and vessel surcharges."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: CH ROBINSON RXO",
-                "teaserTitle": "MARITIME: HAPAG LLOYD ZIM",
+                "headline": "PARCEL: UNIUNI PICKUP HALT",
+                "teaserTitle": "ALLIANCE: GEMINI PORT REDUCTION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock transaction. The deal expands last-mile networks, forcing shippers to audit carrier redundancy."
+                "narration_line": "Delivery firm UniUni has halted U.S. parcel pickups due to a critical driver shortage before Christmas. Retailers must pivot to national carriers at significant peak season premiums."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: HAPAG LLOYD ZIM",
-                "teaserTitle": "SECURITY: $200M CHIP HEIST",
+                "headline": "ALLIANCE: GEMINI PORT REDUCTION",
+                "teaserTitle": "ACQUISITION: $29B SYSCO DEAL",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Hapag-Lloyd submitted a revised four point two billion dollar acquisition bid for Zim. Ocean freight managers must diversify vessel allocations to mitigate alliance integration risks."
+                "narration_line": "The Gemini alliance is cutting European port calls to reach a ninety percent reliability target. This shift toward hub and spoke models will likely increase handling costs for importers."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: $200M CHIP HEIST",
-                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
+                "headline": "ACQUISITION: $29B SYSCO DEAL",
+                "teaserTitle": "LEGAL: TARIFF REFUND DISPUTE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "California law enforcement recovered two hundred million dollars in stolen NVIDIA computing chips. Technology shippers must mandate enhanced GPS monitoring for sensitive microchip freight."
+                "narration_line": "Sysco has closed a twenty nine billion dollar acquisition of Restaurant Depot, massiveley consolidating food logistics. Expect a dominant competitor with unprecedented procurement leverage across the cold chain."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: BROKER TRANSPARENCY",
-                "teaserTitle": "TECHNOLOGY: TRIMBLE TECH SALE",
+                "headline": "LEGAL: TARIFF REFUND DISPUTE",
+                "teaserTitle": "TECHNOLOGY: AI FLEET ACCESS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Motor carrier regulators face heavy pushback over proposed broker transparency mandates. Logistics providers must review third-party contract clauses ahead of upcoming enforcement."
+                "narration_line": "U.S. courts are currently debating the authority to issue refunds for Trump era Section three oh one tariffs. Importers should track these rulings for multi billion dollar recovery opportunities."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: TRIMBLE TECH SALE",
-                "teaserTitle": "AIR CARGO: FEDEX VIETNAM EXPANSION",
+                "headline": "TECHNOLOGY: AI FLEET ACCESS",
+                "teaserTitle": "MANUFACTURING: $133B SAMSUNG PLAN",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Trimble agreed to sell its transportation technology business units for over two billion dollars. Fleet operators should evaluate software roadmap updates during ownership transitions."
+                "narration_line": "The One Net platform is now integrating real time fleet data with AI assistants for predictive routing. This allows logistics managers to identify mechanical failures and bottlenecks through simple voice queries."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR CARGO: FEDEX VIETNAM EXPANSION",
-                "teaserTitle": "",
+                "headline": "MANUFACTURING: $133B SAMSUNG PLAN",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "FedEx and Atlas Air partnered with Vietnam Airlines to scale Trans-Pacific air freight. Shippers must secure long-term cargo allocations to bypass regional capacity constraints."
+                "narration_line": "Samsung is investing one hundred and thirty three billion dollars into U.S. chip operations to stabilize microchip supply. Logistics architects should prepare for a surge in domestic high tech freight capacity."
             },
             {
                 "slide_index": 8,

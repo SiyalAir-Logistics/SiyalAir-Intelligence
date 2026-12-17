@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS WITH SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR proposes up to 35% tariffs across 14 trading partners, threatening global supply chain margins and forcing immediate sourcing reviews."
+        "titleWhite": "SAUDI TANKER",
+        "titleBlue": "SINKING",
+        "footerSummary": "Fresh Red Sea attacks sink a Saudi-linked tanker and leave 4 seafarers missing, driving immediate war-risk insurance premiums higher for all transit lanes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFFS",
+            "heading": "MARITIME: SAUDI TANKER SINKING",
             "paragraphs": [
-                "The Office of the United States Trade Representative has formally targeted 14 international trading partners under Section 301 of the Trade Act of 1974. The sweeping investigation focuses heavily on structural excess capacity and aggressive trade policies that distort global pricing benchmarks.",
-                "Enterprise importers face potential new tariff rates of up to 35% on critical industrial imports heading into the new operating year. Procurement leaders must urgently evaluate supply chain exposure and redesign sourcing frameworks to mitigate impending landed cost inflation."
+                "The Dominica-flagged, 5,581 gt tanker Lilac has been sunk off the coast of Djibouti following a targeted strike in the Red Sea corridor. Search operations are currently underway for 4 missing crew members as maritime security alerts reach critical levels across the Gulf of Aden.",
+                "Cargo owners must anticipate a secondary wave of carrier surcharges and intensified war-risk insurance premiums for all transits involving the Suez Canal. Shippers should immediately evaluate alternative routing via the Cape of Good Hope to avoid catastrophic vessel and inventory loss."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: CH ROBINSON RXO",
+            "nextUpTease": "PARCEL: UNIUNI PICKUP HALT",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-16T08:00:00Z",
+                "Source: https://splash247.com/middle-east-shipping-crisis-deepens-with-tanker-sinking-and-missing-crews/",
+                "Published: 2026-12-17T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ACQUISITION: CH ROBINSON RXO",
+            "heading": "PARCEL: UNIUNI PICKUP HALT",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. The high-stakes combination aggressively expands the combined entity's last-mile delivery footprint and specialized expedited freight network.",
-                "Shippers utilizing third-party logistics partners must anticipate significant market consolidation and potential shifts in contract rate structures. Logistics executives should proactively review carrier redundancy and service level agreements to protect operational performance margins."
+                "Last-mile delivery firm UniUni has officially suspended U.S. parcel pickups just days before the Christmas delivery deadline due to severe driver shortages. This operational pause leaves major e-commerce retailers without a primary fulfillment channel during the year's highest-volume shipping week.",
+                "Retail logistics managers must pivot to national carriers like FedEx or UPS, likely incurring significant peak-season premiums for expedited service. The breakdown highlights the extreme volatility of gig-economy delivery models during critical seasonal demand spikes."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: HAPAG LLOYD ZIM",
+            "nextUpTease": "ALLIANCE: GEMINI PORT REDUCTION",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-16T09:15:00Z",
+                "Source: https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
+                "Published: 2026-12-17T08:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: HAPAG LLOYD ZIM",
+            "heading": "ALLIANCE: GEMINI PORT REDUCTION",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a revised and enhanced acquisition bid for Zim in a determined push to finalize a $4.2B buyout deal. The strategic maneuver underscores carrier efforts to build massive global scale and secure dominant market share alongside fast-growing container shipping competitors.",
-                "Ocean freight procurement managers must monitor alliance stability and potential service loop realignments across major global trade lanes. Cargo owners should diversify vessel carrier allocations to insulate international supply chains from post-merger integration disruptions."
+                "The Gemini Cooperation, led by Maersk and Hapag-Lloyd, is aggressively trimming European port calls to achieve a 90% schedule reliability target for 2027. This strategy shifts the network toward a hub-and-spoke model, prioritizing high-efficiency transshipment points over direct-to-port loops.",
+                "Importers will face longer transit times and increased handling costs as cargo is funneled through central transshipment hubs. Logistics directors must recalibrate safety stock levels to account for the reduced frequency of direct vessel arrivals at secondary European ports."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: $200M CHIP HEIST",
+            "nextUpTease": "ACQUISITION: $29B SYSCO DEAL",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-16T10:30:00Z",
+                "Source: https://theloadstar.com/gemini-2027-strategy-cuts-port-calls-to-hit-reliability-target/",
+                "Published: 2026-12-16T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "SECURITY: $200M CHIP HEIST",
+            "heading": "ACQUISITION: $29B SYSCO DEAL",
             "paragraphs": [
-                "Law enforcement authorities in Southern California have successfully recovered an estimated $200M in stolen NVIDIA computing chips following a high-speed tractor-trailer pursuit. The unprecedented cargo recovery exposes severe security vulnerabilities targeting high-value technology freight moving through regional transport corridors.",
-                "Technology shippers and logistics providers must immediately upgrade transit tracking protocols and mandate armed or GPS-monitored escort services for sensitive microchip shipments. Supply chain risk officers should audit regional transport security compliance to deter multi-million-dollar cargo thefts."
+                "Global food distributor Sysco has finalized a massive $29B acquisition of Restaurant Depot, significantly consolidating the wholesale supply chain market. The deal integrates expansive cold-chain infrastructure and cash-and-carry locations into Sysco\u2019s existing enterprise logistics network.",
+                "Logistics providers in the food and beverage sector must prepare for a dominant competitor with unprecedented procurement leverage and scale. Shippers should review contract terms as this consolidation reduces competitive options for temperature-controlled distribution services."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: BROKER TRANSPARENCY",
+            "nextUpTease": "LEGAL: TARIFF REFUND DISPUTE",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-16T11:00:00Z",
+                "Source: https://www.ttnews.com/articles/sysco-restaurant-depot",
+                "Published: 2026-12-16T15:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "REGULATION: BROKER TRANSPARENCY",
+            "heading": "LEGAL: TARIFF REFUND DISPUTE",
             "paragraphs": [
-                "Federal motor carrier regulators are facing intense pushback from freight intermediaries regarding a proposed rule designed to mandate strict broker transparency. Freight brokers argue that the current regulatory text is overly expansive, misdirected, and structurally burdensome for independent logistics providers.",
-                "Intermediaries and enterprise shippers must prepare for increased administrative oversight and potential shifts in how transactional brokerage margins are reported. Compliance teams should review third-party contract transparency clauses ahead of upcoming federal enforcement rulings."
+                "Major legal disputes have emerged regarding the authority of U.S. courts to mandate refunds for Trump-era Section 301 tariffs. Importers are fighting for the return of billions in paid duties, while government attorneys argue that specific court jurisdictions lack the mandate for retroactive payouts.",
+                "Enterprise compliance teams must monitor these rulings closely as they directly impact potential cash-flow recoveries and balance sheet adjustments for 2027. Procurement officers should maintain rigorous documentation of all tariff payments to capitalize on any favorable judicial resolutions."
             ],
             "imageUrl": "",
-            "nextUpTease": "AUTOMATION: TRIMBLE TECH SALE",
+            "nextUpTease": "TECHNOLOGY: AI FLEET ACCESS",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-16T11:45:00Z",
+                "Source: https://www.ttnews.com/articles/tariff-refunds-court-authority",
+                "Published: 2026-12-16T11:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TECHNOLOGY: TRIMBLE TECH SALE",
+            "heading": "TECHNOLOGY: AI FLEET ACCESS",
             "paragraphs": [
-                "Trimble has finalized an agreement to divest its core transportation technology business units to private buyers in a transaction valued at over $2.2B. The strategic sell-off highlights ongoing portfolio optimization among enterprise software providers catering to the commercial trucking and logistics sectors.",
-                "Fleet operators utilizing Trimble technology platforms must evaluate potential product roadmap changes, software support updates, and vendor integration milestones. Transportation IT directors should engage account representatives to ensure seamless data continuity during the ownership transition."
+                "The One Net platform has successfully integrated real-time fleet data with autonomous AI assistants to provide predictive maintenance and routing insights. This deployment enables logistics managers to interface with global fleet metrics using natural language queries for the first time.",
+                "Fleet operators can now identify potential mechanical failures and congestion bottlenecks before they disrupt the supply chain. Shippers utilizing tech-forward carriers will see improved on-time performance and reduced operational friction through these AI-enhanced visibility tools."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: FEDEX VIETNAM EXPANSION",
+            "nextUpTease": "MANUFACTURING: $133B SAMSUNG PLAN",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-16T12:15:00Z",
+                "Source: https://splash247.com/one-net-opens-fleet-data-to-ai-assistants/",
+                "Published: 2026-12-17T07:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "AIR CARGO: FEDEX VIETNAM EXPANSION",
+            "heading": "MANUFACTURING: $133B SAMSUNG PLAN",
             "paragraphs": [
-                "FedEx and Atlas Air have established formal operational partnerships with Vietnam Airlines to scale dedicated air cargo capacity across Trans-Pacific routes. The infrastructure push comes as artificial intelligence hardware exports originating from Vietnam surge by over 400% year-over-year.",
-                "High-tech electronics manufacturers must secure long-term air freight allocations early to bypass regional lift constraints and volatile spot market rates. Logistics planners should incorporate multi-carrier air charters to maintain reliable delivery schedules into North American markets."
+                "Samsung has unveiled a massive $133B expansion plan for its semiconductor manufacturing operations within the United States. This investment aims to stabilize the microchip supply chain and reduce reliance on long-distance maritime transport from East Asian production hubs.",
+                "Supply chain architects should prepare for a significant shift in regional freight patterns toward domestic microchip corridors. Logistics leaders must evaluate long-term capacity requirements for specialized high-tech transport as domestic chip production scales through 2027."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-16T12:30:00Z",
+                "Source: https://www.ttnews.com/articles/samsung-us-chip-operations",
+                "Published: 2026-12-16T12:00:00Z",
                 "Status: Audited & True"
             ]
         }
