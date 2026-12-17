@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "MSC EXITS TRANSATLANTIC ROUTE",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS WITH TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: MSC TRANSATLANTIC EXIT",
-                "teaserTitle": "CARGO: $200M CHIP SEIZURE",
+                "headline": "USTR: TARIFFS",
+                "teaserTitle": "ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "MSC is ending direct transatlantic shipping routes between the UK and the United States. This move forces shippers into complex transshipment models, impacting delivery schedules significantly."
+                "narration_line": "The United States Trade Representative targeted fourteen international trading partners with proposed tariffs reaching thirty-five percent. Importers must restructure their sourcing strategies immediately to mitigate severe duty exposure."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: $200M CHIP SEIZURE",
-                "teaserTitle": "GOVERNMENT: NDAA FUNDING STALL",
+                "headline": "ACQUISITION: ROBINSON RXO DEAL",
+                "teaserTitle": "MARITIME: CONTAINER SURGE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "California police recovered two hundred million dollars in stolen NVIDIA chips from a hijacked truck. Companies must now tighten security, as cargo theft losses climb rapidly."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock transaction. The mega merger expands last mile delivery services ahead of deal closure in early twenty twenty seven."
             },
             {
                 "slide_index": 3,
-                "headline": "GOVERNMENT: NDAA FUNDING STALL",
-                "teaserTitle": "TRADE: TARIFF REFUND DISPUTE",
+                "headline": "MARITIME: CONTAINER SURGE",
+                "teaserTitle": "LEGAL: TQL VERDICT DISPUTE",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The House struggles to pass the one point one five trillion dollar defense bill. This delay threatens sixty billion dollars in critical Navy shipbuilding investments."
+                "narration_line": "U.S. container imports surged ten point three percent year over year to reach two point four million TEUs in November. West Coast ports face severe railcar shortages and terminal congestion exceeding pandemic levels."
             },
             {
                 "slide_index": 4,
-                "headline": "LEGAL: TARIFF REFUND DISPUTE",
-                "teaserTitle": "AIR CARGO: CAPACITY SQUEEZE",
+                "headline": "LEGAL: TQL VERDICT DISPUTE",
+                "teaserTitle": "BUSINESS: UPS FLEET EXPANSION",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Legal battles are intensifying over the authority to refund Section three oh one tariffs. Importers must keep strict records to secure potential future cash recoveries."
+                "narration_line": "Total Quality Logistics formally disputed a three hundred ninety-six million dollar nuclear verdict in a fatal crash lawsuit. The ruling intensifies widespread anxiety across freight brokerages regarding third-party liability."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR CARGO: CAPACITY SQUEEZE",
-                "teaserTitle": "TECHNOLOGY: AI CARGO DATA",
+                "headline": "BUSINESS: UPS FLEET EXPANSION",
+                "teaserTitle": "OFFSHORE: DAMEN SUES GERMANY",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Air cargo operators expect a massive capacity crunch in early twenty twenty-seven due to holiday overlaps. Forwarders should book early to avoid peak rate surges."
+                "narration_line": "UPS announced a major fleet investment agreement to purchase twenty Boeing seven seventy-seven freighter aircraft. This acquisition significantly expands dedicated long-haul capacity across global air freight networks."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: AI CARGO DATA",
-                "teaserTitle": "OFFSHORE: $68M GAS DEAL",
+                "headline": "OFFSHORE: DAMEN SUES GERMANY",
+                "teaserTitle": "COMPLIANCE: CHINA VEHICLE BAN",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "New AI tools are cutting customs brokerage processing times from minutes to seconds. Firms using this technology are gaining a major edge in supply chain efficiency."
+                "narration_line": "Dutch shipbuilder Damen filed a two point five billion dollar lawsuit against the German government over a canceled frigate contract. The legal action seeks compensation for unpaid suppliers impacted by the project suspension."
             },
             {
                 "slide_index": 7,
-                "headline": "OFFSHORE: $68M GAS DEAL",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "COMPLIANCE: CHINA VEHICLE BAN",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Engineering firm Wood landed a sixty-eight million dollar deal for East Irish Sea gas fields. This project supports vital regional energy infrastructure and logistics reliability."
+                "narration_line": "Congress passed comprehensive legislation banning connected vehicles containing Chinese hardware and software from domestic markets. Automotive suppliers must audit electronic components to prevent severe supply chain disruptions."
             },
             {
                 "slide_index": 8,

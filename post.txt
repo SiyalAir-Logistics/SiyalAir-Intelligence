@@ -1,27 +1,26 @@
-🌐 MSC EXITS TRANSATLANTIC ROUTE
-
+🌐 USTR TARGETS 14 TRADING PARTNERS WITH TARIFFS
 Global supply chain architecture is shifting toward deep transactional autonomy, freight infrastructure decoupling, and real-time cross-border compliance frameworks. Decode today’s primary logistics signals:
 
-01 / MARITIME: MSC TRANSATLANTIC EXIT
-MSC ends direct UK-US box services, forcing shippers to manage increased transshipment complexity and potential transit delays in 2027.
+01 / USTR: TARIFFS
+The Office of the United States Trade Representative has targeted 14 U.S. trading partners in a broad Section 301 investigation regarding structural excess capacity.
 
-02 / SECURITY: $200M CHIP SEIZURE
-California law enforcement recovers $200M in stolen NVIDIA chips, highlighting extreme theft risks for high-tech cargo in regional transit corridors.
+02 / ACQUISITION: ROBINSON RXO DEAL
+C.H. Robinson has agreed to acquire RXO in a massive $5.8B cash-and-stock transaction designed to consolidate market share.
 
-03 / GOVERNMENT: NDAA FUNDING STALL
-The House faces a critical impasse on the $1.15T defense bill, threatening $60B in naval shipbuilding and maritime capacity infrastructure investments.
+03 / MARITIME: CONTAINER SURGE
+U.S. container imports reached 2.4M TEUs in November, marking a robust 10.3% year-over-year increase driven by extended peak shipping demand.
 
-04 / LEGAL: TARIFF REFUND DISPUTE
-Judicial disputes over Section 301 tariff authority continue to stall potential multi-billion dollar duty recoveries for enterprise importers.
+04 / LEGAL: TQL VERDICT DISPUTE
+Total Quality Logistics has formally disputed a staggering $396M nuclear verdict handed down in a fatal New Mexico truck crash lawsuit.
 
-05 / AIR CARGO: CAPACITY SQUEEZE
-A triple holiday overlap is triggering an air-freight capacity crunch, with spot rates expected to surge in the first quarter of 2027.
+05 / BUSINESS: UPS FLEET EXPANSION
+UPS has announced a major fleet investment agreement to purchase 20 Boeing 777 freighter aircraft to expand global air cargo capabilities.
 
-06 / TECHNOLOGY: AI CARGO DATA
-Deployment of AI-driven customs brokerage tools is slashing compliance processing times and reducing operational friction for major enterprise shippers.
+06 / OFFSHORE: DAMEN SUES GERMANY
+Dutch shipbuilder Damen has filed a $2.5B lawsuit against the German government over the abrupt cancellation of the F126 frigate program.
 
-07 / OFFSHORE: $68M GAS DEAL
-Wood secures a $68M maintenance contract for East Irish Sea gas fields, ensuring continued energy flow for temperature-controlled logistics networks.
+07 / COMPLIANCE: CHINA VEHICLE BAN
+The U.S. Senate has successfully passed legislation banning connected vehicles containing Chinese hardware and software, advancing the bill for final executive action.
 
 ✦ ━━━━━━ ARCHIVE ACCESS ━━━━━━ ✦
 Stay ahead of the global freight pulse. We decode high-signal logistics developments as they happened, every hour.

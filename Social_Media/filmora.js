@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: MSC TRANSATLANTIC EXIT",
-                "teaserTitle": "CARGO: $200M CHIP SEIZURE",
-                "visual_caption": "MSC is ending direct UK-US container routes. This shift forces shippers into complex transshipment models, impacting 2027 delivery schedules."
+                "headline": "USTR: TARIFFS",
+                "teaserTitle": "ROBINSON ACQUIRES RXO",
+                "visual_caption": "USTR targets 14 trading partners in a Section 301 investigation with proposed tariffs of up to 35%. Importers must restructure supply chains to mitigate rising duty exposure."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: $200M CHIP SEIZURE",
-                "teaserTitle": "GOVERNMENT: NDAA FUNDING STALL",
-                "visual_caption": "Police recovered $200M in stolen NVIDIA chips from a hijacked truck. High-value cargo theft losses are now exceeding $10M per incident."
+                "headline": "ACQUISITION: ROBINSON RXO DEAL",
+                "teaserTitle": "MARITIME: CONTAINER SURGE",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal closing in H1 2027. The merger expands service offerings into expedited and last-mile delivery."
             },
             {
                 "slide_index": 3,
-                "headline": "GOVERNMENT: NDAA FUNDING STALL",
-                "teaserTitle": "TRADE: TARIFF REFUND DISPUTE",
-                "visual_caption": "The House struggles to pass the $1.15T defense bill. This delay threatens $60B in Navy shipbuilding and vital maritime capacity projects."
+                "headline": "MARITIME: CONTAINER SURGE",
+                "teaserTitle": "LEGAL: TQL VERDICT DISPUTE",
+                "visual_caption": "U.S. container imports reached 2.4M TEUs in November, up 10.3% year over year. Southern California ports face severe congestion and railcar scarcity."
             },
             {
                 "slide_index": 4,
-                "headline": "LEGAL: TARIFF REFUND DISPUTE",
-                "teaserTitle": "AIR CARGO: CAPACITY SQUEEZE",
-                "visual_caption": "Legal battles over Section 301 tariff refunds remain deadlocked. Importers must document all duty payments to secure potential future cash recoveries."
+                "headline": "LEGAL: TQL VERDICT DISPUTE",
+                "teaserTitle": "BUSINESS: UPS FLEET EXPANSION",
+                "visual_caption": "TQL disputes a $396M verdict in a fatal truck crash, renewing nuclear verdict concerns. Freight brokers face escalating liability risks and higher insurance costs."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR CARGO: CAPACITY SQUEEZE",
-                "teaserTitle": "TECHNOLOGY: AI CARGO DATA",
-                "visual_caption": "Air cargo faces a severe capacity crunch in Q1 2027. Forwarders must secure forward-booking agreements now to mitigate peak pricing surges."
+                "headline": "BUSINESS: UPS FLEET EXPANSION",
+                "teaserTitle": "OFFSHORE: DAMEN SUES GERMANY",
+                "visual_caption": "UPS orders 20 Boeing 777 freighters to expand its international air cargo fleet. Shippers can expect enhanced heavy-lift availability across global trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "TECHNOLOGY: AI CARGO DATA",
-                "teaserTitle": "OFFSHORE: $68M GAS DEAL",
-                "visual_caption": "New AI tools are slashing customs brokerage time by 90%. Firms adopting these automated compliance platforms are gaining significant margin advantages."
+                "headline": "OFFSHORE: DAMEN SUES GERMANY",
+                "teaserTitle": "COMPLIANCE: CHINA VEHICLE BAN",
+                "visual_caption": "Damen sues the German government for $2.5B over the cancellation of the F126 frigate program. The lawsuit targets unpaid compensation for major program suppliers."
             },
             {
                 "slide_index": 7,
-                "headline": "OFFSHORE: $68M GAS DEAL",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Wood secured a $68M contract for East Irish Sea gas field operations. This ensures continued energy support for vital logistics infrastructure."
+                "headline": "COMPLIANCE: CHINA VEHICLE BAN",
+                "teaserTitle": "",
+                "visual_caption": "Congress passes a bill banning connected vehicles with Chinese software and hardware. Automotive suppliers must audit component origins to prevent border seizures."
             },
             {
                 "slide_index": 8,
