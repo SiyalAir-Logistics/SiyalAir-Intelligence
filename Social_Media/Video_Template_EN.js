@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "35% SECTION 301 DUTY ACTION",
+        "hookTitle": "FORTO $2.1B LOGISTICS COLLAPSE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: 35% SECTION 301 DUTY ACTION",
-                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
+                "headline": "INSOLVENCY: FORTO $2.1B LOGISTICS COLLAPSE",
+                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "United States trade authorities have launched Section three oh one probes proposing tariffs up to thirty-five percent on fourteen partner nations. Global importers face immediate duty audits and significant cost shifts."
+                "narration_line": "Digital freight forwarder Forto has filed for insolvency after burning through its cash reserves. Shippers face frozen digital portals and must quickly reassign active ocean shipments."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "headline": "WAR RISK: HORMUZ TANKER ATTACK ESCALATION",
+                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson has agreed to purchase RXO in a five point eight billion dollar takeover. The combined entity creates substantial freight brokerage scale while consolidating last-mile and expedited networks."
+                "narration_line": "Fourteen commercial vessels suffered drone strikes in the Strait of Hormuz within three days. Marine underwriters raised war risk premiums by fifty percent on Gulf trade lanes."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
+                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+                "teaserTitle": "CMA CGM $1B LA PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act to license major parcel operators and restrict driver controls. Online retailers are warning of severe fulfillment routing changes across urban terminals."
+                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar offer to acquire Israeli liner Zim. The proposed deal will consolidate transpacific container capacity under a single carrier."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
-                "teaserTitle": "TQL $396M BROKER VERDICT",
+                "headline": "PORTS: CMA CGM $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "EPA HEAVY-DUTY TRUCK NOX RULE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "UPS has ordered twenty Boeing triple seven freighter aircraft to expand its long-haul air fleet. The twin-engine widebodies will modernize transpacific capacity and improve fuel efficiency across core international lanes."
+                "narration_line": "CMA CGM announced a one billion dollar terminal modernization plan at the Port of Los Angeles. The project expands annual container capacity by six hundred thousand container units."
             },
             {
                 "slide_index": 5,
-                "headline": "LIABILITY: TQL $396M BROKER VERDICT",
-                "teaserTitle": "$4.2M SINALOA RAIL THEFT RAID",
+                "headline": "REGULATION: EPA HEAVY-DUTY TRUCK NOX RULE",
+                "teaserTitle": "COMMERCE BLACKLISTS MEGASPEED",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Total Quality Logistics is contesting a three hundred ninety-six million dollar wrongful death verdict over carrier selection liability. The legal ruling triggers stringent vetting requirements across freight intermediaries nationwide."
+                "narration_line": "The Environmental Protection Agency finalized stricter nitrogen oxide rules and nonconformance penalties for diesel engines. Fleet operators face substantial equipment cost increases for new commercial truck acquisitions."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: $4.2M SINALOA RAIL THEFT RAID",
-                "teaserTitle": "EU 22ND RUSSIA TRANSIT BAN",
+                "headline": "SANCTIONS: COMMERCE BLACKLISTS MEGASPEED",
+                "teaserTitle": "AIRBUS A350F MAIDEN FLIGHT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Deputies recovered four point two million dollars in stolen rail cargo tied to the Sinaloa Cartel. Investigators warned of organized cargo breaches targeting high-value electronics moving along domestic intermodal rail corridors."
+                "narration_line": "Federal trade authorities added Megaspeed Indonesia to the Entity List for transshipping restricted technology. Shippers using regional transshipment hubs must verify intermediary consignees to prevent severe penalties."
             },
             {
                 "slide_index": 7,
-                "headline": "SANCTIONS: EU 22ND RUSSIA TRANSIT BAN",
-                "teaserTitle": "",
+                "headline": "AIR CARGO: AIRBUS A350F MAIDEN FLIGHT",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "European regulators banned the transit of key industrial goods through Russia in their twenty-second sanctions package. Overland Eurasian freight shipments must now divert to southern rail corridors or ocean routes."
+                "narration_line": "Airbus completed the first test flight for its purpose-built A350 freighter. The widebody jet offers one hundred eleven metric tons of lift with lower fuel burn."
             },
             {
                 "slide_index": 8,

@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: 35% SECTION 301 DUTY ACTION",
-                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
-                "visual_caption": "U.S. trade authorities launched Section 301 probes proposing tariffs up to 35% on 14 partner nations. Global importers face immediate duty audits and significant cost shifts."
+                "headline": "INSOLVENCY: FORTO $2.1B LOGISTICS COLLAPSE",
+                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
+                "visual_caption": "Digital freight forwarder Forto filed for insolvency after burning its $2.1B valuation reserves. Shippers face frozen software portals and must transfer active ocean bookings immediately."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "C.H. Robinson has agreed to purchase RXO in a $5.8B takeover. The combined entity creates substantial freight brokerage scale while consolidating last-mile and expedited networks."
+                "headline": "WAR RISK: HORMUZ TANKER ATTACK ESCALATION",
+                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+                "visual_caption": "14 commercial tankers were struck in the Strait of Hormuz within 72 hours. Underwriters increased war risk insurance surcharges by up to 50% across Gulf lanes."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
-                "visual_caption": "The NYC Council passed the Delivery Protection Act to license major parcel operators and restrict driver controls. Online retailers are warning of severe fulfillment routing changes across urban terminals."
+                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+                "teaserTitle": "CMA CGM $1B LA PIER 300 EXPANSION",
+                "visual_caption": "Hapag-Lloyd submitted an improved $4.2B takeover bid for Israeli ocean carrier Zim. The consolidation will tighten capacity on transpacific and Mediterranean container trade lanes."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
-                "teaserTitle": "TQL $396M BROKER VERDICT",
-                "visual_caption": "UPS has ordered 20 Boeing 777 freighter aircraft to expand its long-haul air fleet. The twin-engine widebodies will modernize transpacific capacity and improve fuel efficiency across core international lanes."
+                "headline": "PORTS: CMA CGM $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "EPA HEAVY-DUTY TRUCK NOX RULE",
+                "visual_caption": "CMA CGM filed plans for a $1B terminal modernization at Pier 300 in Los Angeles. The project adds 600K TEUs of annual capacity to alleviate waterside vessel congestion."
             },
             {
                 "slide_index": 5,
-                "headline": "LIABILITY: TQL $396M BROKER VERDICT",
-                "teaserTitle": "$4.2M SINALOA RAIL THEFT RAID",
-                "visual_caption": "Total Quality Logistics is contesting a $396M wrongful death verdict over carrier selection liability. The legal ruling triggers stringent vetting requirements across freight intermediaries nationwide."
+                "headline": "REGULATION: EPA HEAVY-DUTY TRUCK NOX RULE",
+                "teaserTitle": "COMMERCE BLACKLISTS MEGASPEED",
+                "visual_caption": "The EPA finalized stricter heavy-duty truck NOx standards and penalty fees for diesel engines. Fleets face equipment purchase cost increases of $8K to $12K per Class 8 tractor."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: $4.2M SINALOA RAIL THEFT RAID",
-                "teaserTitle": "EU 22ND RUSSIA TRANSIT BAN",
-                "visual_caption": "Deputies recovered $4.2M in stolen rail cargo tied to the Sinaloa Cartel. Investigators warned of organized cargo breaches targeting high-value electronics moving along domestic intermodal rail corridors."
+                "headline": "SANCTIONS: COMMERCE BLACKLISTS MEGASPEED",
+                "teaserTitle": "AIRBUS A350F MAIDEN FLIGHT",
+                "visual_caption": "The U.S. Commerce Department blacklisted Megaspeed Indonesia and 28 logistics firms for export violations. Shippers moving dual-use cargo through Southeast Asia must execute denied-party screening immediately."
             },
             {
                 "slide_index": 7,
-                "headline": "SANCTIONS: EU 22ND RUSSIA TRANSIT BAN",
-                "teaserTitle": "",
-                "visual_caption": "European regulators banned the transit of key industrial goods through Russia in their 22nd sanctions package. Overland Eurasian freight shipments must now divert to southern rail corridors or ocean routes."
+                "headline": "AIR CARGO: AIRBUS A350F MAIDEN FLIGHT",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Airbus completed the maiden test flight of its new A350F widebody cargo aircraft. The airframe carries 111 metric tons of payload with 20% lower fuel burn."
             },
             {
                 "slide_index": 8,

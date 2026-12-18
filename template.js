@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "35% SECTION 301 DUTY",
-        "titleBlue": "ACTION",
-        "footerSummary": "USTR targets 14 global trading partners with 35% duties while C.H. Robinson buys RXO for $5.8B amid a $396M broker liability ruling."
+        "titleWhite": "FORTO $2.1B LOGISTICS",
+        "titleBlue": "COLLAPSE",
+        "footerSummary": "Forto files for insolvency following a $2.1B valuation crash as carrier war surcharges surge across the Persian Gulf."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TARIFFS: 35% SECTION 301 DUTY ACTION",
+            "heading": "INSOLVENCY: FORTO $2.1B LOGISTICS COLLAPSE",
             "paragraphs": [
-                "The Office of the United States Trade Representative has initiated formal Section 301 investigations targeting 14 major trading partners over structural industrial excess capacity. Federal trade officials proposed punitive import duties reaching up to 35% on key manufactured imports, industrial equipment, and critical technology components. The action follows bilateral trade balance reviews documenting sustained market distortion and subsidized foreign production across targeted product categories.",
-                "Enterprise importers face immediate landed-cost surges and complex country-of-origin compliance audits across affected oceanic supply lanes. Supply chain planners must urgently re-evaluate global sourcing contracts and establish bonded warehouse contingency corridors. Procurement executives are actively calculating duty exposure models to restructure purchase agreements ahead of statutory public hearing deadlines."
+                "Berlin-based digital freight forwarder Forto has formally filed for insolvency in Germany after exhausting its liquid cash reserves. The former freight technology unicorn had achieved a private market valuation of $2.1B before succumbing to compressed oceanic spot freight margins and high software burn rates. The insolvency administrator is conducting immediate operational reviews while existing European customer bookings face administrative transition freezes.",
+                "Enterprise cargo owners utilizing Forto's managed freight portals must execute immediate emergency carrier assignment transfers to secure active ocean bills of lading. The failure underscores severe financial stress across venture-backed freight intermediaries struggling to maintain positive cash flows in a volatile freight rate cycle. Shippers must review forwarder solvency ratios and establish direct carrier contractual safeguards across primary international trade lanes."
             ],
             "imageUrl": "",
-            "nextUpTease": "C.H. ROBINSON $5.8B RXO DEAL",
+            "nextUpTease": "HORMUZ TANKER ATTACK ESCALATION",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr-targets-14-us-trading-partners-section-301-investigation-proposes-tariffs-of-up-to-35-percent",
-                "Published: 2026-12-18T11:15:00Z",
+                "Source: https://theloadstar.com/after-forto-how-a-2-1bn-freight-unicorn-ran-out-of-money/",
+                "Published: 2026-12-18T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
+            "heading": "WAR RISK: HORMUZ TANKER ATTACK ESCALATION",
             "paragraphs": [
-                "Third-party logistics giant C.H. Robinson has executed a definitive merger agreement to acquire RXO in a $5.8B cash-and-stock consolidation. The strategic takeover absorbs RXO's specialized expedited ground network, managed transportation accounts, and extensive domestic last-mile delivery footprint under Robinson's core brokerage platform. Both corporate boards approved the transaction, projecting regulatory clearances and operational integration by the first half of 2027.",
-                "The consolidation creates unprecedented volume leverage in North American truckload procurement, compressing competitive options for mid-market shippers. Shippers face consolidated contractual negotiations across dedicated carriage, expedited transport, and final-mile residential fulfillment services. Logistics directors must review service-level commitments and explore dual-broker routing matrices to protect long-term freight rate competition."
+                "Maritime security monitors confirmed drone and missile strikes against 14 commercial vessels transiting the Strait of Hormuz over a 72-hour operational window. The coordinated maritime offensive targeted commercial product tankers, triggering emergency vessel diversions and immediate operational convoy holds across the Persian Gulf corridor. Marine underwriters immediately raised war risk additional premiums, increasing physical transit costs by up to 50% for regional energy liftings.",
+                "Ocean container carriers and petrochemical shippers face sudden bunker surcharge escalations alongside lengthy Cape of Good Hope bypass transits. The security bottleneck forces logistics directors to absorb 12-day transit extensions and rising marine cargo insurance deductibles. Supply chain executives moving industrial inputs through Middle Eastern hub ports must activate contingency routing protocols through Mediterranean and Red Sea gateways."
             ],
             "imageUrl": "",
-            "nextUpTease": "NYC DELIVERY PROTECTION ACT",
+            "nextUpTease": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ch-robinson-agrees-to-acquire-rxo-in-5-8-billion-cash-and-stock-deal",
-                "Published: 2026-12-18T10:45:00Z",
+                "Source: https://www.ttnews.com/articles/hormuz-war-insurance-costs-rise-after-attacks",
+                "Published: 2026-12-18T08:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "LAST MILE: NYC DELIVERY PROTECTION ACT",
+            "heading": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
             "paragraphs": [
-                "The New York City Council has voted to enact the Delivery Protection Act, imposing stringent municipal licensing mandates on major last-mile parcel logistics operators. The statute severely restricts e-commerce platforms from exercising exclusive delivery contractor controls while dictating driver workplace protections and facility zoning caps. Amazon has publicly reaffirmed its threat to alter regional fulfillment routing networks if the mayoral signature formalizes the bill into enforceable law.",
-                "Regional retailers and e-commerce brands face severe parcel dispatch delays and escalated urban delivery surcharge schedules across the five boroughs. Hub operators must redesign sorting facility dispatch procedures to accommodate fragmented independent courier networks. Enterprise fulfillment directors must establish redundant regional sorting points outside municipal borders to circumvent impending dispatch interruptions."
+                "German ocean carrier Hapag-Lloyd has submitted an upgraded $4.2B cash acquisition offer to acquire Israeli container line Zim Integrated Shipping Services. The revised purchase proposal aims to overcome board resistance and consolidate Zim's high-margin transpacific charter network under the carrier's global operational umbrella. If approved, the merger will reshape liner capacity share on the Asia-North America and Mediterranean container corridors.",
+                "Transpacific beneficial cargo owners face immediate consolidation of vessel space agreements and potential service loop rationalizations across key port pairs. Procurement managers must prepare for tightened spot rate pricing leverage as carrier alliances absorb independent vessel capacity. Logistics planners should audit current service contracts to mitigate exposure to carrier route cancellations and consolidated slot allocations."
             ],
             "imageUrl": "",
-            "nextUpTease": "UPS ORDERS 20 BOEING 777S",
+            "nextUpTease": "CMA CGM $1B LA PIER 300 EXPANSION",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators/",
-                "Published: 2026-12-18T09:30:00Z",
+                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-bid-zim-4-2-billion",
+                "Published: 2026-12-18T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
+            "heading": "PORTS: CMA CGM $1B LA PIER 300 EXPANSION",
             "paragraphs": [
-                "United Parcel Service has placed a landmark firm procurement order for 20 factory-built Boeing 777 freighter aircraft to modernize its long-haul air express fleet. The transaction marks the integrator's first direct commercial acquisition of the twin-engine long-range widebody freighter model. The new airframes offer a payload capability exceeding 102 metric tons, designed to replace aging MD-11 aircraft on primary transpacific and transatlantic express lanes.",
-                "High-tech and healthcare shippers gain substantial guaranteed linehaul lift and improved schedule reliability across key intercontinental trade lanes. The modern fleet architecture lowers operating fuel burn by 17%, easing international carbon compliance levies on cross-border express consignments. Procurement managers should prepare to secure multi-year block space agreements on high-density Asian trade corridors."
+                "Global ocean carrier CMA CGM and infrastructure investor Stonepeak have filed formal regulatory plans for a $1B terminal expansion at Pier 300 in the Port of Los Angeles. The modernization project will expand terminal handling capacity by 30%, adding 600K TEUs of annual throughput for Fenix Marine Services. The investment package includes automated electric rail-mounted gantry cranes, expanded rail interchange sidings, and deep-water berth enhancements.",
+                "West Coast importers and automotive logistics providers gain significant container dwell resilience and faster intermodal rail handoffs across the Southern California corridor. The increased handling volume will alleviate chronic waterside vessel queues during peak holiday import surges. Shippers must align inland intermodal rail contracts to capitalize on expedited terminal gate velocity when construction phases launch in 2027."
             ],
             "imageUrl": "",
-            "nextUpTease": "TQL $396M BROKER VERDICT",
+            "nextUpTease": "EPA HEAVY-DUTY TRUCK NOX RULE",
             "tags": [
-                "Source: https://www.ttnews.com/articles/ups-orders-20-boeing-777-freighters",
-                "Published: 2026-12-17T20:15:00Z",
+                "Source: https://maritime-executive.com/article/cma-cgm-terminal-jv-plans-1b-expansion-of-los-angeles-terminal",
+                "Published: 2026-12-17T20:31:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "LIABILITY: TQL $396M BROKER VERDICT",
+            "heading": "REGULATION: EPA HEAVY-DUTY TRUCK NOX RULE",
             "paragraphs": [
-                "Freight brokerage Total Quality Logistics is formally disputing a record $396M wrongful death court verdict rendered in a Santa Fe, New Mexico civil proceeding. The nuclear judgment centers on negligent carrier selection allegations following a commercial motor vehicle highway collision, where the broker contends it never contracted the motor carrier involved. The ruling significantly intensifies legal exposure regarding vicarious liability across the national freight intermediary sector.",
-                "Freight brokerages and logistics intermediaries are rapidly tightening carrier compliance verification filters and motor carrier safety score thresholds. Motor carriers face accelerated disqualifications from digital load boards alongside escalating commercial general liability insurance premium rates. Enterprise shippers must re-examine freight broker contracts to ensure indemnification protections and strict vetting standards remain fully intact."
+                "The Environmental Protection Agency has published its final regulatory standard governing heavy-duty truck nitrogen oxide emissions and engine certification penalties. The federal framework establishes statutory nonconformance fines that commercial vehicle manufacturers must pay for selling diesel powertrains exceeding tightened exhaust thresholds. Commercial truck builders warned the standard imposes production cost increases between $8K and $12K per Class 8 tractor unit.",
+                "Motor carriers face accelerated capital equipment replacement costs that will inevitably filter into contracted linehaul freight rate structures. Mid-sized fleet operators are reviewing tractor procurement schedules, accelerating pre-buy orders ahead of formal regulatory enforcement windows. Shipper transportation managers must model potential equipment surcharge adjustments across long-haul truckload routing guides over the next 18 months."
             ],
             "imageUrl": "",
-            "nextUpTease": "$4.2M SINALOA RAIL THEFT RAID",
+            "nextUpTease": "COMMERCE BLACKLISTS MEGASPEED",
             "tags": [
-                "Source: https://www.ttnews.com/articles/tql-disputes-396m-verdict-fatal-truck-crash",
-                "Published: 2026-12-17T21:40:00Z",
+                "Source: https://www.ttnews.com/articles/epa-finalizes-heavy-duty-truck-nox-emissions-rule",
+                "Published: 2026-12-18T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SECURITY: $4.2M SINALOA RAIL THEFT RAID",
+            "heading": "SANCTIONS: COMMERCE BLACKLISTS MEGASPEED",
             "paragraphs": [
-                "County sheriff deputies have intercepted an organized intermodal freight cargo theft syndicate, recovering $4.2M in stolen rail merchandise and arresting four suspects. Law enforcement investigators officially linked the commercial rail looting ring directly to logistical distribution cells tied to the Sinaloa Cartel. The criminal network conducted tactical intermodal train breaches, systematically pillaging consumer electronics and industrial supplies at inland rail sidings.",
-                "Rail intermodal operators and beneficial cargo owners face intensifying physical security vulnerabilities along critical inland container corridors. Underwriters are demanding upgraded security protocols, including real-time container breach telemetry and armed rail yard perimeter details. Transport executives moving high-value freight through Southwest rail ramps must review security covenants and enforce route visibility requirements."
+                "The United States Department of Commerce has officially added Megaspeed Indonesia alongside 28 international logistics entities to the federal Entity List. The enforcement action follows congressional testimony revealing unauthorized transshipment of controlled high-performance computing hardware into sanctioned Eurasian jurisdictions. Federal export control agents noted the targeted logistics network utilized falsified end-user documentation and complex routing re-exports.",
+                "Technology manufacturers and freight forwarders operating transshipment facilities across Southeast Asia face intense customs compliance reviews and electronic export audits. Exporters moving dual-use electronic items must immediately re-verify third-party intermediate consignees to prevent severe export control penalties. Compliance officers must implement automated automated denied-party screening across all transshipment bills of lading."
             ],
             "imageUrl": "",
-            "nextUpTease": "EU 22ND RUSSIA TRANSIT BAN",
+            "nextUpTease": "AIRBUS A350F MAIDEN FLIGHT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/deputies-recover-4-2m-stolen-rail-cargo-sinaloa-cartel",
-                "Published: 2026-12-18T05:20:00Z",
+                "Source: https://www.cnbc.com/2026/12/18/commerce-blacklists-megaspeed-indonesia-lutnick.html",
+                "Published: 2026-12-18T12:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SANCTIONS: EU 22ND RUSSIA TRANSIT BAN",
+            "heading": "AIR CARGO: AIRBUS A350F MAIDEN FLIGHT",
             "paragraphs": [
-                "The European Commission has adopted its 22nd sanctions framework against Russia, imposing a total ban on the transit of designated industrial and dual-use goods across Russian territory. The sweeping regulatory package also expands maritime blacklists to target specific product tankers, commercial marine terminals, and auxiliary vessel service providers. European transport associations warned that overland Eurasian rail transit routes will suffer immediate operational cancellations.",
-                "Eurasian freight forwarders and multinational shippers must immediately divert Asia-Europe landbridge container cargo to southern rail corridors or maritime sea loops. Logistics operators face strict criminal liability provisions and complex supply chain audit requirements under the revised regulatory mandate. Enterprise trade managers must execute urgent sanctions screening on all multimodal transit corridors to verify complete routing compliance."
+                "Airbus has successfully concluded the official maiden test flight of its purpose-built A350F widebody cargo aircraft from Toulouse, France. The newly designed composite airframe delivers a commercial payload capability of 111 metric tons with a 20% lower fuel burn than legacy widebody freighters. Aviation regulators are reviewing aerodynamic performance data ahead of scheduled airworthiness certification and commercial customer handovers.",
+                "Global air express integrators and pharmaceutical forwarders gain critical long-haul main-deck lift designed to replace retiring Boeing 747 freighter capacity. The aircraft's lower fuel consumption will mitigate volatile jet fuel surcharge volatility on high-density transpacific and transcontinental corridors. Cargo logistics directors should evaluate forward block space agreements on primary routes where early A350F capacity will be deployed."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-transit-ban",
-                "Published: 2026-12-18T08:10:00Z",
+                "Source: https://www.inboundlogistics.com/articles/airbus-a350f-completes-first-flight/",
+                "Published: 2026-12-18T07:15:00Z",
                 "Status: Audited & True"
             ]
         }
