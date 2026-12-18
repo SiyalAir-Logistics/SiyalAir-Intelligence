@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "HAPAG-LLOYD $4.2B ZIM",
-        "titleBlue": "BID",
-        "footerSummary": "Hapag-Lloyd bids $4.2B for Zim amid transatlantic network cuts and widespread peak parcel suspensions, driving fresh freight rate volatility."
+        "titleWhite": "35% SECTION 301",
+        "titleBlue": "TARIFFS",
+        "footerSummary": "USTR proposes up to 35% tariffs across 14 trading nations while C.H. Robinson seals a $5.8B RXO takeover, resetting freight liability."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "ACQUISITION: HAPAG-LLOYD $4.2B ZIM BID",
+            "heading": "TRADE: 35% SECTION 301 TARIFFS",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a revised $4.2B cash acquisition proposal to acquire Israeli ocean carrier Zim in an aggressive effort to scale global container operations. The enhanced bid targets expanding Hapag-Lloyd's market share across key transpacific and Mediterranean container corridors ahead of alliance reorganizations. Zim leadership is reviewing the offer under intense pressure from institutional shareholders seeking an exit during current freight rate peaks.",
-                "Consolidation of Zim into Hapag-Lloyd would eliminate an independent spot-market operator, significantly curbing rate discounting for transpacific shippers. Beneficial cargo owners must prepare for contracted space reductions and diminished pricing leverage across niche Israeli and transpacific routes. Forwarders should proactively diversify carrier bookings to safeguard volume commitments before closing milestones finalize in 2027."
+                "The Office of the U.S. Trade Representative has formally initiated Section 301 trade investigations targeting 14 foreign trading partners, proposing punitive tariff schedules reaching up to 35%. Federal regulators cite persistent structural industrial excess capacity and state-backed market distortions as primary trade violations across covered manufacturing corridors. The proposed duties target core industrial supply chains, advanced electronics assembly lines, and intermediate capital goods moving into domestic ports.",
+                "Importers must immediately review product tariff classification codes and prepare bonded warehousing strategies before tariff implementation deadlines finalize. Shippers relying on targeted partner nations face immediate double-digit landed cost increases and mandatory customs duty escrow deposits. Supply chain strategists should accelerate dual-sourcing initiatives across Latin America to mitigate exposure to heightened tariff barriers."
             ],
             "imageUrl": "",
-            "nextUpTease": "$1B PIER 300 EXPANSION",
+            "nextUpTease": "C.H. ROBINSON $5.8B RXO DEAL",
             "tags": [
-                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-improved-bid-zim-effort-close-deal",
-                "Published: 2026-12-17T12:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr-targets-14-us-trading-partners-in-section-301-investigation",
+                "Published: 2026-12-17T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
+            "heading": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
             "paragraphs": [
-                "CMA CGM and the Port of Los Angeles have formalized a joint $1B investment agreement to expand the Pier 300 marine container terminal. The facility upgrade will expand annual terminal throughput capacity by 30%, adding approximately 600K TEUs of gate and berth throughput by early 2030. Construction plans prioritize electric cargo handling infrastructure and deep-dredge container berths to accommodate mega container vessels exceeding 18K TEUs.",
-                "West Coast importers face prolonged gate restructuring and localized terminal construction bottlenecks throughout the multi-year capital works. While long-term dwell metrics will improve, terminal gate fees and equipment surcharges will likely rise to recover capitalized construction expenditures. Freight operators must balance long-term Southern California throughput gains against near-term construction delays."
+                "Freight brokerage leader C.H. Robinson has executed a definitive merger agreement to acquire competitor RXO in a landmark $5.8B cash-and-stock transaction. The acquisition consolidates North American freight brokerage market share while integrating RXO's high-density expedited and last-mile enterprise networks into C.H. Robinson's managed logistics infrastructure. The combined enterprise will control billions in contracted freight spend, with formal regulatory closing scheduled for early 2027.",
+                "Shippers face an intensely consolidated domestic freight brokerage marketplace with reduced independent spot-market routing optionality. Contract freight negotiations will face hardened baseline pricing as brokerage capacity consolidates under dominant multi-modal management platforms. Logistics managers must review multi-broker dispatch panels now to preserve routing redundancy and maintain rate leverage."
             ],
             "imageUrl": "",
-            "nextUpTease": "MSC ENDS DIRECT ROUTING",
+            "nextUpTease": "TQL $396M NUCLEAR VERDICT",
             "tags": [
-                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
-                "Published: 2026-12-17T11:30:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ch-robinson-agrees-to-acquire-rxo-in-5-8-billion-cash-and-stock-deal",
+                "Published: 2026-12-17T13:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "TRANSATLANTIC: MSC ENDS DIRECT ROUTING",
+            "heading": "LITIGATION: TQL $396M NUCLEAR VERDICT",
             "paragraphs": [
-                "Mediterranean Shipping Company has terminated its direct westbound transatlantic container services connecting primary United Kingdom ports with the U.S. East Coast. MSC is rerouting all direct UK exports through European mainland feeder hubs including Le Havre and Antwerp before loading onto transoceanic loops. The abrupt operational shift eliminates direct port calls at Felixstowe, Liverpool, and London Gateway.",
-                "Exporters face transit time penalties of four to seven days along with supplementary transshipment handling surcharges per container. Increased feeder touchpoints amplify inventory damage risks and raise feeder delay liabilities across volatile winter North Sea crossings. Supply chain directors should reallocate time-critical shipments toward remaining direct transatlantic services operated by competing alliance carriers."
+                "Total Quality Logistics is actively contesting a catastrophic $396M jury verdict issued in Santa Fe, New Mexico following a fatal commercial motor carrier collision. The judicial decision establishes severe vicarious negligence liability against non-asset freight brokers for contracted third-party carrier operations. Brokerage attorneys argue TQL had no direct dispatch authority or operational control over the underlying motor carrier fleet.",
+                "The astronomical verdict forces freight intermediaries and commercial shippers to drastically overhaul third-party carrier vetting protocols and safety scoring baselines. Corporate freight risk exposure will expand rapidly as trial attorneys replicate secondary broker liability claims nationwide. Transportation executives must enforce strict telematics validation and active safety compliance screening to insulate balance sheets from catastrophic litigation."
             ],
             "imageUrl": "",
-            "nextUpTease": "FORTO FILES FOR BANKRUPTCY",
+            "nextUpTease": "UPS ORDERS 20 BOEING 777S",
             "tags": [
-                "Source: https://theloadstar.com/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection/",
-                "Published: 2026-12-17T10:15:00Z",
+                "Source: https://www.ttnews.com/articles/tql-disputes-396m-verdict-fatal-truck-crash",
+                "Published: 2026-12-17T13:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "INSOLVENCY: FORTO FILES FOR BANKRUPTCY",
+            "heading": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
             "paragraphs": [
-                "Berlin-based digital freight forwarder Forto, previously valued at $2.1B during the tech investment boom, has formally filed for insolvency in Germany. The intermediary collapsed under severe working capital depletion caused by compressed ocean freight forwarding margins and elevated operating debt. German courts have initiated preliminary restructuring proceedings while appointing administrators to assess remaining logistics assets.",
-                "Shippers with active bookings under Forto custody face immediate risks of cargo abandonment, unpaid terminal detention, and lien enforcement by ocean carriers. Cargo owners must audit outstanding bills of lading and arrange direct carrier freight settlements to release stranded containers. This collapse underscores the urgent need for shippers to vet the balance sheet solvency of venture-backed intermediaries."
+                "United Parcel Service has placed a firm purchase order for 20 factory-built Boeing 777 freighters to modernize and expand its global air cargo linehaul fleet. The long-range widebody aircraft feature a revenue payload capability of 102 metric tons, engineered to replace aging tri-jet aircraft on transpacific intercontinental lanes. UPS expects fleet deliveries to commence in late 2027, securing dedicated uplift capacity for surging cross-border commerce.",
+                "Air cargo shippers gain higher schedule reliability and lower risk of offloads along high-yield Asian export corridors. The fleet transition enables UPS to drive down linehaul operating costs and fuel burn by 17% per ton-mile on long-haul loops. Forwarders should evaluate direct carrier capacity allocations as express integrators capture high-density industrial cargo."
             ],
             "imageUrl": "",
-            "nextUpTease": "UNIUNI SUSPENDS US OPERATIONS",
+            "nextUpTease": "NYC DELIVERY PROTECTION ACT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/forto-berlin-digital-freight-forwarder-once-valued-at-2-1-billion-files-for-insolvency",
-                "Published: 2026-12-17T09:40:00Z",
+                "Source: https://www.ttnews.com/articles/ups-orders-20-boeing-777-freighters",
+                "Published: 2026-12-17T12:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+            "heading": "LAST MILE: NYC DELIVERY PROTECTION ACT",
             "paragraphs": [
-                "Last-mile carrier UniUni has abruptly suspended all merchant parcel pickups across its U.S. delivery network as holiday parcel backlogs overwhelm local processing hubs. The carrier disclosed massive volume surges exceeding terminal sorter capacities, leaving sorting centers clogged with hundreds of thousands of deferred packages. Pickup routes remain halted indefinitely until linehaul operations clear regional sorting hubs.",
-                "E-commerce merchants face catastrophic delivery SLA breaches, customer churn, and expensive peak surcharges to divert trapped parcels into legacy networks. Last-minute routing diversions to UPS and FedEx will incur maximum spot injection penalties and expedited handling markups. Logistics managers must establish emergency carrier diversification to prevent single-carrier fulfillment failures during critical peak delivery weeks."
+                "The New York City Council has officially enacted the Delivery Protection Act, imposing unprecedented municipal regulatory caps on corporate parcel distribution and route monitoring. The statute mandates maximum daily delivery route quotas, restricts algorithmic speed tracking, and imposes strict municipal rest requirements on last-mile drivers. Major regional parcel operations and retail fulfillment networks must restructure metropolitan delivery scheduling immediately.",
+                "Shippers moving parcel volumes into the New York metropolitan market face immediate service delivery delays and surging last-mile carrier compliance surcharges. Logistics operators will need to expand regional micro-hub footprints and contract auxiliary courier capacity to absorb restricted per-driver package quotas. Retailers must recalibrate customer delivery expectations and adjust same-day fulfillment commitments across five boroughs."
             ],
             "imageUrl": "",
-            "nextUpTease": "FMCSA REVOKES 10 ELDS",
+            "nextUpTease": "US BANS CHINESE VEHICLES",
             "tags": [
-                "Source: https://www.freightwaves.com/news/uniuni-halts-us-parcel-pickups-as-christmas-delivery-deadline-looms",
-                "Published: 2026-12-17T08:20:00Z",
+                "Source: https://www.freightwaves.com/news/amazon-directed-delivery-act-okd-in-nyc-rocky-implementation-road",
+                "Published: 2026-12-17T12:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "COMPLIANCE: FMCSA REVOKES 10 ELDS",
+            "heading": "REGULATION: US BANS CHINESE VEHICLES",
             "paragraphs": [
-                "The Federal Motor Carrier Safety Administration has revoked and removed 10 electronic logging devices from its official certified equipment registry due to technical non-compliance. Regulators determined that the flagged software models failed technical data integrity standards and permitted hours-of-service data falsification. Motor carriers utilizing these 10 revoked units have been given a mandatory 60-day window to replace non-compliant hardware.",
-                "Fleets that fail to transition to verified logging hardware face immediate out-of-service violations and severe safety score downgrades during roadside inspections. Safety directors must audit fleet telematics inventories immediately to verify whether contracted tractors are operating under revoked software certifications. Shippers must monitor broker compliance checks to ensure dispatch capacity remains fully certified."
+                "The United States Congress has passed sweeping bipartisan legislation banning the import and sale of Chinese connected commercial and consumer vehicles across domestic transportation networks. The regulatory mandate prohibits the operational integration of foreign connected hardware, remote telematics processors, and vehicle-to-cloud software infrastructure. Customs officials are authorized to seize non-compliant automotive shipments and block automated freight vehicles entering border checkpoints.",
+                "Automotive logistics networks and fleet procurement managers must immediately audit international sub-tier component sourcing for restricted telematics modules. Supply chain teams will face delivery halts and costly component redesigns to replace embargoed operating hardware. Importers must secure certified domestic hardware validation documentation to ensure timely customs clearance at U.S. borders."
             ],
             "imageUrl": "",
-            "nextUpTease": "$200M NVIDIA CHIP HEIST",
+            "nextUpTease": "EU 22ND PACKAGE HITS PORTS",
             "tags": [
-                "Source: https://www.ttnews.com/articles/fmcsa-removes-10-more-elds-approved-registry",
-                "Published: 2026-12-17T07:15:00Z",
+                "Source: https://www.ttnews.com/articles/congress-passes-chinese-car-ban-sending-bill-trump",
+                "Published: 2026-12-17T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "CARGO THEFT: $200M NVIDIA CHIP HEIST",
+            "heading": "SANCTIONS: EU 22ND PACKAGE HITS PORTS",
             "paragraphs": [
-                "California law enforcement officers have intercepted a hijacked tractor-trailer near Los Angeles, recovering an estimated $200M in stolen Nvidia computing chips. Investigators arrested two suspects who intercepted the high-value electronics consignment using targeted insider yard intelligence and cloned bills of lading. The recovery marks one of the single largest freight theft interceptions documented in domestic U.S. logistics history.",
-                "High-value semiconductor supply chains face mounting infiltration from organized theft syndicates targeting domestic road freight transfers. Shippers of microelectronics must institute multi-tier GPS telemetry, dual-driver requirements, and covert asset tracking across all inland transit lanes. Failure to upgrade security protocols risks insurmountable cargo insurance deductibles and catastrophic assembly line shutdowns."
+                "The European Commission has adopted its 22nd sanctions framework targeting maritime logistics, blacklisting dozens of crude tankers, commercial ports, and transshipment maritime service providers. The regulatory package explicitly prohibits European marine insurers, bunkering depots, and tug operators from facilitating designated international freight vessels. European customs authorities have intensified inspection sweeps across Baltic and Mediterranean transshipment hubs.",
+                "Global vessel operators face expanding trade lane exclusions and severe carrier compliance liabilities when navigating European coastal routes. Marine insurance underwriters are requiring vessel tracking histories and strict cargo ownership verification prior to approving open-water voyages. Cargo owners must audit ocean carrier registries to prevent costly customs impoundments and unexpected transshipment vessel rejections."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
-                "Published: 2026-12-17T06:45:00Z",
+                "Source: https://maritime-executive.com/article/eu-adds-tankers-ports-and-services-to-russian-sanctions",
+                "Published: 2026-12-17T11:00:00Z",
                 "Status: Audited & True"
             ]
         }

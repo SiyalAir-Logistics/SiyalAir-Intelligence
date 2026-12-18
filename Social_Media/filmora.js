@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "ACQUISITION: HAPAG-LLOYD $4.2B ZIM BID",
-                "teaserTitle": "$1B PIER 300 EXPANSION",
-                "visual_caption": "Hapag-Lloyd has submitted a $4.2B bid to acquire ocean carrier Zim. The consolidation aims to scale transpacific vessel capacity while reducing spot pricing competition."
+                "headline": "TRADE: 35% SECTION 301 TARIFFS",
+                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
+                "visual_caption": "USTR proposed Section 301 tariffs of up to 35% across 14 trade partners. Importers face immediate double-digit landed cost increases across key manufacturing corridors."
             },
             {
                 "slide_index": 2,
-                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
-                "teaserTitle": "MSC ENDS DIRECT ROUTING",
-                "visual_caption": "CMA CGM and the Port of Los Angeles announced a $1B expansion for Pier 300. The project will expand container throughput by 30% by 2030."
+                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
+                "teaserTitle": "TQL $396M NUCLEAR VERDICT",
+                "visual_caption": "C.H. Robinson has agreed to acquire freight competitor RXO in a landmark $5.8B transaction. Shippers face a highly consolidated brokerage marketplace with reduced independent spot-market capacity."
             },
             {
                 "slide_index": 3,
-                "headline": "TRANSATLANTIC: MSC ENDS DIRECT ROUTING",
-                "teaserTitle": "FORTO FILES FOR BANKRUPTCY",
-                "visual_caption": "MSC has terminated all direct UK to U.S. transatlantic container services. Shippers now face routing delays of up to 7 days through European feeder ports."
+                "headline": "LITIGATION: TQL $396M NUCLEAR VERDICT",
+                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
+                "visual_caption": "Total Quality Logistics is actively contesting a $396M jury verdict over a fatal collision. The ruling escalates vicarious liability for non-asset intermediaries and forces emergency carrier vetting overhauls."
             },
             {
                 "slide_index": 4,
-                "headline": "INSOLVENCY: FORTO FILES FOR BANKRUPTCY",
-                "teaserTitle": "UNIUNI SUSPENDS US OPERATIONS",
-                "visual_caption": "Digital freight forwarder Forto has filed for insolvency after burning through operational capital. Importers face immediate container release delays and carrier liens across European trade lanes."
+                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
+                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "UPS has finalized an order for 20 Boeing 777 freighters to expand its long-haul air capacity. The widebody fleet transition cuts ton-mile fuel burn by 17% across core transpacific trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
-                "teaserTitle": "FMCSA REVOKES 10 ELDS",
-                "visual_caption": "Parcel carrier UniUni has suspended merchant pickups across the U.S. due to sorting hub backlogs. Retailers are diverting peak holiday shipments to legacy carriers at premium costs."
+                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "US BANS CHINESE VEHICLES",
+                "visual_caption": "New York City passed the Delivery Protection Act to restrict algorithmic speed monitoring and enforce driver quotas. Parcel carriers face immediate operational route constraints and rising urban delivery compliance surcharges."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FMCSA REVOKES 10 ELDS",
-                "teaserTitle": "$200M NVIDIA CHIP HEIST",
-                "visual_caption": "Federal regulators have removed 10 electronic logging devices from the official registry for technical non-compliance. Motor carriers have 60 days to replace the hardware or face roadside shutdowns."
+                "headline": "REGULATION: US BANS CHINESE VEHICLES",
+                "teaserTitle": "EU 22ND PACKAGE HITS PORTS",
+                "visual_caption": "Congress approved comprehensive legislation banning the import of Chinese connected commercial and consumer vehicles. Fleets face immediate hardware audits and costly telematics replacements to clear domestic border checkpoints."
             },
             {
                 "slide_index": 7,
-                "headline": "CARGO THEFT: $200M NVIDIA CHIP HEIST",
+                "headline": "SANCTIONS: EU 22ND PACKAGE HITS PORTS",
                 "teaserTitle": "",
-                "visual_caption": "California police intercepted a stolen tractor-trailer, recovering $200M in advanced Nvidia computing chips. The heist highlights mounting security vulnerabilities across domestic semiconductor supply chains."
+                "visual_caption": "The European Commission adopted its 22nd sanctions package, barring maritime services and blacklisting commercial ports. Shippers face severe transit delays and mandatory cargo screening across Baltic and Mediterranean gateways."
             },
             {
                 "slide_index": 8,

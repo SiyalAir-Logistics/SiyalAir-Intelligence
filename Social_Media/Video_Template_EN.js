@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "HAPAG-LLOYD BIDS $4.2B FOR ZIM",
+        "hookTitle": "35% SECTION 301 TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "ACQUISITION: HAPAG-LLOYD $4.2B ZIM BID",
-                "teaserTitle": "$1B PIER 300 EXPANSION",
+                "headline": "TRADE: 35% SECTION 301 TARIFFS",
+                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Hapag-Lloyd has submitted a four point two billion dollar bid to acquire ocean carrier Zim. The consolidation aims to scale transpacific vessel capacity while reducing spot pricing competition."
+                "narration_line": "The United States Trade Representative proposed Section three oh one tariffs of up to thirty-five percent across fourteen trade partners. Importers face immediate double-digit landed cost increases across key manufacturing corridors."
             },
             {
                 "slide_index": 2,
-                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
-                "teaserTitle": "MSC ENDS DIRECT ROUTING",
+                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
+                "teaserTitle": "TQL $396M NUCLEAR VERDICT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion for Pier three hundred. The project will expand container throughput by thirty percent by twenty thirty."
+                "narration_line": "C.H. Robinson has agreed to acquire freight competitor RXO in a landmark five point eight billion dollar transaction. Shippers face a highly consolidated brokerage marketplace with reduced independent spot-market capacity."
             },
             {
                 "slide_index": 3,
-                "headline": "TRANSATLANTIC: MSC ENDS DIRECT ROUTING",
-                "teaserTitle": "FORTO FILES FOR BANKRUPTCY",
+                "headline": "LITIGATION: TQL $396M NUCLEAR VERDICT",
+                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "MSC has terminated all direct United Kingdom to United States transatlantic container services. Shippers now face routing delays of up to seven days through European feeder ports."
+                "narration_line": "Total Quality Logistics is actively contesting a three hundred ninety-six million dollar jury verdict over a fatal collision. The ruling escalates vicarious liability for non-asset intermediaries and forces emergency carrier vetting overhauls."
             },
             {
                 "slide_index": 4,
-                "headline": "INSOLVENCY: FORTO FILES FOR BANKRUPTCY",
-                "teaserTitle": "UNIUNI SUSPENDS US OPERATIONS",
+                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
+                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Digital freight forwarder Forto has filed for insolvency after burning through operational capital. Importers face immediate container release delays and carrier liens across European trade lanes."
+                "narration_line": "UPS has finalized an order for twenty Boeing triple seven freighters to expand its long-haul air capacity. The widebody fleet transition cuts ton-mile fuel burn by seventeen percent across core transpacific trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
-                "teaserTitle": "FMCSA REVOKES 10 ELDS",
+                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "US BANS CHINESE VEHICLES",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Parcel carrier UniUni has suspended merchant pickups across the United States due to sorting hub backlogs. Retailers are diverting peak holiday shipments to legacy carriers at premium costs."
+                "narration_line": "New York City passed the Delivery Protection Act to restrict algorithmic speed monitoring and enforce driver quotas. Parcel carriers face immediate operational route constraints and rising urban delivery compliance surcharges."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FMCSA REVOKES 10 ELDS",
-                "teaserTitle": "$200M NVIDIA CHIP HEIST",
+                "headline": "REGULATION: US BANS CHINESE VEHICLES",
+                "teaserTitle": "EU 22ND PACKAGE HITS PORTS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Federal regulators have removed ten electronic logging devices from the official registry for technical non-compliance. Motor carriers have sixty days to replace the hardware or face roadside shutdowns."
+                "narration_line": "Congress approved comprehensive legislation banning the import of Chinese connected commercial and consumer vehicles. Fleets face immediate hardware audits and costly telematics replacements to clear domestic border checkpoints."
             },
             {
                 "slide_index": 7,
-                "headline": "CARGO THEFT: $200M NVIDIA CHIP HEIST",
+                "headline": "SANCTIONS: EU 22ND PACKAGE HITS PORTS",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "California police intercepted a stolen tractor-trailer, recovering two hundred million dollars in advanced Nvidia computing chips. The heist highlights mounting security vulnerabilities across domestic semiconductor supply chains."
+                "narration_line": "The European Commission adopted its twenty-second sanctions package, barring maritime services and blacklisting commercial ports. Shippers face severe transit delays and mandatory cargo screening across Baltic and Mediterranean gateways."
             },
             {
                 "slide_index": 8,
