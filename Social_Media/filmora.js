@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SECURITY: 14 HORMUZ TANKER STRIKES",
-                "teaserTitle": "FORTO $2.1B INSOLVENCY FILING",
-                "visual_caption": "14 commercial tankers were struck by drone attacks near the Strait of Hormuz within 72 hours. Underwriters are instantly raising marine war risk insurance premiums above $500K per vessel transit."
+                "headline": "TARIFFS: 35% SECTION 301 DUTY ACTION",
+                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
+                "visual_caption": "U.S. trade authorities launched Section 301 probes proposing tariffs up to 35% on 14 partner nations. Global importers face immediate duty audits and significant cost shifts."
             },
             {
                 "slide_index": 2,
-                "headline": "FORWARDING: FORTO $2.1B INSOLVENCY FILING",
-                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM BID",
-                "visual_caption": "Digital freight forwarder Forto, once valued at $2.1B, has filed for insolvency in Germany. Cargo owners face container booking freezes and must coordinate directly with ocean carriers to release freight."
+                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
+                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "C.H. Robinson has agreed to purchase RXO in a $5.8B takeover. The combined entity creates substantial freight brokerage scale while consolidating last-mile and expedited networks."
             },
             {
                 "slide_index": 3,
-                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM BID",
-                "teaserTitle": "LA PORT PIER 300 EXPANSION",
-                "visual_caption": "Hapag-Lloyd has tabled a revised $4.2B offer to acquire Israeli carrier Zim. The transaction would heavily consolidate global liner capacity across critical transpacific and Mediterranean container trade lanes."
+                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
+                "visual_caption": "The NYC Council passed the Delivery Protection Act to license major parcel operators and restrict driver controls. Online retailers are warning of severe fulfillment routing changes across urban terminals."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: LA PORT PIER 300 EXPANSION",
-                "teaserTitle": "$200M NVIDIA CHIP HEIST",
-                "visual_caption": "The Port of Los Angeles and CMA CGM launched a $1B expansion at the Pier 300 terminal. The initiative will boost annual facility container throughput by 30% by early 2030."
+                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
+                "teaserTitle": "TQL $396M BROKER VERDICT",
+                "visual_caption": "UPS has ordered 20 Boeing 777 freighter aircraft to expand its long-haul air fleet. The twin-engine widebodies will modernize transpacific capacity and improve fuel efficiency across core international lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "SECURITY: $200M NVIDIA CHIP HEIST",
-                "teaserTitle": "SYSCO CLOSES $29B TAKEOVER",
-                "visual_caption": "California police intercepted a stolen semi-truck, recovering $200M in hijacked Nvidia computing processors. The historic recovery prompts enterprise shippers to mandate team drivers and secondary covert tracking across inland corridors."
+                "headline": "LIABILITY: TQL $396M BROKER VERDICT",
+                "teaserTitle": "$4.2M SINALOA RAIL THEFT RAID",
+                "visual_caption": "Total Quality Logistics is contesting a $396M wrongful death verdict over carrier selection liability. The legal ruling triggers stringent vetting requirements across freight intermediaries nationwide."
             },
             {
                 "slide_index": 6,
-                "headline": "M&A: SYSCO CLOSES $29B TAKEOVER",
-                "teaserTitle": "UNIUNI SUSPENDS US PICKUPS",
-                "visual_caption": "Sysco has officially finalized its $29B food distribution takeover after clearing federal antitrust review. Shippers must prepare for consolidated cold chain procurement power and tightened warehouse dock scheduling across the US."
+                "headline": "SECURITY: $4.2M SINALOA RAIL THEFT RAID",
+                "teaserTitle": "EU 22ND RUSSIA TRANSIT BAN",
+                "visual_caption": "Deputies recovered $4.2M in stolen rail cargo tied to the Sinaloa Cartel. Investigators warned of organized cargo breaches targeting high-value electronics moving along domestic intermodal rail corridors."
             },
             {
                 "slide_index": 7,
-                "headline": "PARCEL: UNIUNI SUSPENDS US PICKUPS",
+                "headline": "SANCTIONS: EU 22ND RUSSIA TRANSIT BAN",
                 "teaserTitle": "",
-                "visual_caption": "Last-mile courier UniUni abruptly halted non-contracted package pickups across US sorting hubs during the holiday peak. Retailers must rapidly reroute stranded parcels to national express carriers at higher spot rates."
+                "visual_caption": "European regulators banned the transit of key industrial goods through Russia in their 22nd sanctions package. Overland Eurasian freight shipments must now divert to southern rail corridors or ocean routes."
             },
             {
                 "slide_index": 8,
