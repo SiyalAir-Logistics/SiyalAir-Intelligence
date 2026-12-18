@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: 35% SECTION 301 TARIFFS",
-                "teaserTitle": "C.H. ROBINSON $5.8B RXO DEAL",
-                "visual_caption": "USTR proposed Section 301 tariffs of up to 35% across 14 trade partners. Importers face immediate double-digit landed cost increases across key manufacturing corridors."
+                "headline": "SECURITY: 14 HORMUZ TANKER STRIKES",
+                "teaserTitle": "FORTO $2.1B INSOLVENCY FILING",
+                "visual_caption": "14 commercial tankers were struck by drone attacks near the Strait of Hormuz within 72 hours. Underwriters are instantly raising marine war risk insurance premiums above $500K per vessel transit."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON $5.8B RXO DEAL",
-                "teaserTitle": "TQL $396M NUCLEAR VERDICT",
-                "visual_caption": "C.H. Robinson has agreed to acquire freight competitor RXO in a landmark $5.8B transaction. Shippers face a highly consolidated brokerage marketplace with reduced independent spot-market capacity."
+                "headline": "FORWARDING: FORTO $2.1B INSOLVENCY FILING",
+                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM BID",
+                "visual_caption": "Digital freight forwarder Forto, once valued at $2.1B, has filed for insolvency in Germany. Cargo owners face container booking freezes and must coordinate directly with ocean carriers to release freight."
             },
             {
                 "slide_index": 3,
-                "headline": "LITIGATION: TQL $396M NUCLEAR VERDICT",
-                "teaserTitle": "UPS ORDERS 20 BOEING 777S",
-                "visual_caption": "Total Quality Logistics is actively contesting a $396M jury verdict over a fatal collision. The ruling escalates vicarious liability for non-asset intermediaries and forces emergency carrier vetting overhauls."
+                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM BID",
+                "teaserTitle": "LA PORT PIER 300 EXPANSION",
+                "visual_caption": "Hapag-Lloyd has tabled a revised $4.2B offer to acquire Israeli carrier Zim. The transaction would heavily consolidate global liner capacity across critical transpacific and Mediterranean container trade lanes."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: UPS ORDERS 20 BOEING 777S",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "UPS has finalized an order for 20 Boeing 777 freighters to expand its long-haul air capacity. The widebody fleet transition cuts ton-mile fuel burn by 17% across core transpacific trade lanes."
+                "headline": "PORTS: LA PORT PIER 300 EXPANSION",
+                "teaserTitle": "$200M NVIDIA CHIP HEIST",
+                "visual_caption": "The Port of Los Angeles and CMA CGM launched a $1B expansion at the Pier 300 terminal. The initiative will boost annual facility container throughput by 30% by early 2030."
             },
             {
                 "slide_index": 5,
-                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "US BANS CHINESE VEHICLES",
-                "visual_caption": "New York City passed the Delivery Protection Act to restrict algorithmic speed monitoring and enforce driver quotas. Parcel carriers face immediate operational route constraints and rising urban delivery compliance surcharges."
+                "headline": "SECURITY: $200M NVIDIA CHIP HEIST",
+                "teaserTitle": "SYSCO CLOSES $29B TAKEOVER",
+                "visual_caption": "California police intercepted a stolen semi-truck, recovering $200M in hijacked Nvidia computing processors. The historic recovery prompts enterprise shippers to mandate team drivers and secondary covert tracking across inland corridors."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: US BANS CHINESE VEHICLES",
-                "teaserTitle": "EU 22ND PACKAGE HITS PORTS",
-                "visual_caption": "Congress approved comprehensive legislation banning the import of Chinese connected commercial and consumer vehicles. Fleets face immediate hardware audits and costly telematics replacements to clear domestic border checkpoints."
+                "headline": "M&A: SYSCO CLOSES $29B TAKEOVER",
+                "teaserTitle": "UNIUNI SUSPENDS US PICKUPS",
+                "visual_caption": "Sysco has officially finalized its $29B food distribution takeover after clearing federal antitrust review. Shippers must prepare for consolidated cold chain procurement power and tightened warehouse dock scheduling across the US."
             },
             {
                 "slide_index": 7,
-                "headline": "SANCTIONS: EU 22ND PACKAGE HITS PORTS",
+                "headline": "PARCEL: UNIUNI SUSPENDS US PICKUPS",
                 "teaserTitle": "",
-                "visual_caption": "The European Commission adopted its 22nd sanctions package, barring maritime services and blacklisting commercial ports. Shippers face severe transit delays and mandatory cargo screening across Baltic and Mediterranean gateways."
+                "visual_caption": "Last-mile courier UniUni abruptly halted non-contracted package pickups across US sorting hubs during the holiday peak. Retailers must rapidly reroute stranded parcels to national express carriers at higher spot rates."
             },
             {
                 "slide_index": 8,
