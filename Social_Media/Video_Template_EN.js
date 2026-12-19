@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SECTION 301 IMPORT PENALTIES",
+        "hookTitle": "NOX EMISSION FINAL RULE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: SECTION 301 IMPORT PENALTIES",
-                "teaserTitle": "CH ROBINSON ACQUIRES RXO",
+                "headline": "EPA: NOX EMISSION FINAL RULE",
+                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched Section three oh one investigations against fourteen trade partners, proposing import tariffs up to thirty-five percent. Cargo owners face severe duty liabilities on affected industrial freight lines."
+                "narration_line": "The Environmental Protection Agency has finalized the E P A twenty-seven rule for heavy-duty diesel engines. This mandate forces a redesign of exhaust systems and significantly increases compliance costs for carrier fleets."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "headline": "SECURITY: HORMUZ TANKER ATTACK ESCALATION",
+                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C H Robinson has agreed to acquire freight brokerage competitor R X O in a five point eight billion dollar deal. The consolidation creates dominant pricing leverage across domestic expedited freight and last-mile logistics networks."
+                "narration_line": "Eight tankers were struck by drone-boat attacks in the Strait of Hormuz during a record wave of regional maritime warfare. War risk insurance premiums have spiked by over one hundred and fifty percent as a result."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "HAPAG-LLOYD REVISES $4.2B ZIM BID",
+                "headline": "LAST-MILE: AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "teaserTitle": "$1B PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act requiring commercial operating licenses for last-mile fulfillment hubs. Shippers face immediate delivery routing restructuring and reduced operational control over third-party logistics dispatch fleets."
+                "narration_line": "Amazon is partnering with Zipline to integrate autonomous aircraft into its suburban parcel delivery network. This shift toward a multi-provider ecosystem aims to bypass ground congestion for rapid last-mile fulfillment."
             },
             {
                 "slide_index": 4,
-                "headline": "CARRIERS: HAPAG-LLOYD REVISES $4.2B ZIM BID",
-                "teaserTitle": "AIRBUS A350F MAIDEN FLIGHT",
+                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
+                "teaserTitle": "ASIA-EUROPE FREIGHT RATE SURGE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Hapag-Lloyd has resubmitted an upgraded four point two billion dollar takeover offer to acquire Israeli carrier Zim. The ocean consolidation accelerates trans-Pacific market concentration, compressing carrier negotiation leverage for enterprise container shippers."
+                "narration_line": "C M A C G M has committed one billion dollars to expand the Pier three hundred terminal in Los Angeles. The project will add electric cranes and enhance rail connectivity for ultra-large container vessels."
             },
             {
                 "slide_index": 5,
-                "headline": "AVIATION: AIRBUS A350F MAIDEN FLIGHT",
-                "teaserTitle": "EU BANS RUSSIAN TRANSIT",
+                "headline": "OCEAN: ASIA-EUROPE FREIGHT RATE SURGE",
+                "teaserTitle": "CALIFORNIA FOREIGN CDL RULING",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Airbus successfully completed the maiden test flight of its purpose-built A three fifty F widebody cargo aircraft. Air freight forwarders gain long-haul main-deck lift efficiency, challenging legacy Boeing freighter dominance across key transcontinental trade lanes."
+                "narration_line": "Ocean freight rates on Asia-to-Europe lanes have jumped by double digits as carriers implement aggressive surcharges. Tight vessel capacity and an early pre-Lunar New Year rush are driving this significant cost elevation."
             },
             {
                 "slide_index": 6,
-                "headline": "SANCTIONS: EU BANS RUSSIAN TRANSIT",
-                "teaserTitle": "THREE VESSELS STRUCK OFF ROMANIA",
+                "headline": "COMPLIANCE: CALIFORNIA FOREIGN CDL RULING",
+                "teaserTitle": "AVENIR LNG BUNKER EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "European Union regulators enacted sweeping bans on the transit of industrial cargo moving across Russian overland territories. Freight forwarders must immediately shift European-Asian trade flows onto Southern Corridor intermodal routes, triggering higher transit costs."
+                "narration_line": "California has won a court battle to enforce strict licensing requirements for foreign commercial drivers. This ruling will likely restrict the driver supply for regional drayage operations at major West Coast ports."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: THREE VESSELS STRUCK OFF ROMANIA",
-                "teaserTitle": "",
+                "headline": "ENERGY: AVENIR LNG BUNKER EXPANSION",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Three commercial vessels sustained direct missile strikes off the Romanian coast near the critical Sulina Canal gateway. Marine underwriters immediately escalated Black Sea war risk surcharges, imposing severe insurance friction on regional bulk agricultural shipments."
+                "narration_line": "Avenir L N G has ordered two new bunker vessels to support the surge in dual-fuel merchant ships. This expansion ensures long-term fuel availability for carriers transitioning to liquefied natural gas propulsion."
             },
             {
                 "slide_index": 8,

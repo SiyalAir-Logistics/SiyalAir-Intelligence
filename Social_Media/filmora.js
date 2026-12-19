@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: SECTION 301 IMPORT PENALTIES",
-                "teaserTitle": "CH ROBINSON ACQUIRES RXO",
-                "visual_caption": "USTR launched Section 301 investigations against 14 trade partners, proposing tariffs up to 35%. Cargo owners face severe duty liabilities on affected industrial freight lines."
+                "headline": "EPA: NOX EMISSION FINAL RULE",
+                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
+                "visual_caption": "EPA finalizes '27 rule for heavy-duty diesel engines. Redesigned exhaust mandates will drive up carrier compliance costs."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "C.H. Robinson has agreed to acquire freight brokerage competitor RXO in a $5.8B deal. The consolidation creates dominant pricing leverage across domestic expedited freight and last-mile networks."
+                "headline": "SECURITY: HORMUZ TANKER ATTACK ESCALATION",
+                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "visual_caption": "8 tankers struck in Hormuz as regional attacks hit record levels. War risk insurance premiums have surged by 150%."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "HAPAG-LLOYD REVISES $4.2B ZIM BID",
-                "visual_caption": "The NYC Council passed the Delivery Protection Act requiring commercial operating licenses for fulfillment hubs. Shippers face immediate delivery routing restructuring and reduced operational control over dispatch fleets."
+                "headline": "LAST-MILE: AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "teaserTitle": "$1B PIER 300 EXPANSION",
+                "visual_caption": "Amazon partners with Zipline for suburban autonomous drone delivery. New aerial network aims to bypass urban ground congestion."
             },
             {
                 "slide_index": 4,
-                "headline": "CARRIERS: HAPAG-LLOYD REVISES $4.2B ZIM BID",
-                "teaserTitle": "AIRBUS A350F MAIDEN FLIGHT",
-                "visual_caption": "Hapag-Lloyd resubmitted an upgraded $4.2B takeover offer to acquire Israeli carrier Zim. The ocean consolidation accelerates trans-Pacific market concentration, compressing negotiation leverage for enterprise shippers."
+                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
+                "teaserTitle": "ASIA-EUROPE FREIGHT RATE SURGE",
+                "visual_caption": "CMA CGM commits $1B to expand Pier 300 in Los Angeles. Investment includes electric STS cranes for 24K TEU vessels."
             },
             {
                 "slide_index": 5,
-                "headline": "AVIATION: AIRBUS A350F MAIDEN FLIGHT",
-                "teaserTitle": "EU BANS RUSSIAN TRANSIT",
-                "visual_caption": "Airbus successfully completed the maiden test flight of its purpose-built A350F cargo aircraft. Freight forwarders gain long-haul main-deck lift efficiency, challenging legacy Boeing freighter dominance across trade lanes."
+                "headline": "OCEAN: ASIA-EUROPE FREIGHT RATE SURGE",
+                "teaserTitle": "CALIFORNIA FOREIGN CDL RULING",
+                "visual_caption": "Asia-Europe spot rates jump by double-digits this week. Tight capacity and pre-CNY rush fuel aggressive carrier surcharges."
             },
             {
                 "slide_index": 6,
-                "headline": "SANCTIONS: EU BANS RUSSIAN TRANSIT",
-                "teaserTitle": "THREE VESSELS STRUCK OFF ROMANIA",
-                "visual_caption": "EU regulators enacted sweeping bans on the transit of industrial cargo moving across Russian territories. Freight forwarders must immediately shift trade flows onto Southern Corridor intermodal routes, increasing transit costs."
+                "headline": "COMPLIANCE: CALIFORNIA FOREIGN CDL RULING",
+                "teaserTitle": "AVENIR LNG BUNKER EXPANSION",
+                "visual_caption": "California court upholds strict CDL rules for foreign truck drivers. Ruling threatens labor supply for regional port drayage."
             },
             {
                 "slide_index": 7,
-                "headline": "SECURITY: THREE VESSELS STRUCK OFF ROMANIA",
-                "teaserTitle": "",
-                "visual_caption": "Three commercial vessels sustained direct missile strikes off Romania near the critical Sulina Canal. Marine underwriters immediately escalated Black Sea war risk surcharges, imposing severe friction on agricultural shipments."
+                "headline": "ENERGY: AVENIR LNG BUNKER EXPANSION",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Avenir LNG orders 2 new bunker vessels to meet alternative fuel demand. 9-year contracts secure long-term LNG fueling capacity."
             },
             {
                 "slide_index": 8,

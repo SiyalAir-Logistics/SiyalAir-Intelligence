@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SECTION 301 IMPORT",
-        "titleBlue": "PENALTIES",
-        "footerSummary": "USTR targets 14 trade partners under Section 301 with proposed 35% tariffs as freight markets brace for duty escalation."
+        "titleWhite": "NOX EMISSION FINAL",
+        "titleBlue": "RULE",
+        "footerSummary": "EPA '27 finalizes strict NoX diesel mandates as equipment warranty risks shift to carriers amidst $6 per gallon fuel costs."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TARIFFS: SECTION 301 IMPORT PENALTIES",
+            "heading": "EPA: NOX EMISSION FINAL RULE",
             "paragraphs": [
-                "The Office of the United States Trade Representative has officially launched a formal Section 301 investigation against 14 primary US trading partners over structural industrial excess capacity. The administrative proceeding proposes punitive import tariffs reaching up to 35% on targeted industrial commodities, advanced equipment, and processed materials. Federal dockets establish aggressive evidentiary deadlines that accelerate regulatory timeline determinations ahead of mid-2027 enforcement windows.",
-                "Enterprise cargo owners and international procurement directors face immediate landed-cost recalibrations across core trans-Pacific and transatlantic supply channels. Importers must audit component bills of materials, evaluate tariff exemption eligibility, and model duty mitigation structures to preserve operating margins against substantial regulatory cost spikes."
+                "The Environmental Protection Agency has officially adopted the final rule for the EPA '27 regulation, mandating a 0.035 gram per brake horsepower-hour nitrogen oxide limit for heavy-duty diesel engines. The enforcement window remains fixed for model year 2027 vehicles, introducing aggressive emissions standards that force manufacturers to redesign exhaust systems and thermal management components. Federal regulators confirmed the final rule mirrors the summer proposal despite industry pushback regarding equipment durability and cost inflation.",
+                "Carrier fleets face substantial capital expenditure increases and potential warranty liability shifts as new engine complexity rises. Shippers should evaluate carrier fleet age profiles and anticipate higher contract rates as operators seek to recoup the multi-billion dollar compliance costs associated with these new-generation propulsion requirements."
             ],
             "imageUrl": "",
-            "nextUpTease": "CH ROBINSON ACQUIRES RXO",
+            "nextUpTease": "HORMUZ TANKER ATTACK ESCALATION",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-18T14:00:00Z",
+                "Source: https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
+                "Published: 2026-12-18T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: CH ROBINSON ACQUIRES RXO",
+            "heading": "SECURITY: HORMUZ TANKER ATTACK ESCALATION",
             "paragraphs": [
-                "C.H. Robinson has entered into a definitive agreement to acquire freight brokerage competitor RXO in a $5.8B cash-and-stock consolidation. The strategic acquisition integrates RXO's specialized expedited delivery, managed transportation, and last-mile operations into Robinson's global freight network. The transaction is projected to close in the first half of 2027 following federal antitrust review.",
-                "Shippers operating contract truckload and expedited freight networks confront a consolidating brokerage tier with concentrated market pricing leverage. Logistics directors must assess carrier diversification strategies, review volume commitment clauses, and prepare for platform migration challenges across domestic distribution lanes."
+                "Maritime security agencies report that Iran has escalated its campaign in the Strait of Hormuz, with 8 tankers struck by drone-boat attacks within the past 48 hours. The coordinated strikes targeted commercial merchant vessels, causing significant fires and prompting several crews to abandon ship amidst a record wave of regional maritime warfare. The intensity of these strikes marks the highest volume of commercial shipping interference recorded in a 3-day window.",
+                "Energy supply chains face immediate disruption as war risk insurance premiums for the Persian Gulf spike by over 150%. Logistics planners must secure alternative capacity for crude and product movements while bracing for bunker fuel price volatility that could trigger immediate emergency ocean freight surcharges across global trade lanes."
             ],
             "imageUrl": "",
-            "nextUpTease": "NYC DELIVERY PROTECTION ACT",
+            "nextUpTease": "AMAZON ZIPLINE DRONE PARTNERSHIP",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-18T15:30:00Z",
+                "Source: https://splash247.com/eight-tankers-hit-as-iran-escalates-hormuz-campaign/",
+                "Published: 2026-12-18T21:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
+            "heading": "LAST-MILE: AMAZON ZIPLINE DRONE PARTNERSHIP",
             "paragraphs": [
-                "The New York City Council has officially passed the Delivery Protection Act, establishing mandatory city operating licenses for last-mile distribution centers and fulfillment operators. The municipal ordinance curtails automated dispatch dominance over delivery fleets and mandates stringent operational transparency for regional logistics hubs. The legislation currently awaits final signature from the mayor to initiate immediate regulatory implementation.",
-                "Omnichannel retailers and contract last-mile carriers face rising municipal compliance overhead and restricted routing flexibility across the greater New York metropolitan market. Shippers must audit urban fulfillment networks, anticipate delivery surcharge pass-throughs, and adjust final-mile carrier contracts to mitigate localized service disruptions."
+                "Amazon has entered into a strategic partnership with rival drone manufacturer Zipline to expand automated parcel delivery capabilities across its suburban logistics network. The integration utilizes Zipline\u2019s autonomous aircraft to handle rapid, point-to-point fulfillment, augmenting Amazon's existing Prime Air infrastructure to bypass metropolitan ground congestion. This move signals a shift from proprietary technology development toward multi-provider ecosystem integration for small-parcel transport.",
+                "Retailers and ecommerce operators face a new benchmark for delivery speed as drone-assisted fulfillment scales to high-density residential zones. Shippers must evaluate the cost-to-serve ratios of aerial versus ground transport as automation reduces labor dependency in the final-mile segment while increasing infrastructure overhead requirements."
             ],
             "imageUrl": "",
-            "nextUpTease": "HAPAG-LLOYD REVISES $4.2B ZIM BID",
+            "nextUpTease": "$1B PIER 300 EXPANSION",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-18T16:15:00Z",
+                "Source: https://www.ttnews.com/articles/amazon-drone-zipline",
+                "Published: 2026-12-18T16:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "CARRIERS: HAPAG-LLOYD REVISES $4.2B ZIM BID",
+            "heading": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
             "paragraphs": [
-                "Hapag-Lloyd has resubmitted an upgraded acquisition proposal valuing Israeli ocean carrier Zim at $4.2B to secure fleet expansion and trans-Pacific commercial scale. The amended offer underscores Hapag-Lloyd's strategic drive to reinforce its market position alongside rival maritime alliances ahead of major network realignments. Zim's board is reviewing the revised valuation amidst shifting container spot rate dynamics.",
-                "Global container shippers face heightened capacity concentration across trans-Pacific and Mediterranean ocean corridors if consolidation gains regulatory approval. Supply chain executives must closely monitor carrier vessel-sharing shifts and evaluate long-term slot allocation stability during annual ocean freight contract negotiations."
+                "CMA CGM has committed $1B to a massive expansion of the Pier 300 terminal at the Port of Los Angeles to enhance deep-water berthing and automated handling capacity. The investment includes the installation of new electric ship-to-shore cranes and expanded rail connectivity to handle the arrival of 24K TEU ultra-large container vessels. This project is part of a broader strategy to solidify Los Angeles as the primary gateway for trans-Pacific trade volumes.",
+                "Importers and BCOs will benefit from increased terminal fluidity and higher vessel turnover rates once the project reaches operational maturity. However, the multi-year construction phase may trigger localized berthing delays, requiring logistics managers to diversify port entry strategies to avoid potential congestion bottlenecks during peak arrivals."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIRBUS A350F MAIDEN FLIGHT",
+            "nextUpTease": "ASIA-EUROPE FREIGHT RATE SURGE",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-18T13:45:00Z",
+                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
+                "Published: 2026-12-18T15:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AVIATION: AIRBUS A350F MAIDEN FLIGHT",
+            "heading": "OCEAN: ASIA-EUROPE FREIGHT RATE SURGE",
             "paragraphs": [
-                "Airbus has successfully completed the first flight of the purpose-built A350F widebody freighter, initiating an extensive certification campaign toward commercial air cargo service. Designed with advanced lightweight composites and Rolls-Royce Trent XWB engines, the airframe offers an 111-tonne payload capacity to rival competing long-haul freighters. The milestone marks a major operational test for modern widebody main-deck lift efficiency.",
-                "Air freight forwarders and high-value cargo shippers anticipate expanded dedicated lift and lower ton-kilometer emissions profiles across long-haul intercontinental routes. Enterprise procurement teams should benchmark fleet modernization timelines as carriers balance factory-built freighter investments against rising converted-jet maintenance expenses."
+                "Container spot rates on Asia-to-Europe trade lanes have recorded a double-digit weekly increase as ocean carriers implement aggressive mid-month price hikes and peak season surcharges. The Drewry World Container Index confirms significant rate elevation driven by tightening vessel capacity and an early booking rush ahead of the Chinese New Year factory closures. Port congestion in major transshipment hubs is further restricting effective slot availability across the network.",
+                "Shippers confront severe margin compression as landed costs for imported goods rise ahead of Q1 inventory replenishments. Procurement teams should prioritize contract volume fulfillment and explore premium equipment guarantees to ensure cargo movement as spot market pricing threatens to decouple from long-term fixed-rate agreements."
             ],
             "imageUrl": "",
-            "nextUpTease": "EU BANS RUSSIAN TRANSIT",
+            "nextUpTease": "CALIFORNIA FOREIGN CDL RULING",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-18T11:20:00Z",
+                "Source: https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
+                "Published: 2026-12-18T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SANCTIONS: EU BANS RUSSIAN TRANSIT",
+            "heading": "COMPLIANCE: CALIFORNIA FOREIGN CDL RULING",
             "paragraphs": [
-                "European Union regulators have enacted a comprehensive trade prohibition on the transit of designated industrial machinery and high-tech components through Russian territory. The restriction effectively closes key overland northern rail corridors connecting European manufacturing hubs with Asian trade terminals. Hauliers and forwarders report immediate customs holds at European frontier checkpoints as enforcement agencies tighten cargo screening.",
-                "Intermodal logistics planners face lengthened transit cycles and escalating freight rates as rail and truck flows are diverted onto the Southern Caspian Corridor. Importers must renegotiate lead times, audit Eurasian overland routing documentation, and secure alternate maritime capacity to counter transit bottleneck delays."
+                "The state of California has successfully defended its regulatory stance in a court battle over the validity of foreign commercial driver licenses for long-haul operations within state lines. The ruling reinforces mandatory California-equivalent certification for drivers originating from outside the United States, effectively restricting the use of certain international labor pools for intrastate drayage and regional hauls. This judicial victory empowers state agencies to strictly enforce CDL domiciliary requirements.",
+                "Trucking companies operating in the Pacific Southwest face restricted driver supply and increased compliance overhead to align with state-specific licensing mandates. Shippers should anticipate tighter drayage capacity at the Ports of Los Angeles and Long Beach as carrier networks adjust their labor models to comply with the court-validated requirements."
             ],
             "imageUrl": "",
-            "nextUpTease": "THREE VESSELS STRUCK OFF ROMANIA",
+            "nextUpTease": "AVENIR LNG BUNKER EXPANSION",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-18T12:10:00Z",
+                "Source: https://www.ttnews.com/articles/california-foreign-truckers-cdls",
+                "Published: 2026-12-18T13:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SECURITY: THREE VESSELS STRUCK OFF ROMANIA",
+            "heading": "ENERGY: AVENIR LNG BUNKER EXPANSION",
             "paragraphs": [
-                "Romanian emergency response agencies responded after three commercial merchant vessels, including a loaded product tanker, were struck in offshore attacks near the Sulina Canal. The coordinated strikes ignited widespread fires and prompted urgent search-and-rescue operations across maritime corridors adjacent to NATO territorial waters. Black Sea commercial shipping authorities immediately issued maximum-level maritime transit alerts.",
-                "Ocean carriers and agricultural commodity exporters confront escalating war risk insurance premiums and severe vessel availability constraints across Black Sea hubs. Marine logistics directors must evaluate alternative barge and rail discharge channels via Constanta to bypass elevated kinetic threat zones and mitigate cargo loss exposure."
+                "Avenir LNG has placed an order for two high-capacity LNG bunker vessels with a Chinese shipyard to support the growing fleet of dual-fuel container and bulk carriers. The newbuilds are secured by 9-year employment contracts, reflecting the maritime industry's long-term commitment to liquefied natural gas as a primary transition fuel. This expansion targets high-demand bunkering hubs to meet the surge in alternative fuel consumption across global shipping lanes.",
+                "Ocean carriers investing in LNG-powered vessels will gain improved fueling reliability and reduced carbon-intensity metrics for their operations. Logistics professionals should monitor the rollout of green bunker infrastructure, as bunkering availability will increasingly dictate vessel routing and the viability of sustainability-linked freight contracts."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-18T13:01:00Z",
+                "Source: https://splash247.com/avenir-lng-returns-to-china-for-bunker-newbuild-brace/",
+                "Published: 2026-12-18T12:00:00Z",
                 "Status: Audited & True"
             ]
         }
