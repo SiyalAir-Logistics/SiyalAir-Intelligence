@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: PROPOSED 35% SECTION 301 TARIFFS",
-                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
-                "visual_caption": "The USTR launched a Section 301 probe across 14 trading partners, proposing retaliatory tariffs up to 35%. Shippers face immediate landed cost escalations across transpacific industrial corridors."
+                "headline": "OCEAN CARRIERS: ACCELERATE SPOT HIKES",
+                "teaserTitle": "CMA CGM $1B PIER 300 EXPANSION",
+                "visual_caption": "Container spot freight rates spiked across Asia-Europe and transpacific lanes on carrier price hikes. Shippers face soaring transport costs and tight slot availability during the extended peak season."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "C.H. Robinson agreed to acquire competitor RXO for $5.8B in cash and equity. The megadeal consolidates expedited brokerage networks and resets North American contract freight pricing power."
+                "headline": "PORT INFRASTRUCTURE: CMA CGM $1B PIER 300 EXPANSION",
+                "teaserTitle": "EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+                "visual_caption": "CMA CGM backed a $1B investment to expand Pier 300 at the Port of Los Angeles. The project modernizes terminal handling to alleviate chronic Southern California intermodal bottlenecks."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "$200M NVIDIA CHIP THEFT RECOVERED",
-                "visual_caption": "New York City passed the Delivery Protection Act, imposing strict licensing and operational curbs on warehouse giants. Carrier logistics directors must reconfigure urban delivery routes and renegotiate last-mile transport contracts before statutory deadlines."
+                "headline": "COMPLIANCE: EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+                "teaserTitle": "IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+                "visual_caption": "The EPA finalized its strict NOx emissions rule for 2027 heavy-duty diesel trucks. Motor carriers face rising capital expenditures as OEMs pass compliance and exhaust heating costs downstream."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: $200M NVIDIA CHIP THEFT RECOVERED",
-                "teaserTitle": "UPS ORDERS BOEING 777 FREIGHTERS",
-                "visual_caption": "California authorities recovered over $200M in stolen high-performance AI chips during a targeted freight sting. Cargo owners are enforcing biometric transit locks and armed escort protocols across West Coast electronics corridors."
+                "headline": "MARITIME SECURITY: IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+                "teaserTitle": "EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+                "visual_caption": "Iranian attacks on merchant vessels hit record highs across Middle Eastern maritime chokepoints. Carriers continue maintaining costly African cape diversions to protect vessel assets."
             },
             {
                 "slide_index": 5,
-                "headline": "FLEET: UPS ORDERS BOEING 777 FREIGHTERS",
-                "teaserTitle": "AMAZON ENLISTS ZIPLINE FLEET",
-                "visual_caption": "UPS placed its first-ever direct order for Boeing 777 freighter aircraft to expand transpacific main-deck lift. Air cargo shippers gain reliable widebody capacity while forwarders secure dedicated block space ahead of peak cycles."
+                "headline": "SANCTIONS: EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+                "teaserTitle": "AMAZON ENLISTS ZIPLINE DRONE FLEET",
+                "visual_caption": "European regulators banned the overland transit of specified industrial goods through Russia. Freight forwarders must restructure Eurasian shipping lanes to ensure strict regulatory compliance."
             },
             {
                 "slide_index": 6,
-                "headline": "DRONES: AMAZON ENLISTS ZIPLINE FLEET",
-                "teaserTitle": "STB REOPENS UP MERGER REVIEW",
-                "visual_caption": "Amazon signed an autonomous logistics partnership with rival drone manufacturer Zipline to accelerate suburban parcel dispatches. Retail shippers face rising competitive pressure as automated middle-mile systems shrink delivery cycles to under 1 hour."
+                "headline": "DRONES: AMAZON ENLISTS ZIPLINE DRONE FLEET",
+                "teaserTitle": "FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
+                "visual_caption": "Amazon partnered with Zipline to scale autonomous drone deliveries across suburban markets. Retail logistics leaders are optimizing inventory pre-positioning for automated aerial hubs."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: STB REOPENS UP MERGER REVIEW",
+                "headline": "DEFENSE LOGISTICS: FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
                 "teaserTitle": "",
-                "visual_caption": "The STB ordered Union Pacific to reopen its internal inquiry into shipper rate threats surrounding the $85B Norfolk Southern merger. Rail cargo owners gain regulatory leverage to challenge proposed linehaul rate hikes across key routes."
+                "visual_caption": "Fincantieri Marine Group was selected as lead shipyard for the USN landing ship program. The defense initiative boosts domestic shipbuilding capacity for critical naval logistics."
             },
             {
                 "slide_index": 8,

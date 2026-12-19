@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "PROPOSED 35% SECTION 301 TARIFFS",
+        "hookTitle": "OCEAN CARRIERS ACCELERATE SPOT HIKES",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: PROPOSED 35% SECTION 301 TARIFFS",
-                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
+                "headline": "OCEAN CARRIERS: ACCELERATE SPOT HIKES",
+                "teaserTitle": "CMA CGM $1B PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one probe across fourteen trading partners, proposing retaliatory tariffs up to thirty-five percent. Shippers face immediate landed cost escalations across transpacific industrial corridors."
+                "narration_line": "Container spot rates surged across Asia and Europe trades this week as carriers implemented aggressive price hikes. Shippers face compounding transportation costs and tight slot availability during a prolonged peak season."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "headline": "PORT INFRASTRUCTURE: CMA CGM $1B PIER 300 EXPANSION",
+                "teaserTitle": "EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C dot H dot Robinson agreed to acquire competitor RXO for five point eight billion dollars in cash and equity. The megadeal consolidates expedited brokerage networks and resets North American contract freight pricing power."
+                "narration_line": "CMA CGM backed a one billion dollar investment to expand Pier 300 at the Port of Los Angeles. The terminal upgrade modernizes container handling to alleviate chronic Southern California bottlenecks."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "$200M NVIDIA CHIP THEFT RECOVERED",
+                "headline": "COMPLIANCE: EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+                "teaserTitle": "IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "New York City passed the Delivery Protection Act, imposing strict licensing and operational curbs on warehouse giants. Carrier logistics directors must reconfigure urban delivery routes and renegotiate last-mile transport contracts before statutory deadlines."
+                "narration_line": "The Environmental Protection Agency finalized its strict nitrogen oxide emissions rule for model year twenty twenty-seven trucks. Motor carriers face higher capital expenditures as OEMs pass compliance costs downstream."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: $200M NVIDIA CHIP THEFT RECOVERED",
-                "teaserTitle": "UPS ORDERS BOEING 777 FREIGHTERS",
+                "headline": "MARITIME SECURITY: IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+                "teaserTitle": "EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "California authorities recovered over two hundred million dollars in stolen high-performance artificial intelligence chips during a targeted freight sting. Cargo owners are enforcing biometric transit locks and armed escort protocols across West Coast electronics corridors."
+                "narration_line": "Iranian attacks on commercial shipping reached record daily levels across key Middle Eastern chokepoints. Carriers continue maintaining costly African cape diversions to mitigate regional security risks."
             },
             {
                 "slide_index": 5,
-                "headline": "FLEET: UPS ORDERS BOEING 777 FREIGHTERS",
-                "teaserTitle": "AMAZON ENLISTS ZIPLINE FLEET",
+                "headline": "SANCTIONS: EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+                "teaserTitle": "AMAZON ENLISTS ZIPLINE DRONE FLEET",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "UPS placed its first-ever direct order for Boeing triple seven freighter aircraft to expand transpacific main-deck lift. Air cargo shippers gain reliable widebody capacity while forwarders secure dedicated block space ahead of peak cycles."
+                "narration_line": "European regulators banned the overland transit of specified industrial goods through Russian territory. Logistics operators must restructure Eurasian shipping lanes to maintain strict customs compliance."
             },
             {
                 "slide_index": 6,
-                "headline": "DRONES: AMAZON ENLISTS ZIPLINE FLEET",
-                "teaserTitle": "STB REOPENS UP MERGER REVIEW",
+                "headline": "DRONES: AMAZON ENLISTS ZIPLINE DRONE FLEET",
+                "teaserTitle": "FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Amazon signed an autonomous logistics partnership with rival drone manufacturer Zipline to accelerate suburban parcel dispatches. Retail shippers face rising competitive pressure as automated middle-mile systems shrink delivery cycles to under one hour."
+                "narration_line": "Amazon partnered with Zipline to scale autonomous drone delivery networks across suburban residential markets. Retail logistics executives are accelerating inventory pre-positioning to support automated aerial fulfillment."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: STB REOPENS UP MERGER REVIEW",
+                "headline": "DEFENSE LOGISTICS: FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The Surface Transportation Board ordered Union Pacific to reopen its internal inquiry into shipper rate threats surrounding the Norfolk Southern merger. Rail cargo owners gain regulatory leverage to challenge proposed linehaul rate hikes across key routes."
+                "narration_line": "Fincantieri Marine Group was selected as the lead shipyard for the United States Navy landing ship program. The defense initiative strengthens domestic shipbuilding capacity to support critical naval logistics."
             },
             {
                 "slide_index": 8,
