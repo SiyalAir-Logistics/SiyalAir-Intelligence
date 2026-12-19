@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "INSOLVENCY: FORTO $2.1B LOGISTICS COLLAPSE",
-                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
-                "visual_caption": "Digital freight forwarder Forto filed for insolvency after burning its $2.1B valuation reserves. Shippers face frozen software portals and must transfer active ocean bookings immediately."
+                "headline": "USTR: PROPOSED 35% SECTION 301 TARIFFS",
+                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
+                "visual_caption": "The USTR launched a Section 301 probe across 14 trading partners, proposing retaliatory tariffs up to 35%. Shippers face immediate landed cost escalations across transpacific industrial corridors."
             },
             {
                 "slide_index": 2,
-                "headline": "WAR RISK: HORMUZ TANKER ATTACK ESCALATION",
-                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
-                "visual_caption": "14 commercial tankers were struck in the Strait of Hormuz within 72 hours. Underwriters increased war risk insurance surcharges by up to 50% across Gulf lanes."
+                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "C.H. Robinson agreed to acquire competitor RXO for $5.8B in cash and equity. The megadeal consolidates expedited brokerage networks and resets North American contract freight pricing power."
             },
             {
                 "slide_index": 3,
-                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
-                "teaserTitle": "CMA CGM $1B LA PIER 300 EXPANSION",
-                "visual_caption": "Hapag-Lloyd submitted an improved $4.2B takeover bid for Israeli ocean carrier Zim. The consolidation will tighten capacity on transpacific and Mediterranean container trade lanes."
+                "headline": "LAST MILE: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "$200M NVIDIA CHIP THEFT RECOVERED",
+                "visual_caption": "New York City passed the Delivery Protection Act, imposing strict licensing and operational curbs on warehouse giants. Carrier logistics directors must reconfigure urban delivery routes and renegotiate last-mile transport contracts before statutory deadlines."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: CMA CGM $1B LA PIER 300 EXPANSION",
-                "teaserTitle": "EPA HEAVY-DUTY TRUCK NOX RULE",
-                "visual_caption": "CMA CGM filed plans for a $1B terminal modernization at Pier 300 in Los Angeles. The project adds 600K TEUs of annual capacity to alleviate waterside vessel congestion."
+                "headline": "SECURITY: $200M NVIDIA CHIP THEFT RECOVERED",
+                "teaserTitle": "UPS ORDERS BOEING 777 FREIGHTERS",
+                "visual_caption": "California authorities recovered over $200M in stolen high-performance AI chips during a targeted freight sting. Cargo owners are enforcing biometric transit locks and armed escort protocols across West Coast electronics corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: EPA HEAVY-DUTY TRUCK NOX RULE",
-                "teaserTitle": "COMMERCE BLACKLISTS MEGASPEED",
-                "visual_caption": "The EPA finalized stricter heavy-duty truck NOx standards and penalty fees for diesel engines. Fleets face equipment purchase cost increases of $8K to $12K per Class 8 tractor."
+                "headline": "FLEET: UPS ORDERS BOEING 777 FREIGHTERS",
+                "teaserTitle": "AMAZON ENLISTS ZIPLINE FLEET",
+                "visual_caption": "UPS placed its first-ever direct order for Boeing 777 freighter aircraft to expand transpacific main-deck lift. Air cargo shippers gain reliable widebody capacity while forwarders secure dedicated block space ahead of peak cycles."
             },
             {
                 "slide_index": 6,
-                "headline": "SANCTIONS: COMMERCE BLACKLISTS MEGASPEED",
-                "teaserTitle": "AIRBUS A350F MAIDEN FLIGHT",
-                "visual_caption": "The U.S. Commerce Department blacklisted Megaspeed Indonesia and 28 logistics firms for export violations. Shippers moving dual-use cargo through Southeast Asia must execute denied-party screening immediately."
+                "headline": "DRONES: AMAZON ENLISTS ZIPLINE FLEET",
+                "teaserTitle": "STB REOPENS UP MERGER REVIEW",
+                "visual_caption": "Amazon signed an autonomous logistics partnership with rival drone manufacturer Zipline to accelerate suburban parcel dispatches. Retail shippers face rising competitive pressure as automated middle-mile systems shrink delivery cycles to under 1 hour."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR CARGO: AIRBUS A350F MAIDEN FLIGHT",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Airbus completed the maiden test flight of its new A350F widebody cargo aircraft. The airframe carries 111 metric tons of payload with 20% lower fuel burn."
+                "headline": "RAIL: STB REOPENS UP MERGER REVIEW",
+                "teaserTitle": "",
+                "visual_caption": "The STB ordered Union Pacific to reopen its internal inquiry into shipper rate threats surrounding the $85B Norfolk Southern merger. Rail cargo owners gain regulatory leverage to challenge proposed linehaul rate hikes across key routes."
             },
             {
                 "slide_index": 8,
