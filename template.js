@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR launches Section 301 probes proposing up to 35% tariffs across 14 trading partners over structural excess capacity concerns."
+        "titleWhite": "PIER 300 TERMINAL",
+        "titleBlue": "EXPANSION",
+        "footerSummary": "CMA CGM commits $1B to Los Angeles Pier 300 as global ports scale capacity against surging cargo volumes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF PROPOSALS",
+            "heading": "PORTS: PIER 300 TERMINAL EXPANSION",
             "paragraphs": [
-                "The Office of the United States Trade Representative has officially targeted 14 U.S. trading partners under Section 301 of the Trade Act of 1974. The formal investigation addresses aggressive foreign acts, policies, and practices related to structural excess manufacturing capacity. Regulators are actively proposing punitive import tariffs of up to 35% across affected industrial sectors.",
-                "Importers and global supply chain directors face immediate customs valuation risks and severe cost inflation on raw materials and finished goods. Procurement teams must rapidly audit supplier country-of-origin matrices and model landed cost increases to protect operating margins ahead of final trade policy determinations."
+                "CMA CGM has committed $1B toward expanding the Pier 300 marine terminal at the Port of Los Angeles. The long-term infrastructure investment expands berth capabilities, upgrades container handling cranes, and increases rail interchange throughput across the complex. The move directly responds to trans-Pacific import volumes crossing 10M TEUs across Southern California gateways.",
+                "Enterprise cargo owners and ocean carriers face major shifts in container handling fees and yard dwell charges as terminal construction begins. Shippers negotiating annual service contracts must model altered dwell allowances and ensure terminal routing flexibility to avoid operational bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "CH ROBINSON RXO ACQUISITION",
+            "nextUpTease": "STB REVIEWS UP MERGER PROBE",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-18T18:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: CH ROBINSON RXO ACQUISITION",
+            "heading": "RAILROADS: STB REVIEWS UP MERGER PROBE",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The mega-merger significantly expands the combined entity's footprint in specialized expedited freight and last-mile delivery networks. Transaction closing is projected to occur during the first half of 2027 pending regulatory clearance.",
-                "The consolidation reshapes the competitive landscape for third-party logistics providers and alters carrier management dynamics for enterprise shippers. Supply chain executives must evaluate service level agreements and contract commitments to ensure uninterrupted freight execution during corporate integration."
+                "The Surface Transportation Board has ordered Union Pacific to redo its internal investigation into executive rate threats concerning the proposed $85B Norfolk Southern merger. Regulators deemed the initial probe inadequate after shippers reported retaliatory pricing threats linked to regulatory opposition. Multiple commercial support filings have since been withdrawn under federal scrutiny.",
+                "Intermodal logistics networks face mounting regulatory risk and protracted approval timelines for transcontinental rail consolidation. Freight directors dependent on western rail links must evaluate alternative intermodal corridors and carrier contingencies to hedge against anti-competitive pricing pressure."
             ],
             "imageUrl": "",
-            "nextUpTease": "HAPAG LLOYD ZIM ACQUISITION BID",
+            "nextUpTease": "UPS ORDERS BOEING 777 FREIGHTERS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-18T19:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: HAPAG LLOYD ZIM ACQUISITION BID",
+            "heading": "AVIATION: UPS ORDERS BOEING 777 FREIGHTERS",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a new and improved buyout proposal to acquire Zim Integrated Shipping Services in a determined push to finalize the transaction. The enhanced bid underscores management's aggressive strategy to secure a $4.2B valuation and build critical operational scale. The combined fleet aims to compete directly against rapidly expanding carrier alliances.",
-                "Container shipping market participants must monitor potential service restructuring and slot allocation realignments across major global trade lanes. Shippers relying on contracted ocean capacity should review long-term vessel-sharing commitments to hedge against future port pair consolidation."
+                "UPS has signed a landmark purchase agreement for Boeing 777 freighter aircraft, marking the carrier's first direct order for the long-range twin-engine type. The widebody fleet injection provides critical intercontinental lift across trans-Pacific and Asia-to-Europe trade lanes. The modern freighters replace aging airframes to enhance fuel efficiency and lower structural operating costs.",
+                "Air freight forwarders and high-value cargo shippers gain enhanced access to reliable dedicated main-deck capacity ahead of 2027 contract renewals. Enterprise logistics teams should leverage this added long-haul capacity to balance cross-border transit times against volatile bellyhold cargo surcharges."
             ],
             "imageUrl": "",
-            "nextUpTease": "NYC COUNCIL DELIVERY PROTECTION ACT",
+            "nextUpTease": "EPA FINALIZES HEAVY DIESEL RULES",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-18T17:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "REGULATION: NYC COUNCIL DELIVERY PROTECTION ACT",
+            "heading": "REGULATION: EPA FINALIZES HEAVY DIESEL RULES",
             "paragraphs": [
-                "The New York City Council has officially passed the Delivery Protection Act, establishing mandatory operating licenses for last-mile warehouse facilities. The stringent municipal legislation curtails operator control over contracted motor carriers and delivery personnel. The bill now sits on the mayor's desk awaiting final executive signature.",
-                "Urban parcel fulfillment networks face rising compliance overhead and restricted routing flexibility within metropolitan distribution zones. Logistics operators must adapt warehouse management protocols to meet local municipal mandates or risk substantial civil penalties and operational suspensions."
+                "The Environmental Protection Agency has officially finalized stringent nitrogen oxide emissions standards for heavy-duty commercial motor vehicles under the EPA '27 regulatory framework. The final rule adopts earlier emission cap mandates and tightens testing procedures for model year 2027 diesel engines. Equipment manufacturers project higher exhaust heater costs will elevate per-unit acquisition prices.",
+                "Fleet operators and motor carriers face elevated capital expenditure demands and rising compliance penalties that threaten carrier solvency margins. Shippers relying on dedicated contract fleets must anticipate rate adjustments and negotiate equipment surcharge clauses before new regulatory mandates take effect."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRANS PACIFIC CARGO SURGE CAPACITY",
+            "nextUpTease": "HORMUZ WAR RISK SURCHARGES ESCALATE",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-18T16:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "OCEAN: TRANS PACIFIC CARGO SURGE CAPACITY",
+            "heading": "SECURITY: HORMUZ WAR RISK SURCHARGES ESCALATE",
             "paragraphs": [
-                "The ongoing trans-Pacific cargo surge has collided with an aggressive expansion of weekly vessel capacity across major origin ports. Sea Intelligence maritime analysis indicates ocean carriers are deploying up to 30% more weekly tonnage this December compared to the previous year. Peak shipping season demand has persistently extended beyond traditional historical timeframes.",
-                "Vessel congestion and equipment imbalances threaten origin gateway velocity despite the heavy injection of boxship capacity. Cargo owners must maintain agile drayage arrangements and utilize real-time tracking tools to mitigate dwell time exposure at congested marine terminals."
+                "Commercial marine underwriters have sharply raised war risk insurance premiums following multiple drone and kinetic attacks against merchant vessels in the Strait of Hormuz. Regional security threats have disrupted crude oil shipments and container traffic transiting Persian Gulf choke points. Maritime security agencies report heightened defensive alerts across regional shipping lanes.",
+                "Energy charterers and global container lines confront significant voyage cost inflation and unpredictable emergency insurance assessments. Supply chain planners routing goods through the Middle East must evaluate transit insurance surcharges and secure contingency routing to protect landed profit margins."
             ],
             "imageUrl": "",
-            "nextUpTease": "BLACK SEA ATTACKS ACCELERATE THREATS",
+            "nextUpTease": "ONE DISSOLVES HMM VESSEL PACT",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-18T23:29:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SECURITY: BLACK SEA ATTACKS ACCELERATE THREATS",
+            "heading": "CARRIERS: ONE DISSOLVES HMM VESSEL PACT",
             "paragraphs": [
-                "Emergency services and border police in Romania responded to multiple merchant vessels struck by kinetic attacks off the Sulina Canal. Regional maritime threat activity has intensified significantly as combatants accelerate strikes before potential holiday ceasefires. At least one tanker suffered severe fire damage while crew rescue operations remained active.",
-                "War risk insurance underwriters and vessel operators are reevaluating security protocols and contingency navigation routes across European frontier waters. Importers utilizing Black Sea shipping corridors face acute voyage delays and escalated freight insurance surcharges that inflate landed costs."
+                "Ocean Network Express has formally withdrawn from its joint vessel sharing agreement with Korean carrier HMM on the key trade route linking India and the Mediterranean. The strategic withdrawal is driving an immediate restructuring of weekly port rotations and vessel tonnage deployments across regional hubs. Both ocean carriers are deploying independent replacement services to preserve commercial market share.",
+                "Exporters across the Indian subcontinent and Southern Europe face immediate booking adjustments and fluctuating container transit schedules. Procurement directors must audit partner carrier slot commitments and prepare for transitional space allocations to maintain reliable export transit."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINCANTIERI SHIPYARD NAVAL EXPANSION",
+            "nextUpTease": "POLICE RECOVER 200M STOLEN CHIPS",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-18T15:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "DEFENSE: FINCANTIERI SHIPYARD NAVAL EXPANSION",
+            "heading": "FRAUD: POLICE RECOVER 200M STOLEN CHIPS",
             "paragraphs": [
-                "TOTE Services announced that Fincantieri Marine Group has been selected as the lead shipyard for the United States Navy Medium Landing Ship program. The multi-yard vessel construction contract utilizes an innovative management model to accelerate the delivery of McClung-class logistics support ships. Industrial marine capacity is scaling rapidly to satisfy domestic defense modernization mandates.",
-                "Heavy industrial fabricators and component suppliers benefit from long-term defense manufacturing backlogs and stable capital allocation programs. However, expanding naval construction schedules risk competing for skilled maritime labor and dry dock availability against commercial vessel repair needs."
+                "Law enforcement authorities in California have successfully recovered over $200M in stolen advanced microprocessors and arrested multiple members of an organized cargo theft network. The high-value freight was intercepted during coordinated cross-dock raids targeting high-tech hardware supply chains. The incident represents one of the largest single electronics cargo theft recoveries in commercial transport history.",
+                "Technology manufacturers and freight forwarders face intensified security audit requirements and escalated inland transit insurance deductibles. Shippers handling high-value components must mandate strict team-driver protocols and deploy real-time sensor tracking to counter sophisticated freight crime rings."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-18T16:01:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-18T21:00:00Z",
                 "Status: Audited & True"
             ]
         }
