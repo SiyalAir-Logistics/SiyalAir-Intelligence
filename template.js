@@ -1,112 +1,112 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "OCEAN CARRIERS ACCELERATE SPOT",
-        "titleBlue": "HIKES",
-        "footerSummary": "Ocean carriers push double-digit spot rate hikes across Asia-Europe and transpacific trades as holiday cargo surges."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION",
+        "titleBlue": "301",
+        "footerSummary": "USTR launches Section 301 probes proposing up to 35% tariffs across 14 trading partners over structural excess capacity concerns."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "OCEAN CARRIERS: ACCELERATE SPOT HIKES",
+            "heading": "USTR: SECTION 301 TARIFF PROPOSALS",
             "paragraphs": [
-                "Container spot freight rates across major Asia-Europe and transpacific trade lanes experienced another week of double-digit percentage increases. Ocean carriers aggressively implemented mid-week price hikes and emergency surcharges as booking volumes accelerated ahead of the new year. Drewry\u2019s World Container Index confirms tightening vessel utilization and immediate capacity constraints across principal origin ports.",
-                "Shippers face compounding linehaul transportation costs and reduced slot availability during a prolonged peak shipping season. Logistics procurement managers must reassess budget forecasts and secure long-term service contracts to insulate operating margins from volatile spot market swings."
+                "The Office of the United States Trade Representative has officially targeted 14 U.S. trading partners under Section 301 of the Trade Act of 1974. The formal investigation addresses aggressive foreign acts, policies, and practices related to structural excess manufacturing capacity. Regulators are actively proposing punitive import tariffs of up to 35% across affected industrial sectors.",
+                "Importers and global supply chain directors face immediate customs valuation risks and severe cost inflation on raw materials and finished goods. Procurement teams must rapidly audit supplier country-of-origin matrices and model landed cost increases to protect operating margins ahead of final trade policy determinations."
             ],
             "imageUrl": "",
-            "nextUpTease": "CMA CGM $1B PIER 300 EXPANSION",
+            "nextUpTease": "CH ROBINSON RXO ACQUISITION",
             "tags": [
-                "Source: https://theloadstar.com/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate/",
+                "Source: https://www.logisticsmgmt.com",
                 "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PORT INFRASTRUCTURE: CMA CGM $1B PIER 300 EXPANSION",
+            "heading": "M&A: CH ROBINSON RXO ACQUISITION",
             "paragraphs": [
-                "CMA CGM has formally backed a massive $1B investment to execute the Pier 300 terminal expansion project at the Port of Los Angeles. The capital allocation aims to radically boost container handling throughput, modernize terminal infrastructure, and integrate advanced yard automation systems. The strategic enhancement is designed to accommodate ultra-large container vessels and alleviate chronic Southern California intermodal bottlenecks.",
-                "Gateway terminal upgrades offer long-term improvements in box dwell times and drayage velocity for regional import distribution networks. However, active construction phases may introduce localized gate congestion and temporary yard friction over the coming quarters. Supply chain planners should factor terminal redevelopments into drayage transit time models."
+                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The mega-merger significantly expands the combined entity's footprint in specialized expedited freight and last-mile delivery networks. Transaction closing is projected to occur during the first half of 2027 pending regulatory clearance.",
+                "The consolidation reshapes the competitive landscape for third-party logistics providers and alters carrier management dynamics for enterprise shippers. Supply chain executives must evaluate service level agreements and contract commitments to ensure uninterrupted freight execution during corporate integration."
             ],
             "imageUrl": "",
-            "nextUpTease": "EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+            "nextUpTease": "HAPAG LLOYD ZIM ACQUISITION BID",
             "tags": [
-                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles_761234.html",
+                "Source: https://www.logisticsmgmt.com",
                 "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "COMPLIANCE: EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+            "heading": "MARITIME: HAPAG LLOYD ZIM ACQUISITION BID",
             "paragraphs": [
-                "The Environmental Protection Agency has officially finalized its strict nitrogen oxide emissions rule for model year 2027 heavy-duty diesel trucks. The regulatory framework enforces stringent emissions thresholds alongside higher noncompliance penalties driven by elevated exhaust heater manufacturing costs. Fleet operators face mandatory adoption timelines for advanced aftertreatment technologies across all newly acquired commercial powertrains.",
-                "Capital expenditure budgets for private and for-hire motor carriers will absorb higher tractor acquisition costs as OEMs pass compliance engineering expenses downstream. Fleet managers must evaluate lifecycle total cost of ownership models and optimize vehicle replacement schedules ahead of dealership inventory transitions. Proactive procurement planning remains vital to avoid speculative equipment price inflation."
+                "Hapag-Lloyd has submitted a new and improved buyout proposal to acquire Zim Integrated Shipping Services in a determined push to finalize the transaction. The enhanced bid underscores management's aggressive strategy to secure a $4.2B valuation and build critical operational scale. The combined fleet aims to compete directly against rapidly expanding carrier alliances.",
+                "Container shipping market participants must monitor potential service restructuring and slot allocation realignments across major global trade lanes. Shippers relying on contracted ocean capacity should review long-term vessel-sharing commitments to hedge against future port pair consolidation."
             ],
             "imageUrl": "",
-            "nextUpTease": "IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+            "nextUpTease": "NYC COUNCIL DELIVERY PROTECTION ACT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
+                "Source: https://www.joc.com",
                 "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "MARITIME SECURITY: IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+            "heading": "REGULATION: NYC COUNCIL DELIVERY PROTECTION ACT",
             "paragraphs": [
-                "Commercial maritime intelligence confirms that Iranian-backed attacks on merchant shipping reached historic daily highs across Middle Eastern chokepoints. Regional threat actors struck multiple commercial tankers and cargo vessels over a 72-hour operational window, exploiting holiday staffing reductions. Coalition naval forces continue interceptor operations while commercial operators weigh extended routing alternatives.",
-                "The persistent threat environment through the Red Sea and Gulf of Oman forces container lines and tanker operators to maintain costly African cape diversions. Voyage transit delays and elevated war risk insurance premiums continue to inflate landed inventory costs for global importers. Marine risk managers must audit cargo insurance riders and enforce strict contingency routing protocols."
+                "The New York City Council has officially passed the Delivery Protection Act, establishing mandatory operating licenses for last-mile warehouse facilities. The stringent municipal legislation curtails operator control over contracted motor carriers and delivery personnel. The bill now sits on the mayor's desk awaiting final executive signature.",
+                "Urban parcel fulfillment networks face rising compliance overhead and restricted routing flexibility within metropolitan distribution zones. Logistics operators must adapt warehouse management protocols to meet local municipal mandates or risk substantial civil penalties and operational suspensions."
             ],
             "imageUrl": "",
-            "nextUpTease": "EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+            "nextUpTease": "TRANS PACIFIC CARGO SURGE CAPACITY",
             "tags": [
-                "Source: https://maritime-executive.com/article/iranian-attacks-on-shipping-hit-record-levels",
-                "Published: 2026-12-17T23:29:00Z",
+                "Source: https://www.inboundlogistics.com",
+                "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SANCTIONS: EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+            "heading": "OCEAN: TRANS PACIFIC CARGO SURGE CAPACITY",
             "paragraphs": [
-                "European regulatory authorities formally enacted an expanded trade sanctions package prohibiting the overland transit of specified industrial goods through Russian territory. The legislative directive tightens export control enforcement and targets trans-Eurasian trade corridors utilized by regional freight forwarders. European hauliers and logistics operators face immediate compliance audits and heightened documentation scrutiny at border checkpoints.",
-                "Supply chain directors managing eastbound and westbound Eurasian rail and road lanes must restructure routing maps to bypass restricted transit zones. The compliance shift eliminates key land bridge options, forcing heavier reliance on maritime corridors and alternative southern trade paths. Shippers should review origin-destination compliance matrices to prevent customs seizure risks."
+                "The ongoing trans-Pacific cargo surge has collided with an aggressive expansion of weekly vessel capacity across major origin ports. Sea Intelligence maritime analysis indicates ocean carriers are deploying up to 30% more weekly tonnage this December compared to the previous year. Peak shipping season demand has persistently extended beyond traditional historical timeframes.",
+                "Vessel congestion and equipment imbalances threaten origin gateway velocity despite the heavy injection of boxship capacity. Cargo owners must maintain agile drayage arrangements and utilize real-time tracking tools to mitigate dwell time exposure at congested marine terminals."
             ],
             "imageUrl": "",
-            "nextUpTease": "AMAZON ENLISTS ZIPLINE DRONE FLEET",
+            "nextUpTease": "BLACK SEA ATTACKS ACCELERATE THREATS",
             "tags": [
-                "Source: https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/",
+                "Source: https://www.joc.com",
                 "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "DRONES: AMAZON ENLISTS ZIPLINE DRONE FLEET",
+            "heading": "SECURITY: BLACK SEA ATTACKS ACCELERATE THREATS",
             "paragraphs": [
-                "Amazon has executed a strategic partnership with commercial drone manufacturer Zipline to scale autonomous aerial package delivery networks. The operational integration combines Zipline's long-range autonomous delivery platform with Amazon's last-mile fulfillment infrastructure to accelerate suburban drop velocity. The deployment targets sub-30-minute transit times across high-density residential nodes.",
-                "Urban and suburban parcel delivery models are experiencing rapid technological transformation as automated aerial dispatch networks augment ground courier fleets. Retail logistics executives must evaluate inventory pre-positioning strategies at perimeter nodes to feed automated aerial systems. Forwarders should monitor urban flight clearance approvals to identify long-term commercial parcel disruption zones."
+                "Emergency services and border police in Romania responded to multiple merchant vessels struck by kinetic attacks off the Sulina Canal. Regional maritime threat activity has intensified significantly as combatants accelerate strikes before potential holiday ceasefires. At least one tanker suffered severe fire damage while crew rescue operations remained active.",
+                "War risk insurance underwriters and vessel operators are reevaluating security protocols and contingency navigation routes across European frontier waters. Importers utilizing Black Sea shipping corridors face acute voyage delays and escalated freight insurance surcharges that inflate landed costs."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
+            "nextUpTease": "FINCANTIERI SHIPYARD NAVAL EXPANSION",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+                "Source: https://maritime-executive.com",
                 "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "DEFENSE LOGISTICS: FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
+            "heading": "DEFENSE: FINCANTIERI SHIPYARD NAVAL EXPANSION",
             "paragraphs": [
-                "TOTE Services announced that Fincantieri Marine Group has been officially selected as the lead shipyard for the United States Navy's new Medium Landing Ship program. The fast-tracked vessel construction program utilizes an innovative multi-yard management approach to accelerate the delivery of McClung-class logistics support vessels. The defense contract strengthens domestic shipbuilding industrial capacity to support naval mobility requirements.",
-                "Industrial marine fabricators and specialized steel suppliers benefit from multi-year manufacturing backlogs tied to naval infrastructure modernization. However, defense shipbuilding demand continues to compete for skilled labor and specialized dry dock capacity against commercial vessel orders. Heavy industrial shippers must monitor regional shipyard scheduling impacts on commercial fleet repair timelines."
+                "TOTE Services announced that Fincantieri Marine Group has been selected as the lead shipyard for the United States Navy Medium Landing Ship program. The multi-yard vessel construction contract utilizes an innovative management model to accelerate the delivery of McClung-class logistics support ships. Industrial marine capacity is scaling rapidly to satisfy domestic defense modernization mandates.",
+                "Heavy industrial fabricators and component suppliers benefit from long-term defense manufacturing backlogs and stable capital allocation programs. However, expanding naval construction schedules risk competing for skilled maritime labor and dry dock availability against commercial vessel repair needs."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com/article/fincantieri-selected-by-tote-as-lead-shipyard-for-usn-landing-ship-program",
+                "Source: https://maritime-executive.com",
                 "Published: 2026-12-18T16:01:00Z",
                 "Status: Audited & True"
             ]

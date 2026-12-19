@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "OCEAN CARRIERS ACCELERATE SPOT HIKES",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION THREE HUNDRED AND ONE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "OCEAN CARRIERS: ACCELERATE SPOT HIKES",
-                "teaserTitle": "CMA CGM $1B PIER 300 EXPANSION",
+                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "CH ROBINSON RXO ACQUISITION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Container spot rates surged across Asia and Europe trades this week as carriers implemented aggressive price hikes. Shippers face compounding transportation costs and tight slot availability during a prolonged peak season."
+                "narration_line": "The Office of the United States Trade Representative targeted fourteen trading partners under Section three hundred and one. Regulators are proposing punitive import tariffs of up to thirty-five percent to combat structural excess capacity."
             },
             {
                 "slide_index": 2,
-                "headline": "PORT INFRASTRUCTURE: CMA CGM $1B PIER 300 EXPANSION",
-                "teaserTitle": "EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
+                "headline": "M&A: CH ROBINSON RXO ACQUISITION",
+                "teaserTitle": "HAPAG LLOYD ZIM ACQUISITION BID",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "CMA CGM backed a one billion dollar investment to expand Pier 300 at the Port of Los Angeles. The terminal upgrade modernizes container handling to alleviate chronic Southern California bottlenecks."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a massive five point eight billion dollar cash and stock transaction. The mega merger expands expedited freight networks ahead of closing in early twenty twenty-seven."
             },
             {
                 "slide_index": 3,
-                "headline": "COMPLIANCE: EPA FINALIZES HEAVY-DUTY TRUCK NOX RULE",
-                "teaserTitle": "IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
+                "headline": "MARITIME: HAPAG LLOYD ZIM ACQUISITION BID",
+                "teaserTitle": "NYC COUNCIL DELIVERY PROTECTION ACT",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Environmental Protection Agency finalized its strict nitrogen oxide emissions rule for model year twenty twenty-seven trucks. Motor carriers face higher capital expenditures as OEMs pass compliance costs downstream."
+                "narration_line": "Hapag-Lloyd submitted an improved buyout bid to acquire Zim Integrated Shipping Services for four point two billion dollars. The strategic move aims to build critical operational scale against competing carrier alliances."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME SECURITY: IRANIAN ATTACKS ON SHIPPING HIT RECORD LEVELS",
-                "teaserTitle": "EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
+                "headline": "REGULATION: NYC COUNCIL DELIVERY PROTECTION ACT",
+                "teaserTitle": "TRANS PACIFIC CARGO SURGE CAPACITY",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Iranian attacks on commercial shipping reached record daily levels across key Middle Eastern chokepoints. Carriers continue maintaining costly African cape diversions to mitigate regional security risks."
+                "narration_line": "The New York City Council passed the Delivery Protection Act requiring operating licenses for last-mile warehouses. The municipal bill curtails carrier control and adds compliance overhead for urban operators."
             },
             {
                 "slide_index": 5,
-                "headline": "SANCTIONS: EU BANS TRANSIT OF SPECIFIED GOODS THROUGH RUSSIA",
-                "teaserTitle": "AMAZON ENLISTS ZIPLINE DRONE FLEET",
+                "headline": "OCEAN: TRANS PACIFIC CARGO SURGE CAPACITY",
+                "teaserTitle": "BLACK SEA ATTACKS ACCELERATE THREATS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "European regulators banned the overland transit of specified industrial goods through Russian territory. Logistics operators must restructure Eurasian shipping lanes to maintain strict customs compliance."
+                "narration_line": "Trans-Pacific cargo volumes collided with a thirty percent surge in deployed vessel tonnage this month. Ocean carriers continue injecting capacity while peak shipping demand extends past historical timeframes."
             },
             {
                 "slide_index": 6,
-                "headline": "DRONES: AMAZON ENLISTS ZIPLINE DRONE FLEET",
-                "teaserTitle": "FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
+                "headline": "SECURITY: BLACK SEA ATTACKS ACCELERATE THREATS",
+                "teaserTitle": "FINCANTIERI SHIPYARD NAVAL EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Amazon partnered with Zipline to scale autonomous drone delivery networks across suburban residential markets. Retail logistics executives are accelerating inventory pre-positioning to support automated aerial fulfillment."
+                "narration_line": "Emergency services responded after multiple merchant vessels were struck near the Romanian Sulina Canal. Regional maritime threat activity has escalated sharply as combatants accelerate strikes before potential ceasefires."
             },
             {
                 "slide_index": 7,
-                "headline": "DEFENSE LOGISTICS: FINCANTIERI SELECTED AS LEAD SHIPYARD FOR USN LSM",
+                "headline": "DEFENSE: FINCANTIERI SHIPYARD NAVAL EXPANSION",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Fincantieri Marine Group was selected as the lead shipyard for the United States Navy landing ship program. The defense initiative strengthens domestic shipbuilding capacity to support critical naval logistics."
+                "narration_line": "Fincantieri Marine Group was selected as lead shipyard for the United States Navy Medium Landing Ship program. The defense contract strengthens domestic shipbuilding capacity for logistic support vessels."
             },
             {
                 "slide_index": 8,
