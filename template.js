@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "EU RUSSIA TRANSIT",
-        "titleBlue": "BAN",
-        "footerSummary": "EU regulators ban transit of industrial goods through Russia, forcing a 25% increase in Central Asian corridor costs."
+        "titleWhite": "CMA CGM $1B LA",
+        "titleBlue": "EXPANSION",
+        "footerSummary": "CMA CGM commits $1B to Los Angeles Pier 300, while STB rail scrutiny and Red Sea maritime attacks squeeze margins."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "REGULATION: EU RUSSIA TRANSIT BAN",
+            "heading": "INFRASTRUCTURE: CMA CGM $1B LA EXPANSION",
             "paragraphs": [
-                "European regulators have officially banned the transit of specified industrial goods through Russian territory to prevent sanctions circumvention. This mandate disrupts established rail and road land-bridge operations that previously utilized the Northern Corridor for high-value machinery and technical components.",
-                "Logistics providers must reroute shipments through the Middle Corridor, facing immediate transit time increases of 14 days and higher insurance premiums. Shippers are forced to evaluate the financial trade-off between extended sea-freight lead times and the $3.2K per-unit premium of alternative rail routes."
+                "French ocean carrier CMA CGM has finalized a $1B capital commitment to expand and modernize the Pier 300 container terminal at the Port of Los Angeles. The project will reconstruct deep-water berths, add modern electric ship-to-shore cranes, and expand on-dock intermodal rail yard capacity to accommodate 24K TEU ultra-large container vessels. The expansion is engineered to increase terminal throughput by 30% over the next 3 years.",
+                "Transpacific importers face critical routing decisions as Southern California terminal operators realign gate access and drayage appointment slots to handle denser discharge blocks. Shippers must evaluate whether paying premium dwell fees at consolidated hubs outweighs the inventory carrying cost of shifting cargo to alternative Gulf or East Coast discharge gateways."
             ],
             "imageUrl": "",
-            "nextUpTease": "EPA 27 EMISSIONS RULE",
+            "nextUpTease": "UP-NS $85B MERGER BACKLASH",
             "tags": [
-                "Source: https://theloadstar.com/news/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns",
-                "Published: 2026-12-18T09:15:00Z",
+                "Source: https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
+                "Published: 2026-12-18T18:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "EQUIPMENT: EPA 27 EMISSIONS RULE",
+            "heading": "RAIL: UP-NS $85B MERGER BACKLASH",
             "paragraphs": [
-                "The EPA has finalized the EPA 27 rule, adopting strict amendments for nitrogen oxide emissions in diesel engines starting in model year 2027. The ruling shifts long-term liability by rolling back specific warranty protections, placing a higher financial burden on small-fleet owners for emission-related failures.",
-                "Small carriers face a projected $15K increase in per-unit procurement costs while managing higher operational downtime for advanced exhaust maintenance. Procurement managers must secure 2026 equipment allocations now to avoid the 20% price surge anticipated during the 2027 technical transition."
+                "The Surface Transportation Board has ordered Union Pacific to reopen an internal inquiry into alleged executive coercion regarding rate hikes against shippers opposing its proposed $85B merger with Norfolk Southern. Simultaneously, multiple industrial cargo shippers have formally withdrawn their merger endorsement statements from the regulatory docket following disclosure of internal communications. The escalating regulatory scrutiny threatens to delay formal review milestones by at least 6 months.",
+                "Intermodal rail users must prepare for prolonged commercial pricing uncertainty and potential route divesting across key Midwestern interchanges. Shippers relying on unified rail lanes must reassess contingency agreements with BNSF and regional short-lines to hedge against potential service disruptions during prolonged merger litigation."
             ],
             "imageUrl": "",
-            "nextUpTease": "SINALOA RAIL CARGO THEFT",
+            "nextUpTease": "$200M NVIDIA CHIP SEIZURE",
             "tags": [
-                "Source: https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
-                "Published: 2026-12-18T14:45:00Z",
+                "Source: https://www.joc.com/article/stb-orders-up-redo-internal-investigation-vena-comments",
+                "Published: 2026-12-19T02:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "SECURITY: SINALOA RAIL CARGO THEFT",
+            "heading": "SECURITY: $200M NVIDIA CHIP SEIZURE",
             "paragraphs": [
-                "California authorities have recovered $4.2M in stolen rail cargo and arrested four individuals linked to the Sinaloa Cartel\u2019s organized theft rings. The operation targeted intermodal containers at critical rail sidings, utilizing sophisticated tracking and breach tools to bypass standard locks and seals.",
-                "Shippers using Southern California rail corridors must implement high-security electronic seals and real-time GPS sensors to mitigate organized crime exposure. The strategic cost of lost inventory and disrupted production schedules is driving a 12% rise in private security escorts for high-value inland freight."
+                "California law enforcement authorities have intercepted a coordinated freight theft network, recovering more than $200M in stolen enterprise NVIDIA artificial intelligence semiconductors and arresting two individuals. The syndicate breached high-security staging warehouses and targeted sealed line-haul trailers moving along Silicon Valley supply corridors through cloned tractor registrations and fraudulent bills of lading. The recovery highlights a marked escalation in targeted high-value tech freight intercepts across Western logistics corridors.",
+                "Technology procurement leaders must immediately review cargo chain-of-custody protocols and mandate discrete sensor-based route telemetry on all microelectronics shipments. Transporting ultra-high-density freight without dual-driver escorts and geofenced cryptographic locking systems now exposes organizations to unrecoverable transit claims and extensive secondary insurance surcharges."
             ],
             "imageUrl": "",
-            "nextUpTease": "AMAZON ZIPLINE DRONE PARTNERSHIP",
+            "nextUpTease": "UPS LANDMARK 777 FREIGHTER ORDER",
             "tags": [
-                "Source: https://www.freightwaves.com/news/deputies-recover-4-2-million-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
-                "Published: 2026-12-18T11:20:00Z",
+                "Source: https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+                "Published: 2026-12-18T20:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TECH: AMAZON ZIPLINE DRONE PARTNERSHIP",
+            "heading": "AIR: UPS LANDMARK 777 FREIGHTER ORDER",
             "paragraphs": [
-                "Amazon has signed a landmark partnership with Zipline to integrate long-range autonomous drone deliveries into its last-mile fulfillment network. This move decentralizes parcel distribution by bypassing road congestion, aiming for sub-60 minute delivery windows for lightweight medical and retail items.",
-                "Enterprise distributors must monitor this shift from asset-heavy van fleets to high-frequency autonomous aerial systems to maintain metropolitan competitiveness. The move suggests a 15% reduction in last-mile operational costs as automation replaces human-driven metropolitan routing."
+                "UPS has placed its first direct procurement order with Boeing for factory-built 777 Freighters to modernize its intercontinental widebody cargo network. The twin-engine aircraft provide a range of 4,970 nautical miles with a revenue payload exceeding 102 metric tons, facilitating direct transpacific routing without mid-route technical refuels in Anchorage. The fleet acquisition initiates a structured phase-out of older MD-11 tri-jet freighters across primary trade lanes.",
+                "Enterprise air cargo shippers will gain increased schedule reliability and improved pallet volume density on critical East Asia to North America trade lines. Cargo directors should leverage this structural payload expansion during upcoming contract negotiations to lock in dedicated block-space allocations while carriers optimize line-haul fuel burn."
             ],
             "imageUrl": "",
-            "nextUpTease": "MSC TRANSATLANTIC NETWORK RETREAT",
+            "nextUpTease": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
-                "Published: 2026-12-18T16:30:00Z",
+                "Source: https://theloadstar.com/news/ups-aircraft-deal-with-boeing",
+                "Published: 2026-12-18T15:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "OCEAN: MSC TRANSATLANTIC NETWORK RETREAT",
+            "heading": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
             "paragraphs": [
-                "MSC is terminating its direct UK-US container connection, ending decades of direct vessel calls to Liverpool and Southampton in favor of European hub transshipments. This network reorganization shifts direct capacity toward Le Havre and London Gateway, effectively adding transit time for northern UK exporters.",
-                "Exporters face higher feeder costs and increased handling risks as direct ocean access is replaced by complex transshipment loops. Logistics directors must renegotiate contract terms to account for the loss of direct-port reliability and potential congestion at consolidated European hubs."
+                "Hapag-Lloyd has submitted a revised and enhanced $4.2B acquisition offer to purchase Israeli container carrier Zim to expand transpacific and niche regional fleet integration. The renewed offer demonstrates the German ocean carrier's intent to consolidate vessel assets and defend market share ahead of structural realignment across global liner alliances. Zim's board has convened special committee advisors to review the valuation terms and minority shareholder rights.",
+                "Cargo shippers utilizing Zim's chartered fleet capacity must evaluate counterparty risk and operational exposure to joint booking platforms during antitrust reviews. A successful takeover will concentrate capacity on key Asia-US East Coast and Mediterranean trade lanes, reducing independent spot carrier competition and shifting pricing power back toward integrated carriers."
             ],
             "imageUrl": "",
-            "nextUpTease": "GERMANY SHADOW FLEET BOARDINGS",
+            "nextUpTease": "NYC LAST-MILE DELIVERY ACT",
             "tags": [
-                "Source: https://theloadstar.com/news/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection",
-                "Published: 2026-12-17T22:10:00Z",
+                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-improved-bid-zim-effort-close-deal",
+                "Published: 2026-12-18T17:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "GEOPOLITICS: GERMANY SHADOW FLEET BOARDINGS",
+            "heading": "REGULATION: NYC LAST-MILE DELIVERY ACT",
             "paragraphs": [
-                "Germany has signaled a new willingness to perform military boardings of uncooperative shadow fleet vessels transiting the Baltic Sea to enforce G7 price caps. This escalation targets tankers operating without verifiable western insurance or transparent ownership structures frequently used by Russia.",
-                "Ocean cargo carriers operating in European waters face significant naval congestion and potential inspection delays near strategic chokepoints. Charterers must verify vessel insurance histories to avoid sudden vessel seizures and catastrophic cargo delays in escalating geopolitical zones."
+                "The New York City Council has officially approved the Delivery Protection Act, establishing mandatory city operating licenses for last-mile distribution centers and restricting retailer control over contracted delivery service partners. The legislation prevents mega-retailers from dictating dispatch metrics, imposing aggressive delivery delivery quotas, and restricting carrier subcontracting flexibility across the 5 boroughs. The bill currently sits on the mayor's desk awaiting formal signature.",
+                "Urban logistics operations face an immediate 18% increase in regulatory compliance overhead and local dispatch restructuring across metropolitan distribution hubs. Shippers relying on guaranteed same-day delivery windows must recalibrate fulfillment service-level agreements to accommodate lower van route density and decentralized middle-mile consolidation points."
             ],
             "imageUrl": "",
-            "nextUpTease": "ASIA-EUROPE SPOT FREIGHT SURGE",
+            "nextUpTease": "RED SEA CARGO THREAT ESCALATION",
             "tags": [
-                "Source: https://splash247.com/germany-threatens-shadow-fleet-boardings",
-                "Published: 2026-12-18T08:45:00Z",
+                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators",
+                "Published: 2026-12-18T13:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RATES: ASIA-EUROPE SPOT FREIGHT SURGE",
+            "heading": "MARITIME: RED SEA CARGO THREAT ESCALATION",
             "paragraphs": [
-                "Container spot freight rates on Asia-Europe trade lanes surged by double digits this week, driven by aggressive mid-week price hikes by major carriers. Drewry\u2019s World Container Index reports that tightening vessel capacity and pre-Chinese New Year demand are fueling the upward pressure on short-term rates.",
-                "Shippers operating on spot market exposure face immediate margin erosion as per-TEU costs climb by over $600 in a 7-day window. Procurement teams should prioritize long-term contract allocations or pre-book February capacity to mitigate the volatility of the current rate tango."
+                "Regional maritime security operations reported a record 14 targeted attacks against commercial merchant shipping over a 72-hour window spanning the southern Red Sea and Black Sea littoral waters. Multiple commercial vessels sustained direct drone and rocket hits near critical maritime chokepoints, resulting in vessel fires and emergency search-and-rescue interventions. Naval coalition forces have heightened boarding operations and convoy alerts to counter coordinated attacks on commercial traffic.",
+                "Underwriters have responded by sharply raising war risk insurance surcharges to as high as 1.2% of total vessel hull value, making direct transit economically non-viable for most commercial operators. Shippers must accept an additional 12 to 14 days of transit time via the Cape of Good Hope, baking recurring equipment repositioning surcharges into Q1 freight budgets."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/news/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate",
-                "Published: 2026-12-18T10:00:00Z",
+                "Source: https://maritime-executive.com/article/iranian-attacks-on-shipping-hit-record-levels",
+                "Published: 2026-12-18T11:29:00Z",
                 "Status: Audited & True"
             ]
         }

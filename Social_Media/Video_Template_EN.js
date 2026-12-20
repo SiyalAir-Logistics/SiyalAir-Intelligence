@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "EU RUSSIA TRANSIT BAN",
+        "hookTitle": "CMA CGM COMMITS $1B TO LOS ANGELES PORT EXPANSION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "REGULATION: EU RUSSIA TRANSIT BAN",
-                "teaserTitle": "EPA 27 EMISSIONS RULE",
+                "headline": "INFRASTRUCTURE: CMA CGM $1B LA EXPANSION",
+                "teaserTitle": "UP-NS $85B MERGER BACKLASH",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "European regulators have banned the transit of industrial goods through Russia to prevent sanctions evasion. This shift forces rail cargo onto the Middle Corridor, increasing transit times by fourteen days."
+                "narration_line": "CMA CGM has committed one billion dollars to expand the Pier three hundred terminal at the Port of Los Angeles. The project upgrades rail infrastructure and boosts throughput capacity by thirty percent."
             },
             {
                 "slide_index": 2,
-                "headline": "EQUIPMENT: EPA 27 EMISSIONS RULE",
-                "teaserTitle": "SINALOA RAIL CARGO THEFT",
+                "headline": "RAIL: UP-NS $85B MERGER BACKLASH",
+                "teaserTitle": "$200M NVIDIA CHIP SEIZURE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The E P A has finalized strict nitrogen oxide standards for diesel engines starting in twenty twenty seven. Small carriers face fifteen thousand dollar price increases per truck and reduced warranty protection."
+                "narration_line": "Federal regulators ordered Union Pacific to reopen its internal investigation into executive rate threats against opponents of its eighty-five billion dollar Norfolk Southern merger. Several key freight shippers have formally withdrawn support statements."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: SINALOA RAIL CARGO THEFT",
-                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "headline": "SECURITY: $200M NVIDIA CHIP SEIZURE",
+                "teaserTitle": "UPS LANDMARK 777 FREIGHTER ORDER",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Authorities recovered four point two million dollars in rail cargo stolen by the Sinaloa Cartel in California. Organized theft at rail sidings is forcing shippers to implement high security electronic seals."
+                "narration_line": "California authorities recovered more than two hundred million dollars in stolen enterprise artificial intelligence microchips and arrested two suspects. Logistics managers face increasing organized cargo heist threats across critical high-value technology inland supply chains."
             },
             {
                 "slide_index": 4,
-                "headline": "TECH: AMAZON ZIPLINE DRONE PARTNERSHIP",
-                "teaserTitle": "MSC TRANSATLANTIC NETWORK RETREAT",
+                "headline": "AIR: UPS LANDMARK 777 FREIGHTER ORDER",
+                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Amazon has partnered with Zipline to launch autonomous drone deliveries for metropolitan parcel distribution. This decentralization aims for sixty minute delivery windows while reducing last mile operational costs by fifteen percent."
+                "narration_line": "United Parcel Service placed its first direct order for Boeing triple seven freighter aircraft to modernize its long-haul air cargo fleet. The carrier is replacing older widebody jets to improve fuel efficiency and transatlantic payload performance."
             },
             {
                 "slide_index": 5,
-                "headline": "OCEAN: MSC TRANSATLANTIC NETWORK RETREAT",
-                "teaserTitle": "GERMANY SHADOW FLEET BOARDINGS",
+                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+                "teaserTitle": "NYC LAST-MILE DELIVERY ACT",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "M S C is terminating its direct container connection between the United Kingdom and the United States. Shippers must now use European transshipment hubs, leading to higher feeder costs and handling risks."
+                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar acquisition bid to acquire Israeli carrier Zim. The ocean consolidation effort aims to secure crucial fleet capacity and defend market share against aggressive alliance rivals."
             },
             {
                 "slide_index": 6,
-                "headline": "GEOPOLITICS: GERMANY SHADOW FLEET BOARDINGS",
-                "teaserTitle": "ASIA-EUROPE SPOT FREIGHT SURGE",
+                "headline": "REGULATION: NYC LAST-MILE DELIVERY ACT",
+                "teaserTitle": "RED SEA CARGO THREAT ESCALATION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Germany is preparing military boardings for uncooperative shadow fleet tankers in the Baltic Sea. This escalation targets vessels lacking western insurance, increasing the risk of naval seizures for maritime trade."
+                "narration_line": "The New York City Council passed the Delivery Protection Act requiring commercial licenses and stricter oversight for last-mile logistics operations. Warehouse operators must restructure local dispatch networks to maintain regulatory compliance across metropolitan fulfillment hubs."
             },
             {
                 "slide_index": 7,
-                "headline": "RATES: ASIA-EUROPE SPOT FREIGHT SURGE",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "MARITIME: RED SEA CARGO THREAT ESCALATION",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Asia to Europe spot freight rates surged by double digits this week as carriers push mid week price hikes. Container costs are rising by six hundred dollars per unit as peak season demand accelerates."
+                "narration_line": "Maritime security agencies reported fourteen vessel strikes across three days as regional Red Sea and Black Sea conflict escalates. War risk insurance premiums surged sharply, forcing cargo operators to reevaluate high-risk transit corridors."
             },
             {
                 "slide_index": 8,
