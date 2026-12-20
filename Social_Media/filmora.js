@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "EPA: NOX EMISSION FINAL RULE",
-                "teaserTitle": "HORMUZ TANKER ATTACK ESCALATION",
-                "visual_caption": "EPA finalizes '27 rule for heavy-duty diesel engines. Redesigned exhaust mandates will drive up carrier compliance costs."
+                "headline": "USTR: SECTION 301 INVESTIGATION",
+                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO",
+                "visual_caption": "USTR targets 14 trading partners in Section 301 investigations with proposed tariffs up to 35%. Importers face immediate supply chain exposure and margin compression."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: HORMUZ TANKER ATTACK ESCALATION",
-                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
-                "visual_caption": "8 tankers struck in Hormuz as regional attacks hit record levels. War risk insurance premiums have surged by 150%."
+                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO",
+                "teaserTitle": "HAPAG-LLOYD BIDS FOR ZIM",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B deal closing in H1 2027. The mega-merger consolidates truckload and expedited brokerage networks."
             },
             {
                 "slide_index": 3,
-                "headline": "LAST-MILE: AMAZON ZIPLINE DRONE PARTNERSHIP",
-                "teaserTitle": "$1B PIER 300 EXPANSION",
-                "visual_caption": "Amazon partners with Zipline for suburban autonomous drone delivery. New aerial network aims to bypass urban ground congestion."
+                "headline": "OCEAN: HAPAG-LLOYD BIDS FOR ZIM",
+                "teaserTitle": "TRANS-PACIFIC VOLUME SURGE",
+                "visual_caption": "Hapag-Lloyd submits an improved $4.2B bid to acquire Zim. The move highlights container shipping strategies to build massive global scale."
             },
             {
                 "slide_index": 4,
-                "headline": "INFRASTRUCTURE: $1B PIER 300 EXPANSION",
-                "teaserTitle": "ASIA-EUROPE FREIGHT RATE SURGE",
-                "visual_caption": "CMA CGM commits $1B to expand Pier 300 in Los Angeles. Investment includes electric STS cranes for 24K TEU vessels."
+                "headline": "CAPACITY: TRANS-PACIFIC VOLUME SURGE",
+                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "US container imports hit 2.41M TEUs in November, up 10.3% year-over-year. Terminals face severe congestion as peak shipping demand collides with vessel capacity."
             },
             {
                 "slide_index": 5,
-                "headline": "OCEAN: ASIA-EUROPE FREIGHT RATE SURGE",
-                "teaserTitle": "CALIFORNIA FOREIGN CDL RULING",
-                "visual_caption": "Asia-Europe spot rates jump by double-digits this week. Tight capacity and pre-CNY rush fuel aggressive carrier surcharges."
+                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "IRANIAN HORMUZ ATTACK ESCALATION",
+                "visual_caption": "NYC passes the Delivery Protection Act requiring municipal licenses for last-mile operators. Distributors face restricted carrier control and higher urban overhead."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: CALIFORNIA FOREIGN CDL RULING",
-                "teaserTitle": "AVENIR LNG BUNKER EXPANSION",
-                "visual_caption": "California court upholds strict CDL rules for foreign truck drivers. Ruling threatens labor supply for regional port drayage."
+                "headline": "SECURITY: HORMUZ ATTACK ESCALATION",
+                "teaserTitle": "BLACK SEA SHIP ATTACKS",
+                "visual_caption": "Iranian drone attacks hit 14 merchant vessels in 3 days in the Strait of Hormuz. Energy supply chains face severe disruption and surging war risk premiums."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: AVENIR LNG BUNKER EXPANSION",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Avenir LNG orders 2 new bunker vessels to meet alternative fuel demand. 9-year contracts secure long-term LNG fueling capacity."
+                "headline": "GEOPOLITICS: BLACK SEA SHIP ATTACKS",
+                "teaserTitle": "",
+                "visual_caption": "Three commercial vessels were struck off Romania as Black Sea attacks accelerate. Grain export supply chains confront acute transit risks and soaring insurance costs."
             },
             {
                 "slide_index": 8,
