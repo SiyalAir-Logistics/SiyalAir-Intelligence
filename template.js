@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "CMA CGM $1B LA",
-        "titleBlue": "EXPANSION",
-        "footerSummary": "CMA CGM commits $1B to Los Angeles Pier 300, while STB rail scrutiny and Red Sea maritime attacks squeeze margins."
+        "titleWhite": "USTR 35% SECTION 301",
+        "titleBlue": "PROPOSAL",
+        "footerSummary": "USTR targets 14 trade partners with 35% tariffs, while CH Robinson buys RXO for $5.8B and Hormuz marine risks climb."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "INFRASTRUCTURE: CMA CGM $1B LA EXPANSION",
+            "heading": "TRADE: USTR 35% SECTION 301 PROPOSAL",
             "paragraphs": [
-                "French ocean carrier CMA CGM has finalized a $1B capital commitment to expand and modernize the Pier 300 container terminal at the Port of Los Angeles. The project will reconstruct deep-water berths, add modern electric ship-to-shore cranes, and expand on-dock intermodal rail yard capacity to accommodate 24K TEU ultra-large container vessels. The expansion is engineered to increase terminal throughput by 30% over the next 3 years.",
-                "Transpacific importers face critical routing decisions as Southern California terminal operators realign gate access and drayage appointment slots to handle denser discharge blocks. Shippers must evaluate whether paying premium dwell fees at consolidated hubs outweighs the inventory carrying cost of shifting cargo to alternative Gulf or East Coast discharge gateways."
+                "The Office of the United States Trade Representative has officially initiated Section 301 investigations against 14 primary foreign trade partners, proposing targeted retaliatory tariffs reaching up to 35% on industrial and manufactured imports. The federal regulatory action targets structural excess production capacity and market distortion policies across critical materials and technology supply chains. Public evidentiary dockets and formal interagency comment timelines have opened with expedited hearing benchmarks scheduled for early 2027.",
+                "Enterprise cargo importers face immediate cost model adjustments as multi-tier supply networks evaluate mandatory country-of-origin reclassification and landed duty impacts. Procurement directors must audit tier-1 and tier-2 supplier exposure immediately to determine whether absorbing tariff escalations is viable compared to accelerating manufacturing reshoring to alternative tariff-exempt jurisdictions."
             ],
             "imageUrl": "",
-            "nextUpTease": "UP-NS $85B MERGER BACKLASH",
+            "nextUpTease": "M&A: CH ROBINSON $5.8B RXO BUY",
             "tags": [
-                "Source: https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
-                "Published: 2026-12-18T18:20:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation_proposes_tariffs_of_up_to_35",
+                "Published: 2026-12-19T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "RAIL: UP-NS $85B MERGER BACKLASH",
+            "heading": "M&A: CH ROBINSON $5.8B RXO BUY",
             "paragraphs": [
-                "The Surface Transportation Board has ordered Union Pacific to reopen an internal inquiry into alleged executive coercion regarding rate hikes against shippers opposing its proposed $85B merger with Norfolk Southern. Simultaneously, multiple industrial cargo shippers have formally withdrawn their merger endorsement statements from the regulatory docket following disclosure of internal communications. The escalating regulatory scrutiny threatens to delay formal review milestones by at least 6 months.",
-                "Intermodal rail users must prepare for prolonged commercial pricing uncertainty and potential route divesting across key Midwestern interchanges. Shippers relying on unified rail lanes must reassess contingency agreements with BNSF and regional short-lines to hedge against potential service disruptions during prolonged merger litigation."
+                "Global freight brokerage leader C.H. Robinson has entered into a definitive merger agreement to acquire competitor RXO in a cash-and-stock deal valued at $5.8B. The transaction consolidates premier North American freight brokerage networks, directly absorbing RXO's extensive expedited line-haul operations and specialized last-mile delivery terminals. The acquisition is structured to close within the first half of 2027 following mandatory regulatory filings and shareholder approvals.",
+                "Shippers face a consolidated domestic brokerage market where pricing leverage increasingly shifts toward mega-brokers with proprietary digital dispatch algorithms. Supply chain executives must review existing broker allocation matrices to prevent single-provider carrier lock-in while negotiating contracted truckload volume guarantees before the unified network completes integration."
             ],
             "imageUrl": "",
-            "nextUpTease": "$200M NVIDIA CHIP SEIZURE",
+            "nextUpTease": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
             "tags": [
-                "Source: https://www.joc.com/article/stb-orders-up-redo-internal-investigation-vena-comments",
-                "Published: 2026-12-19T02:15:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash_and_stock_deal",
+                "Published: 2026-12-19T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "SECURITY: $200M NVIDIA CHIP SEIZURE",
+            "heading": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
             "paragraphs": [
-                "California law enforcement authorities have intercepted a coordinated freight theft network, recovering more than $200M in stolen enterprise NVIDIA artificial intelligence semiconductors and arresting two individuals. The syndicate breached high-security staging warehouses and targeted sealed line-haul trailers moving along Silicon Valley supply corridors through cloned tractor registrations and fraudulent bills of lading. The recovery highlights a marked escalation in targeted high-value tech freight intercepts across Western logistics corridors.",
-                "Technology procurement leaders must immediately review cargo chain-of-custody protocols and mandate discrete sensor-based route telemetry on all microelectronics shipments. Transporting ultra-high-density freight without dual-driver escorts and geofenced cryptographic locking systems now exposes organizations to unrecoverable transit claims and extensive secondary insurance surcharges."
+                "COSCO Shipping Specialized Carriers has approved a RMB 8.1B, or approximately $1.21B, fleet investment to construct 9 of the world's largest pure car and truck carriers. The newly commissioned vessels will feature liquefied natural gas dual-fuel propulsion systems and are engineered to carry up to 9K standard vehicles across primary export lanes. The newbuild program addresses severe structural roll-on roll-off capacity deficits across intercontinental maritime trade lanes.",
+                "Automotive original equipment manufacturers and heavy equipment exporters can anticipate significant long-term vehicle space relief across East Asia, European, and American corridors. Cargo planners must determine whether locking in multi-year volume commitments now will insulate freight budgets against future bunker adjustment factors and carbon taxation fees implemented under tightening international maritime emission guidelines."
             ],
             "imageUrl": "",
-            "nextUpTease": "UPS LANDMARK 777 FREIGHTER ORDER",
+            "nextUpTease": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
             "tags": [
-                "Source: https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
-                "Published: 2026-12-18T20:45:00Z",
+                "Source: https://splash247.com/cosco-lines-up-1-2bn-car-carrier-spree/",
+                "Published: 2026-12-21T06:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "AIR: UPS LANDMARK 777 FREIGHTER ORDER",
+            "heading": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
             "paragraphs": [
-                "UPS has placed its first direct procurement order with Boeing for factory-built 777 Freighters to modernize its intercontinental widebody cargo network. The twin-engine aircraft provide a range of 4,970 nautical miles with a revenue payload exceeding 102 metric tons, facilitating direct transpacific routing without mid-route technical refuels in Anchorage. The fleet acquisition initiates a structured phase-out of older MD-11 tri-jet freighters across primary trade lanes.",
-                "Enterprise air cargo shippers will gain increased schedule reliability and improved pallet volume density on critical East Asia to North America trade lines. Cargo directors should leverage this structural payload expansion during upcoming contract negotiations to lock in dedicated block-space allocations while carriers optimize line-haul fuel burn."
+                "Law enforcement deputies in Southern California have broken up an organized freight theft cell, recovering $4.2M in stolen intermodal rail freight and linking 4 arrested suspects directly to the Sinaloa Cartel. The syndicate intercepted intermodal container trains slowed at yard switches, forcibly breaching commercial security seals to offload valuable retail goods into staging cube vans. The operation underscores increasing cartel penetration into domestic surface transportation and rail interchange networks.",
+                "Intermodal logistics operators face rising insurance premiums and stricter mandatory chain-of-custody protocols along critical transcontinental rail routes. Shippers moving high-theft commodities must mandate real-time cellular container locks and evaluate whether routing expedited cargo via team-driver truckload offers acceptable margin protection against elevated railyard dwelling risks."
             ],
             "imageUrl": "",
-            "nextUpTease": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+            "nextUpTease": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
             "tags": [
-                "Source: https://theloadstar.com/news/ups-aircraft-deal-with-boeing",
-                "Published: 2026-12-18T15:10:00Z",
+                "Source: https://www.freightwaves.com/news/deputies-recover-4-2m-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
+                "Published: 2026-12-19T16:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+            "heading": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a revised and enhanced $4.2B acquisition offer to purchase Israeli container carrier Zim to expand transpacific and niche regional fleet integration. The renewed offer demonstrates the German ocean carrier's intent to consolidate vessel assets and defend market share ahead of structural realignment across global liner alliances. Zim's board has convened special committee advisors to review the valuation terms and minority shareholder rights.",
-                "Cargo shippers utilizing Zim's chartered fleet capacity must evaluate counterparty risk and operational exposure to joint booking platforms during antitrust reviews. A successful takeover will concentrate capacity on key Asia-US East Coast and Mediterranean trade lanes, reducing independent spot carrier competition and shifting pricing power back toward integrated carriers."
+                "The Environmental Protection Agency has formally finalized its regulatory standards governing heavy-duty truck nitrogen oxide emissions for model year 2027, rejecting industry petitions for extended phase-in buffers. Fleet operators and equipment manufacturers are reporting that advanced electric exhaust heater costs and revised warranty mandates will increase new Class 8 tractor acquisition costs by upwards of $10K per vehicle. The stringent regulatory standard takes effect without structural warranty rollbacks for small carriers.",
+                "Motor carriers will pass these fleet modernization capital expenditures directly onto shippers through higher contracted base rates and mandatory equipment transition accessorials. Shippers relying on dedicated fleet solutions must model multi-year fleet replacement timelines now to prevent sudden capacity shortages as older diesel tractors are systematically phased out."
             ],
             "imageUrl": "",
-            "nextUpTease": "NYC LAST-MILE DELIVERY ACT",
+            "nextUpTease": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
             "tags": [
-                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-improved-bid-zim-effort-close-deal",
-                "Published: 2026-12-18T17:30:00Z",
+                "Source: https://www.ttnews.com/articles/epa-finalizes-heavy-duty-truck-nox-emissions-rule",
+                "Published: 2026-12-18T19:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "REGULATION: NYC LAST-MILE DELIVERY ACT",
+            "heading": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
             "paragraphs": [
-                "The New York City Council has officially approved the Delivery Protection Act, establishing mandatory city operating licenses for last-mile distribution centers and restricting retailer control over contracted delivery service partners. The legislation prevents mega-retailers from dictating dispatch metrics, imposing aggressive delivery delivery quotas, and restricting carrier subcontracting flexibility across the 5 boroughs. The bill currently sits on the mayor's desk awaiting formal signature.",
-                "Urban logistics operations face an immediate 18% increase in regulatory compliance overhead and local dispatch restructuring across metropolitan distribution hubs. Shippers relying on guaranteed same-day delivery windows must recalibrate fulfillment service-level agreements to accommodate lower van route density and decentralized middle-mile consolidation points."
+                "European Union regulators have enforced an expanded sanctions directive prohibiting the overland transit of critical industrial and dual-use freight through Russian sovereign territory. The restriction shuts down primary Eurasian rail landbridge routes linking East Asian factories to European logistics distribution hubs, stranding in-transit shipments at border checkpoints. Freight forwarding associations report immediate operational friction and severe border processing delays across Baltic checkpoints.",
+                "Forwarders must permanently redirect high-value cargo along the more circuitous Middle Corridor traversing Central Asia and the Caspian Sea, adding 10 to 14 days of transit latency. Shippers must recalibrate safety stock inventory parameters and negotiate revised commercial delivery dates to mitigate late-delivery penalty clauses in European supply contracts."
             ],
             "imageUrl": "",
-            "nextUpTease": "RED SEA CARGO THREAT ESCALATION",
+            "nextUpTease": "MARITIME: HORMUZ WAR RISK SURCHARGES",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators",
-                "Published: 2026-12-18T13:40:00Z",
+                "Source: https://theloadstar.com/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns/",
+                "Published: 2026-12-18T16:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "MARITIME: RED SEA CARGO THREAT ESCALATION",
+            "heading": "MARITIME: HORMUZ WAR RISK SURCHARGES",
             "paragraphs": [
-                "Regional maritime security operations reported a record 14 targeted attacks against commercial merchant shipping over a 72-hour window spanning the southern Red Sea and Black Sea littoral waters. Multiple commercial vessels sustained direct drone and rocket hits near critical maritime chokepoints, resulting in vessel fires and emergency search-and-rescue interventions. Naval coalition forces have heightened boarding operations and convoy alerts to counter coordinated attacks on commercial traffic.",
-                "Underwriters have responded by sharply raising war risk insurance surcharges to as high as 1.2% of total vessel hull value, making direct transit economically non-viable for most commercial operators. Shippers must accept an additional 12 to 14 days of transit time via the Cape of Good Hope, baking recurring equipment repositioning surcharges into Q1 freight budgets."
+                "Marine insurance underwriters have sharply raised war risk hull insurance surcharges following a coordinated wave of drone attacks against commercial tankers navigating the Strait of Hormuz. Insurers have widened designated high-risk trading areas, requiring shipowners to pay additional breach premiums exceeding 0.75% of total vessel valuation per single transit. Naval coalition commanders have deployed emergency escorts as maritime security alert levels reach peak operational thresholds.",
+                "Energy importers and bulk commodity shippers face instant bunker surcharge escalations and extended transit costs if commercial vessel fleets divert around the Arabian Peninsula. Cargo owners must audit charterparty clauses to verify force majeure provisions and war risk cost allocation mechanisms across long-term ocean shipping agreements."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com/article/iranian-attacks-on-shipping-hit-record-levels",
-                "Published: 2026-12-18T11:29:00Z",
+                "Source: https://www.ttnews.com/articles/hormuz-war-insurance-costs-rise-after-latest-wave-attacks",
+                "Published: 2026-12-18T21:10:00Z",
                 "Status: Audited & True"
             ]
         }

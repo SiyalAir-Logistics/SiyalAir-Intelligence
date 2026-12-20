@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "CMA CGM COMMITS $1B TO LOS ANGELES PORT EXPANSION",
+        "hookTitle": "USTR SECTION 301 TARIFF SHOCK",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "INFRASTRUCTURE: CMA CGM $1B LA EXPANSION",
-                "teaserTitle": "UP-NS $85B MERGER BACKLASH",
+                "headline": "TRADE: USTR 35% SECTION 301 PROPOSAL",
+                "teaserTitle": "M&A: CH ROBINSON $5.8B RXO BUY",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "CMA CGM has committed one billion dollars to expand the Pier three hundred terminal at the Port of Los Angeles. The project upgrades rail infrastructure and boosts throughput capacity by thirty percent."
+                "narration_line": "The United States Trade Representative launched Section three oh one investigations against fourteen trade partners, proposing import duties up to thirty-five percent. Shippers must audit multi-tier bills of materials immediately to model sudden tariff exposures."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: UP-NS $85B MERGER BACKLASH",
-                "teaserTitle": "$200M NVIDIA CHIP SEIZURE",
+                "headline": "M&A: CH ROBINSON $5.8B RXO BUY",
+                "teaserTitle": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Federal regulators ordered Union Pacific to reopen its internal investigation into executive rate threats against opponents of its eighty-five billion dollar Norfolk Southern merger. Several key freight shippers have formally withdrawn support statements."
+                "narration_line": "C.H. Robinson has agreed to acquire freight brokerage competitor RXO for five point eight billion dollars in cash and stock. The merger consolidates substantial truckload capacity while reducing carrier competition across North American last-mile and expedited networks."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: $200M NVIDIA CHIP SEIZURE",
-                "teaserTitle": "UPS LANDMARK 777 FREIGHTER ORDER",
+                "headline": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
+                "teaserTitle": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "California authorities recovered more than two hundred million dollars in stolen enterprise artificial intelligence microchips and arrested two suspects. Logistics managers face increasing organized cargo heist threats across critical high-value technology inland supply chains."
+                "narration_line": "COSCO Shipping has committed one point two billion dollars to construct nine ultra-large liquefied natural gas dual-fuel car carriers. The massive capacity injection will ease vehicle export backlogs while accelerating carrier compliance with international decarbonization rules."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR: UPS LANDMARK 777 FREIGHTER ORDER",
-                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
+                "headline": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
+                "teaserTitle": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "United Parcel Service placed its first direct order for Boeing triple seven freighter aircraft to modernize its long-haul air cargo fleet. The carrier is replacing older widebody jets to improve fuel efficiency and transatlantic payload performance."
+                "narration_line": "California authorities intercepted a four point two million dollar organized rail freight theft syndicate with direct ties to international cartels. Fleet operators face elevated security requirements and higher liability premiums for high-value intermodal cargo moving through West Coast corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
-                "teaserTitle": "NYC LAST-MILE DELIVERY ACT",
+                "headline": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
+                "teaserTitle": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar acquisition bid to acquire Israeli carrier Zim. The ocean consolidation effort aims to secure crucial fleet capacity and defend market share against aggressive alliance rivals."
+                "narration_line": "Regulators have finalized stringent heavy-duty truck emissions standards for model year twenty twenty-seven, increasing auxiliary equipment compliance costs. Motor carriers anticipate substantial equipment surcharges as exhaust heater pricing climbs ahead of the phased implementation deadlines."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: NYC LAST-MILE DELIVERY ACT",
-                "teaserTitle": "RED SEA CARGO THREAT ESCALATION",
+                "headline": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
+                "teaserTitle": "MARITIME: HORMUZ WAR RISK SURCHARGES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act requiring commercial licenses and stricter oversight for last-mile logistics operations. Warehouse operators must restructure local dispatch networks to maintain regulatory compliance across metropolitan fulfillment hubs."
+                "narration_line": "European authorities implemented an emergency ban on transit shipments of specified industrial freight routed through Russian territory. Logistics forwarders must redirect overland rail and truck volumes through alternative southern corridors, adding up to two weeks of transit time."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: RED SEA CARGO THREAT ESCALATION",
+                "headline": "MARITIME: HORMUZ WAR RISK SURCHARGES",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Maritime security agencies reported fourteen vessel strikes across three days as regional Red Sea and Black Sea conflict escalates. War risk insurance premiums surged sharply, forcing cargo operators to reevaluate high-risk transit corridors."
+                "narration_line": "Insurers sharply escalated marine war risk premiums following fresh missile and drone strikes against commercial tankers near the Strait of Hormuz. Shippers face immediate freight surcharges and potential voyage diversions away from critical Persian Gulf energy export lanes."
             },
             {
                 "slide_index": 8,

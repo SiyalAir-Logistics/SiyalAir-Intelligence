@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "INFRASTRUCTURE: CMA CGM $1B LA EXPANSION",
-                "teaserTitle": "UP-NS $85B MERGER BACKLASH",
-                "visual_caption": "CMA CGM has committed $1B to expand the Pier 300 terminal at the Port of Los Angeles. The project upgrades rail infrastructure and boosts throughput capacity by 30%."
+                "headline": "TRADE: USTR 35% SECTION 301 PROPOSAL",
+                "teaserTitle": "M&A: CH ROBINSON $5.8B RXO BUY",
+                "visual_caption": "The U.S. Trade Representative launched Section 301 investigations against 14 trade partners, proposing import duties up to 35%. Shippers must audit multi-tier bills of materials immediately to model sudden tariff exposures."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: UP-NS $85B MERGER BACKLASH",
-                "teaserTitle": "$200M NVIDIA CHIP SEIZURE",
-                "visual_caption": "Federal regulators ordered Union Pacific to reopen its internal investigation into executive rate threats against opponents of its $85B Norfolk Southern merger. Several key freight shippers have formally withdrawn support statements."
+                "headline": "M&A: CH ROBINSON $5.8B RXO BUY",
+                "teaserTitle": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
+                "visual_caption": "C.H. Robinson has agreed to acquire freight brokerage competitor RXO for $5.8B in cash and stock. The merger consolidates substantial truckload capacity while reducing carrier competition across North American last-mile and expedited networks."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: $200M NVIDIA CHIP SEIZURE",
-                "teaserTitle": "UPS LANDMARK 777 FREIGHTER ORDER",
-                "visual_caption": "California authorities recovered more than $200M in stolen enterprise AI microchips and arrested 2 suspects. Logistics managers face increasing organized cargo heist threats across critical high-value technology inland supply chains."
+                "headline": "MARITIME: COSCO $1.2B AUTO CARRIER SPREE",
+                "teaserTitle": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
+                "visual_caption": "COSCO Shipping has committed $1.2B to construct 9 ultra-large LNG dual-fuel car carriers. The massive capacity injection will ease vehicle export backlogs while accelerating carrier compliance with international decarbonization rules."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR: UPS LANDMARK 777 FREIGHTER ORDER",
-                "teaserTitle": "HAPAG-LLOYD $4.2B ZIM TAKEOVER",
-                "visual_caption": "UPS placed its first direct order for Boeing 777 freighter aircraft to modernize its long-haul air cargo fleet. The carrier is replacing older widebody jets to improve fuel efficiency and transatlantic payload performance."
+                "headline": "SECURITY: $4.2M SINALOA RAIL CARGO HEIST",
+                "teaserTitle": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
+                "visual_caption": "California authorities intercepted a $4.2M organized rail freight theft syndicate with direct ties to international cartels. Fleet operators face elevated security requirements and higher liability premiums for high-value intermodal cargo moving through West Coast corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "M&A: HAPAG-LLOYD $4.2B ZIM TAKEOVER",
-                "teaserTitle": "NYC LAST-MILE DELIVERY ACT",
-                "visual_caption": "Hapag-Lloyd submitted an improved $4.2B acquisition bid to acquire Israeli carrier Zim. The ocean consolidation effort aims to secure crucial fleet capacity and defend market share against aggressive alliance rivals."
+                "headline": "TRUCKING: EPA 2027 HEAVY-DUTY TRUCK RULE",
+                "teaserTitle": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
+                "visual_caption": "Regulators have finalized stringent heavy-duty truck emissions standards for model year 2027, increasing auxiliary equipment compliance costs. Motor carriers anticipate substantial equipment surcharges as exhaust heater pricing climbs ahead of the phased implementation deadlines."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: NYC LAST-MILE DELIVERY ACT",
-                "teaserTitle": "RED SEA CARGO THREAT ESCALATION",
-                "visual_caption": "The NYC Council passed the Delivery Protection Act requiring commercial licenses and stricter oversight for last-mile logistics operations. Warehouse operators must restructure local dispatch networks to maintain regulatory compliance across metropolitan fulfillment hubs."
+                "headline": "SANCTIONS: EU RUSSIA TRANSIT CARGO BAN",
+                "teaserTitle": "MARITIME: HORMUZ WAR RISK SURCHARGES",
+                "visual_caption": "European authorities implemented an emergency ban on transit shipments of specified industrial freight routed through Russian territory. Logistics forwarders must redirect overland rail and truck volumes through alternative southern corridors, adding up to 2 weeks of transit time."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: RED SEA CARGO THREAT ESCALATION",
+                "headline": "MARITIME: HORMUZ WAR RISK SURCHARGES",
                 "teaserTitle": "",
-                "visual_caption": "Maritime security agencies reported 14 vessel strikes across 3 days as regional Red Sea and Black Sea conflict escalates. War risk insurance premiums surged sharply, forcing cargo operators to reevaluate high-risk transit corridors."
+                "visual_caption": "Insurers sharply escalated marine war risk premiums following fresh missile and drone strikes against commercial tankers near the Strait of Hormuz. Shippers face immediate freight surcharges and potential voyage diversions away from critical Persian Gulf energy export lanes."
             },
             {
                 "slide_index": 8,
