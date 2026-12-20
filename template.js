@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS PARTNERS WITH SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR launches Section 301 probes targeting 14 trading partners with proposed 35% tariffs, driving immediate supply chain exposure."
+        "titleWhite": "EU RUSSIA TRANSIT",
+        "titleBlue": "BAN",
+        "footerSummary": "EU regulators ban transit of industrial goods through Russia, forcing a 25% increase in Central Asian corridor costs."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 INVESTIGATION",
+            "heading": "REGULATION: EU RUSSIA TRANSIT BAN",
             "paragraphs": [
-                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 key U.S. trading partners over structural excess capacity concerns. Regulators have proposed sweeping retaliatory tariffs of up to 35% on key imported industrial and manufactured inputs across multiple critical trade lanes.",
-                "Importers face severe margin compression and immediate landed cost volatility as compliance exposure deepens across global supply chains. Procurement teams must audit supplier country-of-origin matrices to mitigate sudden border tax liabilities."
+                "European regulators have officially banned the transit of specified industrial goods through Russian territory to prevent sanctions circumvention. This mandate disrupts established rail and road land-bridge operations that previously utilized the Northern Corridor for high-value machinery and technical components.",
+                "Logistics providers must reroute shipments through the Middle Corridor, facing immediate transit time increases of 14 days and higher insurance premiums. Shippers are forced to evaluate the financial trade-off between extended sea-freight lead times and the $3.2K per-unit premium of alternative rail routes."
             ],
             "imageUrl": "",
-            "nextUpTease": "C.H. ROBINSON ACQUIRES RXO",
+            "nextUpTease": "EPA 27 EMISSIONS RULE",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/news/ustr-targets-14-u.s.-trading-partners-in-section-301-investigation",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://theloadstar.com/news/eu-hits-russia-with-more-trade-sanctions-but-hauliers-have-concerns",
+                "Published: 2026-12-18T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: C.H. ROBINSON ACQUIRES RXO",
+            "heading": "EQUIPMENT: EPA 27 EMISSIONS RULE",
             "paragraphs": [
-                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. The mega-deal combines two freight brokerage giants, significantly expanding combined network density across truckload, expedited, and last-mile segments.",
-                "Shippers must re-evaluate third-party logistics redundancy and carrier consolidation risks as market share concentrates under fewer mega-brokers. Contract rate stability and tech platform integration will become critical evaluation metrics for enterprise freight procurement."
+                "The EPA has finalized the EPA 27 rule, adopting strict amendments for nitrogen oxide emissions in diesel engines starting in model year 2027. The ruling shifts long-term liability by rolling back specific warranty protections, placing a higher financial burden on small-fleet owners for emission-related failures.",
+                "Small carriers face a projected $15K increase in per-unit procurement costs while managing higher operational downtime for advanced exhaust maintenance. Procurement managers must secure 2026 equipment allocations now to avoid the 20% price surge anticipated during the 2027 technical transition."
             ],
             "imageUrl": "",
-            "nextUpTease": "HAPAG-LLOYD BIDS FOR ZIM",
+            "nextUpTease": "SINALOA RAIL CARGO THEFT",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/news/c.h.-robinson-agrees-to-acquire-rxo-in-$5.8-billion-cash-and-stock-deal",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/changes-in-epa-27-going-through-with-earlier-proposals",
+                "Published: 2026-12-18T14:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "OCEAN: HAPAG-LLOYD BIDS FOR ZIM",
+            "heading": "SECURITY: SINALOA RAIL CARGO THEFT",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a new and improved acquisition bid for Zim in a determined effort to finalize a $4.2B transaction. The revised proposal underscores carrier strategies to build massive operational scale and slot capacity alongside fast-growing global competitors.",
-                "Container shippers should monitor potential service loop rationalizations and schedule adjustments resulting from mega-carrier consolidation. Slot availability on key tradelanes will increasingly depend on contracted allocations with dominant consolidated carriers."
+                "California authorities have recovered $4.2M in stolen rail cargo and arrested four individuals linked to the Sinaloa Cartel\u2019s organized theft rings. The operation targeted intermodal containers at critical rail sidings, utilizing sophisticated tracking and breach tools to bypass standard locks and seals.",
+                "Shippers using Southern California rail corridors must implement high-security electronic seals and real-time GPS sensors to mitigate organized crime exposure. The strategic cost of lost inventory and disrupted production schedules is driving a 12% rise in private security escorts for high-value inland freight."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRANS-PACIFIC VOLUME SURGE",
+            "nextUpTease": "AMAZON ZIPLINE DRONE PARTNERSHIP",
             "tags": [
-                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-improved-bid-for-zim-in-effort-to-close-deal",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.freightwaves.com/news/deputies-recover-4-2-million-in-stolen-rail-cargo-sheriff-links-four-arrested-to-sinaloa-cartel",
+                "Published: 2026-12-18T11:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "CAPACITY: TRANS-PACIFIC VOLUME SURGE",
+            "heading": "TECH: AMAZON ZIPLINE DRONE PARTNERSHIP",
             "paragraphs": [
-                "The ongoing trans-Pacific cargo surge has collided with an unprecedented rush of vessel capacity as carriers deploy up to 30% more weekly tonnage compared to last December. US container imports reached 2.41M TEUs in November, marking a 10.3% year-over-year increase that extends the traditional peak shipping season.",
-                "Port terminals and intermodal rail ramps face severe congestion bottlenecks as massive vessel influxes strain shoreside handling infrastructure. Logistics managers must secure priority drayage and dray-age assets early to prevent costly dwell time and demurrage charges."
+                "Amazon has signed a landmark partnership with Zipline to integrate long-range autonomous drone deliveries into its last-mile fulfillment network. This move decentralizes parcel distribution by bypassing road congestion, aiming for sub-60 minute delivery windows for lightweight medical and retail items.",
+                "Enterprise distributors must monitor this shift from asset-heavy van fleets to high-frequency autonomous aerial systems to maintain metropolitan competitiveness. The move suggests a 15% reduction in last-mile operational costs as automation replaces human-driven metropolitan routing."
             ],
             "imageUrl": "",
-            "nextUpTease": "NYC DELIVERY PROTECTION ACT",
+            "nextUpTease": "MSC TRANSATLANTIC NETWORK RETREAT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/us-container-imports-reached-2-41-million-teus-in-november-up-10-3-year-over-year",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://www.cnbc.com/2026/12/18/amazon-signs-deal-with-rival-zipline-to-boost-drone-deliveries.html",
+                "Published: 2026-12-18T16:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "REGULATION: NYC DELIVERY PROTECTION ACT",
+            "heading": "OCEAN: MSC TRANSATLANTIC NETWORK RETREAT",
             "paragraphs": [
-                "The New York City Council has passed the Delivery Protection Act, which requires last-mile warehouse operators serving the city to secure mandatory municipal licenses. The legislation curtails corporate control over contracted carrier networks, introducing strict operational oversight for metropolitan parcel delivery fleets.",
-                "Ecommerce distributors face rising administrative overhead and restricted delivery flexibility within major urban cores. Logistics operators must adapt last-mile routing models to comply with municipal licensing mandates while defending profit margins."
+                "MSC is terminating its direct UK-US container connection, ending decades of direct vessel calls to Liverpool and Southampton in favor of European hub transshipments. This network reorganization shifts direct capacity toward Le Havre and London Gateway, effectively adding transit time for northern UK exporters.",
+                "Exporters face higher feeder costs and increased handling risks as direct ocean access is replaced by complex transshipment loops. Logistics directors must renegotiate contract terms to account for the loss of direct-port reliability and potential congestion at consolidated European hubs."
             ],
             "imageUrl": "",
-            "nextUpTease": "IRANIAN HORMUZ ATTACK ESCALATION",
+            "nextUpTease": "GERMANY SHADOW FLEET BOARDINGS",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators/",
-                "Published: 2026-12-18T00:00:00Z",
+                "Source: https://theloadstar.com/news/msc-port-switch-ends-its-direct-uk-us-box-shipping-connection",
+                "Published: 2026-12-17T22:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "SECURITY: HORMUZ ATTACK ESCALATION",
+            "heading": "GEOPOLITICS: GERMANY SHADOW FLEET BOARDINGS",
             "paragraphs": [
-                "Maritime security reports confirm that Iranian forces escalated regional attacks, striking 14 merchant vessels within a 3-day window using drone boats and missiles. The unprecedented volume of strikes has forced commercial crews to abandon ship and severely disrupted commercial navigation through the Strait of Hormuz.",
-                "Energy and bulk shipping supply chains face severe route disruptions as war risk insurance premiums skyrocket across Middle Eastern trade corridors. Shippers must price in immediate bunker surcharges and reroute vulnerable voyages to ensure crew and cargo safety."
+                "Germany has signaled a new willingness to perform military boardings of uncooperative shadow fleet vessels transiting the Baltic Sea to enforce G7 price caps. This escalation targets tankers operating without verifiable western insurance or transparent ownership structures frequently used by Russia.",
+                "Ocean cargo carriers operating in European waters face significant naval congestion and potential inspection delays near strategic chokepoints. Charterers must verify vessel insurance histories to avoid sudden vessel seizures and catastrophic cargo delays in escalating geopolitical zones."
             ],
             "imageUrl": "",
-            "nextUpTease": "BLACK SEA SHIP ATTACKS",
+            "nextUpTease": "ASIA-EUROPE SPOT FREIGHT SURGE",
             "tags": [
-                "Source: https://maritime-executive.com/article/iranian-attacks-on-shipping-hit-record levels",
-                "Published: 2026-12-17T23:29:00Z",
+                "Source: https://splash247.com/germany-threatens-shadow-fleet-boardings",
+                "Published: 2026-12-18T08:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "GEOPOLITICS: BLACK SEA SHIP ATTACKS",
+            "heading": "RATES: ASIA-EUROPE SPOT FREIGHT SURGE",
             "paragraphs": [
-                "Emergency services in Romania responded to multiple vessel strikes near the Sulina Canal as Russian military operations accelerated in the Black Sea. Three commercial vessels were hit in rapid succession, resulting in severe fires, missing crew members, and emergency medical evacuations.",
-                "European grain and energy export supply chains face acute disruption as regional maritime transit risks multiply ahead of winter deadlines. Charterers must navigate surging insurance rates and heightened safety protocols for all Black Sea vessel movements."
+                "Container spot freight rates on Asia-Europe trade lanes surged by double digits this week, driven by aggressive mid-week price hikes by major carriers. Drewry\u2019s World Container Index reports that tightening vessel capacity and pre-Chinese New Year demand are fueling the upward pressure on short-term rates.",
+                "Shippers operating on spot market exposure face immediate margin erosion as per-TEU costs climb by over $600 in a 7-day window. Procurement teams should prioritize long-term contract allocations or pre-book February capacity to mitigate the volatility of the current rate tango."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com/article/three-vessels-struck-off-romania-as-russia-accelerates-attacks-before-truce",
-                "Published: 2026-12-18T13:01:00Z",
+                "Source: https://theloadstar.com/news/ocean-carriers-pile-on-rate-hikes-and-surcharges-as-bookings-accelerate",
+                "Published: 2026-12-18T10:00:00Z",
                 "Status: Audited & True"
             ]
         }

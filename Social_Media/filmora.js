@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 INVESTIGATION",
-                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO",
-                "visual_caption": "USTR targets 14 trading partners in Section 301 investigations with proposed tariffs up to 35%. Importers face immediate supply chain exposure and margin compression."
+                "headline": "REGULATION: EU RUSSIA TRANSIT BAN",
+                "teaserTitle": "EPA 27 EMISSIONS RULE",
+                "visual_caption": "EU regulators ban industrial goods transit through Russia to stop sanction evasion. Cargo must reroute via Middle Corridor, adding 14 days to transit times."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO",
-                "teaserTitle": "HAPAG-LLOYD BIDS FOR ZIM",
-                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B deal closing in H1 2027. The mega-merger consolidates truckload and expedited brokerage networks."
+                "headline": "EQUIPMENT: EPA 27 EMISSIONS RULE",
+                "teaserTitle": "SINALOA RAIL CARGO THEFT",
+                "visual_caption": "EPA finalizes NOx standards for 2027 diesel engines with reduced warranty coverage. Small fleets face $15K per-unit cost increases and higher maintenance downtime."
             },
             {
                 "slide_index": 3,
-                "headline": "OCEAN: HAPAG-LLOYD BIDS FOR ZIM",
-                "teaserTitle": "TRANS-PACIFIC VOLUME SURGE",
-                "visual_caption": "Hapag-Lloyd submits an improved $4.2B bid to acquire Zim. The move highlights container shipping strategies to build massive global scale."
+                "headline": "SECURITY: SINALOA RAIL CARGO THEFT",
+                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "visual_caption": "$4.2M in rail cargo recovered from Sinaloa Cartel theft rings in California. Organized sidings breaches force a shift toward high-security electronic seals."
             },
             {
                 "slide_index": 4,
-                "headline": "CAPACITY: TRANS-PACIFIC VOLUME SURGE",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "US container imports hit 2.41M TEUs in November, up 10.3% year-over-year. Terminals face severe congestion as peak shipping demand collides with vessel capacity."
+                "headline": "TECH: AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "teaserTitle": "MSC TRANSATLANTIC NETWORK RETREAT",
+                "visual_caption": "Amazon enlists Zipline for autonomous drone deliveries in major urban markets. Integration aims for 1-hour delivery windows and a 15% cut in last-mile costs."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "IRANIAN HORMUZ ATTACK ESCALATION",
-                "visual_caption": "NYC passes the Delivery Protection Act requiring municipal licenses for last-mile operators. Distributors face restricted carrier control and higher urban overhead."
+                "headline": "OCEAN: MSC TRANSATLANTIC NETWORK RETREAT",
+                "teaserTitle": "GERMANY SHADOW FLEET BOARDINGS",
+                "visual_caption": "MSC ends direct UK-US box shipping connection, favoring European transshipment hubs. UK exporters face higher feeder costs and increased handling at London Gateway."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: HORMUZ ATTACK ESCALATION",
-                "teaserTitle": "BLACK SEA SHIP ATTACKS",
-                "visual_caption": "Iranian drone attacks hit 14 merchant vessels in 3 days in the Strait of Hormuz. Energy supply chains face severe disruption and surging war risk premiums."
+                "headline": "GEOPOLITICS: GERMANY SHADOW FLEET BOARDINGS",
+                "teaserTitle": "ASIA-EUROPE SPOT FREIGHT SURGE",
+                "visual_caption": "Germany signals military boardings for uncooperative shadow tankers in the Baltic. Enforcement of G7 price caps creates naval congestion and seizure risks."
             },
             {
                 "slide_index": 7,
-                "headline": "GEOPOLITICS: BLACK SEA SHIP ATTACKS",
-                "teaserTitle": "",
-                "visual_caption": "Three commercial vessels were struck off Romania as Black Sea attacks accelerate. Grain export supply chains confront acute transit risks and soaring insurance costs."
+                "headline": "RATES: ASIA-EUROPE SPOT FREIGHT SURGE",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Asia-Europe spot rates jump by double digits amid aggressive mid-week hikes. Tight capacity drives per-TEU costs up $600 as pre-CNY bookings accelerate."
             },
             {
                 "slide_index": 8,

@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS PARTNERS WITH SECTION 301",
+        "hookTitle": "EU RUSSIA TRANSIT BAN",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 INVESTIGATION",
-                "teaserTitle": "C.H. ROBINSON ACQUIRES RXO",
+                "headline": "REGULATION: EU RUSSIA TRANSIT BAN",
+                "teaserTitle": "EPA 27 EMISSIONS RULE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched Section 301 probes against fourteen trading partners with proposed tariffs reaching thirty-five percent. Shippers face immediate compliance exposure and cost inflation across imported industrial goods."
+                "narration_line": "European regulators have banned the transit of industrial goods through Russia to prevent sanctions evasion. This shift forces rail cargo onto the Middle Corridor, increasing transit times by fourteen days."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON ACQUIRES RXO",
-                "teaserTitle": "HAPAG-LLOYD BIDS FOR ZIM",
+                "headline": "EQUIPMENT: EPA 27 EMISSIONS RULE",
+                "teaserTitle": "SINALOA RAIL CARGO THEFT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five-point-eight billion dollar cash-and-stock deal closing in early twenty-twenty-seven. The mega-broker merger combines vast truckload and expedited freight networks."
+                "narration_line": "The E P A has finalized strict nitrogen oxide standards for diesel engines starting in twenty twenty seven. Small carriers face fifteen thousand dollar price increases per truck and reduced warranty protection."
             },
             {
                 "slide_index": 3,
-                "headline": "OCEAN: HAPAG-LLOYD BIDS FOR ZIM",
-                "teaserTitle": "TRANS-PACIFIC VOLUME SURGE",
+                "headline": "SECURITY: SINALOA RAIL CARGO THEFT",
+                "teaserTitle": "AMAZON ZIPLINE DRONE PARTNERSHIP",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Hapag-Lloyd submitted a revised four-point-two billion dollar bid to acquire Zim. The acquisition highlights carrier strategies to build massive operational scale against global rivals."
+                "narration_line": "Authorities recovered four point two million dollars in rail cargo stolen by the Sinaloa Cartel in California. Organized theft at rail sidings is forcing shippers to implement high security electronic seals."
             },
             {
                 "slide_index": 4,
-                "headline": "CAPACITY: TRANS-PACIFIC VOLUME SURGE",
-                "teaserTitle": "NYC DELIVERY PROTECTION ACT",
+                "headline": "TECH: AMAZON ZIPLINE DRONE PARTNERSHIP",
+                "teaserTitle": "MSC TRANSATLANTIC NETWORK RETREAT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "US container imports surged to two-point-four-one million TEUs in November as peak shipping volumes collided with massive vessel capacity injections. Terminals face severe congestion bottlenecks and equipment strains."
+                "narration_line": "Amazon has partnered with Zipline to launch autonomous drone deliveries for metropolitan parcel distribution. This decentralization aims for sixty minute delivery windows while reducing last mile operational costs by fifteen percent."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
-                "teaserTitle": "IRANIAN HORMUZ ATTACK ESCALATION",
+                "headline": "OCEAN: MSC TRANSATLANTIC NETWORK RETREAT",
+                "teaserTitle": "GERMANY SHADOW FLEET BOARDINGS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act requiring last-mile warehouse operators to hold municipal licenses. Distributors face restricted delivery control and rising urban administrative overhead."
+                "narration_line": "M S C is terminating its direct container connection between the United Kingdom and the United States. Shippers must now use European transshipment hubs, leading to higher feeder costs and handling risks."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: HORMUZ ATTACK ESCALATION",
-                "teaserTitle": "BLACK SEA SHIP ATTACKS",
+                "headline": "GEOPOLITICS: GERMANY SHADOW FLEET BOARDINGS",
+                "teaserTitle": "ASIA-EUROPE SPOT FREIGHT SURGE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Iranian forces struck fourteen merchant vessels in three days through coordinated drone-boat attacks in the Strait of Hormuz. Energy supply chains face acute disruption as war risk insurance premiums spike."
+                "narration_line": "Germany is preparing military boardings for uncooperative shadow fleet tankers in the Baltic Sea. This escalation targets vessels lacking western insurance, increasing the risk of naval seizures for maritime trade."
             },
             {
                 "slide_index": 7,
-                "headline": "GEOPOLITICS: BLACK SEA SHIP ATTACKS",
-                "teaserTitle": "",
+                "headline": "RATES: ASIA-EUROPE SPOT FREIGHT SURGE",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Three commercial vessels were struck off Romania in the Black Sea amid accelerating military attacks. European grain supply chains face severe transit risks and soaring insurance costs."
+                "narration_line": "Asia to Europe spot freight rates surged by double digits this week as carriers push mid week price hikes. Container costs are rising by six hundred dollars per unit as peak season demand accelerates."
             },
             {
                 "slide_index": 8,
