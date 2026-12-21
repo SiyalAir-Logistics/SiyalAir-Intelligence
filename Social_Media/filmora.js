@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: USTR SECTION 301 PROPOSALS",
-                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
-                "visual_caption": "USTR targeted 14 trading partners in a Section 301 investigation with proposed tariffs up to 35%. Importers must audit supply chain origins and model potential duty liabilities immediately."
+                "headline": "PARCEL: UNIUNI SUSPENDS HOLIDAY DELIVERIES",
+                "teaserTitle": "CHARTERS: CONTAINER HIRE RATES ELEVATED",
+                "visual_caption": "Startup parcel carrier UniUni suspended holiday deliveries and stopped accepting new shipments. Warehouses faced severe backlogs right before Christmas."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
-                "teaserTitle": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
-                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock deal. The merger expands brokerage scale and expedited transport capabilities ahead of the 2027 closing."
+                "headline": "MARITIME: CONTAINER HIRE RATES ELEVATED",
+                "teaserTitle": "RAIL: STB DELAYS UP-NS MERGER",
+                "visual_caption": "Container vessel charter markets exhibited persistent strength with hire rates remaining highly elevated in 2027. Shipowners maintained pricing leverage heading into the new year."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
-                "teaserTitle": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
-                "visual_caption": "COSCO allocated $1.21B for 9 ultra-large LNG dual-fuel car carriers. Automotive exporters secure vital vessel capacity to support expanding overseas manufacturing distribution needs."
+                "headline": "RAIL: STB DELAYS UP-NS MERGER",
+                "teaserTitle": "FINANCE: BRAD JACOBS RAISES $1.5B",
+                "visual_caption": "The Surface Transportation Board ordered Union Pacific to redo its internal investigation on rate hikes. Merger support statements were subsequently withdrawn."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
-                "teaserTitle": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
-                "visual_caption": "Class 8 truck sales surged 60.3% year over year to 20K units. Fleets are aggressively investing in new equipment to modernize operations ahead of upcoming emissions rules."
+                "headline": "FINANCE: BRAD JACOBS RAISES $1.5B",
+                "teaserTitle": "PORTS: LA CROSSES 10M TEUS",
+                "visual_caption": "Industry veteran Brad Jacobs reportedly neared a deal to raise $1.5B in fresh capital. The funding targeted aggressive logistics sector acquisitions."
             },
             {
                 "slide_index": 5,
-                "headline": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
-                "teaserTitle": "AIR CARGO: UPS ORDERS BOEING 777FS",
-                "visual_caption": "California police recovered over $200M in stolen advanced AI processors. High-tech shippers must enforce rigorous driver verification and covert asset tracking across all transit legs."
+                "headline": "PORTS: LA CROSSES 10M TEUS",
+                "teaserTitle": "SECURITY: CARTEL RAIL CARGO RECOVERED",
+                "visual_caption": "The Port of Los Angeles surpassed 10M TEUs in 11 months. CMA CGM backed a $1B terminal expansion project."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: UPS ORDERS BOEING 777FS",
-                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
-                "visual_caption": "UPS finalized a direct purchase agreement for Boeing 777 freighter aircraft. The new widebodies will enhance uplift reliability and reduce carbon emissions across intercontinental express routes."
+                "headline": "SECURITY: CARTEL RAIL CARGO RECOVERED",
+                "teaserTitle": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
+                "visual_caption": "Deputies recovered $4.2M in stolen rail cargo linked to cartel networks. The takedown targeted sophisticated freight theft operations."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "headline": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
                 "teaserTitle": "",
-                "visual_caption": "New York City passed the Delivery Protection Act requiring licenses for last-mile warehouses. Retailers must diversify courier partnerships to navigate tighter urban curbside and dispatch restrictions."
+                "visual_caption": "Crude oil and diesel prices climbed amid Middle East attacks and rising insurance costs. Fleets faced immediate operating expense spikes with diesel near $6 a gallon."
             },
             {
                 "slide_index": 8,

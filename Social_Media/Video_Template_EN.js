@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301 INVESTIGATION",
+        "hookTitle": "UNIUNI SUSPENDS PARCEL DELIVERIES BEFORE CHRISTMAS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: USTR SECTION 301 PROPOSALS",
-                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
+                "headline": "PARCEL: UNIUNI SUSPENDS HOLIDAY DELIVERIES",
+                "teaserTitle": "CHARTERS: CONTAINER HIRE RATES ELEVATED",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched an investigation into fourteen trading partners, proposing tariffs of up to thirty five percent. Importers must audit supply chain origins and model potential duty liabilities immediately."
+                "narration_line": "Startup parcel carrier UniUni suspended holiday deliveries and stopped accepting new shipments. Warehouses faced severe backlogs right before Christmas."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
-                "teaserTitle": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+                "headline": "MARITIME: CONTAINER HIRE RATES ELEVATED",
+                "teaserTitle": "RAIL: STB DELAYS UP-NS MERGER",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "CH Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock deal. The merger expands brokerage scale and expedited transport capabilities ahead of twenty twenty seven."
+                "narration_line": "Container vessel charter markets exhibited persistent strength with hire rates remaining highly elevated. Shipowners maintained pricing leverage heading into twenty twenty seven."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
-                "teaserTitle": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+                "headline": "RAIL: STB DELAYS UP-NS MERGER",
+                "teaserTitle": "FINANCE: BRAD JACOBS RAISES $1.5B",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "COSCO allocated one point two billion dollars for nine ultra large LNG dual fuel car carriers. Automotive exporters secure vital vessel capacity to support expanding overseas manufacturing distribution needs."
+                "narration_line": "The Surface Transportation Board ordered Union Pacific to redo its internal investigation on rate hikes. Merger support statements were subsequently withdrawn."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
-                "teaserTitle": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+                "headline": "FINANCE: BRAD JACOBS RAISES $1.5B",
+                "teaserTitle": "PORTS: LA CROSSES 10M TEUS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Class eight truck sales surged sixty percent year over year to twenty thousand units. Fleets are aggressively investing in new equipment to modernize operations ahead of upcoming emissions rules."
+                "narration_line": "Industry veteran Brad Jacobs reportedly neared a deal to raise one point five billion dollars. The fresh capital targeted aggressive logistics sector acquisitions."
             },
             {
                 "slide_index": 5,
-                "headline": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
-                "teaserTitle": "AIR CARGO: UPS ORDERS BOEING 777FS",
+                "headline": "PORTS: LA CROSSES 10M TEUS",
+                "teaserTitle": "SECURITY: CARTEL RAIL CARGO RECOVERED",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "California police recovered over two hundred million dollars in stolen advanced AI processors. High tech shippers must enforce rigorous driver verification and covert asset tracking across all transit legs."
+                "narration_line": "The Port of Los Angeles surpassed ten million T E Us in eleven months. CMA CGM backed a one billion dollar terminal expansion."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: UPS ORDERS BOEING 777FS",
-                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "headline": "SECURITY: CARTEL RAIL CARGO RECOVERED",
+                "teaserTitle": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "UPS finalized a direct purchase agreement for Boeing seven seventy seven freighter aircraft. The new widebodies will enhance uplift reliability and reduce carbon emissions across intercontinental express routes."
+                "narration_line": "Deputies recovered four point two million dollars in stolen rail cargo linked to cartels. The takedown targeted sophisticated freight theft rings."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "headline": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "New York City passed the Delivery Protection Act requiring licenses for last mile warehouses. Retailers must diversify courier partnerships to navigate tighter urban curbside and dispatch restrictions."
+                "narration_line": "Crude oil and diesel prices climbed amid Middle East attacks and rising insurance costs. Fleets faced immediate operating expense spikes."
             },
             {
                 "slide_index": 8,

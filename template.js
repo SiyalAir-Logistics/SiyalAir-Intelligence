@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
-        "titleBlue": "INVESTIGATION",
-        "footerSummary": "USTR investigates 14 trading partners proposing 35% tariffs, while CH Robinson acquires RXO for $5.8B in a major 3PL merger."
+        "titleWhite": "UNIUNI SUSPENDS PARCEL DELIVERIES BEFORE",
+        "titleBlue": "CHRISTMAS",
+        "footerSummary": "UniUni suspends parcel deliveries before Christmas as holiday backlogs strand shipments, while maritime container charter rates remain elevated heading into 2027."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TARIFFS: USTR SECTION 301 PROPOSALS",
+            "heading": "PARCEL: UNIUNI SUSPENDS HOLIDAY DELIVERIES",
             "paragraphs": [
-                "The Office of the United States Trade Representative launched a sweeping Section 301 investigation targeting 14 key trading partners over structural excess capacity and restrictive trade practices. Regulators have proposed retaliatory tariffs of up to 35% on select imports, threatening to upend established sourcing corridors and inflate landed product costs across multiple consumer and industrial sectors. Importers must immediately audit supply chain origins and model potential duty liabilities before final administrative rulings take effect.",
-                "The proposed trade actions create severe pricing volatility and compel procurement teams to accelerate nearshoring strategies to mitigate exposure. Supply chain directors face compressed compliance timelines and must evaluate alternative vendor networks to prevent margin erosion as customs enforcement tightens."
+                "Startup parcel carrier UniUni has suspended holiday deliveries and stopped accepting new shipments as warehouse backlogs strand customer orders days before Christmas. Retail clients report widespread fulfillment gridlock across urban distribution centers as high parcel volumes overwhelm sorting capacity.",
+                "E-commerce merchants face severe last-mile disruption and must rapidly divert parcel volume to alternative regional carriers to salvage seasonal fulfillment. Shippers are absorbing emergency surcharges while reassessing carrier diversification strategies for 2027."
             ],
             "imageUrl": "",
-            "nextUpTease": "M&A: CH ROBINSON ACQUIRES RXO",
+            "nextUpTease": "CHARTERS: CONTAINER HIRE RATES ELEVATED",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
+                "Source: https://www.freightwaves.com",
                 "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "M&A: CH ROBINSON ACQUIRES RXO",
+            "heading": "MARITIME: CONTAINER HIRE RATES ELEVATED",
             "paragraphs": [
-                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction designed to consolidate brokerage market share and expand specialized service offerings. The combined enterprise gains enhanced scale across expedited transport, last-mile delivery, and managed transportation services ahead of the expected 2027 closing. Industry analysts anticipate the mega-deal will trigger further consolidation among mid-tier and enterprise third-party logistics providers.",
-                "Shippers relying on outsourced freight management must review existing carrier contracts to assess potential service adjustments and capacity realignments resulting from the merger. Logistics procurement leaders should diversify carrier rosters to maintain pricing leverage and prevent over-reliance on a single consolidated brokerage entity."
+                "Container vessel charter markets exhibit persistent strength with multi-month time periods and hire rates remaining highly elevated heading into 2027. Shippers and forwarders face continued cost pressures as shipowners maintain pricing leverage despite incoming vessel deliveries.",
+                "Carriers are locking in long-term charter agreements to secure vessel capacity, restricting spot availability for cargo owners. Procurement teams must account for sustained high ocean lease expenses when budgeting transoceanic freight costs."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+            "nextUpTease": "RAIL: STB DELAYS UP-NS MERGER",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
+                "Source: https://theloadstar.com",
                 "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+            "heading": "RAIL: STB DELAYS UP-NS MERGER",
             "paragraphs": [
-                "China's COSCO Shipping Specialized Carriers has secured board approval to allocate up to $1.21B for the construction of nine ultra-large LNG dual-fuel car carriers. The massive vessel acquisition targets expanding global finished-vehicle export volumes and modernizing maritime fleet capabilities with cleaner propulsion technology. Deliveries will roll out across international trade lanes to support rising overseas manufacturing distribution needs.",
-                "Automotive exporters gain dedicated ocean transport capacity and improved schedule reliability amid tightening global vessel availability. Supply chain managers must secure advance booking allocations on these specialized dual-fuel vessels to protect export schedules and manage long-term freight budgets effectively."
+                "The Surface Transportation Board has ordered Union Pacific to redo its internal investigation following inadequate responses regarding CEO comments on rate hikes. Support statements for the proposed $85B Union Pacific-Norfolk Southern merger were subsequently withdrawn amid heightened regulatory scrutiny.",
+                "Rail shippers gain temporary breathing room to contest carrier consolidation terms and voice competitive service concerns to federal regulators. Intermodal logistics planners must monitor regulatory bottlenecks that could delay network integration timelines."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+            "nextUpTease": "LOGISTICS: BRAD JACOBS RAISES $1.5B",
             "tags": [
-                "Source: https://splash247.com",
+                "Source: https://www.joc.com",
                 "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+            "heading": "FINANCE: BRAD JACOBS RAISES $1.5B",
             "paragraphs": [
-                "Latest Omdia Automotive data reveals that Class 8 truck sales surged 60.3% year over year to 20K units, signaling a robust equipment investment cycle among regional fleets. Despite a minor 14.7% monthly contraction compared to October, the strong annual rebound highlights carrier confidence in recovering freight demand and fleet modernization. Fleets are aggressively replacing aging equipment ahead of stricter upcoming emissions standards.",
-                "Truckload operators face elevated capital expenditure requirements and must balance equipment replacement costs against fluctuating spot rate revenues. Fleet executives should optimize maintenance schedules and leverage advanced telematics to maximize asset utilization across expanding transport networks."
+                "Industry veteran Brad Jacobs and his vehicle CKX are reportedly near a deal to raise $1.5B in fresh capital for aggressive logistics sector acquisitions. The capital injection signals imminent consolidation moves targeting fragmented warehousing and freight brokerage markets.",
+                "Market competitors must prepare for aggressive M&A activity that could alter service offerings and pricing dynamics across third-party logistics. Shippers should evaluate logistics partners for long-term stability amid capital-driven industry restructuring."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+            "nextUpTease": "PORTS: LA CROSSES 10M TEUS",
             "tags": [
                 "Source: https://www.ttnews.com",
-                "Published: 2026-12-17T15:00:00Z",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+            "heading": "PORTS: LA CROSSES 10M TEUS",
             "paragraphs": [
-                "California law enforcement agencies successfully recovered more than $200M in stolen advanced NVIDIA artificial intelligence processors following coordinated raids on illicit logistics hubs. The sophisticated cargo theft ring utilized fraudulent credentials and targeted freight trailers departing semiconductor manufacturing facilities across West Coast corridors. Four suspects have been apprehended in connection with the multi-million-dollar high-tech heist.",
-                "Electronics shippers face heightened cargo security risks and must mandate rigorous driver verification protocols and covert asset tracking across all transit legs. Risk managers must review cargo insurance deductibles and verify carrier security compliance to safeguard high-value high-tech shipments from targeted syndicates."
+                "The Port of Los Angeles has officially surpassed 10M TEUs in 11 months, setting a historic milestone driven by sustained import demand and front-loaded holiday inventory. Concurrently, CMA CGM backed a $1B expansion of Pier 300 to bolster future handling capacity.",
+                "Terminal congestion risks rise as import volumes strain dockside intermodal connections and local warehouse infrastructure. Importers must optimize container pickup schedules to avoid escalating demurrage fees during peak throughput cycles."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: UPS ORDERS BOEING 777FS",
+            "nextUpTease": "SECURITY: CARTEL RAIL CARGO RECOVERED",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-19T21:40:00Z",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AIR CARGO: UPS ORDERS BOEING 777FS",
+            "heading": "SECURITY: CARTEL RAIL CARGO RECOVERED",
             "paragraphs": [
-                "UPS has officially finalized a direct purchase agreement with Boeing for production 777 freighter aircraft, marking its first fleet investment in the twin-engine widebody cargo type. The advanced freighters provide a 102-metric-ton revenue payload and an extended operating range to replace retiring tri-jet aircraft on heavy intercontinental routes. Line-haul integration will commence across high-density transpacific and transatlantic express corridors.",
-                "Global express shippers gain enhanced uplift reliability and reduced carbon emission metrics across critical international trade lanes. Logistics planners must align long-term cargo volume commitments with modern widebody schedules to secure guaranteed space allocation ahead of peak seasonal demand spikes."
+                "Law enforcement deputies successfully recovered $4.2M in stolen rail cargo and arrested four individuals linked by the sheriff's office to the Sinaloa Cartel. The coordinated takedown highlights sophisticated cargo theft rings targeting transcontinental freight rail corridors.",
+                "Rail shippers face elevated cargo loss risks and must deploy advanced GPS tracking and enhanced physical security across vulnerable transit segments. Risk managers need to audit carrier security compliance to mitigate organized theft exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: NYC DELIVERY PROTECTION ACT",
+            "nextUpTease": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-18T10:00:00Z",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "REGULATION: NYC DELIVERY PROTECTION ACT",
+            "heading": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
             "paragraphs": [
-                "The New York City Council has officially passed the Delivery Protection Act, establishing mandatory city licensing frameworks for large-scale last-mile warehouse facilities. The legislation restricts centralized dispatch control over subcontracted courier networks and imposes strict commercial curb traffic and driver safety quotas. E-commerce operators have warned the compliance burden could force temporary localized service disruptions.",
-                "Retail logistics directors must prepare for increased parcel fulfillment costs and potential delivery transit delays throughout the metropolitan market. Supply chain teams operating urban distribution networks should diversify last-mile carrier partnerships to insulate final-delivery operations from sudden regulatory bottlenecks."
+                "Crude oil and diesel prices are climbing as Middle East attacks and rising war risk insurance costs threaten vital maritime energy transit chokepoints. Fleets face immediate operating cost spikes as diesel hovers near $6 a gallon in key regional markets.",
+                "Carriers are activating fuel surcharge mechanisms to recover surging operational expenses from freight customers. Logistics budget owners must recalibrate cost models and deploy aerodynamic truck upgrades to protect operating margins."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-18T12:00:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         }
