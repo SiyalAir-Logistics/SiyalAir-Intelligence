@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "CMA CGM $1B LA EXPANSION",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301 INVESTIGATION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PORTS: CMA CGM $1B PIER 300 EXPANSION",
-                "teaserTitle": "RAIL: STB ORDERS UP MERGER PROBE",
+                "headline": "TARIFFS: USTR SECTION 301 PROPOSALS",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Ocean carrier CMA CGM committed one billion dollars to modernize its Pier three hundred terminal in Los Angeles. The upgrade adds zero-emission handling equipment and deepened berths for twenty-four thousand TEU vessels."
+                "narration_line": "The United States Trade Representative launched an investigation into fourteen trading partners, proposing tariffs of up to thirty five percent. Importers must audit supply chain origins and model potential duty liabilities immediately."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: STB ORDERS UP MERGER PROBE",
-                "teaserTitle": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
+                "teaserTitle": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Federal regulators ordered Union Pacific to reopen an internal probe into shipper intimidation regarding its eighty-five billion dollar rail merger. Regulators cited shipper concerns over potential rate hikes and regional freight monopoly power."
+                "narration_line": "CH Robinson agreed to acquire RXO in a five point eight billion dollar cash and stock deal. The merger expands brokerage scale and expedited transport capabilities ahead of twenty twenty seven."
             },
             {
                 "slide_index": 3,
-                "headline": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
-                "teaserTitle": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
+                "headline": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+                "teaserTitle": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "New York City passed the Delivery Protection Act to require operating licenses for large last-mile distribution centers. The legislation restricts centralized carrier dispatch control and mandates local traffic mitigation benchmarks."
+                "narration_line": "COSCO allocated one point two billion dollars for nine ultra large LNG dual fuel car carriers. Automotive exporters secure vital vessel capacity to support expanding overseas manufacturing distribution needs."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
-                "teaserTitle": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
+                "headline": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+                "teaserTitle": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "UPS ordered Boeing triple seven freighters to upgrade its intercontinental air cargo line-haul fleet. The modern twin-engine freighters carry one hundred and two metric tons to replace aging three-engine planes."
+                "narration_line": "Class eight truck sales surged sixty percent year over year to twenty thousand units. Fleets are aggressively investing in new equipment to modernize operations ahead of upcoming emissions rules."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
-                "teaserTitle": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
+                "headline": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+                "teaserTitle": "AIR CARGO: UPS ORDERS BOEING 777FS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Hapag-Lloyd submitted an improved four point two billion dollar bid to acquire container shipping line Zim. The proposed consolidation aims to expand European and transpacific market share across primary container lanes."
+                "narration_line": "California police recovered over two hundred million dollars in stolen advanced AI processors. High tech shippers must enforce rigorous driver verification and covert asset tracking across all transit legs."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
-                "teaserTitle": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
+                "headline": "AIR CARGO: UPS ORDERS BOEING 777FS",
+                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "California law enforcement recovered two hundred million dollars in stolen artificial intelligence computer chips after arresting two freight theft suspects. The recovered electronics were intercepted during transit from terminal staging yards."
+                "narration_line": "UPS finalized a direct purchase agreement for Boeing seven seventy seven freighter aircraft. The new widebodies will enhance uplift reliability and reduce carbon emissions across intercontinental express routes."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
+                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "A commercial product tanker caught fire and is drifting off Djibouti following an explosive drone attack. All nineteen crew members were evacuated as emergency salvage tugs deployed to contain the vessel."
+                "narration_line": "New York City passed the Delivery Protection Act requiring licenses for last mile warehouses. Retailers must diversify courier partnerships to navigate tighter urban curbside and dispatch restrictions."
             },
             {
                 "slide_index": 8,

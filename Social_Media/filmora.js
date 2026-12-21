@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PORTS: CMA CGM $1B PIER 300 EXPANSION",
-                "teaserTitle": "RAIL: STB ORDERS UP MERGER PROBE",
-                "visual_caption": "CMA CGM finalized a $1B upgrade for Pier 300 at the Port of Los Angeles. The project installs zero-emission equipment and deepens berths for 24K TEU ships."
+                "headline": "TARIFFS: USTR SECTION 301 PROPOSALS",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO",
+                "visual_caption": "USTR targeted 14 trading partners in a Section 301 investigation with proposed tariffs up to 35%. Importers must audit supply chain origins and model potential duty liabilities immediately."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: STB ORDERS UP MERGER PROBE",
-                "teaserTitle": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
-                "visual_caption": "The STB ordered UP to redo its internal investigation during the $85B NS merger review. Federal regulators cited shipper intimidation over potential rate hikes."
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO",
+                "teaserTitle": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock deal. The merger expands brokerage scale and expedited transport capabilities ahead of the 2027 closing."
             },
             {
                 "slide_index": 3,
-                "headline": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
-                "teaserTitle": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
-                "visual_caption": "NYC passed the Delivery Protection Act requiring operational licenses for last-mile distribution centers. The measure limits dispatch control over local courier fleets."
+                "headline": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
+                "teaserTitle": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+                "visual_caption": "COSCO allocated $1.21B for 9 ultra-large LNG dual-fuel car carriers. Automotive exporters secure vital vessel capacity to support expanding overseas manufacturing distribution needs."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
-                "teaserTitle": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
-                "visual_caption": "UPS placed a direct order for Boeing 777 freighter aircraft to modernize its fleet. The 102-metric-ton freighters replace aging MD-11 tri-jets."
+                "headline": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
+                "teaserTitle": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+                "visual_caption": "Class 8 truck sales surged 60.3% year over year to 20K units. Fleets are aggressively investing in new equipment to modernize operations ahead of upcoming emissions rules."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
-                "teaserTitle": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
-                "visual_caption": "Hapag-Lloyd submitted an improved $4.2B offer to acquire container carrier Zim. The transaction consolidates Mediterranean and transpacific shipping capacity."
+                "headline": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
+                "teaserTitle": "AIR CARGO: UPS ORDERS BOEING 777FS",
+                "visual_caption": "California police recovered over $200M in stolen advanced AI processors. High-tech shippers must enforce rigorous driver verification and covert asset tracking across all transit legs."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
-                "teaserTitle": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
-                "visual_caption": "Police recovered $200M in stolen NVIDIA processors after busting a cargo theft ring in California. The recovered hardware was intercepted at staging yards."
+                "headline": "AIR CARGO: UPS ORDERS BOEING 777FS",
+                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "UPS finalized a direct purchase agreement for Boeing 777 freighter aircraft. The new widebodies will enhance uplift reliability and reduce carbon emissions across intercontinental express routes."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
+                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "teaserTitle": "",
-                "visual_caption": "A product tanker caught fire and is drifting off Djibouti after a drone strike. All 19 crew members were rescued as salvage teams work to secure the vessel."
+                "visual_caption": "New York City passed the Delivery Protection Act requiring licenses for last-mile warehouses. Retailers must diversify courier partnerships to navigate tighter urban curbside and dispatch restrictions."
             },
             {
                 "slide_index": 8,

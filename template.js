@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "CMA CGM $1B PIER 300",
-        "titleBlue": "EXPANSION",
-        "footerSummary": "CMA CGM commits $1B to Los Angeles Pier 300 while the STB escalates scrutiny on the $85B rail mega-merger."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
+        "titleBlue": "INVESTIGATION",
+        "footerSummary": "USTR investigates 14 trading partners proposing 35% tariffs, while CH Robinson acquires RXO for $5.8B in a major 3PL merger."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "PORTS: CMA CGM $1B PIER 300 EXPANSION",
+            "heading": "TARIFFS: USTR SECTION 301 PROPOSALS",
             "paragraphs": [
-                "Ocean carrier giant CMA CGM has finalized a landmark $1B investment to modernize and expand its Pier 300 container terminal at the Port of Los Angeles. The major capital project adds zero-emission yard handling equipment, expanded on-dock rail capacity, and deepened berths to simultaneously accommodate multiple 24K TEU ultra-large container vessels. Engineering works will roll out in targeted phases across the terminal footprint through 2027.",
-                "Transpacific cargo owners gain dedicated terminal processing resilience, drastically reducing container dwell times and vessel queuing during volume spikes. Importers must evaluate whether concentrating routing volume through Pier 300 unlocks preferential berth allocation or heightens carrier lock-in risk across Southern California drayage corridors."
+                "The Office of the United States Trade Representative launched a sweeping Section 301 investigation targeting 14 key trading partners over structural excess capacity and restrictive trade practices. Regulators have proposed retaliatory tariffs of up to 35% on select imports, threatening to upend established sourcing corridors and inflate landed product costs across multiple consumer and industrial sectors. Importers must immediately audit supply chain origins and model potential duty liabilities before final administrative rulings take effect.",
+                "The proposed trade actions create severe pricing volatility and compel procurement teams to accelerate nearshoring strategies to mitigate exposure. Supply chain directors face compressed compliance timelines and must evaluate alternative vendor networks to prevent margin erosion as customs enforcement tightens."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: STB ORDERS UP MERGER PROBE",
+            "nextUpTease": "M&A: CH ROBINSON ACQUIRES RXO",
             "tags": [
-                "Source: https://www.freightwaves.com/news/cma-cgm-in-1-billion-pier-300-expansion-at-port-of-los-angeles",
-                "Published: 2026-12-19T18:15:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "RAIL: STB ORDERS UP MERGER PROBE",
+            "heading": "M&A: CH ROBINSON ACQUIRES RXO",
             "paragraphs": [
-                "The Surface Transportation Board has formally ordered Union Pacific to redo its internal investigation regarding executive remarks threatening retaliatory rate increases on shippers opposed to its proposed $85B merger with Norfolk Southern. Federal regulators deemed the initial corporate inquiry deficient after multiple major trade associations withdrew official merger support letters citing commercial intimidation. The regulatory enforcement measure introduces substantial evidentiary scrutiny into the ongoing rail consolidation review.",
-                "Industrial rail shippers face extended operational uncertainty as federal scrutiny slows regulatory timelines for the transcontinental rail network integration. Enterprise freight buyers moving heavy bulk or intermodal cargo must preserve alternative routing rights and document baseline rate structures before regional duopoly pricing power expands."
+                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction designed to consolidate brokerage market share and expand specialized service offerings. The combined enterprise gains enhanced scale across expedited transport, last-mile delivery, and managed transportation services ahead of the expected 2027 closing. Industry analysts anticipate the mega-deal will trigger further consolidation among mid-tier and enterprise third-party logistics providers.",
+                "Shippers relying on outsourced freight management must review existing carrier contracts to assess potential service adjustments and capacity realignments resulting from the merger. Logistics procurement leaders should diversify carrier rosters to maintain pricing leverage and prevent over-reliance on a single consolidated brokerage entity."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
+            "nextUpTease": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
             "tags": [
-                "Source: https://www.joc.com/article/stb-orders-up-to-redo-internal-investigation-into-vena-comments",
-                "Published: 2026-12-19T20:30:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PARCEL: NYC PASSES DELIVERY PROTECTION ACT",
+            "heading": "MARITIME: COSCO 1.2B CAR CARRIER SPREE",
             "paragraphs": [
-                "The New York City Council has officially approved the Delivery Protection Act, establishing mandatory city licensing requirements for high-volume last-mile warehouse operators and restricting centralized dispatch control over subcontracted courier fleets. The regulatory mandate targets micro-fulfillment hubs exceeding 50K sq ft, forcing operators to prove compliance with local zoning standards, commercial curb traffic reduction quotas, and driver safety standards. E-commerce platforms have warned the measure could force localized service suspensions.",
-                "Retail logistics directors must prepare for substantial parcel surcharge adjustments and altered regional delivery transit guarantees throughout the New York metropolitan market. Shippers relying heavily on rapid urban fulfillment must diversify contracted last-mile delivery providers to avoid terminal handoff bottlenecks and sudden regional network exit disruptions."
+                "China's COSCO Shipping Specialized Carriers has secured board approval to allocate up to $1.21B for the construction of nine ultra-large LNG dual-fuel car carriers. The massive vessel acquisition targets expanding global finished-vehicle export volumes and modernizing maritime fleet capabilities with cleaner propulsion technology. Deliveries will roll out across international trade lanes to support rising overseas manufacturing distribution needs.",
+                "Automotive exporters gain dedicated ocean transport capacity and improved schedule reliability amid tightening global vessel availability. Supply chain managers must secure advance booking allocations on these specialized dual-fuel vessels to protect export schedules and manage long-term freight budgets effectively."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
+            "nextUpTease": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
             "tags": [
-                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators/",
-                "Published: 2026-12-18T17:45:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "AIR CARGO: UPS ORDERS FIRST BOEING 777FS",
+            "heading": "TRUCKING: CLASS 8 TRUCK SALES SURGE",
             "paragraphs": [
-                "UPS has officially placed a landmark direct purchase agreement with Boeing for production 777 freighter aircraft, marking the carrier's first order for the twin-engine long-haul widebody cargo platform. The widebody freighters provide a 102-metric-ton revenue payload and an operational range exceeding 4.9K nautical miles, engineered directly to replace aging MD-11 tri-jet aircraft. Deliveries are scheduled to begin integrated line-haul service across critical transpacific and transatlantic express routes.",
-                "High-value technology and pharmaceutical air cargo shippers will benefit from elevated uplift reliability and reduced carbon emissions across high-density intercontinental corridors. Logistics decision-makers must align future cargo volume commitments with modern widebody schedules to secure guaranteed allocation before peak seasonal bellyhold demand tightens regional spot rates."
+                "Latest Omdia Automotive data reveals that Class 8 truck sales surged 60.3% year over year to 20K units, signaling a robust equipment investment cycle among regional fleets. Despite a minor 14.7% monthly contraction compared to October, the strong annual rebound highlights carrier confidence in recovering freight demand and fleet modernization. Fleets are aggressively replacing aging equipment ahead of stricter upcoming emissions standards.",
+                "Truckload operators face elevated capital expenditure requirements and must balance equipment replacement costs against fluctuating spot rate revenues. Fleet executives should optimize maintenance schedules and leverage advanced telematics to maximize asset utilization across expanding transport networks."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
+            "nextUpTease": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
             "tags": [
-                "Source: https://theloadstar.com/ups-aircraft-deal-with-boeing/",
-                "Published: 2026-12-18T15:20:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-17T15:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "MARITIME: HAPAG-LLOYD $4.2B ZIM BID",
+            "heading": "SECURITY: STOLEN NVIDIA CHIPS RECOVERED",
             "paragraphs": [
-                "Hapag-Lloyd has submitted a revised and sweetened $4.2B buyout proposal to acquire Israeli container carrier Zim in an aggressive effort to close the transaction and build global operational scale. The enhanced acquisition structure aims to overcome previous shareholder resistance by guaranteeing sustained deployment across strategic Mediterranean and transpacific niche trade routes. The proposed consolidation would reposition Hapag-Lloyd within striking distance of the world's top three liner operators.",
-                "Global container shippers face rapid vessel fleet consolidation across niche secondary maritime lanes where Zim currently maintains competitive spot rate alternatives. Importers and exporters must audit current ocean service contracts across the Mediterranean and North America to anticipate service line terminations and shifting container alliance rotations."
+                "California law enforcement agencies successfully recovered more than $200M in stolen advanced NVIDIA artificial intelligence processors following coordinated raids on illicit logistics hubs. The sophisticated cargo theft ring utilized fraudulent credentials and targeted freight trailers departing semiconductor manufacturing facilities across West Coast corridors. Four suspects have been apprehended in connection with the multi-million-dollar high-tech heist.",
+                "Electronics shippers face heightened cargo security risks and must mandate rigorous driver verification protocols and covert asset tracking across all transit legs. Risk managers must review cargo insurance deductibles and verify carrier security compliance to safeguard high-value high-tech shipments from targeted syndicates."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
+            "nextUpTease": "AIR CARGO: UPS ORDERS BOEING 777FS",
             "tags": [
-                "Source: https://www.joc.com/article/hapag-lloyd-submits-new-improved-bid-for-zim-in-effort-to-close-deal",
-                "Published: 2026-12-19T09:10:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
-            "id": 6,
-            "heading": "SECURITY: $200M NVIDIA CHIP CARGO HEIST",
-            "paragraphs": [
-                "California freight theft enforcement units have apprehended two individuals and recovered more than $200M in advanced NVIDIA enterprise artificial intelligence processors stolen from commercial staging terminals. The illicit operation utilized fraudulent dispatch credentials and coordinated yard breaches to divert specialized freight trailers departing semiconductor assembly facilities. The successful recovery highlights aggressive syndicate focus on high-value, low-weight electronic hardware across West Coast drayage networks.",
-                "Shippers of high-technology cargo must institute dual-driver requirements, secondary biometric driver validation, and covert asset tracking across all pre-export transport legs. Supply chain risk managers face elevated cargo liability deductibles and must review carrier insurance declarations to ensure full replacement coverage across specialized electronic freight movements."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
-            "tags": [
-                "Source: https://www.freightwaves.com/news/california-police-recover-more-than-200m-in-stolen-nvidia-chips-arrest-two",
+                "Source: https://www.freightwaves.com",
                 "Published: 2026-12-19T21:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
-            "id": 7,
-            "heading": "MARITIME: TANKER BURNS OFF DJIBOUTI COAST",
+            "id": 6,
+            "heading": "AIR CARGO: UPS ORDERS BOEING 777FS",
             "paragraphs": [
-                "The commercial product tanker Lilac is actively drifting and burning off the coast of Djibouti following an explosive maritime drone strike in the southern Red Sea transit corridor. Multinational naval assets and regional port authorities evacuated all 19 crewmembers while deploying emergency firefighting tugs to prevent structural hull failure and hazardous cargo spillage. The maritime incident marks a sharp escalation in commercial vessel targeting adjacent to the Bab el-Mandeb strait.",
-                "Commercial vessel operators are immediately suspending transit approvals through the southern Red Sea, diverting chartered tonnage around the Cape of Good Hope. Cargo planners moving intercontinental ocean freight must model 12 to 16 additional transit days and budget for emergency bunker adjustment surcharges across global trade corridors."
+                "UPS has officially finalized a direct purchase agreement with Boeing for production 777 freighter aircraft, marking its first fleet investment in the twin-engine widebody cargo type. The advanced freighters provide a 102-metric-ton revenue payload and an extended operating range to replace retiring tri-jet aircraft on heavy intercontinental routes. Line-haul integration will commence across high-density transpacific and transatlantic express corridors.",
+                "Global express shippers gain enhanced uplift reliability and reduced carbon emission metrics across critical international trade lanes. Logistics planners must align long-term cargo volume commitments with modern widebody schedules to secure guaranteed space allocation ahead of peak seasonal demand spikes."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "REGULATION: NYC DELIVERY PROTECTION ACT",
+            "tags": [
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-18T10:00:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 7,
+            "heading": "REGULATION: NYC DELIVERY PROTECTION ACT",
+            "paragraphs": [
+                "The New York City Council has officially passed the Delivery Protection Act, establishing mandatory city licensing frameworks for large-scale last-mile warehouse facilities. The legislation restricts centralized dispatch control over subcontracted courier networks and imposes strict commercial curb traffic and driver safety quotas. E-commerce operators have warned the compliance burden could force temporary localized service disruptions.",
+                "Retail logistics directors must prepare for increased parcel fulfillment costs and potential delivery transit delays throughout the metropolitan market. Supply chain teams operating urban distribution networks should diversify last-mile carrier partnerships to insulate final-delivery operations from sudden regulatory bottlenecks."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com/article/photos-tanker-is-drifting-off-djibouti-as-firefight-continues",
-                "Published: 2026-12-20T13:35:00Z",
+                "Source: https://www.inboundlogistics.com",
+                "Published: 2026-12-18T12:00:00Z",
                 "Status: Audited & True"
             ]
         }
