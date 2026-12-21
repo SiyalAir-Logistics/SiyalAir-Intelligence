@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "UNIUNI SUSPENDS PARCEL DELIVERIES BEFORE CHRISTMAS",
+        "hookTitle": "TRADE COURT EXTENDS TARIFF REFUNDS TO IMPORTERS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PARCEL: UNIUNI SUSPENDS HOLIDAY DELIVERIES",
-                "teaserTitle": "CHARTERS: CONTAINER HIRE RATES ELEVATED",
+                "headline": "TRADE: TARIFF REFUNDS EXTENDED",
+                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Startup parcel carrier UniUni suspended holiday deliveries and stopped accepting new shipments. Warehouses faced severe backlogs right before Christmas."
+                "narration_line": "The trade court extended IEEPA tariff refunds to non-litigating importers. This procedural shift opens the door to thirty billion dollars in potential recovery payouts."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: CONTAINER HIRE RATES ELEVATED",
-                "teaserTitle": "RAIL: STB DELAYS UP-NS MERGER",
+                "headline": "M&A: ROBINSON ACQUIRES RXO",
+                "teaserTitle": "TARIFFS: USTR TARGETS TRADING PARTNERS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Container vessel charter markets exhibited persistent strength with hire rates remaining highly elevated. Shipowners maintained pricing leverage heading into twenty twenty seven."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a five-point-eight billion dollar cash-and-stock deal. The merger expands combined brokerage capabilities ahead of a twenty-twenty-seven close."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: STB DELAYS UP-NS MERGER",
-                "teaserTitle": "FINANCE: BRAD JACOBS RAISES $1.5B",
+                "headline": "TARIFFS: USTR TARGETS TRADING PARTNERS",
+                "teaserTitle": "SPOT: REFRIGERATED RATES HIT RECORD",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Surface Transportation Board ordered Union Pacific to redo its internal investigation on rate hikes. Merger support statements were subsequently withdrawn."
+                "narration_line": "The USTR launched a Section three hundred and one probe targeting fourteen trading partners. Officials proposed punitive import tariffs of up to thirty-five percent."
             },
             {
                 "slide_index": 4,
-                "headline": "FINANCE: BRAD JACOBS RAISES $1.5B",
-                "teaserTitle": "PORTS: LA CROSSES 10M TEUS",
+                "headline": "SPOT: REFRIGERATED RATES HIT RECORD",
+                "teaserTitle": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Industry veteran Brad Jacobs reportedly neared a deal to raise one point five billion dollars. The fresh capital targeted aggressive logistics sector acquisitions."
+                "narration_line": "Refrigerated truckload spot rates reached a November record of three dollars and sixty-four cents per mile. Tight equipment availability drove carrier pricing power upward."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: LA CROSSES 10M TEUS",
-                "teaserTitle": "SECURITY: CARTEL RAIL CARGO RECOVERED",
+                "headline": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
+                "teaserTitle": "REGULATION: EPA FINALIZES NOX RULE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Port of Los Angeles surpassed ten million T E Us in eleven months. CMA CGM backed a one billion dollar terminal expansion."
+                "narration_line": "Federal rail regulators issued a rule allowing crew changes ten miles inside the border. The update reduces gateway congestion and lowers cargo theft risks."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: CARTEL RAIL CARGO RECOVERED",
-                "teaserTitle": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
+                "headline": "REGULATION: EPA FINALIZES NOX RULE",
+                "teaserTitle": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Deputies recovered four point two million dollars in stolen rail cargo linked to cartels. The takedown targeted sophisticated freight theft rings."
+                "narration_line": "The EPA finalized its twenty-twenty-seven heavy-duty truck NOx emissions standards. Manufacturers must pay structured nonconformance penalties for exceeding limits."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
+                "headline": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Crude oil and diesel prices climbed amid Middle East attacks and rising insurance costs. Fleets faced immediate operating expense spikes."
+                "narration_line": "Freightos projects ocean container spot rates will ease in twenty-twenty-seven as overcapacity looms. Air cargo capacity is expected to hold steady across major trade lanes."
             },
             {
                 "slide_index": 8,

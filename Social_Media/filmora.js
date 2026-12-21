@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PARCEL: UNIUNI SUSPENDS HOLIDAY DELIVERIES",
-                "teaserTitle": "CHARTERS: CONTAINER HIRE RATES ELEVATED",
-                "visual_caption": "Startup parcel carrier UniUni suspended holiday deliveries and stopped accepting new shipments. Warehouses faced severe backlogs right before Christmas."
+                "headline": "TRADE: TARIFF REFUNDS EXTENDED",
+                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
+                "visual_caption": "Trade court extends IEEPA tariff refunds to importers who never sued. The decision opens the procedural pathway for $30B in potential payouts."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: CONTAINER HIRE RATES ELEVATED",
-                "teaserTitle": "RAIL: STB DELAYS UP-NS MERGER",
-                "visual_caption": "Container vessel charter markets exhibited persistent strength with hire rates remaining highly elevated in 2027. Shipowners maintained pricing leverage heading into the new year."
+                "headline": "M&A: ROBINSON ACQUIRES RXO",
+                "teaserTitle": "TARIFFS: USTR TARGETS TRADING PARTNERS",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The transaction expands expedited services ahead of a H1 2027 close."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: STB DELAYS UP-NS MERGER",
-                "teaserTitle": "FINANCE: BRAD JACOBS RAISES $1.5B",
-                "visual_caption": "The Surface Transportation Board ordered Union Pacific to redo its internal investigation on rate hikes. Merger support statements were subsequently withdrawn."
+                "headline": "TARIFFS: USTR TARGETS TRADING PARTNERS",
+                "teaserTitle": "SPOT: REFRIGERATED RATES HIT RECORD",
+                "visual_caption": "USTR targets 14 trading partners in a Section 301 structural capacity investigation. Proposed tariffs reach up to 35% on affected industrial imports."
             },
             {
                 "slide_index": 4,
-                "headline": "FINANCE: BRAD JACOBS RAISES $1.5B",
-                "teaserTitle": "PORTS: LA CROSSES 10M TEUS",
-                "visual_caption": "Industry veteran Brad Jacobs reportedly neared a deal to raise $1.5B in fresh capital. The funding targeted aggressive logistics sector acquisitions."
+                "headline": "SPOT: REFRIGERATED RATES HIT RECORD",
+                "teaserTitle": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
+                "visual_caption": "Refrigerated truckload spot rates hit a November record of $3.64 per mile. Tight capacity and produce demand drove continuous market rate gains."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: LA CROSSES 10M TEUS",
-                "teaserTitle": "SECURITY: CARTEL RAIL CARGO RECOVERED",
-                "visual_caption": "The Port of Los Angeles surpassed 10M TEUs in 11 months. CMA CGM backed a $1B terminal expansion project."
+                "headline": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
+                "teaserTitle": "REGULATION: EPA FINALIZES NOX RULE",
+                "visual_caption": "New FRA rule allows rail crew changes up to 10 miles inside the U.S. border. The policy cuts border crossing delays and lowers cargo theft risks."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: CARTEL RAIL CARGO RECOVERED",
-                "teaserTitle": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
-                "visual_caption": "Deputies recovered $4.2M in stolen rail cargo linked to cartel networks. The takedown targeted sophisticated freight theft operations."
+                "headline": "REGULATION: EPA FINALIZES NOX RULE",
+                "teaserTitle": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
+                "visual_caption": "EPA finalizes the 2027 heavy-duty truck NOx emissions rule with penalties. Manufacturers must pay nonconformance fees for engines exceeding limits."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: MIDEAST CONFLICT LIFTS FUEL",
+                "headline": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
                 "teaserTitle": "",
-                "visual_caption": "Crude oil and diesel prices climbed amid Middle East attacks and rising insurance costs. Fleets faced immediate operating expense spikes with diesel near $6 a gallon."
+                "visual_caption": "Freightos 2027 forecast indicates ocean spot rates will ease as overcapacity looms. Air cargo capacity is projected to hold steady across major trade lanes."
             },
             {
                 "slide_index": 8,
