@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "LAST-MILE: UNIUNI SHUTS US PARCEL DELIVERIES",
-                "teaserTitle": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
-                "visual_caption": "Last-mile courier UniUni has abruptly suspended US delivery operations ahead of Christmas. Shippers face critical package stranding and premium surcharge diversions to alternative carriers."
+                "headline": "USTR: SECTION 301 PROPOSAL",
+                "teaserTitle": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+                "visual_caption": "USTR proposes new 35% tariffs across 14 trading partners to combat industrial overcapacity. The Section 301 probe aims to correct global price distortions and trade imbalances."
             },
             {
                 "slide_index": 2,
-                "headline": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
-                "teaserTitle": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
-                "visual_caption": "COSCO placed a $1.2B order for 9 car carriers rated at 11K CEU capacity. The investment secures long-term maritime capacity for rising EV export volumes worldwide."
+                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+                "teaserTitle": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+                "visual_caption": "Carrier UniUni suspends all US delivery operations during the peak holiday rush. Millions of parcels are stranded as the firm faces critical liquidity constraints."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
-                "teaserTitle": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
-                "visual_caption": "NYC Council passed the Delivery Protection Act requiring operational licenses for last-mile facilities. The mandate restricts algorithmic control over contracted urban delivery fleets."
+                "headline": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+                "teaserTitle": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+                "visual_caption": "Court extends tariff refund eligibility to non-litigant importers, totaling $30B in potential payouts. Shippers should audit past customs entries to recover liquidity immediately."
             },
             {
                 "slide_index": 4,
-                "headline": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
-                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
-                "visual_caption": "The STB ordered Union Pacific to conclude its internal investigation into executive retaliation threats. The regulatory probe coincides with shipper pushback on Class 1 rail consolidation."
+                "headline": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+                "teaserTitle": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+                "visual_caption": "FRA allows crew changes 10 miles inside the US border to accelerate Mexican rail transit. The move aims to eliminate dwell times at congested international bridges."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
-                "teaserTitle": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
-                "visual_caption": "CMA CGM and the Port of Los Angeles announced a $1B redevelopment of Pier 300. The upgrade expands facility container handling capacity by 30% or 600K TEUs."
+                "headline": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+                "teaserTitle": "COSTS: REEFER SPOT RATES HIT RECORD",
+                "visual_caption": "Hubei shipyard books 20 electric bulkers featuring swappable battery systems for river trade. New fleet expansion targets zero-emission compliance across high-volume domestic corridors."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
-                "teaserTitle": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
-                "visual_caption": "Deputies recovered $4.2M in stolen intermodal freight linked to organized cartel networks. Shippers face stricter insurance mandates and real-time cargo tracking requirements."
+                "headline": "COSTS: REEFER SPOT RATES HIT RECORD",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+                "visual_caption": "Refrigerated spot rates hit record $3.64/mile amid tight seasonal capacity. Premiums are exceeding budget forecasts by 15% across key temperature-controlled lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "headline": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
                 "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "A Houthi missile strike struck a petroleum wharf at the Saudi Port of Jazan. Ocean carriers face renewed vessel security alerts and climbing war-risk premiums."
+                "visual_caption": "CMA CGM commits $1B to expand LA Pier 300 capacity by 600K TEUs annually. Infrastructure upgrades will boost terminal velocity and intermodal rail efficiency by 2030."
             },
             {
                 "slide_index": 8,

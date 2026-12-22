@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "UNIUNI SHUTS DOWN US DELIVERIES",
+        "hookTitle": "SECTION 301 PROPOSAL",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "LAST-MILE: UNIUNI SHUTS US PARCEL DELIVERIES",
-                "teaserTitle": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
+                "headline": "USTR: SECTION 301 PROPOSAL",
+                "teaserTitle": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Last mile carrier UniUni has abruptly suspended its United States parcel delivery operations before Christmas. Retail shippers face massive cargo stranding and expensive emergency freight diversions."
+                "narration_line": "The United States Trade Representative is proposing new thirty five percent tariffs targeting fourteen trading partners. This Section three oh one investigation focuses on industrial overcapacity and global price distortions."
             },
             {
                 "slide_index": 2,
-                "headline": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
-                "teaserTitle": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
+                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+                "teaserTitle": "TRADE: COURT EXPANDS TARIFF REFUNDS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "COSCO Shipping has placed a one point two billion dollar order for nine massive car carrier vessels. The fleet expansion directly targets surging electric vehicle export volumes worldwide."
+                "narration_line": "Last mile carrier UniUni has suspended all operations across the United States effectively immediately. Millions of peak season parcels are now stranded as the company faces critical liquidity issues."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
-                "teaserTitle": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
+                "headline": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+                "teaserTitle": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "New York City has passed legislation mandating commercial operating licenses for last mile warehouse operators. The move strictly curtails carrier control policies across urban fulfillment networks."
+                "narration_line": "A landmark court ruling has extended tariff refund eligibility to importers who never filed individual lawsuits. This decision opens the door for thirty billion dollars in potential payouts to global trade enterprises."
             },
             {
                 "slide_index": 4,
-                "headline": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
-                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
+                "headline": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+                "teaserTitle": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Surface Transportation Board ordered Union Pacific to finish its internal probe into executive retaliation threats. Shippers are reevaluating long term regulatory protections for competitive rail access."
+                "narration_line": "The Federal Railroad Administration will now allow train crew changes up to ten miles inside the United States border. This rule aims to eliminate locomotive dwell times and reduce congestion at Mexican rail crossings."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
-                "teaserTitle": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
+                "headline": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+                "teaserTitle": "COSTS: REEFER SPOT RATES HIT RECORD",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion for Pier three hundred. The project adds six hundred thousand TEUs of handling capacity by twenty thirty."
+                "narration_line": "Hubei shipyard has secured a deal for twenty electric bulk carriers featuring advanced swappable battery systems. These vessels are designed to meet zero emission standards across high volume domestic shipping corridors."
             },
             {
                 "slide_index": 6,
-                "headline": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
-                "teaserTitle": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "headline": "COSTS: REEFER SPOT RATES HIT RECORD",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Authorities recovered four point two million dollars in stolen rail cargo tied to transnational cartel operations. Cargo owners are enforcing mandatory tracking audits to prevent organized corridor theft."
+                "narration_line": "Refrigerated truckload spot rates have reached a record high of three dollars and sixty four cents per mile. Tight capacity and seasonal demand are driving premiums fifteen percent above current budget forecasts."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "headline": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
                 "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "A Houthi missile strike damaged an industrial oil wharf at the Saudi Port of Jazan. Marine underwriters are reassessing war risk surcharges across Middle East shipping lanes."
+                "narration_line": "CMA CGM is investing one billion dollars to expand the Pier three hundred terminal at the Port of Los Angeles. The project will add six hundred thousand TEUs of annual capacity by early twenty thirty."
             },
             {
                 "slide_index": 8,
