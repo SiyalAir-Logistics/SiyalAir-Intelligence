@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SECTION 301 PROPOSAL",
+        "hookTitle": "BLACK SEA MISSILE STRIKES",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 PROPOSAL",
-                "teaserTitle": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+                "headline": "MARITIME: BLACK SEA MISSILE STRIKES",
+                "teaserTitle": "RIVER: RHINE LOW WATER SURCHARGES",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative is proposing new thirty five percent tariffs targeting fourteen trading partners. This Section three oh one investigation focuses on industrial overcapacity and global price distortions."
+                "narration_line": "Russian attacks on commercial shipping near NATO waters have escalated, targeting grain corridor vessels in the Black Sea. These strikes have triggered a spike in insurance premiums."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
-                "teaserTitle": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+                "headline": "RIVER: RHINE LOW WATER SURCHARGES",
+                "teaserTitle": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Last mile carrier UniUni has suspended all operations across the United States effectively immediately. Millions of peak season parcels are now stranded as the company faces critical liquidity issues."
+                "narration_line": "Maersk introduced a tiered surcharge ladder on the Rhine as water levels fall, making many barges unviable. Costs are currently reaching fourteen hundred Euros per forty foot container."
             },
             {
                 "slide_index": 3,
-                "headline": "TRADE: COURT EXPANDS TARIFF REFUNDS",
-                "teaserTitle": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+                "headline": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
+                "teaserTitle": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "A landmark court ruling has extended tariff refund eligibility to importers who never filed individual lawsuits. This decision opens the door for thirty billion dollars in potential payouts to global trade enterprises."
+                "narration_line": "The U.S. Court of Appeals affirmed the Federal Maritime Commission's power to penalize ocean carriers for retaliation. This ruling cements agency enforcement authority outside of traditional courts."
             },
             {
                 "slide_index": 4,
-                "headline": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
-                "teaserTitle": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+                "headline": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
+                "teaserTitle": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Federal Railroad Administration will now allow train crew changes up to ten miles inside the United States border. This rule aims to eliminate locomotive dwell times and reduce congestion at Mexican rail crossings."
+                "narration_line": "Port Houston announced a two point one billion dollar investment strategy to handle record breaking Gulf Coast volumes. The plan includes the largest ship to shore crane order in U.S. history."
             },
             {
                 "slide_index": 5,
-                "headline": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
-                "teaserTitle": "COSTS: REEFER SPOT RATES HIT RECORD",
+                "headline": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
+                "teaserTitle": "CYBER: FIRMWARE VULNERABILITY COALITION",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Hubei shipyard has secured a deal for twenty electric bulk carriers featuring advanced swappable battery systems. These vessels are designed to meet zero emission standards across high volume domestic shipping corridors."
+                "narration_line": "S&P Global cut Nvidia's credit rating due to potential export control violations involving AI chips. This move reflects intensifying enforcement of high tech trade restrictions."
             },
             {
                 "slide_index": 6,
-                "headline": "COSTS: REEFER SPOT RATES HIT RECORD",
-                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+                "headline": "CYBER: FIRMWARE VULNERABILITY COALITION",
+                "teaserTitle": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Refrigerated truckload spot rates have reached a record high of three dollars and sixty four cents per mile. Tight capacity and seasonal demand are driving premiums fifteen percent above current budget forecasts."
+                "narration_line": "A new industry coalition is using AI to detect firmware bugs in logistics hardware before hackers can exploit them. Proactive auditing is now required for high leverage B2B insurance."
             },
             {
                 "slide_index": 7,
-                "headline": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+                "headline": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
                 "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "CMA CGM is investing one billion dollars to expand the Pier three hundred terminal at the Port of Los Angeles. The project will add six hundred thousand TEUs of annual capacity by early twenty thirty."
+                "narration_line": "Truck tonnage rebounded by one point one percent in November, signaling a fragile recovery in demand. Procurement managers should monitor diesel volatility as contract negotiations begin for next year."
             },
             {
                 "slide_index": 8,

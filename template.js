@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SECTION 301",
-        "titleBlue": "PROPOSAL",
-        "footerSummary": "USTR proposes 35% tariffs across 14 nations as UniUni network collapse strands peak-season parcels, driving 15% emergency rate premiums."
+        "titleWhite": "BLACK SEA MISSILE",
+        "titleBlue": "STRIKES",
+        "footerSummary": "Black Sea missile strikes trigger insurance spikes while Port Houston launches a $2.1B expansion to absorb shifting global trade volumes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 PROPOSAL",
+            "heading": "MARITIME: BLACK SEA MISSILE STRIKES",
             "paragraphs": [
-                "The Office of the United States Trade Representative has launched a Section 301 investigation targeting 14 trading partners, proposing new tariffs reaching 35%. The probe addresses structural excess capacity and policies that distort global trade pricing for industrial goods.",
-                "Shippers face immediate margin compression and must evaluate secondary sourcing to mitigate an estimated $20B in potential landed cost increases. Strategic inventory front-loading is recommended before the Q2 2027 enforcement window."
+                "Russian attacks on commercial shipping near NATO waters have escalated, targeting grain corridor vessels in the Black Sea. These strikes have triggered a spike in insurance premiums and forced carriers to re-evaluate route security in high-risk zones.",
+                "Shippers must prepare for immediate delivery delays and potential force majeure declarations as war risk surcharges expand. Strategic re-routing through terrestrial corridors or safer Mediterranean ports is now required to mitigate total loss exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+            "nextUpTease": "RIVER: RHINE LOW WATER SURCHARGES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s_trading_partners_in_section_301_investigation",
-                "Published: 2026-12-21T14:30:00Z",
+                "Source: https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
+                "Published: 2026-12-22T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
+            "heading": "RIVER: RHINE LOW WATER SURCHARGES",
             "paragraphs": [
-                "Last-mile courier UniUni has abruptly suspended all United States delivery operations, stranding millions of peak-season parcels in regional distribution hubs. The standstill follows critical liquidity constraints and failed capital injection rounds during the year-end rush.",
-                "High-volume e-commerce shippers must pivot to national incumbents at extreme spot premiums to fulfill holiday delivery guarantees. Logistics managers should audit insolvency clauses and verify cargo insurance coverage for stranded freight."
+                "Maersk has introduced a tiered surcharge ladder on the Rhine river as water levels continue to fall, rendering many barges commercially unviable. Costs are currently reaching \u20ac1,400 for a 40ft container as vessel draft limitations force extreme weight reductions.",
+                "Logistics providers must pivot to rail or road alternatives to bypass the inland waterway bottleneck, though these modes are already seeing capacity tighten. Managers should anticipate a 20% increase in short-sea transshipment costs to maintain German industrial supply lines."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+            "nextUpTease": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
             "tags": [
-                "Source: https://www.freightwaves.com/news/uniuni-on-brink-of-full-us-shutdown-christmas-parcel-deliveries-stranded",
-                "Published: 2026-12-21T18:15:00Z",
+                "Source: https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/",
+                "Published: 2026-12-22T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "TRADE: COURT EXPANDS TARIFF REFUNDS",
+            "heading": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
             "paragraphs": [
-                "The U.S. Court of International Trade has extended IEEPA tariff refund eligibility to importers who never filed individual lawsuits, opening a path for $30B in total payouts. The ruling challenges the legality of broad executive trade actions used to collect emergency duties.",
-                "Financial controllers should initiate immediate duty drawback audits to recover liquidity from past customs entries. This landmark decision shifts the regulatory burden and provides a significant cash-flow opportunity for global trade enterprises."
+                "The U.S. Court of Appeals has affirmed the Federal Maritime Commission's authority to penalize ocean carriers for refusal to deal and retaliation claims. This ruling, following the Hamburg-Sud challenge, cements the agency's power to enforce the Shipping Act outside traditional court systems.",
+                "VOCCs and NVOCCs must now conduct rigorous compliance audits to ensure service contract negotiations do not trigger punitive regulatory probes. This precedent significantly lowers the barrier for shippers to file charge complaints against non-compliant carriers."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+            "nextUpTease": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
             "tags": [
-                "Source: https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued",
-                "Published: 2026-12-21T16:45:00Z",
+                "Source: https://maritime-executive.com/article/hamburg-sud-loses-court-challenge-to-fmc-s-enforcement-authority",
+                "Published: 2026-12-21T20:36:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
+            "heading": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
             "paragraphs": [
-                "The Federal Railroad Administration has issued a final rule allowing crew changes up to 10 miles inside the United States border at Mexican crossings. The regulation is designed to eliminate locomotive dwell times and reduce chronic congestion at international rail bridges.",
-                "Intermodal shippers will benefit from improved transit fluidity and decreased exposure to cargo pilferage at stationary border points. Operational planners must coordinate with Class 1 railroads to integrate these 10-mile staging protocols into 2027 schedules."
+                "Port Houston has announced a $2.1B investment strategy over the next 5 years to accommodate record-breaking Gulf Coast cargo volumes. The project includes the largest-ever U.S. port crane order, featuring 10 ship-to-shore units scheduled for 2027 delivery.",
+                "Importers targeting the South-Central market should evaluate long-term lease options at Houston terminals to secure throughput priority as transpacific cargo pivots. The modernized infrastructure is projected to increase container handling velocity by 25%."
             ],
             "imageUrl": "",
-            "nextUpTease": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+            "nextUpTease": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
             "tags": [
-                "Source: https://www.joc.com/article/new-us-rule-could-speed-rail-transfers-at-mexican-border_20261221.html",
-                "Published: 2026-12-21T19:20:00Z",
+                "Source: https://www.joc.com/article/record-houston-volumes-powering-gulf-coast-port-growth_20261222.html",
+                "Published: 2026-12-22T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
+            "heading": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
             "paragraphs": [
-                "China\u2019s Hubei Guangji shipyard has secured a deal for 20 electric inland bulkers featuring swappable battery systems for riverine trade. This fleet expansion targets zero-emission compliance for high-volume domestic and littoral supply chain corridors.",
-                "Bulk cargo owners must weigh the lifecycle efficiency of battery-swapping technology against volatile traditional marine fuel costs. The shift toward electrification in secondary waterways establishes a technical template for global green-corridor initiatives."
+                "S&P Global has cut Nvidia's credit rating following allegations of potential export-control violations involving AI chip shipments to restricted regions. The move highlights the intensifying enforcement of the new House-passed bill tightening high-tech trade restrictions.",
+                "Manufacturers in the technology sector must implement automated Know Your Customer protocols to avoid secondary sanctions or supply chain seizures. The rating downgrade signals a broader financial risk for enterprises failing to align with shifting trade laws."
             ],
             "imageUrl": "",
-            "nextUpTease": "COSTS: REEFER SPOT RATES HIT RECORD",
+            "nextUpTease": "CYBER: FIRMWARE VULNERABILITY COALITION",
             "tags": [
-                "Source: https://splash247.com/hubei-shipbuilder-lands-deal-for-up-to-20-electric-bulkers/",
-                "Published: 2026-12-22T08:00:00Z",
+                "Source: https://www.cnbc.com/2026/12/22/nvidia-credit-rating-cut-by-sp-due-to-potential-export-control-violations.html",
+                "Published: 2026-12-22T14:05:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "COSTS: REEFER SPOT RATES HIT RECORD",
+            "heading": "CYBER: FIRMWARE VULNERABILITY COALITION",
             "paragraphs": [
-                "Refrigerated truckload spot rates hit a record $3.64 per mile in late November as seasonal demand peaked. Strengthening weather patterns and localized capacity shortages have driven inflationary pressures across temperature-controlled food and pharma lanes.",
-                "Procurement teams should lock in contract capacity to avoid spot market premiums that are currently exceeding budget forecasts by 15%. Predictive weather analytics and lane-specific risk modeling are now essential for maintaining perishable margins."
+                "A new industry coalition is utilizing AI-driven diagnostics to detect firmware bugs in logistics hardware before state-sponsored actors can exploit them. This initiative targets the structural vulnerabilities in warehouse automation and automated guided vehicles currently powering modern fulfillment centers.",
+                "Shippers relying on heavy automation must verify the cyber-resilience of their hardware vendors to prevent operational paralysis from ransomware strikes. Proactive firmware auditing is becoming a requirement for high-leverage B2B insurance coverage in 2027."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+            "nextUpTease": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
             "tags": [
-                "Source: https://www.ttnews.com/articles/refrigerated-truckload-spot-rates-november",
-                "Published: 2026-12-21T17:30:00Z",
+                "Source: https://www.dcvelocity.com/articles/industry-coalition-uses-ai-to-find-firmware-bugs",
+                "Published: 2026-12-22T12:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+            "heading": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
             "paragraphs": [
-                "CMA CGM and the Port of Los Angeles have committed $1B to redevelop Pier 300, aiming to increase annual capacity by 600K TEUs. The project includes modernized on-dock intermodal rail and fully electric harbor crane infrastructure to boost terminal velocity.",
-                "Transpacific importers will secure enhanced throughput reliability at the busiest United States container gateway. Logistics architects should prioritize Pier 300 allocations to leverage 30% Handling gains by the project's 2030 completion."
+                "The American Trucking Associations reported that truck tonnage rebounded by 1.1% in November, signaling a fragile recovery in freight demand. This uptick follows a period of stagnation and suggests that inventory replenishment cycles are finally gaining momentum for 2027.",
+                "While the rebound is positive, shippers should monitor diesel volatility and interest rate impacts that could stall the recovery's duration. Procurement managers should use this data to negotiate contract rates before spot market capacity tightening accelerates."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles_20261221.html",
-                "Published: 2026-12-21T15:10:00Z",
+                "Source: https://www.ttnews.com/articles/truck-tonnage-rebounds-november",
+                "Published: 2026-12-22T16:15:00Z",
                 "Status: Audited & True"
             ]
         }

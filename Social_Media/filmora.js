@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 PROPOSAL",
-                "teaserTitle": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
-                "visual_caption": "USTR proposes new 35% tariffs across 14 trading partners to combat industrial overcapacity. The Section 301 probe aims to correct global price distortions and trade imbalances."
+                "headline": "MARITIME: BLACK SEA MISSILE STRIKES",
+                "teaserTitle": "RIVER: RHINE LOW WATER SURCHARGES",
+                "visual_caption": "Russian attacks on commercial shipping near NATO waters have escalated, targeting Black Sea grain vessels. Strikes have triggered a significant spike in maritime insurance premiums."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UNIUNI SUSPENDS US OPERATIONS",
-                "teaserTitle": "TRADE: COURT EXPANDS TARIFF REFUNDS",
-                "visual_caption": "Carrier UniUni suspends all US delivery operations during the peak holiday rush. Millions of parcels are stranded as the firm faces critical liquidity constraints."
+                "headline": "RIVER: RHINE LOW WATER SURCHARGES",
+                "teaserTitle": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
+                "visual_caption": "Maersk introduced a tiered surcharge ladder on the Rhine as falling water levels make barges unviable. Costs have reached \u20ac1,400 per 40ft container due to draft limits."
             },
             {
                 "slide_index": 3,
-                "headline": "TRADE: COURT EXPANDS TARIFF REFUNDS",
-                "teaserTitle": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
-                "visual_caption": "Court extends tariff refund eligibility to non-litigant importers, totaling $30B in potential payouts. Shippers should audit past customs entries to recover liquidity immediately."
+                "headline": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
+                "teaserTitle": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
+                "visual_caption": "The U.S. Court of Appeals affirmed FMC's authority to penalize ocean carriers for retaliation claims. This ruling cements regulatory enforcement of the Shipping Act outside courts."
             },
             {
                 "slide_index": 4,
-                "headline": "RAIL: FRA AUTHORIZES BORDER TRANSFERS",
-                "teaserTitle": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
-                "visual_caption": "FRA allows crew changes 10 miles inside the US border to accelerate Mexican rail transit. The move aims to eliminate dwell times at congested international bridges."
+                "headline": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
+                "teaserTitle": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
+                "visual_caption": "Port Houston announced a $2.1B investment strategy to accommodate record-breaking Gulf Coast cargo volumes. The project includes the largest-ever U.S. port crane order for 2027."
             },
             {
                 "slide_index": 5,
-                "headline": "CAPACITY: HUBEI ORDERS ELECTRIC BULKERS",
-                "teaserTitle": "COSTS: REEFER SPOT RATES HIT RECORD",
-                "visual_caption": "Hubei shipyard books 20 electric bulkers featuring swappable battery systems for river trade. New fleet expansion targets zero-emission compliance across high-volume domestic corridors."
+                "headline": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
+                "teaserTitle": "CYBER: FIRMWARE VULNERABILITY COALITION",
+                "visual_caption": "S&P Global cut Nvidia's credit rating following allegations of potential AI export-control violations. Move reflects intensifying enforcement of high-tech trade restrictions."
             },
             {
                 "slide_index": 6,
-                "headline": "COSTS: REEFER SPOT RATES HIT RECORD",
-                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
-                "visual_caption": "Refrigerated spot rates hit record $3.64/mile amid tight seasonal capacity. Premiums are exceeding budget forecasts by 15% across key temperature-controlled lanes."
+                "headline": "CYBER: FIRMWARE VULNERABILITY COALITION",
+                "teaserTitle": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
+                "visual_caption": "An industry coalition is using AI to find firmware bugs in logistics hardware before hackers exploit them. Proactive auditing is becoming non-negotiable for B2B insurance coverage."
             },
             {
                 "slide_index": 7,
-                "headline": "PORTS: CMA CGM BACKS $1B LA EXPANSION",
+                "headline": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
                 "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "CMA CGM commits $1B to expand LA Pier 300 capacity by 600K TEUs annually. Infrastructure upgrades will boost terminal velocity and intermodal rail efficiency by 2030."
+                "visual_caption": "Truck tonnage rebounded 1.1% in November, signaling a fragile recovery in global freight demand. Procurement managers should negotiate contract rates before spot capacity tightens."
             },
             {
                 "slide_index": 8,
