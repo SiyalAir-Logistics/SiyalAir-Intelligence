@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "TRADE COURT EXTENDS TARIFF REFUNDS TO IMPORTERS",
+        "hookTitle": "UNIUNI SHUTS DOWN US DELIVERIES",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: TARIFF REFUNDS EXTENDED",
-                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
+                "headline": "LAST-MILE: UNIUNI SHUTS US PARCEL DELIVERIES",
+                "teaserTitle": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The trade court extended IEEPA tariff refunds to non-litigating importers. This procedural shift opens the door to thirty billion dollars in potential recovery payouts."
+                "narration_line": "Last mile carrier UniUni has abruptly suspended its United States parcel delivery operations before Christmas. Retail shippers face massive cargo stranding and expensive emergency freight diversions."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: ROBINSON ACQUIRES RXO",
-                "teaserTitle": "TARIFFS: USTR TARGETS TRADING PARTNERS",
+                "headline": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
+                "teaserTitle": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five-point-eight billion dollar cash-and-stock deal. The merger expands combined brokerage capabilities ahead of a twenty-twenty-seven close."
+                "narration_line": "COSCO Shipping has placed a one point two billion dollar order for nine massive car carrier vessels. The fleet expansion directly targets surging electric vehicle export volumes worldwide."
             },
             {
                 "slide_index": 3,
-                "headline": "TARIFFS: USTR TARGETS TRADING PARTNERS",
-                "teaserTitle": "SPOT: REFRIGERATED RATES HIT RECORD",
+                "headline": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
+                "teaserTitle": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The USTR launched a Section three hundred and one probe targeting fourteen trading partners. Officials proposed punitive import tariffs of up to thirty-five percent."
+                "narration_line": "New York City has passed legislation mandating commercial operating licenses for last mile warehouse operators. The move strictly curtails carrier control policies across urban fulfillment networks."
             },
             {
                 "slide_index": 4,
-                "headline": "SPOT: REFRIGERATED RATES HIT RECORD",
-                "teaserTitle": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
+                "headline": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Refrigerated truckload spot rates reached a November record of three dollars and sixty-four cents per mile. Tight equipment availability drove carrier pricing power upward."
+                "narration_line": "The Surface Transportation Board ordered Union Pacific to finish its internal probe into executive retaliation threats. Shippers are reevaluating long term regulatory protections for competitive rail access."
             },
             {
                 "slide_index": 5,
-                "headline": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
-                "teaserTitle": "REGULATION: EPA FINALIZES NOX RULE",
+                "headline": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
+                "teaserTitle": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Federal rail regulators issued a rule allowing crew changes ten miles inside the border. The update reduces gateway congestion and lowers cargo theft risks."
+                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion for Pier three hundred. The project adds six hundred thousand TEUs of handling capacity by twenty thirty."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: EPA FINALIZES NOX RULE",
-                "teaserTitle": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
+                "headline": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
+                "teaserTitle": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The EPA finalized its twenty-twenty-seven heavy-duty truck NOx emissions standards. Manufacturers must pay structured nonconformance penalties for exceeding limits."
+                "narration_line": "Authorities recovered four point two million dollars in stolen rail cargo tied to transnational cartel operations. Cargo owners are enforcing mandatory tracking audits to prevent organized corridor theft."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
-                "teaserTitle": "",
+                "headline": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Freightos projects ocean container spot rates will ease in twenty-twenty-seven as overcapacity looms. Air cargo capacity is expected to hold steady across major trade lanes."
+                "narration_line": "A Houthi missile strike damaged an industrial oil wharf at the Saudi Port of Jazan. Marine underwriters are reassessing war risk surcharges across Middle East shipping lanes."
             },
             {
                 "slide_index": 8,

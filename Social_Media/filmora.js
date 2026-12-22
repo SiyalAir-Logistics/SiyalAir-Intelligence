@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: TARIFF REFUNDS EXTENDED",
-                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
-                "visual_caption": "Trade court extends IEEPA tariff refunds to importers who never sued. The decision opens the procedural pathway for $30B in potential payouts."
+                "headline": "LAST-MILE: UNIUNI SHUTS US PARCEL DELIVERIES",
+                "teaserTitle": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
+                "visual_caption": "Last-mile courier UniUni has abruptly suspended US delivery operations ahead of Christmas. Shippers face critical package stranding and premium surcharge diversions to alternative carriers."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: ROBINSON ACQUIRES RXO",
-                "teaserTitle": "TARIFFS: USTR TARGETS TRADING PARTNERS",
-                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The transaction expands expedited services ahead of a H1 2027 close."
+                "headline": "AUTOMOTIVE: COSCO ORDERS NINE CAR CARRIERS",
+                "teaserTitle": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
+                "visual_caption": "COSCO placed a $1.2B order for 9 car carriers rated at 11K CEU capacity. The investment secures long-term maritime capacity for rising EV export volumes worldwide."
             },
             {
                 "slide_index": 3,
-                "headline": "TARIFFS: USTR TARGETS TRADING PARTNERS",
-                "teaserTitle": "SPOT: REFRIGERATED RATES HIT RECORD",
-                "visual_caption": "USTR targets 14 trading partners in a Section 301 structural capacity investigation. Proposed tariffs reach up to 35% on affected industrial imports."
+                "headline": "REGULATION: NYC RESTRICTS LAST-MILE LOGISTICS",
+                "teaserTitle": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
+                "visual_caption": "NYC Council passed the Delivery Protection Act requiring operational licenses for last-mile facilities. The mandate restricts algorithmic control over contracted urban delivery fleets."
             },
             {
                 "slide_index": 4,
-                "headline": "SPOT: REFRIGERATED RATES HIT RECORD",
-                "teaserTitle": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
-                "visual_caption": "Refrigerated truckload spot rates hit a November record of $3.64 per mile. Tight capacity and produce demand drove continuous market rate gains."
+                "headline": "RAIL: STB PROBES UNION PACIFIC RETALIATION",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
+                "visual_caption": "The STB ordered Union Pacific to conclude its internal investigation into executive retaliation threats. The regulatory probe coincides with shipper pushback on Class 1 rail consolidation."
             },
             {
                 "slide_index": 5,
-                "headline": "RAIL: NEW RULE SPEEDS MEXICAN BORDER",
-                "teaserTitle": "REGULATION: EPA FINALIZES NOX RULE",
-                "visual_caption": "New FRA rule allows rail crew changes up to 10 miles inside the U.S. border. The policy cuts border crossing delays and lowers cargo theft risks."
+                "headline": "PORTS: CMA CGM BACKS $1B LA PIER EXPANSION",
+                "teaserTitle": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
+                "visual_caption": "CMA CGM and the Port of Los Angeles announced a $1B redevelopment of Pier 300. The upgrade expands facility container handling capacity by 30% or 600K TEUs."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: EPA FINALIZES NOX RULE",
-                "teaserTitle": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
-                "visual_caption": "EPA finalizes the 2027 heavy-duty truck NOx emissions rule with penalties. Manufacturers must pay nonconformance fees for engines exceeding limits."
+                "headline": "SECURITY: POLICE BUST $4.2M CARTEL RAIL THEFT",
+                "teaserTitle": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "visual_caption": "Deputies recovered $4.2M in stolen intermodal freight linked to organized cartel networks. Shippers face stricter insurance mandates and real-time cargo tracking requirements."
             },
             {
                 "slide_index": 7,
-                "headline": "MARITIME: FREIGHTOS FORECASTS EASE RATES",
-                "teaserTitle": "",
-                "visual_caption": "Freightos 2027 forecast indicates ocean spot rates will ease as overcapacity looms. Air cargo capacity is projected to hold steady across major trade lanes."
+                "headline": "ENERGY: HOUTHI MISSILE STRIKES JAZAN WHARF",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "A Houthi missile strike struck a petroleum wharf at the Saudi Port of Jazan. Ocean carriers face renewed vessel security alerts and climbing war-risk premiums."
             },
             {
                 "slide_index": 8,
