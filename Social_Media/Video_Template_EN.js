@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "OFFSHORE DECOM GUARANTEES SLASHED",
+        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "OFFSHORE: DECOM GUARANTEES SLASHED",
-                "teaserTitle": "CONTAINER: SPOT RATES CLIMB 3%",
+                "headline": "USTR: SECTION 301 INVESTIGATION",
+                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The Trump administration finalized a rollback of offshore bonding rules, cutting required financial guarantees by six point two billion dollars. This policy adjustment reduces upfront capital burdens for energy logistics operators across domestic shelf blocks."
+                "narration_line": "The United States Trade Representative launched a Section three oh one probe targeting fourteen nations. Regulators are proposing steep import tariffs of up to thirty-five percent."
             },
             {
                 "slide_index": 2,
-                "headline": "CONTAINER: SPOT RATES CLIMB 3%",
-                "teaserTitle": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
+                "headline": "M&A: ROBINSON ACQUIRES RXO",
+                "teaserTitle": "RAIL: INTERMODAL VOLUMES SURGE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Asia-US ocean container spot rates rose three percent to six thousand eight hundred eleven dollars amid pre-holiday shipping demand. Transpacific forwarders continue to report severe space constraints and rolling bottlenecks across primary gateways."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a massive five point eight billion dollar deal. The transaction adds expedited logistics and is slated to close in early twenty twenty-seven."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
-                "teaserTitle": "TRUCKING: SPOT RATES HIT RECORD $3.81",
+                "headline": "RAIL: INTERMODAL VOLUMES SURGE",
+                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Port of Los Angeles recorded its busiest November in history, driven by sustained import volume and elevated transpacific cargo flows. Terminal operators continue to battle landside congestion and rail backlogs as import boxes outpace capacity."
+                "narration_line": "Total U.S. intermodal volumes surged ten point five percent annually to reach one point six million units in November. Railroads posted strong gains across nine major carload categories."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: SPOT RATES HIT RECORD $3.81",
-                "teaserTitle": "TRADE: VAN TRAILER DUMPING DUTIES",
+                "headline": "REGULATION: BROKER TRANSPARENCY",
+                "teaserTitle": "TRUCKING: SPOT RATES RECORD",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "National truckload spot rates surged to a record three dollars and eighty-one cents per mile as holiday rejections climbed significantly. Specialized refrigerated spot rates also reached record territory, averaging three dollars and sixty-four cents."
+                "narration_line": "Federal regulators issued a revised broker transparency rule focusing strictly on chain of custody. Brokers must now record complete carrier identification data for every freight movement."
             },
             {
                 "slide_index": 5,
-                "headline": "TRADE: VAN TRAILER DUMPING DUTIES",
-                "teaserTitle": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
+                "headline": "TRUCKING: SPOT RATES RECORD",
+                "teaserTitle": "MARITIME: ASIA SPOT RATES JUMP",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The United States increased van trailer dumping duties on Canadian imports, escalating trade friction in equipment manufacturing. The Commerce Department ruling targets cross-border builders selling equipment below fair market value."
+                "narration_line": "National refrigerated truckload spot rates climbed to a record three dollars and sixty-four cents per mile. Perishable shippers face severe capacity constraints and rising transport overhead."
             },
             {
                 "slide_index": 6,
-                "headline": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
-                "teaserTitle": "RELIABILITY: SCHEDULES HIT LOW",
+                "headline": "MARITIME: ASIA SPOT RATES JUMP",
+                "teaserTitle": "LABOR: WAREHOUSE DRONES EXPAND",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Hapag-Lloyd faces regulatory pushback from Israel over its revised acquisition bid for Zim container lines. Initial regulatory opinions indicate the updated buyout terms fail to satisfy national shipping security requirements."
+                "narration_line": "Asia-U.S. ocean container spot rates jumped three percent to six thousand eight hundred dollars per box. Carriers are actively enforcing peak surcharges amid tight vessel capacity."
             },
             {
                 "slide_index": 7,
-                "headline": "RELIABILITY: SCHEDULES HIT LOW",
+                "headline": "LABOR: WAREHOUSE DRONES EXPAND",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Global ocean carrier schedule reliability plummeted to its lowest level since the pandemic era due to vessel bunching and longer routes. Shippers continue to experience widespread cargo rollovers and erratic transit windows across trade loops."
+                "narration_line": "Major distributors are deploying autonomous inventory drones to streamline warehouse cycle counts. The technology successfully eliminates manual labor constraints across large fulfillment centers."
             },
             {
                 "slide_index": 8,

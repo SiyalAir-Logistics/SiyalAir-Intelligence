@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "OFFSHORE DECOM GUARANTEES",
-        "titleBlue": "SLASHED",
-        "footerSummary": "Trump administration slashes offshore decom guarantees by $6.2B as Asia-US container spot rates jump 3% to $6.8K."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION",
+        "titleBlue": "301",
+        "footerSummary": "USTR targets 14 partners under Section 301 proposing 35% tariffs, while C.H. Robinson acquires RXO for $5.8B."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "OFFSHORE: DECOM GUARANTEES SLASHED",
+            "heading": "USTR: SECTION 301 INVESTIGATION",
             "paragraphs": [
-                "The Trump administration has finalized a major rollback of US offshore oil and gas bonding rules that cuts required industry financial guarantees by $6.2B. The Marine Minerals Administration confirmed that operators will remain subject to modified oversight while benefiting from substantially reduced upfront collateral demands. This regulatory adjustment significantly lowers capital reserve burdens for energy logistics stakeholders operating across domestic shelf blocks.",
-                "While this policy provides immediate liquidity relief for maritime operators, it shifts long-term environmental remediation risk back to federal oversight. Supply chain executives must reassess contingent liability frameworks and evaluate asset retirement obligations under the revised bonding schedule."
+                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 major trading partners over structural excess capacity concerns. Regulators are actively considering sweeping new import tariffs of up to 35% across key manufacturing and industrial supply chains. Importers face imminent compliance reviews and heightened border friction as administrative scrutiny intensifies.",
+                "Supply chain executives must audit sourcing origins immediately to insulate inbound cost structures from potential tariff escalations. Forward-looking procurement teams are actively evaluating alternative vendor hubs and lobbying for product-specific exclusions before final duties are enacted."
             ],
             "imageUrl": "",
-            "nextUpTease": "CONTAINER: SPOT RATES CLIMB 3%",
+            "nextUpTease": "M&A: ROBINSON ACQUIRES RXO",
             "tags": [
-                "Source: https://splash247.com/us-slashes-offshore-decom-guarantees-by-6-2bn/",
-                "Published: 2026-12-23T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "CONTAINER: SPOT RATES CLIMB 3%",
+            "heading": "M&A: ROBINSON ACQUIRES RXO",
             "paragraphs": [
-                "Asia-US ocean container spot rates have risen 3% to $6,811 per box as pre-holiday shipping demand collides with persistent tariff and trade-truce anxiety. Container rates increased across every major Asia export lane this week as cargo owners accelerated shipments ahead of anticipated policy shifts. Transpacific forwarders continue to report severe space constraints and rolling bottlenecks across primary origin gateways.",
-                "Shippers face compounding freight procurement pressures as carriers leverage pre-CNY booking surges to enforce rate hikes and surcharges. Logistics planners must secure forward allocations early to mitigate spot market volatility and protect profit margins."
+                "C.H. Robinson has entered into a definitive $5.8B cash-and-stock agreement to acquire RXO, fundamentally reshaping the North American brokerage landscape. The landmark transaction incorporates advanced expedited and last-mile service capabilities into the combined corporate network. Market analysts expect the acquisition to close during the first half of 2027 pending standard regulatory approvals.",
+                "Shippers leveraging both provider networks must prepare for consolidated contractual terms and optimized routing guides as integration proceeds. Procurement leaders should review existing carrier allocations to capture anticipated service synergies and prevent operational disruptions."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: LOS ANGELES BUSEST NOVEMBER",
+            "nextUpTease": "RAIL: INTERMODAL VOLUMES SURGE",
             "tags": [
-                "Source: https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-to-6811",
-                "Published: 2026-12-23T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
+            "heading": "RAIL: INTERMODAL VOLUMES SURGE",
             "paragraphs": [
-                "The Port of Los Angeles recorded the busiest November in its history, driven by sustained import volumes and elevated transpacific cargo flows. Overwhelmed terminal operators continue to battle landside congestion and rail backlogs as import boxes outpace current clearing capacity. Marine terminal management has urged drayage partners to optimize weekend gate utilization to prevent dwell time spikes.",
-                "San Pedro Bay cargo congestion is extending well beyond typical seasonal curves, increasing chassis dislocation and trucking turnaround times. Supply chain operators must factor extended terminal dwell intervals into their distribution schedules to avoid costly demurrage penalties."
+                "Total U.S. intermodal volumes climbed 10.5% year-over-year in November, reaching 1.6M units and outpacing prior autumn gains. The Association of American Railroads confirmed broad-based carload expansion across nine of ten primary freight categories. Accelerated container clearing at coastal gateways drove strong rail network absorption during the peak shipping window.",
+                "While robust rail volumes reflect healthy consumer demand, growing cargo density threatens to trigger terminal congestion if drayage velocity slows. Intermodal shippers must secure equipment allocations early to mitigate potential dwell time penalties and equipment shortages."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: SPOT RATES HIT RECORD $3.81",
+            "nextUpTease": "REGULATION: BROKER TRANSPARENCY",
             "tags": [
-                "Source: https://www.dcvelocity.com/articles/76361-port-of-los-angeles-logs-busiest-november-in-its-history",
-                "Published: 2026-12-22T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKING: SPOT RATES HIT RECORD $3.81",
+            "heading": "REGULATION: BROKER TRANSPARENCY",
             "paragraphs": [
-                "National truckload spot rates surged to a record $3.81 per mile in the latest FreightWaves SONAR index update as holiday network rejections climbed to 16.47%. Accepted truckload volume dropped sharply into the 7th percentile as carriers implemented widespread holiday shutdowns and capacity tightened across key corridors. DAT reports that specialized refrigerated spot rates also hit record territory, averaging $3.64 per mile in November.",
-                "Shippers face severe equipment shortages and elevated spot market premiums as available truck capacity evaporates ahead of the year-end break. Logistics procurement teams must rely on core carrier routing guides and dynamic pricing buffers to maintain outbound freight continuity."
+                "The Federal Motor Carrier Safety Administration has published a supplemental rulemaking proposal rewriting federal broker transparency mandates. The updated framework shifts regulatory enforcement squarely from profit margin disclosures to strict chain-of-custody tracking and fraud prevention. Licensed brokers will now be required to record specific carrier identification numbers, VINs, and license plates for every movement.",
+                "Freight intermediaries must upgrade internal compliance software rapidly to capture required carrier verification data without slowing operations. Shippers benefit from enhanced network security and reduced exposure to fraudulent carrier impersonation scams."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRADE: VAN TRAILER DUMPING DUTIES",
+            "nextUpTease": "TRUCKING: SPOT RATES RECORD",
             "tags": [
-                "Source: https://www.freightwaves.com/news/truckload-spot-rates-hit-record-381-as-rejections-surge",
-                "Published: 2026-12-23T00:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "TRADE: VAN TRAILER DUMPING DUTIES",
+            "heading": "TRUCKING: SPOT RATES RECORD",
             "paragraphs": [
-                "The United States has increased van trailer dumping duties on imports from Canada, escalating trade friction within North American equipment manufacturing supply chains. The Department of Commerce ruling focuses on Utility Trailer Manufacturing and other cross-border builders found to be selling below fair market value. The investigation now moves to the International Trade Commission to determine final domestic industry injury findings.",
-                "Equipment procurement costs for dry van fleets are set to face upward pressure as cross-border trailer tariffs restrict supply options. Fleet operators must evaluate domestic equipment alternatives and adjust capital expenditure forecasts for upcoming trailer replacement cycles."
+                "National refrigerated truckload spot rates climbed to a record $3.64 per mile in November, driven by persistent seasonal demand and capacity tightening. DAT Freight Analytics reported that specialized equipment shortages intensified across major agricultural and perishables corridors. Fleet operators continue to navigate elevated operating overhead and strict compliance hurdles as year-end volumes peak.",
+                "Shippers relying on temperature-controlled transport face escalating freight budgets and constrained spot market availability. Transportation planners must lock in dedicated contract carriage agreements to insulate supply chains from ongoing refrigerated rate volatility."
             ],
             "imageUrl": "",
-            "nextUpTease": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
+            "nextUpTease": "MARITIME: ASIA SPOT RATES JUMP",
             "tags": [
-                "Source: https://www.ttnews.com/articles/us-increases-van-trailer-dumping-duties-canada-utility",
-                "Published: 2026-12-21T00:00:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-21T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
+            "heading": "MARITIME: ASIA SPOT RATES JUMP",
             "paragraphs": [
-                "Hapag-Lloyd and investment fund FIMI are facing continued regulatory pushback from Israel\u2019s Administration of Shipping and Ports regarding their revised acquisition bid for Zim. Initial regulatory opinions indicate the updated buyout terms still fail to satisfy statutory national shipping security requirements. The impasse leaves the high-profile maritime consolidation deal in legislative limbo as stakeholders evaluate additional concessions.",
-                "Uncertainty surrounding Zim's ownership structure complicates long-term vessel-sharing agreements and alliance stability for transpacific and transatlantic shippers. Cargo owners should monitor carrier operational continuity plans and maintain flexible routing contingencies across alternative container lines."
+                "Asia-US ocean container spot rates have advanced 3% to $6.8K per box as pre-holiday shipping demand collides with capacity management blank sailings. Ocean carriers are aggressively enforcing rate hikes and surcharges across transpacific trade lanes to offset looming schedule disruptions. Importers continue to report severe space constraints and equipment rolling across primary origin gateways.",
+                "Shipping executives face compounding freight procurement expenses as carriers leverage holiday booking surges to dictate pricing terms. Logistics teams must optimize container load factors and secure advance allocations to protect profit margins."
             ],
             "imageUrl": "",
-            "nextUpTease": "RELIABILITY: SCHEDULES HIT LOW",
+            "nextUpTease": "LABOR: WAREHOUSE DRONES EXPAND",
             "tags": [
-                "Source: https://maritime-executive.com/article/revised-bid-for-zim-is-not-getting-support-from-shipping-administration",
-                "Published: 2026-12-22T00:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RELIABILITY: SCHEDULES HIT LOW",
+            "heading": "LABOR: WAREHOUSE DRONES EXPAND",
             "paragraphs": [
-                "Global ocean carrier schedule reliability has plummeted to its lowest level since the pandemic era, according to the latest Sea-Intelligence global liner performance report. Carriers are ending the year struggling with severe vessel bunching, port congestion, and longer routing adjustments around the Cape of Good Hope. Shippers continue to experience widespread cargo rollovers and erratic transit windows across major East-West trade loops.",
-                "Unreliable ocean transit schedules force inventory planners to hold higher safety stock levels, driving up total working capital requirements. Supply chain directors must build wider buffer windows into master production schedules to absorb ongoing schedule degradation."
+                "Major distribution operators are successfully deploying autonomous inventory drones to eliminate labor constraints across massive facilities. Automated cycle-counting technologies are streamlining multi-hundred-thousand-square-foot fulfillment centers, replacing manual material handling teams. These advanced systems significantly reduce inventory audit intervals while cutting operational downtime.",
+                "Initial capital outlays for warehouse automation robotics are quickly offset by dramatic labor savings and improved inventory accuracy. Supply chain leaders must evaluate facility robotics retrofits to maintain competitive fulfillment speed and labor efficiency."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/ocean-carrier-schedule-reliability-at-its-worst-since-covid/",
-                "Published: 2026-12-23T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-23T08:00:00Z",
                 "Status: Audited & True"
             ]
         }

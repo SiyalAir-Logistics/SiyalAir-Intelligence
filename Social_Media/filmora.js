@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "OFFSHORE: DECOM GUARANTEES SLASHED",
-                "teaserTitle": "CONTAINER: SPOT RATES CLIMB 3%",
-                "visual_caption": "The Trump administration finalized a rollback of offshore bonding rules, cutting required financial guarantees by $6.2B. This policy adjustment reduces upfront capital burdens for energy logistics operators across domestic shelf blocks."
+                "headline": "USTR: SECTION 301 INVESTIGATION",
+                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
+                "visual_caption": "The USTR initiated a Section 301 probe targeting 14 trading partners. Regulators are proposing new import tariffs of up to 35% on key goods."
             },
             {
                 "slide_index": 2,
-                "headline": "CONTAINER: SPOT RATES CLIMB 3%",
-                "teaserTitle": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
-                "visual_caption": "Asia-US ocean container spot rates rose 3% to $6,811 amid pre-holiday shipping demand. Transpacific forwarders continue to report severe space constraints and rolling bottlenecks across primary gateways."
+                "headline": "M&A: ROBINSON ACQUIRES RXO",
+                "teaserTitle": "RAIL: INTERMODAL VOLUMES SURGE",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash and stock deal. The transaction adds expedited services ahead of a 2027 close."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
-                "teaserTitle": "TRUCKING: SPOT RATES HIT RECORD $3.81",
-                "visual_caption": "The Port of Los Angeles recorded its busiest November in history, driven by sustained import volume and elevated transpacific cargo flows. Terminal operators continue to battle landside congestion and rail backlogs as import boxes outpace capacity."
+                "headline": "RAIL: INTERMODAL VOLUMES SURGE",
+                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
+                "visual_caption": "U.S. intermodal volumes jumped 10.5% annually to reach 1.6M units in November. Railroads posted gains across 9 major carload categories."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: SPOT RATES HIT RECORD $3.81",
-                "teaserTitle": "TRADE: VAN TRAILER DUMPING DUTIES",
-                "visual_caption": "National truckload spot rates surged to a record $3.81 per mile as holiday rejections climbed to 16.47%. Specialized refrigerated spot rates also reached record territory, averaging $3.64 per mile in November."
+                "headline": "REGULATION: BROKER TRANSPARENCY",
+                "teaserTitle": "TRUCKING: SPOT RATES RECORD",
+                "visual_caption": "FMCSA published a revised broker transparency proposal focusing on chain of custody. Brokers must record DOT numbers and VINs for every carrier."
             },
             {
                 "slide_index": 5,
-                "headline": "TRADE: VAN TRAILER DUMPING DUTIES",
-                "teaserTitle": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
-                "visual_caption": "The United States increased van trailer dumping duties on Canadian imports, escalating trade friction in equipment manufacturing. The Commerce Department ruling targets cross-border builders selling equipment below fair market value."
+                "headline": "TRUCKING: SPOT RATES RECORD",
+                "teaserTitle": "MARITIME: ASIA SPOT RATES JUMP",
+                "visual_caption": "Refrigerated truckload spot rates hit a record $3.64 per mile in November. Perishable shippers face severe capacity constraints and rising costs."
             },
             {
                 "slide_index": 6,
-                "headline": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
-                "teaserTitle": "RELIABILITY: SCHEDULES HIT LOW",
-                "visual_caption": "Hapag-Lloyd faces regulatory pushback from Israel over its revised acquisition bid for Zim container lines. Initial regulatory opinions indicate the updated buyout terms fail to satisfy national shipping security requirements."
+                "headline": "MARITIME: ASIA SPOT RATES JUMP",
+                "teaserTitle": "LABOR: WAREHOUSE DRONES EXPAND",
+                "visual_caption": "Asia-U.S. ocean container spot rates jumped 3% to $6.8K per box. Carriers are enforcing surcharges amid tight transpacific vessel space."
             },
             {
                 "slide_index": 7,
-                "headline": "RELIABILITY: SCHEDULES HIT LOW",
+                "headline": "LABOR: WAREHOUSE DRONES EXPAND",
                 "teaserTitle": "",
-                "visual_caption": "Global ocean carrier schedule reliability plummeted to its lowest level since the pandemic era due to vessel bunching and longer routes. Shippers continue to experience widespread cargo rollovers and erratic transit windows across trade loops."
+                "visual_caption": "Major distributors are deploying autonomous drones to streamline cycle counts. The technology eliminates manual labor bottlenecks in large DCs."
             },
             {
                 "slide_index": 8,
