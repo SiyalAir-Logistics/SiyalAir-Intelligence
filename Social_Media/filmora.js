@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: BLACK SEA MISSILE STRIKES",
-                "teaserTitle": "RIVER: RHINE LOW WATER SURCHARGES",
-                "visual_caption": "Russian attacks on commercial shipping near NATO waters have escalated, targeting Black Sea grain vessels. Strikes have triggered a significant spike in maritime insurance premiums."
+                "headline": "TARIFFS: SECTION 301 TRADE PROBE",
+                "teaserTitle": "M&A: CH ROBINSON RXO MERGER",
+                "visual_caption": "USTR launched a Section 301 investigation into 14 trading partners, proposing tariffs up to 35%. Shippers face immediate duty exposure and must accelerate supplier diversification outside impacted jurisdictions."
             },
             {
                 "slide_index": 2,
-                "headline": "RIVER: RHINE LOW WATER SURCHARGES",
-                "teaserTitle": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
-                "visual_caption": "Maersk introduced a tiered surcharge ladder on the Rhine as falling water levels make barges unviable. Costs have reached \u20ac1,400 per 40ft container due to draft limits."
+                "headline": "M&A: CH ROBINSON RXO MERGER",
+                "teaserTitle": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
+                "visual_caption": "C.H. Robinson has entered a definitive agreement to acquire freight broker RXO in a $5.8B transaction. The deal consolidates domestic truckload volumes and gives enterprise shippers expanded cross-border brokerage capacity."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
-                "teaserTitle": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
-                "visual_caption": "The U.S. Court of Appeals affirmed FMC's authority to penalize ocean carriers for retaliation claims. This ruling cements regulatory enforcement of the Shipping Act outside courts."
+                "headline": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
+                "teaserTitle": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
+                "visual_caption": "Drone attacks across the Strait of Hormuz escalated maritime risk and pushed crude benchmark prices to $94 per barrel. Ocean carriers are assessing heightened war risk surcharges and preparing secondary rerouting schedules."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
-                "teaserTitle": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
-                "visual_caption": "Port Houston announced a $2.1B investment strategy to accommodate record-breaking Gulf Coast cargo volumes. The project includes the largest-ever U.S. port crane order for 2027."
+                "headline": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
+                "teaserTitle": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
+                "visual_caption": "The U.S. Court of International Trade opened $30B in tariff refunds to non-litigating commercial importers. Supply chain finance teams must audit historical customs filings immediately to secure their cash recovery."
             },
             {
                 "slide_index": 5,
-                "headline": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
-                "teaserTitle": "CYBER: FIRMWARE VULNERABILITY COALITION",
-                "visual_caption": "S&P Global cut Nvidia's credit rating following allegations of potential AI export-control violations. Move reflects intensifying enforcement of high-tech trade restrictions."
+                "headline": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
+                "teaserTitle": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
+                "visual_caption": "Last-mile parcel provider UniUni suspended delivery operations across major metropolitan markets during peak holiday shipping volume. Retailers must activate emergency fallback courier networks to prevent widespread delivery defaults and reputational damage."
             },
             {
                 "slide_index": 6,
-                "headline": "CYBER: FIRMWARE VULNERABILITY COALITION",
-                "teaserTitle": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
-                "visual_caption": "An industry coalition is using AI to find firmware bugs in logistics hardware before hackers exploit them. Proactive auditing is becoming non-negotiable for B2B insurance coverage."
+                "headline": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
+                "teaserTitle": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
+                "visual_caption": "Ocean carrier CMA CGM committed $1B to expand Pier 300 at the Port of Los Angeles. The multi-year project will increase facility container handling capacity by 600K TEUs."
             },
             {
                 "slide_index": 7,
-                "headline": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Truck tonnage rebounded 1.1% in November, signaling a fragile recovery in global freight demand. Procurement managers should negotiate contract rates before spot capacity tightens."
+                "headline": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
+                "teaserTitle": "",
+                "visual_caption": "Norfolk Southern completed a major realignment of its intermodal network to prepare for Schneider National onboarding next month. Shippers must review revised rail corridor schedules to prevent interchange bottlenecks across the eastern corridor."
             },
             {
                 "slide_index": 8,

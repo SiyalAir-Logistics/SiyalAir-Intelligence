@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "BLACK SEA MISSILE",
-        "titleBlue": "STRIKES",
-        "footerSummary": "Black Sea missile strikes trigger insurance spikes while Port Houston launches a $2.1B expansion to absorb shifting global trade volumes."
+        "titleWhite": "SECTION 301 TRADE",
+        "titleBlue": "PROBE",
+        "footerSummary": "USTR targets 14 trade partners with 35% tariffs while CH Robinson executes a $5.8B buyout of RXO."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: BLACK SEA MISSILE STRIKES",
+            "heading": "TARIFFS: SECTION 301 TRADE PROBE",
             "paragraphs": [
-                "Russian attacks on commercial shipping near NATO waters have escalated, targeting grain corridor vessels in the Black Sea. These strikes have triggered a spike in insurance premiums and forced carriers to re-evaluate route security in high-risk zones.",
-                "Shippers must prepare for immediate delivery delays and potential force majeure declarations as war risk surcharges expand. Strategic re-routing through terrestrial corridors or safer Mediterranean ports is now required to mitigate total loss exposure."
+                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation into 14 key trading partners over alleged industrial excess capacity. The administrative filing proposes punitive tariffs reaching up to 35% on select high-volume manufactured imports. Trade compliance directors must review foreign vendor exposure across affected commodity lines before public comment periods close.",
+                "Importers relying on single-origin sourcing face abrupt margin compression if 35% duty assessments take effect in early 2027. Logistics planners must immediately model landed cost variations and evaluate secondary bonded manufacturing hubs to preserve operational viability."
             ],
             "imageUrl": "",
-            "nextUpTease": "RIVER: RHINE LOW WATER SURCHARGES",
+            "nextUpTease": "M&A: CH ROBINSON RXO MERGER",
             "tags": [
-                "Source: https://www.freightwaves.com/news/wave-of-russian-attacks-on-black-sea-cargo-ships-escalate-trade-crisis",
-                "Published: 2026-12-22T14:30:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr-targets-14-trading-partners-in-section-301-investigation",
+                "Published: 2026-12-22T17:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "RIVER: RHINE LOW WATER SURCHARGES",
+            "heading": "M&A: CH ROBINSON RXO MERGER",
             "paragraphs": [
-                "Maersk has introduced a tiered surcharge ladder on the Rhine river as water levels continue to fall, rendering many barges commercially unviable. Costs are currently reaching \u20ac1,400 for a 40ft container as vessel draft limitations force extreme weight reductions.",
-                "Logistics providers must pivot to rail or road alternatives to bypass the inland waterway bottleneck, though these modes are already seeing capacity tighten. Managers should anticipate a 20% increase in short-sea transshipment costs to maintain German industrial supply lines."
+                "C.H. Robinson has reached an agreement to acquire competitor RXO in a cash-and-stock buyout valued at $5.8B. The transaction consolidates freight brokerage operations and integrates extensive last-mile and expedited delivery divisions under a single enterprise umbrella. The deal is slated to close in the first half of 2027 pending regulatory antitrust review.",
+                "This consolidation significantly tightens broker concentration across North American full truckload and heavy goods delivery corridors. Enterprise shippers must re-examine carrier rate leverage and prepare for unified freight contract terms across formerly competing networks."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
+            "nextUpTease": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
             "tags": [
-                "Source: https://theloadstar.com/concern-grows-that-low-water-on-the-rhine-is-making-barges-unviable/",
-                "Published: 2026-12-22T09:15:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c-h-robinson-agrees-to-acquire-rxo-in-5-8-billion-deal",
+                "Published: 2026-12-22T15:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "REGULATION: FMC ENFORCEMENT AUTHORITY UPHELD",
+            "heading": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
             "paragraphs": [
-                "The U.S. Court of Appeals has affirmed the Federal Maritime Commission's authority to penalize ocean carriers for refusal to deal and retaliation claims. This ruling, following the Hamburg-Sud challenge, cements the agency's power to enforce the Shipping Act outside traditional court systems.",
-                "VOCCs and NVOCCs must now conduct rigorous compliance audits to ensure service contract negotiations do not trigger punitive regulatory probes. This precedent significantly lowers the barrier for shippers to file charge complaints against non-compliant carriers."
+                "A wave of drone attacks targeting commercial shipping across the Strait of Hormuz and Gulf of Oman has triggered a spike in maritime security threat levels. Brent crude benchmarks jumped toward $94 per barrel as tanker and dry bulk operators reported operational disruptions along regional transit lanes. International navies have issued transit warnings urging commercial vessels to maintain heightened watch standing.",
+                "Shippers with Middle East exposure face immediate fuel surcharge spikes and escalating war risk insurance premiums. Supply chain teams must evaluate longer transit bypasses and secure inventory buffers in anticipation of bunker cost adjustments."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
+            "nextUpTease": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
             "tags": [
-                "Source: https://maritime-executive.com/article/hamburg-sud-loses-court-challenge-to-fmc-s-enforcement-authority",
-                "Published: 2026-12-21T20:36:00Z",
+                "Source: https://maritime-executive.com/article/wave-of-attacks-on-gulf-shipping-as-iran-strikes-back-at-u-s-interests",
+                "Published: 2026-12-22T15:50:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "PORTS: HOUSTON $2.1B EXPANSION PLAN",
+            "heading": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
             "paragraphs": [
-                "Port Houston has announced a $2.1B investment strategy over the next 5 years to accommodate record-breaking Gulf Coast cargo volumes. The project includes the largest-ever U.S. port crane order, featuring 10 ship-to-shore units scheduled for 2027 delivery.",
-                "Importers targeting the South-Central market should evaluate long-term lease options at Houston terminals to secure throughput priority as transpacific cargo pivots. The modernized infrastructure is projected to increase container handling velocity by 25%."
+                "The U.S. Court of International Trade has ruled that emergency IEEPA tariff refunds apply broadly to commercial importers who did not participate in original litigation. The decision unlocks an estimated $30B in potential duty clawbacks on previously assessed cross-border shipments. Customs counsel must coordinate with brokers to substantiate entry filings within legal deadlines.",
+                "Importers stand to recover substantial capital reserves if administrative claims are processed ahead of statutory limitation cutoffs. Corporate finance teams must align with trade brokers to verify historical entry records and audit documentation."
             ],
             "imageUrl": "",
-            "nextUpTease": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
+            "nextUpTease": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
             "tags": [
-                "Source: https://www.joc.com/article/record-houston-volumes-powering-gulf-coast-port-growth_20261222.html",
-                "Published: 2026-12-22T11:45:00Z",
+                "Source: https://www.freightwaves.com/news/trade-court-extends-ieepa-tariff-refunds-to-importers-who-never-sued-opening-door-to-30-billion",
+                "Published: 2026-12-22T13:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "COMPLIANCE: NVIDIA EXPORT-CONTROL VIOLATIONS",
+            "heading": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
             "paragraphs": [
-                "S&P Global has cut Nvidia's credit rating following allegations of potential export-control violations involving AI chip shipments to restricted regions. The move highlights the intensifying enforcement of the new House-passed bill tightening high-tech trade restrictions.",
-                "Manufacturers in the technology sector must implement automated Know Your Customer protocols to avoid secondary sanctions or supply chain seizures. The rating downgrade signals a broader financial risk for enterprises failing to align with shifting trade laws."
+                "Regional parcel logistics provider UniUni has abruptly suspended package delivery operations across multiple U.S. metropolitan hubs immediately before Christmas. The suspension has stranded high-volume e-commerce parcels inside distribution facilities, disrupting holiday fulfillment schedules. Competing carriers are experiencing localized sorting surges as retailers attempt last-minute freight handoffs.",
+                "E-commerce merchants face steep chargebacks and customer churn unless shipments are rapidly re-inducted into alternative national networks. Freight procurement teams must activate secondary carrier failover clauses to minimize breach of service claims."
             ],
             "imageUrl": "",
-            "nextUpTease": "CYBER: FIRMWARE VULNERABILITY COALITION",
+            "nextUpTease": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/22/nvidia-credit-rating-cut-by-sp-due-to-potential-export-control-violations.html",
-                "Published: 2026-12-22T14:05:00Z",
+                "Source: https://www.ttnews.com/articles/parcel-carrier-uniuni-suspends-deliveries",
+                "Published: 2026-12-21T18:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "CYBER: FIRMWARE VULNERABILITY COALITION",
+            "heading": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
             "paragraphs": [
-                "A new industry coalition is utilizing AI-driven diagnostics to detect firmware bugs in logistics hardware before state-sponsored actors can exploit them. This initiative targets the structural vulnerabilities in warehouse automation and automated guided vehicles currently powering modern fulfillment centers.",
-                "Shippers relying on heavy automation must verify the cyber-resilience of their hardware vendors to prevent operational paralysis from ransomware strikes. Proactive firmware auditing is becoming a requirement for high-leverage B2B insurance coverage in 2027."
+                "Ocean carrier CMA CGM and the Port of Los Angeles have formalized a $1B joint project to expand container capacity at the Pier 300 terminal. The investment will boost container throughput by 30%, adding 600K TEUs of handling volume upon completion by early 2030. The modernization incorporates automated terminal gates and high-capacity zero-emission container cranes.",
+                "Transpacific importers should prepare for multi-year landside construction phases while assessing long-term drayage efficiency at San Pedro Bay terminals. Shippers holding West Coast routing contracts must track dwell performance as capital works roll out."
             ],
             "imageUrl": "",
-            "nextUpTease": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
+            "nextUpTease": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
             "tags": [
-                "Source: https://www.dcvelocity.com/articles/industry-coalition-uses-ai-to-find-firmware-bugs",
-                "Published: 2026-12-22T12:30:00Z",
+                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-of-pier-300-terminal-in-los-angeles_20261221.html",
+                "Published: 2026-12-21T21:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "METRICS: TRUCK TONNAGE REBOUNDS 1.1%",
+            "heading": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
             "paragraphs": [
-                "The American Trucking Associations reported that truck tonnage rebounded by 1.1% in November, signaling a fragile recovery in freight demand. This uptick follows a period of stagnation and suggests that inventory replenishment cycles are finally gaining momentum for 2027.",
-                "While the rebound is positive, shippers should monitor diesel volatility and interest rate impacts that could stall the recovery's duration. Procurement managers should use this data to negotiate contract rates before spot market capacity tightening accelerates."
+                "Norfolk Southern has restructured its intermodal terminal network ahead of onboarding Schneider National's dedicated rail volume in January. The operational realignment introduces revised train schedules and dedicated block pairings designed to preserve ramp fluidness across eastern industrial nodes. The railroad aims to avoid congestion as Schneider shifts significant box counts from rival corridors.",
+                "Intermodal shippers must evaluate lane cutoffs and terminal handoff windows to avoid transit delays during network integration. Logistics directors should review rail carrier service metrics and renegotiate lead-time commitments before Q1 contract updates."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.ttnews.com/articles/truck-tonnage-rebounds-november",
-                "Published: 2026-12-22T16:15:00Z",
+                "Source: https://www.joc.com/article/norfolk-southern-reshapes-intermodal-network-ahead-of-schneider-move_20261222.html",
+                "Published: 2026-12-22T16:05:00Z",
                 "Status: Audited & True"
             ]
         }
