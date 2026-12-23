@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SECTION 301 PROBE AND $5.8B LOGISTICS BUYOUT",
+        "hookTitle": "OFFSHORE DECOM GUARANTEES SLASHED",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: SECTION 301 TRADE PROBE",
-                "teaserTitle": "M&A: CH ROBINSON RXO MERGER",
+                "headline": "OFFSHORE: DECOM GUARANTEES SLASHED",
+                "teaserTitle": "CONTAINER: SPOT RATES CLIMB 3%",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation into fourteen trading partners, proposing tariffs up to thirty-five percent. Shippers face immediate duty exposure and must accelerate supplier diversification outside impacted jurisdictions."
+                "narration_line": "The Trump administration finalized a rollback of offshore bonding rules, cutting required financial guarantees by six point two billion dollars. This policy adjustment reduces upfront capital burdens for energy logistics operators across domestic shelf blocks."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON RXO MERGER",
-                "teaserTitle": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
+                "headline": "CONTAINER: SPOT RATES CLIMB 3%",
+                "teaserTitle": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "CH Robinson has entered a definitive agreement to acquire freight broker RXO in a five point eight billion dollar transaction. The deal consolidates domestic truckload volumes and gives enterprise shippers expanded cross-border brokerage capacity."
+                "narration_line": "Asia-US ocean container spot rates rose three percent to six thousand eight hundred eleven dollars amid pre-holiday shipping demand. Transpacific forwarders continue to report severe space constraints and rolling bottlenecks across primary gateways."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: HORMUZ STRAIT DRONE STRIKES",
-                "teaserTitle": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
+                "headline": "PORTS: LOS ANGELES BUSIEST NOVEMBER",
+                "teaserTitle": "TRUCKING: SPOT RATES HIT RECORD $3.81",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Drone attacks across the Strait of Hormuz escalated maritime risk and pushed crude benchmark prices to ninety-four dollars a barrel. Ocean carriers are assessing heightened war risk surcharges and preparing secondary rerouting schedules."
+                "narration_line": "The Port of Los Angeles recorded its busiest November in history, driven by sustained import volume and elevated transpacific cargo flows. Terminal operators continue to battle landside congestion and rail backlogs as import boxes outpace capacity."
             },
             {
                 "slide_index": 4,
-                "headline": "LITIGATION: IEEPA $30B TARIFF REFUNDS",
-                "teaserTitle": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
+                "headline": "TRUCKING: SPOT RATES HIT RECORD $3.81",
+                "teaserTitle": "TRADE: VAN TRAILER DUMPING DUTIES",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The United States Court of International Trade opened thirty billion dollars in tariff refunds to non-litigating commercial importers. Supply chain finance teams must audit historical customs filings immediately to secure their cash recovery."
+                "narration_line": "National truckload spot rates surged to a record three dollars and eighty-one cents per mile as holiday rejections climbed significantly. Specialized refrigerated spot rates also reached record territory, averaging three dollars and sixty-four cents."
             },
             {
                 "slide_index": 5,
-                "headline": "LAST MILE: UNIUNI CARRIER SHUTDOWN",
-                "teaserTitle": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
+                "headline": "TRADE: VAN TRAILER DUMPING DUTIES",
+                "teaserTitle": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Last-mile parcel provider UniUni suspended delivery operations across major metropolitan markets during peak holiday shipping volume. Retailers must activate emergency fallback courier networks to prevent widespread delivery defaults and reputational damage."
+                "narration_line": "The United States increased van trailer dumping duties on Canadian imports, escalating trade friction in equipment manufacturing. The Commerce Department ruling targets cross-border builders selling equipment below fair market value."
             },
             {
                 "slide_index": 6,
-                "headline": "INFRASTRUCTURE: LA PIER 300 EXPANSION",
-                "teaserTitle": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
+                "headline": "INFRASTRUCTURE: ZIM REVISED BID STRUGGLE",
+                "teaserTitle": "RELIABILITY: SCHEDULES HIT LOW",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Ocean carrier CMA CGM committed one billion dollars to expand Pier three hundred at the Port of Los Angeles. The multi-year project will increase facility container handling capacity by six hundred thousand TEUs."
+                "narration_line": "Hapag-Lloyd faces regulatory pushback from Israel over its revised acquisition bid for Zim container lines. Initial regulatory opinions indicate the updated buyout terms fail to satisfy national shipping security requirements."
             },
             {
                 "slide_index": 7,
-                "headline": "RAILWAYS: NS SCHNEIDER INTERMODAL EXPANSION",
+                "headline": "RELIABILITY: SCHEDULES HIT LOW",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Norfolk Southern completed a major realignment of its intermodal network to prepare for Schneider National onboarding next month. Shippers must review revised rail corridor schedules to prevent interchange bottlenecks across the eastern corridor."
+                "narration_line": "Global ocean carrier schedule reliability plummeted to its lowest level since the pandemic era due to vessel bunching and longer routes. Shippers continue to experience widespread cargo rollovers and erratic transit windows across trade loops."
             },
             {
                 "slide_index": 8,
