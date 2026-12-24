@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "US CHINA EXTENDS TRADE TRUCE",
+        "hookTitle": "USTR TARGETS TRADING PARTNERS WITH TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: US CHINA TRUCE EXTENSION",
-                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Washington and Beijing have officially extended their bilateral trade truce by six months. The pact stabilizes major transpacific tariffs while federal lawmakers review impending artificial intelligence chip export controls."
+                "narration_line": "The United States Trade Representative launched Section three oh one investigations across fourteen trading partners. Regulators proposed retaliatory import tariffs reaching up to thirty five percent on affected goods."
             },
             {
                 "slide_index": 2,
-                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "teaserTitle": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
+                "headline": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
+                "teaserTitle": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Global trade sanctions now restrict twenty percent of the world crude tanker fleet. Maritime charterers face rising compliant vessel premiums and stringent ownership verification requirements."
+                "narration_line": "International sanctions now impact twenty percent of the global crude tanker fleet. This regulatory enforcement restricts over one thousand one hundred vessels from Western insurance services."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
-                "teaserTitle": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
+                "headline": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
+                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Port of Yantian has surpassed seventeen million twenty-foot equivalent units in annual volume. Rapid intermodal rail expansion continues to mitigate heavy container yard density across South China."
+                "narration_line": "The Port of Yantian surpassed seventeen million TEU units through strong export demand. Terminal yard utilization remains above eighty eight percent across major South China hubs."
             },
             {
                 "slide_index": 4,
-                "headline": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
-                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
+                "headline": "TRUCKING: REFRIGERATED SPOT RATES",
+                "teaserTitle": "RAIL: FRA BORDER CREW REGULATIONS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Argentina has officially passed legislation rolling back its historic maritime cabotage laws. International shipping lines can now transport domestic river and coastal cargo directly across key agricultural trade lanes."
+                "narration_line": "Refrigerated truckload spot rates rose to a record three dollars and sixty four cents per mile. Strong seasonal produce demand continues to tighten domestic highway capacity."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
-                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "headline": "RAIL: FRA BORDER CREW REGULATIONS",
+                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Aviation authorities have granted additional Hong Kong cargo flight rights to UPS and FedEx. The move expands main-deck air capacity for high-volume transpacific electronic and retail shipments."
+                "narration_line": "The Federal Railroad Administration finalized new crew rules to eliminate border delays. The directive establishes strict surveillance requirements for freight trains at Laredo."
             },
             {
                 "slide_index": 6,
-                "headline": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
+                "headline": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
+                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "C H Robinson has agreed to purchase RXO in a five point eight billion dollar transaction. The combined freight giant will manage over fifteen percent of the domestic brokerage market."
+                "narration_line": "Aviation authorities granted expanded Hong Kong traffic rights to major integrators. This expansion injects vital main deck capacity into high density transpacific routes."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
+                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The Federal Railroad Administration finalized new cross-border crew regulations for Mexican border corridors. The standardized operational rules aim to curb extensive interchange delays and prevent cargo theft."
+                "narration_line": "The New York City Council passed the Delivery Protection Act for last mile operators. Warehouse operators must secure municipal licenses while facing stricter operational oversight."
             },
             {
                 "slide_index": 8,

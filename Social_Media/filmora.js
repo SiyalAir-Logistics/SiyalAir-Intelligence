@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: US CHINA TRUCE EXTENSION",
-                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "visual_caption": "Washington and Beijing have officially extended their bilateral trade truce by 6 months. The pact stabilizes major transpacific tariffs while federal lawmakers review impending AI chip export controls."
+                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
+                "teaserTitle": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
+                "visual_caption": "USTR initiated Section 301 investigations targeting 14 trading partners. Regulators proposed retaliatory import tariffs of up to 35% on affected goods."
             },
             {
                 "slide_index": 2,
-                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "teaserTitle": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
-                "visual_caption": "Global trade sanctions now restrict 20% of the world crude tanker fleet. Maritime charterers face rising compliant vessel premiums and stringent ownership verification requirements."
+                "headline": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
+                "teaserTitle": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
+                "visual_caption": "International sanctions now impact 20% of the global crude tanker fleet. This enforcement restricts over 1,100 vessels from Western insurance services."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
-                "teaserTitle": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
-                "visual_caption": "The Port of Yantian has surpassed 17M TEU in annual volume. Rapid intermodal rail expansion continues to mitigate heavy container yard density across South China."
+                "headline": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
+                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES",
+                "visual_caption": "The Port of Yantian surpassed 17M TEUs through strong export demand. Terminal yard utilization remains above 88% across South China hubs."
             },
             {
                 "slide_index": 4,
-                "headline": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
-                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
-                "visual_caption": "Argentina has officially passed legislation rolling back its historic maritime cabotage laws. International shipping lines can now transport domestic river and coastal cargo directly across key agricultural trade lanes."
+                "headline": "TRUCKING: REFRIGERATED SPOT RATES",
+                "teaserTitle": "RAIL: FRA BORDER CREW REGULATIONS",
+                "visual_caption": "Refrigerated truckload spot rates rose to a record $3.64 per mile. Strong seasonal produce demand continues to tighten domestic highway capacity."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
-                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "visual_caption": "Aviation authorities have granted additional Hong Kong cargo flight rights to UPS and FedEx. The move expands main-deck air capacity for high-volume transpacific electronic and retail shipments."
+                "headline": "RAIL: FRA BORDER CREW REGULATIONS",
+                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
+                "visual_caption": "The FRA finalized new crew rules to eliminate border transit delays. The directive establishes strict surveillance requirements at Laredo."
             },
             {
                 "slide_index": 6,
-                "headline": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
-                "visual_caption": "C.H. Robinson has agreed to purchase RXO in a $5.8B transaction. The combined freight giant will manage over 15% of the domestic brokerage market."
+                "headline": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
+                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "visual_caption": "Aviation authorities granted expanded Hong Kong traffic rights to major integrators. This expansion injects vital main-deck capacity into transpacific routes."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
+                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
                 "teaserTitle": "",
-                "visual_caption": "The FRA finalized new cross-border crew regulations for Mexican border corridors. The standardized operational rules aim to curb extensive interchange delays and prevent cargo theft."
+                "visual_caption": "The NYC Council passed the Delivery Protection Act for last-mile operators. Warehouse operators must secure municipal licenses and strict compliance."
             },
             {
                 "slide_index": 8,
