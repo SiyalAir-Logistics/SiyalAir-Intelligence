@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
+        "hookTitle": "SANCTIONS NOW COVER A FIFTH OF GLOBAL CRUDE TANKER CAPACITY",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 INVESTIGATION",
-                "teaserTitle": "M&A: ROBINSON ACQUIRES RXO",
+                "headline": "TANKERS: CRUDE FLEET SANCTIONS",
+                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one probe targeting fourteen nations. Regulators are proposing steep import tariffs of up to thirty-five percent."
+                "narration_line": "Fresh figures show that twenty percent of global crude tanker capacity is now under sanctions. This restriction severely fragments maritime trade lanes and tightens vessel availability."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: ROBINSON ACQUIRES RXO",
-                "teaserTitle": "RAIL: INTERMODAL VOLUMES SURGE",
+                "headline": "REGULATION: BROKER TRANSPARENCY",
+                "teaserTitle": "RAIL: U.S. TRAFFIC SURGE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a massive five point eight billion dollar deal. The transaction adds expedited logistics and is slated to close in early twenty twenty-seven."
+                "narration_line": "Federal regulators issued a revised broker transparency proposal focusing on chain of custody. Brokers must now record essential carrier identification and license details for every movement."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: INTERMODAL VOLUMES SURGE",
-                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
+                "headline": "RAIL: U.S. TRAFFIC SURGE",
+                "teaserTitle": "MARITIME: SPOT RATES JUMP",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Total U.S. intermodal volumes surged ten point five percent annually to reach one point six million units in November. Railroads posted strong gains across nine major carload categories."
+                "narration_line": "United States railroads posted an eleven point three percent gain in total freight traffic. Carload categories expanded broadly as industrial demand rebounded ahead of year end."
             },
             {
                 "slide_index": 4,
-                "headline": "REGULATION: BROKER TRANSPARENCY",
-                "teaserTitle": "TRUCKING: SPOT RATES RECORD",
+                "headline": "MARITIME: SPOT RATES JUMP",
+                "teaserTitle": "OFFSHORE: BONDING RULES",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Federal regulators issued a revised broker transparency rule focusing strictly on chain of custody. Brokers must now record complete carrier identification data for every freight movement."
+                "narration_line": "Demand and tariff fears pushed transpacific ocean container spot rates up three percent. Carriers are aggressively enforcing rate hikes to offset ongoing schedule disruptions."
             },
             {
                 "slide_index": 5,
-                "headline": "TRUCKING: SPOT RATES RECORD",
-                "teaserTitle": "MARITIME: ASIA SPOT RATES JUMP",
+                "headline": "OFFSHORE: BONDING RULES",
+                "teaserTitle": "TRUCKING: REFRIGERATED RATES",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "National refrigerated truckload spot rates climbed to a record three dollars and sixty-four cents per mile. Perishable shippers face severe capacity constraints and rising transport overhead."
+                "narration_line": "The administration finalized a rollback of offshore bonding rules cutting guarantees by six point two billion dollars. Energy operators are adjusting capital allocation strategies accordingly."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: ASIA SPOT RATES JUMP",
-                "teaserTitle": "LABOR: WAREHOUSE DRONES EXPAND",
+                "headline": "TRUCKING: REFRIGERATED RATES",
+                "teaserTitle": "PORT: LOS ANGELES VOLUME",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Asia-U.S. ocean container spot rates jumped three percent to six thousand eight hundred dollars per box. Carriers are actively enforcing peak surcharges amid tight vessel capacity."
+                "narration_line": "Refrigerated truckload spot rates climbed to a record three dollars and sixty four cents per mile. Specialized equipment shortages intensified across major agricultural corridors."
             },
             {
                 "slide_index": 7,
-                "headline": "LABOR: WAREHOUSE DRONES EXPAND",
+                "headline": "PORT: LOS ANGELES VOLUME",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Major distributors are deploying autonomous inventory drones to streamline warehouse cycle counts. The technology successfully eliminates manual labor constraints across large fulfillment centers."
+                "narration_line": "The Port of Los Angeles logged the busiest November in its historical operating timeline. High container volumes continue to generate landside congestion across terminals."
             },
             {
                 "slide_index": 8,
