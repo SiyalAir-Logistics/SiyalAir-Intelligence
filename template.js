@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301 INVESTIGATION PROPOSING TARIFFS OF UP TO 35",
-        "titleBlue": "PERCENT",
-        "footerSummary": "USTR launches a sweeping Section 301 investigation against 14 trading partners, proposing tariffs up to 35% to counter industrial overcapacity."
+        "titleWhite": "US CHINA TRUCE",
+        "titleBlue": "EXTENSION",
+        "footerSummary": "US and China extend their trade truce by 6 months, stabilizing key tariffs while impending high-tech export controls introduce fresh compliance scrutiny."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF INVESTIGATION",
+            "heading": "TRADE: US CHINA TRUCE EXTENSION",
             "paragraphs": [
-                "The Office of the United States Trade Representative formally initiated a wide-ranging Section 301 investigation targeting 14 key international trading partners over structural industrial excess capacity. Federal trade officials have proposed punitive tariffs of up to 35% across affected product categories to protect domestic manufacturing from subsidized foreign imports. Importers and procurement executives must immediately audit supply chain exposure to these targeted jurisdictions.",
-                "The proposed tariff hikes threaten to significantly inflate landed procurement costs and force rapid supplier diversification away from high-risk regions. Corporate logistics teams must model alternative sourcing lanes now to mitigate margin erosion ahead of final trade enforcement determinations."
+                "Washington and Beijing have finalized a 6-month extension to their bilateral trade truce, temporarily shielding transpacific supply chains from immediate tariff escalation. The agreement freezes retaliatory duty hikes across critical manufacturing sectors while pending federal legislation evaluates strict export limits on artificial intelligence semiconductor technology. Transpacific volume projections indicate sustained routing demand through major West Coast gateways.",
+                "Importers gain critical operational breathing room through Q2, yet long-term procurement models must account for heightened compliance audits around restricted electronic components. Logistics planners must accelerate dual-sourcing strategies across Southeast Asia before the extension expires."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: CARRIER SCHEDULE RELIABILITY PLUNGES",
+            "nextUpTease": "TANKERS: SANCTIONS HIT 20% OF FLEET",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-24T08:00:00Z",
+                "Source: https://www.cnbc.com",
+                "Published: 2026-12-24T04:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
+            "heading": "TANKERS: SANCTIONS HIT 20% OF FLEET",
             "paragraphs": [
-                "Global ocean carrier schedule reliability has deteriorated to its lowest performance level since the COVID-19 pandemic, according to fresh data from Sea-Intelligence. Chronic port congestion, persistent routing diversions, and unpredictable vessel bunching continue to wreak havoc on maritime transit timetables. Shippers are experiencing severe delivery delays across major east-west container trade corridors.",
-                "Unreliable ocean transit schedules force inventory planners to hold higher safety stock levels, driving up warehouse holding costs and working capital requirements. Logistics managers must build extended buffer times into quarterly shipping forecasts to manage customer service expectations."
+                "International sanctions now encompass 20% of the global crude tanker fleet following intensified regulatory enforcement against illicit maritime trade networks. Data from Clarksons Research indicates that over 1,100 wet bulk vessels face operational exclusions from Western insurance, bunkering, and canal transit services. The resulting tonnage deficit has tightened available compliant capacity across major crude transport corridors.",
+                "Charterers face higher clean-tanker premiums and increased due diligence burdens to verify vessel ownership histories and prevent regulatory fines. Energy supply chain directors must secure vetted tonnage commitments early to avoid spot market surcharges and transit delays."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+            "nextUpTease": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-23T08:00:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-24T06:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+            "heading": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
             "paragraphs": [
-                "DAT Freight & Analytics reported that the national average spot rate for refrigerated truckload freight surged to an all-time record of $3.64 per mile in November. Specialized equipment shortages intensified across major agricultural shipping corridors as seasonal perishable demand reached annual peaks. Fleet operators continue to struggle with elevated operating overhead and strict compliance costs.",
-                "Shippers relying heavily on temperature-controlled transport face escalating freight budgets and constrained spot market capacity. Transportation leaders must lock in dedicated contract carriage agreements immediately to insulate supply chains from ongoing refrigerated rate volatility."
+                "The Port of Yantian has crossed the 17M TEU annual throughput threshold, buoyed by expanding inland rail connections and aggressive pre-holiday factory dispatches. Marine terminal operations report continuous yard utilization above 88% as feeder vessel traffic surges across South China hubs. Dedicated intermodal rail corridors have cushioned regional dwell times despite record container velocity.",
+                "Shippers moving cargo through Pearl River Delta hubs face localized container equipment imbalances and tightened gate reservation slots. Supply chain managers must coordinate early export bookings with forwarders to bypass peak gate congestion and avoid terminal rollover penalties."
             ],
             "imageUrl": "",
-            "nextUpTease": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+            "nextUpTease": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-21T08:00:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-24T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+            "heading": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
             "paragraphs": [
-                "The Federal Motor Carrier Safety Administration published a supplemental rulemaking proposal that fundamentally rewrites federal broker transparency mandates. The updated regulatory framework shifts enforcement focus away from margin disclosures and onto rigorous chain-of-custody tracking and fraud prevention. Licensed brokers are now required to log specific carrier USDOT numbers, VINs, and license plates for every transaction.",
-                "Freight intermediaries must upgrade internal compliance software rapidly to capture mandatory carrier verification data without slowing daily operations. Shippers benefit directly from enhanced network security and reduced exposure to fraudulent carrier impersonation scams."
+                "Argentina's national legislature has voted to overturn decades-old maritime cabotage laws, permitting foreign-flagged vessels to handle domestic coastal and river cargo movements. The deregulation breaks domestic carrier monopolies across key Parana River agricultural routes and South Atlantic industrial ports. Ocean lines are restructuring regional feeder networks to capitalize on direct river-to-ocean transshipment options.",
+                "Shippers operating in South America stand to gain lower coastal transport rates and higher vessel frequency for grain and commodity exports. Regional procurement heads should benchmark emerging international feeder services against existing trucking corridors to reduce landed logistics costs."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: LOS ANGELES SURGE",
+            "nextUpTease": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-10T08:00:00Z",
+                "Published: 2026-12-24T05:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "PORTS: LOS ANGELES SURGE",
+            "heading": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
             "paragraphs": [
-                "The Port of Los Angeles logged the busiest November in its historical operating timeline, driven by sustained import demand and aggressive holiday restocking. Overwhelmed by record vessel calls and high container volumes, local marine terminals experienced persistent landside congestion. Terminal operators are actively implementing extended gate hours to accelerate box turnaround times.",
-                "Congestion at primary Pacific gateway terminals threatens to delay downstream distribution schedules for regional retail supply chains. Supply chain directors must utilize real-time port analytics and alternative routing options to bypass growing gateway bottlenecks."
+                "Aviation authorities have granted expanded Hong Kong traffic rights to global integrators UPS and FedEx, augmenting dedicated freighter frequencies on primary Asian export lanes. The expanded bilateral permissions inject critical main-deck capacity into high-density transpacific e-commerce and high-tech corridors. The move comes as Hong Kong International Airport operates near peak seasonal handling limits.",
+                "Cross-border electronics and apparel shippers secure greater capacity certainty and faster transit times into North American distribution hubs. Shippers should renegotiate guaranteed space allocations to reduce reliance on volatile spot charter markets during peak quarters."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+            "nextUpTease": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "tags": [
-                "Source: https://www.dcvelocity.com",
-                "Published: 2026-12-23T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-24T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+            "heading": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "paragraphs": [
-                "A massive freighter spending spree by major global carriers and integrators threatens to squeeze smaller forwarders out of the main-deck air cargo market. Independent freight forwarders are finding it increasingly difficult to secure reliable charter allocations amid heavy holiday demand. Premium air routing costs continue to escalate across key transpacific and Europe lanes.",
-                "Smaller logistics providers face severe margin compression as dominant carriers prioritize enterprise accounts and long-term contracts. Shippers must establish direct carrier relationships or partner with well-capitalized forwarders to secure guaranteed air cargo uplift."
+                "C.H. Robinson has reached a definitive agreement to acquire freight broker RXO in a $5.8B cash-and-stock consolidation, scheduled to close in early 2027. The mega-merger unites massive truckload brokerage operations with RXO's specialized last-mile and expedited delivery networks across North America. The combined entity will manage over 15% of the domestic outsourced freight market.",
+                "Consolidation among top-tier freight intermediaries signals heightened contract pricing discipline and potential carrier capacity rebalancing across major lanes. Shippers must evaluate carrier diversification strategies to preserve negotiating leverage as market concentration increases."
             ],
             "imageUrl": "",
-            "nextUpTease": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+            "nextUpTease": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-22T08:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-24T03:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+            "heading": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
             "paragraphs": [
-                "Growing concern over low water levels on the Rhine River has prompted major operators like Maersk to introduce a steep low-water surcharge ladder. Surcharge fees could reach up to \u20ac1,400 per 40ft container as barge draft restrictions limit vessel cargo carrying capacity. European chemical and industrial shippers are already experiencing river transport disruptions.",
-                "Reduced barge payload capacity forces industrial manufacturers to shift high-volume cargo onto constrained rail and road networks, driving up inland freight costs. Supply chain managers must diversify transport modes early to prevent plant shutdowns caused by river logistics bottlenecks."
+                "The Federal Railroad Administration finalized a comprehensive crew staffing rule designed to eliminate international rail interchange bottlenecks and combat organized cargo theft at the US-Mexico border. The directive establishes mandatory operating standards and continuous surveillance requirements for cross-border freight trains passing through Laredo and Eagle Pass gateways. Cross-border interchange transit times have averaged 14-hour delays due to security screenings.",
+                "Cross-border automotive and industrial shippers gain more predictable delivery windows and reduced cargo pilferage risks across Mexican manufacturing corridors. Enterprise logistics managers must align border crossing schedules with updated carrier operating protocols to maximize rail intermodal efficiency."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-22T08:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-24T03:30:00Z",
                 "Status: Audited & True"
             ]
         }

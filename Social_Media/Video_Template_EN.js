@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS UNDER SECTION THREE HUNDRED ONE",
+        "hookTitle": "US CHINA EXTENDS TRADE TRUCE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF INVESTIGATION",
-                "teaserTitle": "MARITIME: CARRIER SCHEDULE RELIABILITY PLUNGES",
+                "headline": "TRADE: US CHINA TRUCE EXTENSION",
+                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched an investigation into fourteen trading partners, proposing tariffs of up to thirty five percent. Importers must urgently audit supply chains to mitigate impending cost increases."
+                "narration_line": "Washington and Beijing have officially extended their bilateral trade truce by six months. The pact stabilizes major transpacific tariffs while federal lawmakers review impending artificial intelligence chip export controls."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
-                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "teaserTitle": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Global ocean carrier schedule reliability has hit its lowest level since the pandemic due to severe port congestion. Shippers must build extended buffer times into quarterly forecasts."
+                "narration_line": "Global trade sanctions now restrict twenty percent of the world crude tanker fleet. Maritime charterers face rising compliant vessel premiums and stringent ownership verification requirements."
             },
             {
                 "slide_index": 3,
-                "headline": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
-                "teaserTitle": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+                "headline": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
+                "teaserTitle": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Refrigerated truckload spot rates reached a record three dollars and sixty four cents per mile in November. Fleets face rising operating overhead and seasonal equipment shortages."
+                "narration_line": "The Port of Yantian has surpassed seventeen million twenty-foot equivalent units in annual volume. Rapid intermodal rail expansion continues to mitigate heavy container yard density across South China."
             },
             {
                 "slide_index": 4,
-                "headline": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
-                "teaserTitle": "PORTS: LOS ANGELES SURGE",
+                "headline": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
+                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Federal regulators published revised broker transparency rules focusing on chain of custody and fraud prevention. Intermediaries must upgrade compliance software to verify carrier identification data."
+                "narration_line": "Argentina has officially passed legislation rolling back its historic maritime cabotage laws. International shipping lines can now transport domestic river and coastal cargo directly across key agricultural trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: LOS ANGELES SURGE",
-                "teaserTitle": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+                "headline": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
+                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Port of Los Angeles logged its busiest November in history, creating severe landside terminal congestion. Logistics directors must utilize real time analytics to bypass bottlenecks."
+                "narration_line": "Aviation authorities have granted additional Hong Kong cargo flight rights to UPS and FedEx. The move expands main-deck air capacity for high-volume transpacific electronic and retail shipments."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
-                "teaserTitle": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+                "headline": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "A massive freighter spending spree threatens to squeeze smaller forwarders out of the main deck air market. Shippers need direct carrier relationships to secure guaranteed uplift."
+                "narration_line": "C H Robinson has agreed to purchase RXO in a five point eight billion dollar transaction. The combined freight giant will manage over fifteen percent of the domestic brokerage market."
             },
             {
                 "slide_index": 7,
-                "headline": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+                "headline": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Low water on the Rhine River prompted Maersk to introduce steep surcharge ladders up to fourteen hundred euros. Industrial shippers must diversify transport modes to prevent delays."
+                "narration_line": "The Federal Railroad Administration finalized new cross-border crew regulations for Mexican border corridors. The standardized operational rules aim to curb extensive interchange delays and prevent cargo theft."
             },
             {
                 "slide_index": 8,

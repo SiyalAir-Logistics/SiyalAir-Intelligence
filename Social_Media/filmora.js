@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF INVESTIGATION",
-                "teaserTitle": "MARITIME: CARRIER SCHEDULE RELIABILITY PLUNGES",
-                "visual_caption": "USTR targets 14 trading partners in a Section 301 investigation, proposing tariffs of up to 35%. Importers must audit supply chain exposure to avoid steep cost increases."
+                "headline": "TRADE: US CHINA TRUCE EXTENSION",
+                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "visual_caption": "Washington and Beijing have officially extended their bilateral trade truce by 6 months. The pact stabilizes major transpacific tariffs while federal lawmakers review impending AI chip export controls."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
-                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
-                "visual_caption": "Ocean carrier schedule reliability has hit its lowest level since COVID-19. Shippers must build extended buffer times into quarterly shipping forecasts."
+                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "teaserTitle": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
+                "visual_caption": "Global trade sanctions now restrict 20% of the world crude tanker fleet. Maritime charterers face rising compliant vessel premiums and stringent ownership verification requirements."
             },
             {
                 "slide_index": 3,
-                "headline": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
-                "teaserTitle": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
-                "visual_caption": "Refrigerated spot rates rose to a record $3.64 per mile in November. Fleets face rising operating overhead and specialized equipment shortages."
+                "headline": "PORTS: YANTIAN SURPASSES 17M TEU RECORD",
+                "teaserTitle": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
+                "visual_caption": "The Port of Yantian has surpassed 17M TEU in annual volume. Rapid intermodal rail expansion continues to mitigate heavy container yard density across South China."
             },
             {
                 "slide_index": 4,
-                "headline": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
-                "teaserTitle": "PORTS: LOS ANGELES SURGE",
-                "visual_caption": "FMCSA published a revised broker transparency proposal focused on chain of custody. Intermediaries must capture mandatory carrier verification data."
+                "headline": "REGULATION: ARGENTINA CABOTAGE ROLLBACK",
+                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
+                "visual_caption": "Argentina has officially passed legislation rolling back its historic maritime cabotage laws. International shipping lines can now transport domestic river and coastal cargo directly across key agricultural trade lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: LOS ANGELES SURGE",
-                "teaserTitle": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
-                "visual_caption": "The Port of LA logged its busiest November in history, causing severe landside congestion. Supply chain leaders must utilize real-time port analytics."
+                "headline": "AIR CARGO: HONG KONG TRAFFIC EXPANSION",
+                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "visual_caption": "Aviation authorities have granted additional Hong Kong cargo flight rights to UPS and FedEx. The move expands main-deck air capacity for high-volume transpacific electronic and retail shipments."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
-                "teaserTitle": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
-                "visual_caption": "Freighter spending sprees threaten to squeeze smaller forwarders out of the market. Shippers must secure direct carrier allocations to guarantee uplift."
+                "headline": "LOGISTICS: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
+                "visual_caption": "C.H. Robinson has agreed to purchase RXO in a $5.8B transaction. The combined freight giant will manage over 15% of the domestic brokerage market."
             },
             {
                 "slide_index": 7,
-                "headline": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+                "headline": "RAIL: FRA CREW RULE TACKLES MEXICO DELAYS",
                 "teaserTitle": "",
-                "visual_caption": "Low water on the Rhine has triggered Maersk surcharges of up to \u20ac1,400 per box. Industrial shippers must diversify transport modes to avoid disruptions."
+                "visual_caption": "The FRA finalized new cross-border crew regulations for Mexican border corridors. The standardized operational rules aim to curb extensive interchange delays and prevent cargo theft."
             },
             {
                 "slide_index": 8,
