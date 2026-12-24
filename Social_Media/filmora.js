@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TANKERS: CRUDE FLEET SANCTIONS",
-                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
-                "visual_caption": "Sanctions now restrict 20% of global crude tanker capacity. This fleet limitation tightens maritime supply chains and drives compliance risks."
+                "headline": "USTR: SECTION 301 TARIFF INVESTIGATION",
+                "teaserTitle": "MARITIME: CARRIER SCHEDULE RELIABILITY PLUNGES",
+                "visual_caption": "USTR targets 14 trading partners in a Section 301 investigation, proposing tariffs of up to 35%. Importers must audit supply chain exposure to avoid steep cost increases."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: BROKER TRANSPARENCY",
-                "teaserTitle": "RAIL: U.S. TRAFFIC SURGE",
-                "visual_caption": "FMCSA published a revised broker transparency proposal targeting fraud. Intermediaries must record USDOT numbers, VINs, and plates for every load."
+                "headline": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
+                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+                "visual_caption": "Ocean carrier schedule reliability has hit its lowest level since COVID-19. Shippers must build extended buffer times into quarterly shipping forecasts."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: U.S. TRAFFIC SURGE",
-                "teaserTitle": "MARITIME: SPOT RATES JUMP",
-                "visual_caption": "U.S. rail traffic posted an 11.3% year-over-year volume gain. Nine of 10 carload categories reported higher activity across the network."
+                "headline": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+                "teaserTitle": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+                "visual_caption": "Refrigerated spot rates rose to a record $3.64 per mile in November. Fleets face rising operating overhead and specialized equipment shortages."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SPOT RATES JUMP",
-                "teaserTitle": "OFFSHORE: BONDING RULES",
-                "visual_caption": "Asia-U.S. container spot rates jumped 3% to $6.8K per box. Carriers are leveraging holiday booking demand to enforce aggressive rate hikes."
+                "headline": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+                "teaserTitle": "PORTS: LOS ANGELES SURGE",
+                "visual_caption": "FMCSA published a revised broker transparency proposal focused on chain of custody. Intermediaries must capture mandatory carrier verification data."
             },
             {
                 "slide_index": 5,
-                "headline": "OFFSHORE: BONDING RULES",
-                "teaserTitle": "TRUCKING: REFRIGERATED RATES",
-                "visual_caption": "The U.S. slashed offshore decommissioning bonding rules by $6.2B. Energy operators face lower financial assurance burdens in federal waters."
+                "headline": "PORTS: LOS ANGELES SURGE",
+                "teaserTitle": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+                "visual_caption": "The Port of LA logged its busiest November in history, causing severe landside congestion. Supply chain leaders must utilize real-time port analytics."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKING: REFRIGERATED RATES",
-                "teaserTitle": "PORT: LOS ANGELES VOLUME",
-                "visual_caption": "Refrigerated truckload spot rates hit a November record of $3.64 per mile. Capacity shortages continue to impact agricultural supply chains."
+                "headline": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+                "teaserTitle": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
+                "visual_caption": "Freighter spending sprees threaten to squeeze smaller forwarders out of the market. Shippers must secure direct carrier allocations to guarantee uplift."
             },
             {
                 "slide_index": 7,
-                "headline": "PORT: LOS ANGELES VOLUME",
+                "headline": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
                 "teaserTitle": "",
-                "visual_caption": "The Port of Los Angeles logged its busiest November in history. High import volumes are straining local drayage and terminal operations."
+                "visual_caption": "Low water on the Rhine has triggered Maersk surcharges of up to \u20ac1,400 per box. Industrial shippers must diversify transport modes to avoid disruptions."
             },
             {
                 "slide_index": 8,

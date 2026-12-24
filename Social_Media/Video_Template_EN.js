@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SANCTIONS NOW COVER A FIFTH OF GLOBAL CRUDE TANKER CAPACITY",
+        "hookTitle": "USTR TARGETS FOURTEEN TRADING PARTNERS UNDER SECTION THREE HUNDRED ONE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TANKERS: CRUDE FLEET SANCTIONS",
-                "teaserTitle": "REGULATION: BROKER TRANSPARENCY",
+                "headline": "USTR: SECTION 301 TARIFF INVESTIGATION",
+                "teaserTitle": "MARITIME: CARRIER SCHEDULE RELIABILITY PLUNGES",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Fresh figures show that twenty percent of global crude tanker capacity is now under sanctions. This restriction severely fragments maritime trade lanes and tightens vessel availability."
+                "narration_line": "The United States Trade Representative launched an investigation into fourteen trading partners, proposing tariffs of up to thirty five percent. Importers must urgently audit supply chains to mitigate impending cost increases."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: BROKER TRANSPARENCY",
-                "teaserTitle": "RAIL: U.S. TRAFFIC SURGE",
+                "headline": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
+                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Federal regulators issued a revised broker transparency proposal focusing on chain of custody. Brokers must now record essential carrier identification and license details for every movement."
+                "narration_line": "Global ocean carrier schedule reliability has hit its lowest level since the pandemic due to severe port congestion. Shippers must build extended buffer times into quarterly forecasts."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: U.S. TRAFFIC SURGE",
-                "teaserTitle": "MARITIME: SPOT RATES JUMP",
+                "headline": "TRUCKING: REFRIGERATED SPOT RATES HIT RECORD",
+                "teaserTitle": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "United States railroads posted an eleven point three percent gain in total freight traffic. Carload categories expanded broadly as industrial demand rebounded ahead of year end."
+                "narration_line": "Refrigerated truckload spot rates reached a record three dollars and sixty four cents per mile in November. Fleets face rising operating overhead and seasonal equipment shortages."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SPOT RATES JUMP",
-                "teaserTitle": "OFFSHORE: BONDING RULES",
+                "headline": "COMPLIANCE: REVISED BROKER TRANSPARENCY RULES",
+                "teaserTitle": "PORTS: LOS ANGELES SURGE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Demand and tariff fears pushed transpacific ocean container spot rates up three percent. Carriers are aggressively enforcing rate hikes to offset ongoing schedule disruptions."
+                "narration_line": "Federal regulators published revised broker transparency rules focusing on chain of custody and fraud prevention. Intermediaries must upgrade compliance software to verify carrier identification data."
             },
             {
                 "slide_index": 5,
-                "headline": "OFFSHORE: BONDING RULES",
-                "teaserTitle": "TRUCKING: REFRIGERATED RATES",
+                "headline": "PORTS: LOS ANGELES SURGE",
+                "teaserTitle": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The administration finalized a rollback of offshore bonding rules cutting guarantees by six point two billion dollars. Energy operators are adjusting capital allocation strategies accordingly."
+                "narration_line": "The Port of Los Angeles logged its busiest November in history, creating severe landside terminal congestion. Logistics directors must utilize real time analytics to bypass bottlenecks."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKING: REFRIGERATED RATES",
-                "teaserTitle": "PORT: LOS ANGELES VOLUME",
+                "headline": "AIR CARGO: FREIGHTER CAPACITY SQUEEZE",
+                "teaserTitle": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Refrigerated truckload spot rates climbed to a record three dollars and sixty four cents per mile. Specialized equipment shortages intensified across major agricultural corridors."
+                "narration_line": "A massive freighter spending spree threatens to squeeze smaller forwarders out of the main deck air market. Shippers need direct carrier relationships to secure guaranteed uplift."
             },
             {
                 "slide_index": 7,
-                "headline": "PORT: LOS ANGELES VOLUME",
+                "headline": "INLAND WATERWAYS: RHINE LOW WATER SURCHARGES",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The Port of Los Angeles logged the busiest November in its historical operating timeline. High container volumes continue to generate landside congestion across terminals."
+                "narration_line": "Low water on the Rhine River prompted Maersk to introduce steep surcharge ladders up to fourteen hundred euros. Industrial shippers must diversify transport modes to prevent delays."
             },
             {
                 "slide_index": 8,
