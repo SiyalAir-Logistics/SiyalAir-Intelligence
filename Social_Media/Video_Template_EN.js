@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS TRADING PARTNERS WITH TARIFFS",
+        "hookTitle": "PIER 300 $1B EXPANSION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF PROPOSALS",
-                "teaserTitle": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
+                "headline": "PORTS: PIER 300 $1B EXPANSION",
+                "teaserTitle": "M&A: C.H. ROBINSON BUYS RXO",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched Section three oh one investigations across fourteen trading partners. Regulators proposed retaliatory import tariffs reaching up to thirty five percent on affected goods."
+                "narration_line": "The Port of Los Angeles and CMA CGM committed one billion dollars to upgrade the Pier three hundred container terminal. The project will expand container handling capacity by thirty percent."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: SANCTIONS HIT CRUDE TANKERS",
-                "teaserTitle": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
+                "headline": "M&A: C.H. ROBINSON BUYS RXO",
+                "teaserTitle": "FREIGHT: ASIA SPOT RATES SURGE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "International sanctions now impact twenty percent of the global crude tanker fleet. This regulatory enforcement restricts over one thousand one hundred vessels from Western insurance services."
+                "narration_line": "C.H. Robinson agreed to acquire competitor RXO in a deal valued at five point eight billion dollars. The strategic merger consolidates major brokerage scale across expedited and last-mile freight networks."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: YANTIAN SURPASSES VOLUME RECORD",
-                "teaserTitle": "TRUCKING: REFRIGERATED SPOT RATES",
+                "headline": "FREIGHT: ASIA SPOT RATES SURGE",
+                "teaserTitle": "MARITIME: LINER RELIABILITY COLLAPSE",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Port of Yantian surpassed seventeen million TEU units through strong export demand. Terminal yard utilization remains above eighty eight percent across major South China hubs."
+                "narration_line": "Transpacific container spot freight rates jumped three percent to six thousand eight hundred eleven dollars per container. Pre-holiday cargo front-loading and tariff concerns continue driving ocean transport costs higher."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: REFRIGERATED SPOT RATES",
-                "teaserTitle": "RAIL: FRA BORDER CREW REGULATIONS",
+                "headline": "MARITIME: LINER RELIABILITY COLLAPSE",
+                "teaserTitle": "MODERNIZATION: BARCELONA STS CRANES",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Refrigerated truckload spot rates rose to a record three dollars and sixty four cents per mile. Strong seasonal produce demand continues to tighten domestic highway capacity."
+                "narration_line": "Global container liner schedule reliability fell to multi-year lows amid widespread container yard gridlock. Shippers face transshipment arrival delays averaging up to fourteen days across major global corridors."
             },
             {
                 "slide_index": 5,
-                "headline": "RAIL: FRA BORDER CREW REGULATIONS",
-                "teaserTitle": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
+                "headline": "MODERNIZATION: BARCELONA STS CRANES",
+                "teaserTitle": "REGULATION: FMCSA BROKER RULE REVISION",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Federal Railroad Administration finalized new crew rules to eliminate border delays. The directive establishes strict surveillance requirements for freight trains at Laredo."
+                "narration_line": "APM Terminals delivered two advanced ship-to-shore cranes to its terminal in the Port of Barcelona. The one hundred fifty-six million euro modernization expands operational support for ultra-large container ships."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: HONG KONG TRAFFIC RIGHTS",
-                "teaserTitle": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "headline": "REGULATION: FMCSA BROKER RULE REVISION",
+                "teaserTitle": "ENFORCEMENT: ABF 3.5T CONTRABAND BUST",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Aviation authorities granted expanded Hong Kong traffic rights to major integrators. This expansion injects vital main deck capacity into high density transpacific routes."
+                "narration_line": "Federal transportation regulators revised broker transparency proposals to focus on freight fraud prevention. Intermediaries must now record vehicle identification numbers and plate details for every dispatched load."
             },
             {
                 "slide_index": 7,
-                "headline": "REGULATION: NYC DELIVERY PROTECTION ACT",
+                "headline": "ENFORCEMENT: ABF 3.5T CONTRABAND BUST",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act for last mile operators. Warehouse operators must secure municipal licenses while facing stricter operational oversight."
+                "narration_line": "Australian border authorities intercepted three point five tons of illicit tobacco at the Port of Melbourne. Customs officials expanded algorithmic inspections, increasing physical hold times across commercial container terminals."
             },
             {
                 "slide_index": 8,
