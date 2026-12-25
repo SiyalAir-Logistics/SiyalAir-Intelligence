@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: USTR 35% SECTION 301 PROBE",
-                "teaserTitle": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
-                "visual_caption": "The USTR launched a Section 301 probe against 14 nations proposing tariffs up to 35%. Shippers face sudden margin pressure across global sourcing networks."
+                "headline": "MARITIME: ASIA US CONTAINER SPOT RATES SURGE",
+                "teaserTitle": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
+                "visual_caption": "Asia-US ocean spot rates climbed 3% to $6,811 per FEU. Ocean carriers are aggressively restricting slot capacity to capture higher freight yields."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
-                "teaserTitle": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
-                "visual_caption": "A federal override has officially eliminated California's strict harbor craft and at-berth vessel emissions rules. Ocean carriers and marine terminals gain immediate relief from costly shore-power retrofit mandates."
+                "headline": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
+                "teaserTitle": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
+                "visual_caption": "North American rail traffic surged 11.3% year-over-year. Heavy industrial shipments of coal and raw metals drove the accelerated freight volumes."
             },
             {
                 "slide_index": 3,
-                "headline": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
-                "teaserTitle": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
-                "visual_caption": "Fresh shipping intelligence confirms that 20% of the global crude tanker fleet is now under international trade sanctions. Wet bulk charter premiums are surging across compliant commercial routes."
+                "headline": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
+                "teaserTitle": "CORPORATE: HUB GROUP STOCK SINKS 20%",
+                "visual_caption": "Federal regulators overhauled broker transparency rules to combat freight fraud. Intermediaries must log exact USDOT numbers and VINs for every carrier."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
-                "teaserTitle": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
-                "visual_caption": "The US secured expanded Hong Kong air traffic rights for cargo giants FedEx and UPS. The regulatory move injects critical transpacific main-deck freighter lift for regional e-commerce volumes."
+                "headline": "CORPORATE: HUB GROUP STOCK SINKS 20%",
+                "teaserTitle": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
+                "visual_caption": "Hub Group equity sank 20% following the sudden exit of its auditor. Investors are scrutinizing balance sheet stability across 3PL providers."
             },
             {
                 "slide_index": 5,
-                "headline": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
-                "teaserTitle": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
-                "visual_caption": "New York City passed legislation requiring mandatory licenses for last-mile logistics hubs and delivery operators. E-commerce carriers warn that municipal routing caps will escalate final-mile parcel shipping costs."
+                "headline": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
+                "teaserTitle": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
+                "visual_caption": "APM Terminals deployed new gantry cranes to modernize its Barcelona facility. The \u20ac156M investment significantly improves berth productivity."
             },
             {
                 "slide_index": 6,
-                "headline": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
-                "teaserTitle": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
-                "visual_caption": "US intermodal rail volume surged 10.5% in November to 1.6M units. Rail shippers face emerging inland ramp bottlenecks across major industrial corridors."
+                "headline": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
+                "teaserTitle": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "visual_caption": "Australian border officers seized over 3.5 tonnes of illicit tobacco in Melbourne. The contraband was hidden inside a container from China."
             },
             {
                 "slide_index": 7,
-                "headline": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "DP World committed $250M to modernize Chile's Port of San Antonio terminal. The investment adds 400K TEUs of annual South American capacity."
+                "headline": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "teaserTitle": "",
+                "visual_caption": "Last-mile carrier UniUni suspended US operations and stranded holiday parcels. Competitors are stepping in to rescue halted regional deliveries."
             },
             {
                 "slide_index": 8,

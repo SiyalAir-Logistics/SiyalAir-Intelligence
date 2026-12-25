@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR PROPOSES 35% SECTION 301 TARIFFS",
+        "hookTitle": "ASIA US CONTAINER SPOT RATES SURGE",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TARIFFS: USTR 35% SECTION 301 PROBE",
-                "teaserTitle": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
+                "headline": "MARITIME: ASIA US CONTAINER SPOT RATES SURGE",
+                "teaserTitle": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one probe against fourteen nations proposing tariffs up to thirty-five percent. Shippers face sudden margin pressure across global sourcing networks."
+                "narration_line": "Transpacific ocean spot rates jumped three percent to six thousand eight hundred eleven dollars per FEU. Ocean carriers are aggressively restricting slot capacity to capture higher freight yields."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
-                "teaserTitle": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
+                "headline": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
+                "teaserTitle": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "A federal override has officially eliminated California's strict harbor craft and at-berth vessel emissions rules. Ocean carriers and marine terminals gain immediate relief from costly shore-power retrofit mandates."
+                "narration_line": "North American rail traffic surged eleven point three percent year over year. Heavy industrial shipments of coal and raw metals drove the accelerated freight volumes."
             },
             {
                 "slide_index": 3,
-                "headline": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
-                "teaserTitle": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
+                "headline": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
+                "teaserTitle": "CORPORATE: HUB GROUP STOCK SINKS 20%",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Fresh shipping intelligence confirms that twenty percent of the global crude tanker fleet is now under international trade sanctions. Wet bulk charter premiums are surging across compliant commercial routes."
+                "narration_line": "Federal regulators overhauled broker transparency rules to combat widespread freight fraud. Intermediaries must now log exact USDOT numbers and vehicle identification numbers for every carrier."
             },
             {
                 "slide_index": 4,
-                "headline": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
-                "teaserTitle": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
+                "headline": "CORPORATE: HUB GROUP STOCK SINKS 20%",
+                "teaserTitle": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The United States secured expanded Hong Kong air traffic rights for cargo giants FedEx and UPS. The regulatory move injects critical transpacific main-deck freighter lift for regional e-commerce volumes."
+                "narration_line": "Hub Group equity sank twenty percent following the sudden exit of its auditor. Investors are scrutinizing balance sheet stability across third-party logistics providers."
             },
             {
                 "slide_index": 5,
-                "headline": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
-                "teaserTitle": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
+                "headline": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
+                "teaserTitle": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "New York City passed legislation requiring mandatory licenses for last-mile logistics hubs and delivery operators. E-commerce carriers warn that municipal routing caps will escalate final-mile parcel shipping costs."
+                "narration_line": "APM Terminals deployed new gantry cranes to modernize its Barcelona container facility. The capital investment significantly improves berth productivity and vessel turnaround times."
             },
             {
                 "slide_index": 6,
-                "headline": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
-                "teaserTitle": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
+                "headline": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
+                "teaserTitle": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "United States intermodal rail volume surged ten point five percent in November to one point six million units. Rail shippers face emerging inland ramp bottlenecks across major industrial corridors."
+                "narration_line": "Australian border officers seized over three point five tonnes of illicit tobacco in Melbourne. The contraband was hidden inside a commercial container arriving from China."
             },
             {
                 "slide_index": 7,
-                "headline": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "DP World committed two hundred and fifty million dollars to modernize Chile's Port of San Antonio terminal. The investment adds four hundred thousand container units of annual South American capacity."
+                "narration_line": "Last-mile carrier UniUni suspended holiday operations and stranded consumer parcels. Competitors are stepping in to rescue halted deliveries across regional distribution networks."
             },
             {
                 "slide_index": 8,
