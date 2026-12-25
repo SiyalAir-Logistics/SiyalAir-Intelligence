@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "PORTS: PIER 300 $1B EXPANSION",
-                "teaserTitle": "M&A: C.H. ROBINSON BUYS RXO",
-                "visual_caption": "The Port of Los Angeles and CMA CGM committed $1B to upgrade the Pier 300 container terminal. The project will expand container handling capacity by 30%."
+                "headline": "TARIFFS: USTR 35% SECTION 301 PROBE",
+                "teaserTitle": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
+                "visual_caption": "The USTR launched a Section 301 probe against 14 nations proposing tariffs up to 35%. Shippers face sudden margin pressure across global sourcing networks."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: C.H. ROBINSON BUYS RXO",
-                "teaserTitle": "FREIGHT: ASIA SPOT RATES SURGE",
-                "visual_caption": "C.H. Robinson agreed to acquire competitor RXO in a deal valued at $5.8B. The strategic merger consolidates major brokerage scale across expedited and last-mile freight networks."
+                "headline": "REGULATION: OVERRIDE OF CA EMISSIONS RULES",
+                "teaserTitle": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
+                "visual_caption": "A federal override has officially eliminated California's strict harbor craft and at-berth vessel emissions rules. Ocean carriers and marine terminals gain immediate relief from costly shore-power retrofit mandates."
             },
             {
                 "slide_index": 3,
-                "headline": "FREIGHT: ASIA SPOT RATES SURGE",
-                "teaserTitle": "MARITIME: LINER RELIABILITY COLLAPSE",
-                "visual_caption": "Transpacific container spot freight rates jumped 3% to $6,811 per container. Pre-holiday cargo front-loading and tariff concerns continue driving ocean transport costs higher."
+                "headline": "TANKERS: SANCTIONS COVER 20% GLOBAL FLEET",
+                "teaserTitle": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
+                "visual_caption": "Fresh shipping intelligence confirms that 20% of the global crude tanker fleet is now under international trade sanctions. Wet bulk charter premiums are surging across compliant commercial routes."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: LINER RELIABILITY COLLAPSE",
-                "teaserTitle": "MODERNIZATION: BARCELONA STS CRANES",
-                "visual_caption": "Global container liner schedule reliability fell to multi-year lows amid widespread container yard gridlock. Shippers face transshipment arrival delays averaging up to 14 days across major global corridors."
+                "headline": "AIR CARGO: FEDEX UPS HONG KONG RIGHTS",
+                "teaserTitle": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
+                "visual_caption": "The US secured expanded Hong Kong air traffic rights for cargo giants FedEx and UPS. The regulatory move injects critical transpacific main-deck freighter lift for regional e-commerce volumes."
             },
             {
                 "slide_index": 5,
-                "headline": "MODERNIZATION: BARCELONA STS CRANES",
-                "teaserTitle": "REGULATION: FMCSA BROKER RULE REVISION",
-                "visual_caption": "APM Terminals delivered two advanced ship-to-shore cranes to its terminal in the Port of Barcelona. The \u20ac156M modernization expands operational support for ultra-large container ships."
+                "headline": "LAST-MILE: NYC DELIVERY PROTECTION LICENSING",
+                "teaserTitle": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
+                "visual_caption": "New York City passed legislation requiring mandatory licenses for last-mile logistics hubs and delivery operators. E-commerce carriers warn that municipal routing caps will escalate final-mile parcel shipping costs."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: FMCSA BROKER RULE REVISION",
-                "teaserTitle": "ENFORCEMENT: ABF 3.5T CONTRABAND BUST",
-                "visual_caption": "Federal transportation regulators revised broker transparency proposals to focus on freight fraud prevention. Intermediaries must now record vehicle identification numbers and plate details for every dispatched load."
+                "headline": "INTERMODAL: US NOVEMBER VOLUME JUMPS 10.5%",
+                "teaserTitle": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
+                "visual_caption": "US intermodal rail volume surged 10.5% in November to 1.6M units. Rail shippers face emerging inland ramp bottlenecks across major industrial corridors."
             },
             {
                 "slide_index": 7,
-                "headline": "ENFORCEMENT: ABF 3.5T CONTRABAND BUST",
-                "teaserTitle": "",
-                "visual_caption": "Australian border authorities intercepted 3.5T of illicit tobacco at the Port of Melbourne. Customs officials expanded algorithmic inspections, increasing physical hold times across commercial container terminals."
+                "headline": "INFRASTRUCTURE: DP WORLD $250M CHILE TERMINAL",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "DP World committed $250M to modernize Chile's Port of San Antonio terminal. The investment adds 400K TEUs of annual South American capacity."
             },
             {
                 "slide_index": 8,
