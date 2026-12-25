@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: ASIA US CONTAINER SPOT RATES SURGE",
-                "teaserTitle": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
-                "visual_caption": "Asia-US ocean spot rates climbed 3% to $6,811 per FEU. Ocean carriers are aggressively restricting slot capacity to capture higher freight yields."
+                "headline": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
+                "teaserTitle": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
+                "visual_caption": "USTR proposed Section 301 tariffs up to 35% across 14 trading partners over excess capacity. Enterprise shippers face immediate landed cost shifts across diversified Asian supply chains."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
-                "teaserTitle": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
-                "visual_caption": "North American rail traffic surged 11.3% year-over-year. Heavy industrial shipments of coal and raw metals drove the accelerated freight volumes."
+                "headline": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
+                "visual_caption": "C.H. Robinson will acquire broker competitor RXO in a $5.8B cash-and-stock consolidation. The combined entity gains dominant freight volume leverage across domestic truckload networks."
             },
             {
                 "slide_index": 3,
-                "headline": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
-                "teaserTitle": "CORPORATE: HUB GROUP STOCK SINKS 20%",
-                "visual_caption": "Federal regulators overhauled broker transparency rules to combat freight fraud. Intermediaries must log exact USDOT numbers and VINs for every carrier."
+                "headline": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
+                "visual_caption": "CMA CGM and Port of LA launched a $1B Pier 300 container terminal expansion. The capital investment expands facility container throughput by 30% through 2030."
             },
             {
                 "slide_index": 4,
-                "headline": "CORPORATE: HUB GROUP STOCK SINKS 20%",
-                "teaserTitle": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
-                "visual_caption": "Hub Group equity sank 20% following the sudden exit of its auditor. Investors are scrutinizing balance sheet stability across 3PL providers."
+                "headline": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
+                "teaserTitle": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
+                "visual_caption": "The White House signed an override of California's harbor craft and at-berth vessel emissions regulations. Ocean carriers avoid immediate retrofit costs while regional legal battles remain unresolved."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
-                "teaserTitle": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
-                "visual_caption": "APM Terminals deployed new gantry cranes to modernize its Barcelona facility. The \u20ac156M investment significantly improves berth productivity."
+                "headline": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
+                "teaserTitle": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
+                "visual_caption": "International sanctions now immobilize 20% of global crude tanker deadweight capacity. Compliant tanker day rates are surging as maritime insurers cancel high-risk ship registries."
             },
             {
                 "slide_index": 6,
-                "headline": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
-                "teaserTitle": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
-                "visual_caption": "Australian border officers seized over 3.5 tonnes of illicit tobacco in Melbourne. The contraband was hidden inside a container from China."
+                "headline": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
+                "teaserTitle": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
+                "visual_caption": "Washington and Beijing agreed to extend their bilateral trade truce by 6 months. Cross-border component tariffs hold steady through mid-2027 as tech export negotiations continue."
             },
             {
                 "slide_index": 7,
-                "headline": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "headline": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
                 "teaserTitle": "",
-                "visual_caption": "Last-mile carrier UniUni suspended US operations and stranded holiday parcels. Competitors are stepping in to rescue halted regional deliveries."
+                "visual_caption": "Transportation authorities granted UPS and FedEx expanded Hong Kong air traffic frequencies. The additional widebody flights supply critical main-deck space for transpacific e-commerce demand."
             },
             {
                 "slide_index": 8,

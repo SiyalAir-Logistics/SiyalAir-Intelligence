@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "ASIA US CONTAINER SPOT RATES SURGE",
+        "hookTitle": "USTR TARGETS 14 TRADE PARTNERS WITH TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "MARITIME: ASIA US CONTAINER SPOT RATES SURGE",
-                "teaserTitle": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
+                "headline": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
+                "teaserTitle": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Transpacific ocean spot rates jumped three percent to six thousand eight hundred eleven dollars per FEU. Ocean carriers are aggressively restricting slot capacity to capture higher freight yields."
+                "narration_line": "The United States Trade Representative proposed Section three oh one tariffs of up to thirty-five percent on fourteen trade partners. Importers face immediate landed cost shifts across diversified non-China manufacturing routes."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: US RAIL TRAFFIC JUMPS 11.3%",
-                "teaserTitle": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
+                "headline": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
+                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "North American rail traffic surged eleven point three percent year over year. Heavy industrial shipments of coal and raw metals drove the accelerated freight volumes."
+                "narration_line": "C.H. Robinson has agreed to acquire freight broker RXO in a five point eight billion dollar deal. The combined brokerage giant will control massive truckload pricing power across North American freight lanes."
             },
             {
                 "slide_index": 3,
-                "headline": "COMPLIANCE: FMCSA REVISES BROKER TRANSPARENCY",
-                "teaserTitle": "CORPORATE: HUB GROUP STOCK SINKS 20%",
+                "headline": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Federal regulators overhauled broker transparency rules to combat widespread freight fraud. Intermediaries must now log exact USDOT numbers and vehicle identification numbers for every carrier."
+                "narration_line": "CMA CGM is co-funding a one billion dollar expansion at the Port of Los Angeles Pier three hundred. The project will expand container throughput by thirty percent to handle larger vessel calls."
             },
             {
                 "slide_index": 4,
-                "headline": "CORPORATE: HUB GROUP STOCK SINKS 20%",
-                "teaserTitle": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
+                "headline": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
+                "teaserTitle": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Hub Group equity sank twenty percent following the sudden exit of its auditor. Investors are scrutinizing balance sheet stability across third-party logistics providers."
+                "narration_line": "Federal authorities enacted congressional resolutions overriding California's strict maritime harbor craft and at-berth emissions rules. Ocean carriers avoid billions in vessel cold-ironing upgrades while regional legal challenges loom across Pacific gateways."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: APMT MODERNIZES BARCELONA TERMINAL",
-                "teaserTitle": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
+                "headline": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
+                "teaserTitle": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "APM Terminals deployed new gantry cranes to modernize its Barcelona container facility. The capital investment significantly improves berth productivity and vessel turnaround times."
+                "narration_line": "New maritime reports reveal twenty percent of the global crude tanker fleet is currently restricted under international sanctions. Compliant tanker rates are climbing as marine insurers enforce strict tracking compliance across global shipping routes."
             },
             {
                 "slide_index": 6,
-                "headline": "GOVERNMENT: ABF SEIZES 3.5T ILLICIT TOBACCO",
-                "teaserTitle": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "headline": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
+                "teaserTitle": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Australian border officers seized over three point five tonnes of illicit tobacco in Melbourne. The contraband was hidden inside a commercial container arriving from China."
+                "narration_line": "The United States and China extended their bilateral trade truce by six months while export reviews continue. Shippers secure temporary duty stability through mid-year but must prepare for potential chip and manufacturing restrictions."
             },
             {
                 "slide_index": 7,
-                "headline": "RETAIL: UNIUNI ON BRINK OF US SHUTDOWN",
+                "headline": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Last-mile carrier UniUni suspended holiday operations and stranded consumer parcels. Competitors are stepping in to rescue halted deliveries across regional distribution networks."
+                "narration_line": "Regulators approved additional Hong Kong cargo flight routes for UPS and FedEx. The expanded freighter rights inject vital main-deck capacity to support growing transpacific e-commerce volumes."
             },
             {
                 "slide_index": 8,
