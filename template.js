@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SPOT RATES CLIMB TO",
-        "titleBlue": "$6,811",
-        "footerSummary": "Asia-US spot rates climb to $6,811 amid tariff concerns as toll hikes hit 30% and port congestion restricts vessel capacity."
+        "titleWhite": "PROPOSED TARIFFS HIT",
+        "titleBlue": "35%",
+        "footerSummary": "USTR proposes tariffs up to 35% on 14 trading partners while UniUni halts Canadian ops and tanker sanctions impact 20% of global fleet."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "OCEAN: SPOT RATES CLIMB TO $6,811",
+            "heading": "USTR: PROPOSED TARIFFS HIT 35%",
             "paragraphs": [
-                "Pre-tariff frontloading and tight vessel allocations pushed Asia-to-US ocean container spot rates up 3% to reach $6,811 per FEU. Inbound transpacific volumes continue to swamp major gateways while carriers maintain strict capacity control on peak corridors. Shippers are aggressively booking space ahead of anticipated trade policy shifts and holiday-shortened manufacturing windows.",
-                "Importers face escalating line-haul expense alongside mounting premium equipment and priority loading surcharges. Transpacific freight budgets face sudden double-digit cost increases as ocean carriers preserve spot pricing power over contract allotments. Procurement heads must secure committed capacity allocations to prevent cargo rollovers through the first quarter of 2027."
+                "The Office of the United States Trade Representative launched a formal Section 301 investigation targeting 14 key trade partners over persistent industrial excess capacity. The trade agency proposed sweeping tariff penalties reaching up to 35% across targeted manufacturing and industrial product categories. Federal trade regulators opened a public docket to solicit industry feedback through the first quarter of 2027.",
+                "Importers face severe margin compression and immediate landed cost volatility across major sourcing corridors. Procurement executives must evaluate bonded warehousing options and prepare alternate tariff classification appeals before final rates take effect. Sourcing leads should audit bill-of-materials origin data to mitigate potential exposure to unilateral duty adjustments."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: FRA TARGETS MEXICO BORDER DELAYS",
+            "nextUpTease": "PARCEL: UNIUNI COLLAPSES IN CANADA",
             "tags": [
-                "Source: https://www.freightwaves.com/news/demand-and-tariff-fears-push-asia-us-ocean-container-spot-rates-up-3-percent-to-6811",
-                "Published: 2026-12-24T16:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation_proposes_tariffs_of_up_to_35",
+                "Published: 2026-12-24T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "RAIL: FRA TARGETS MEXICO BORDER DELAYS",
+            "heading": "PARCEL: UNIUNI COLLAPSES IN CANADA",
             "paragraphs": [
-                "The Federal Railroad Administration finalized a comprehensive crew and security rule targeting chronic rail interchange delays and cargo theft at the US-Mexico border. The mandate streamlines crew changeover protocols at major cross-border rail junctions while instituting enhanced physical asset monitoring. Federal regulators designed the framework to clear systemic backlogs across international bridge crossings.",
-                "Cross-border manufacturers and automotive shippers gain improved transit velocity and reduced dwell expenses across critical southern freight corridors. However, initial compliance verification cycles and security audits may generate short-term administrative friction for cross-border rail operators. Logistics teams should recalibrate buffer inventory targets to capitalize on accelerated intermodal rail schedules."
+                "Last-mile courier UniUni ceased operations across Canada, completing an abrupt network shutdown following its earlier withdrawal from the US domestic delivery market. The sudden insolvency halted regional sorting hubs and stranded holiday parcel inventory inside key urban distribution nodes. Competing regional delivery carriers have begun onboarding orphaned freight to recover backlog volumes.",
+                "E-commerce merchants face sudden contract default, severe delivery delays, and unexpected recovery surcharges from emergency replacement carriers. Shippers must urgently reassign final-mile volume allocations to diversified national and regional parcel networks. Fulfillment directors must establish multi-carrier routing logic to prevent single-point logistics failures during peak delivery windows."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: APMT EXPANDS BARCELONA FOR $166.7M",
+            "nextUpTease": "TANKERS: SANCTIONS HIT 20% OF FLEET",
             "tags": [
-                "Source: https://www.freightwaves.com/news/fra-finalizes-crew-rule-targeting-mexico-border-rail-delays-cargo-theft",
-                "Published: 2026-12-24T15:15:00Z",
+                "Source: https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
+                "Published: 2026-12-25T01:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PORTS: APMT EXPANDS BARCELONA FOR $166.7M",
+            "heading": "TANKERS: SANCTIONS HIT 20% OF FLEET",
             "paragraphs": [
-                "APM Terminals deployed two advanced ship-to-shore cranes at its Muelle Sur facility as part of a $166.7M terminal expansion in Barcelona. The new crane additions join three previously delivered units to accommodate ultra-large container vessels operating across Western Mediterranean trade loops. The capital program boosts deep-water handling capacity to counter Mediterranean gateway congestion.",
-                "Shippers utilizing southern European gateways secure faster vessel turnaround and reduced container dwell across primary Iberian discharge nodes. Enhanced berth productivity strengthens Barcelona as a competitive transshipment alternative to congested northern European ports. Ocean carriers and forwarders should evaluate routing adjustments to capture Mediterranean handling efficiencies."
+                "Fresh data from Clarksons Research revealed that international maritime sanctions now encompass 20% of the entire global crude tanker fleet capacity. Regulatory enforcement agencies have intensified vessel designations, barring hundreds of commercial tankers from Western insurance coverage and maritime services. The expanding shadow fleet has created deep structural division across energy transport markets.",
+                "Energy charterers and compliance officers face extreme legal liability and surging freight rate premiums for fully compliant, vetted tanker tonnage. Tighter usable tanker capacity drives up spot fixture costs and lengthens transit legs as sanctioned vessels reroute through opaque corridors. Maritime supply chains must conduct continuous automated vessel screening to avoid non-compliance fines."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: 2027 HIGHWAY TOLLS JUMP UP TO 30%",
+            "nextUpTease": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
             "tags": [
-                "Source: https://maritime-executive.com/article/apmt-modernizes-barcelona-terminal-with-new-sts-cranes",
-                "Published: 2026-12-24T13:09:00Z",
+                "Source: https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
+                "Published: 2026-12-24T10:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKING: 2027 HIGHWAY TOLLS JUMP UP TO 30%",
+            "heading": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
             "paragraphs": [
-                "State turnpike and tollway authorities announced highway toll rate increases of up to 30% taking effect across major North American freight corridors in 2027. Commercial truck fleets operating along key freight thoroughfares will absorb substantial per-mile fee hikes intended to fund state infrastructure renewals. Multiple major transport routes will simultaneously institute tiered axle-weight pricing.",
-                "Motor carriers face immediate operating cost inflation that will swiftly pass through to shippers via elevated line-haul and accessorial surcharges. Dedicated and contract shippers must review lane routing models to identify viable non-toll alternatives or renegotiate base rate fuel and accessorial formulas. Transport managers must update cost-to-serve algorithms to safeguard regional freight margins."
+                "Port commissioners advanced a $50M capital deepening and infrastructure modernization project at the Port of Tacoma's primary container terminals. The engineering initiative deepens berths to accommodate fully loaded ultra-large container vessels operating along key Transpacific rotations. Terminal authorities scheduled dredging operations and berth reinforcement phases to proceed across early 2027.",
+                "Pacific Northwest importers and agricultural exporters gain long-term vessel handling capacity and reduced vessel turnaround times at Puget Sound gateways. The investment solidifies the port's competitive capability against rival West Coast intermodal entry points. Intermodal logistics planners should evaluate northern corridor rail routings to bypass chronic California port bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: DP WORLD INVESTS $250M IN CHILE",
+            "nextUpTease": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
             "tags": [
-                "Source: https://www.ttnews.com/articles/truckers-face-toll-increases-up-30-2027",
-                "Published: 2026-12-23T18:45:00Z",
+                "Source: https://splash247.com/tacoma-advances-50m-berth-deepening-project",
+                "Published: 2026-12-24T09:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "PORTS: DP WORLD INVESTS $250M IN CHILE",
+            "heading": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
             "paragraphs": [
-                "Global terminal operator DP World announced a $250M strategic investment program to expand container handling capacity at the Port of San Antonio in Chile. The long-term infrastructure commitment will expand container yards, deepen berths, and deploy electrified handling equipment to service transpacific and South American trade corridors. Construction phases will systematically scale annual capacity to handle expanding fruit and industrial exports.",
-                "Latin American agricultural and industrial shippers gain dedicated deep-water export capacity and improved cold chain reliability along the Pacific coast. The modernization alleviates historical seasonal bottlenecks that have plagued South American agricultural harvest peaks. Supply chain directors should audit South American carrier slot allocations to leverage expanded port throughput."
+                "The Korea Coast Guard deployed emergency containment operations following a maritime collision between two product tankers off the southern coast near Yeosu. The incident ruptured a fuel tank aboard the 12,898 DWT tanker DL Amber, releasing Bunker C heavy fuel oil into coastal coastal waters. Maritime authorities established protective booms and launched an official safety investigation into vessel navigation logs.",
+                "Vessel traffic in the surrounding coastal petrochemical corridor faces temporary navigation limits and inspection holds during recovery operations. Coastal refiners and marine fuel suppliers face brief vessel loading delays and heightened regional port inspections. Voyage planners must build navigational contingency buffers around southern Korean coastal lanes."
             ],
             "imageUrl": "",
-            "nextUpTease": "CUSTOMS: AUSTRALIA SEIZES 3.5T ILLICIT CARGO",
+            "nextUpTease": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
             "tags": [
-                "Source: https://splash247.com/dp-world-maps-out-250m-investment-in-chiles-san-antonio",
-                "Published: 2026-12-24T11:20:00Z",
+                "Source: https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-off-southern-coast",
+                "Published: 2026-12-25T08:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "CUSTOMS: AUSTRALIA SEIZES 3.5T ILLICIT CARGO",
+            "heading": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
             "paragraphs": [
-                "The Australian Border Force intercepted and seized 3.5T of illicit contraband concealed within a commercial maritime container arriving from China into Melbourne. Border officials intercepted the targeted container during specialized physical examinations at the Melbourne Container Examination Facility. Border enforcement agencies have intensified x-ray and physical inspection regimes for inbound high-risk consolidation cargo.",
-                "Legitimate transpacific and ocean importers into Australian ports face secondary terminal dwell delays and elevated container examination fees. Enhanced customs screening protocols increase the likelihood of secondary inspection holds on shared container consignments and consolidated boxes. Logistics coordinators must build multi-day customs clearance cushions to maintain fulfillment schedules."
+                "Aviation regulators granted expanded Hong Kong commercial air traffic rights to global integrators FedEx and UPS to support expanding transpacific e-commerce volumes. The regulatory approval increases allowable weekly cargo frequencies between key Asian manufacturing centers and North American destination hubs. Both express carriers will deploy additional wide-body freighters into the Pearl River Delta corridor.",
+                "High-tech and cross-border e-commerce shippers secure reliable scheduled main-deck air cargo lift amid severe transpacific ocean equipment constraints. Expanded integrator flight frequencies help stabilize volatile spot air freight pricing along key East Asian export routes. Air freight logistics managers should leverage the expanded capacity to negotiate committed cargo volume allocations."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPPING: RED SEA CONGESTION TIGHTENS FLEET",
+            "nextUpTease": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
             "tags": [
-                "Source: https://maritime-executive.com/article/australia-intensifies-illicit-tobacco-crackdown-with-3-5t-melbourne-seizure",
-                "Published: 2026-12-24T13:16:00Z",
+                "Source: https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights",
+                "Published: 2026-12-24T14:10:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SHIPPING: RED SEA CONGESTION TIGHTENS FLEET",
+            "heading": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
             "paragraphs": [
-                "Persistent Asian port congestion and extended round-Africa routing continue to absorb vessel capacity, negating the capacity gains expected from partial Suez Canal returns. Terminal delays in major Asian transshipment hubs have stranded hundreds of thousands of TEUs, keeping effective global container capacity tightly constrained. Carriers continue to execute blank sailings to realign vessel rotations amid persistent schedule slippage.",
-                "Cargo owners face volatile sailing schedules, frequent container rollovers, and sustained ocean carrier surcharges across Asia-Europe and transpacific lanes. Equipment shortages are emerging at origin hubs as empty containers remain caught in extended vessel transit loops. Supply chain planners must diversify carrier bookings across secondary service strings to hedge against systemic transit delays."
+                "Freight brokerage leader C.H. Robinson entered into a definitive agreement to acquire rival intermediary RXO in a $5.8B cash-and-stock consolidation deal. The transaction unites two of North America's largest freight brokerage networks and significantly expands the combined entity's last-mile and expedited presence. The corporate merger is scheduled to undergo antitrust review prior to expected closing in 2027.",
+                "Shippers face an increasingly consolidated North American freight brokerage landscape with reduced independent spot brokerage competition. Enterprise shippers should evaluate contract terms and digital tender strategies to avoid carrier pricing leverage as combined volume scale grows. Procurement directors must diversify their broker panels to maintain pricing tension and service resilience."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://theloadstar.com/asian-port-congestion-restricts-capacity-released-by-suez-transit-returns",
-                "Published: 2026-12-23T17:30:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash_and_stock_deal",
+                "Published: 2026-12-24T17:45:00Z",
                 "Status: Audited & True"
             ]
         }

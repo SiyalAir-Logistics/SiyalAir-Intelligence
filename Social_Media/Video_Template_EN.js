@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SPOT RATES CLIMB TO $6,811",
+        "hookTitle": "USTR PROPOSES TARIFFS HIT 35%",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "OCEAN: SPOT RATES CLIMB TO $6,811",
-                "teaserTitle": "RAIL: FRA TARGETS MEXICO BORDER DELAYS",
+                "headline": "USTR: PROPOSED TARIFFS HIT 35%",
+                "teaserTitle": "PARCEL: UNIUNI COLLAPSES IN CANADA",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Asia to United States ocean container spot rates jumped three percent to six thousand eight hundred and eleven dollars. Importers are frontloading cargo to beat tariff deadlines, driving up transit expenses across peak transpacific trade lanes."
+                "narration_line": "The United States Trade Representative launched Section three oh one probes proposing tariffs up to thirty-five percent on fourteen partners. Importers face steep margin risks and must audit origin compliance before enforcement begins."
             },
             {
                 "slide_index": 2,
-                "headline": "RAIL: FRA TARGETS MEXICO BORDER DELAYS",
-                "teaserTitle": "PORTS: APMT EXPANDS BARCELONA FOR $166.7M",
+                "headline": "PARCEL: UNIUNI COLLAPSES IN CANADA",
+                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Federal rail regulators finalized new crew and monitoring rules to curb cargo theft and border rail delays with Mexico. Cross-border manufacturers will secure faster interchange velocity, reducing buffer inventory requirements across major transport corridors."
+                "narration_line": "Last-mile courier UniUni ceased operations across Canada, completely shutting down its remaining distribution facilities. Retailers face immediate cargo abandonment and must shift deliveries to regional parcel carriers."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: APMT EXPANDS BARCELONA FOR $166.7M",
-                "teaserTitle": "TRUCKING: 2027 HIGHWAY TOLLS JUMP UP TO 30%",
+                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "teaserTitle": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "A terminal operator deployed two new cranes at Barcelona under a one hundred sixty-six million dollar expansion plan. Shippers utilizing western Mediterranean gateways will benefit from faster ship turn times and reduced container yard dwell."
+                "narration_line": "Clarksons Research reports that maritime sanctions now cover twenty percent of global crude tanker fleet capacity. Compliant tonnage premiums are rising sharply as enforcement limits available oil transport vessels."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKING: 2027 HIGHWAY TOLLS JUMP UP TO 30%",
-                "teaserTitle": "PORTS: DP WORLD INVESTS $250M IN CHILE",
+                "headline": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
+                "teaserTitle": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Regional transport authorities announced highway toll increases scaling up to thirty percent across major freight routes for next year. Motor carriers face immediate cost inflation, forcing logistics teams to renegotiate accessorials and audit alternative highway corridors."
+                "narration_line": "The Port of Tacoma approved a fifty million dollar berth deepening project to accommodate ultra-large container ships. Pacific Northwest shippers gain improved deep-water capacity to bypass southern gateway delays."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: DP WORLD INVESTS $250M IN CHILE",
-                "teaserTitle": "CUSTOMS: AUSTRALIA SEIZES 3.5T ILLICIT CARGO",
+                "headline": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
+                "teaserTitle": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "A global terminal operator committed two hundred and fifty million dollars to expand deep-water container capacity in San Antonio, Chile. Latin American exporters gain higher yard throughput and improved cold chain reliability ahead of peak harvest shipping."
+                "narration_line": "Two product tankers collided off southern South Korea, triggering fuel containment efforts and safety investigations. Coastal traffic faces navigation delays as maritime authorities inspect regional tanker movements."
             },
             {
                 "slide_index": 6,
-                "headline": "CUSTOMS: AUSTRALIA SEIZES 3.5T ILLICIT CARGO",
-                "teaserTitle": "SHIPPING: RED SEA CONGESTION TIGHTENS FLEET",
+                "headline": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
+                "teaserTitle": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Australian border authorities seized three point five tonnes of illicit cargo concealed in an ocean container arriving from China. Maritime importers face secondary customs inspections and extended cargo holds as border agencies intensify clearance screening protocols."
+                "narration_line": "Regulators granted FedEx and UPS expanded Hong Kong traffic rights to support growing cross-border e-commerce. Importers secure vital main-deck air cargo space ahead of rising Asian shipping demand."
             },
             {
                 "slide_index": 7,
-                "headline": "SHIPPING: RED SEA CONGESTION TIGHTENS FLEET",
-                "teaserTitle": "",
+                "headline": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Severe Asian port congestion and Cape of Good Hope diversions continue to tie up global container ship capacity. Shippers face frequent rollovers and equipment shortages as empty containers remain trapped on extended deep-sea ocean rotations."
+                "narration_line": "C H Robinson agreed to acquire competitor RXO in a five point eight billion dollar freight transaction. Enterprise shippers face increased market consolidation and must review carrier broker allocations."
             },
             {
                 "slide_index": 8,
