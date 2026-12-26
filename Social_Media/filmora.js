@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
-                "teaserTitle": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
-                "visual_caption": "USTR proposed Section 301 tariffs up to 35% across 14 trading partners over excess capacity. Enterprise shippers face immediate landed cost shifts across diversified Asian supply chains."
+                "headline": "RATES: ASIA-US CONTAINER SPOT HITS $6,811",
+                "teaserTitle": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
+                "visual_caption": "Transpacific container spot freight rates climbed 3% to $6,811 per FEU amid ongoing tariff front-loading. Shippers face rising ocean transportation costs as carriers prepare further mid-January rate increases."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON BUYS RXO IN $5.8B DEAL",
-                "teaserTitle": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
-                "visual_caption": "C.H. Robinson will acquire broker competitor RXO in a $5.8B cash-and-stock consolidation. The combined entity gains dominant freight volume leverage across domestic truckload networks."
+                "headline": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
+                "teaserTitle": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
+                "visual_caption": "Delivery platform Gofo initiated emergency rescue operations for thousands of parcels stranded after regional carrier UniUni halted US logistics services. Retail shippers must diversify parcel carriers to mitigate urban delivery bottlenecks."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: CMA CGM BACKS $1B LA PIER 300 EXPANSION",
-                "teaserTitle": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
-                "visual_caption": "CMA CGM and Port of LA launched a $1B Pier 300 container terminal expansion. The capital investment expands facility container throughput by 30% through 2030."
+                "headline": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
+                "teaserTitle": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
+                "visual_caption": "The Federal Railroad Administration finalized mandatory crew safety standards for freight trains operating across the US-Mexico border. Cross-border industrial supply chains must build additional lead-time buffers for cargo clearance."
             },
             {
                 "slide_index": 4,
-                "headline": "REGULATION: US OVERRIDES CA EMISSIONS RULES",
-                "teaserTitle": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
-                "visual_caption": "The White House signed an override of California's harbor craft and at-berth vessel emissions regulations. Ocean carriers avoid immediate retrofit costs while regional legal battles remain unresolved."
+                "headline": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
+                "teaserTitle": "PORTS: APMT ADDS BARCELONA STS CRANES",
+                "visual_caption": "North American intermodal rail volumes expanded 10.5% in November, moving over 1.6M units. Freight buyers are utilizing rail intermodal to lower baseline freight expenses."
             },
             {
                 "slide_index": 5,
-                "headline": "ENERGY: SANCTIONS HIT 20% OF CRUDE FLEET",
-                "teaserTitle": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
-                "visual_caption": "International sanctions now immobilize 20% of global crude tanker deadweight capacity. Compliant tanker day rates are surging as maritime insurers cancel high-risk ship registries."
+                "headline": "PORTS: APMT ADDS BARCELONA STS CRANES",
+                "teaserTitle": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
+                "visual_caption": "APM Terminals deployed two new ship-to-shore gantry cranes as part of a $166.7M Barcelona port modernization. The equipment improves berth velocity for 20K TEU mega-vessels."
             },
             {
                 "slide_index": 6,
-                "headline": "TRADE: US CHINA EXTEND TARIFF TRUCE 6 MONTHS",
-                "teaserTitle": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
-                "visual_caption": "Washington and Beijing agreed to extend their bilateral trade truce by 6 months. Cross-border component tariffs hold steady through mid-2027 as tech export negotiations continue."
+                "headline": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
+                "teaserTitle": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
+                "visual_caption": "Australian border authorities seized 3.5T of illicit cargo concealed within an ocean container from China. Commercial importers face intensified screening protocols and potential terminal examination holds."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR: UPS FEDEX WIN HONG KONG TRAFFIC RIGHTS",
-                "teaserTitle": "",
-                "visual_caption": "Transportation authorities granted UPS and FedEx expanded Hong Kong air traffic frequencies. The additional widebody flights supply critical main-deck space for transpacific e-commerce demand."
+                "headline": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Hub Group shares tumbled 20% following the unexpected resignation of its independent accounting auditor. Supply chain executives are reviewing counterparty financial stability to ensure continuous freight operations."
             },
             {
                 "slide_index": 8,
