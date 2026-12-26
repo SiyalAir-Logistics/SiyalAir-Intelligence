@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "RATES: ASIA-US CONTAINER SPOT HITS $6,811",
-                "teaserTitle": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
-                "visual_caption": "Transpacific container spot freight rates climbed 3% to $6,811 per FEU amid ongoing tariff front-loading. Shippers face rising ocean transportation costs as carriers prepare further mid-January rate increases."
+                "headline": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "visual_caption": "The US launched Section 301 investigations against 14 trade partners, proposing tariffs up to 35%. Importers must urgently audit overseas manufacturing allocations to mitigate impending multi-million dollar customs duty increases."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
-                "teaserTitle": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
-                "visual_caption": "Delivery platform Gofo initiated emergency rescue operations for thousands of parcels stranded after regional carrier UniUni halted US logistics services. Retail shippers must diversify parcel carriers to mitigate urban delivery bottlenecks."
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
+                "visual_caption": "C.H. Robinson finalized an agreement to purchase rival freight broker RXO for $5.8B. Shippers must review their domestic routing guides to navigate consolidating truckload capacity across North American networks."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
-                "teaserTitle": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
-                "visual_caption": "The Federal Railroad Administration finalized mandatory crew safety standards for freight trains operating across the US-Mexico border. Cross-border industrial supply chains must build additional lead-time buffers for cargo clearance."
+                "headline": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
+                "teaserTitle": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
+                "visual_caption": "CMA CGM and the Port of Los Angeles are investing $1B to expand Pier 300 capacity by 30%. Ocean importers will gain long-term terminal fluidity but must manage temporary construction staging delays."
             },
             {
                 "slide_index": 4,
-                "headline": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
-                "teaserTitle": "PORTS: APMT ADDS BARCELONA STS CRANES",
-                "visual_caption": "North American intermodal rail volumes expanded 10.5% in November, moving over 1.6M units. Freight buyers are utilizing rail intermodal to lower baseline freight expenses."
+                "headline": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
+                "teaserTitle": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
+                "visual_caption": "Federal resolutions were signed overriding California's strict harbor craft emissions and shore-power cold-ironing rules. Ocean carriers avoid billions in mandatory vessel retrofits, providing immediate financial relief across West Coast operating hubs."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: APMT ADDS BARCELONA STS CRANES",
-                "teaserTitle": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
-                "visual_caption": "APM Terminals deployed two new ship-to-shore gantry cranes as part of a $166.7M Barcelona port modernization. The equipment improves berth velocity for 20K TEU mega-vessels."
+                "headline": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
+                "teaserTitle": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
+                "visual_caption": "Regulators granted expanded weekly Hong Kong freight frequencies to UPS and FedEx. Cross-border electronics and retail apparel shippers gain expanded transpacific main-deck lift capacity out of vital South China manufacturing centers."
             },
             {
                 "slide_index": 6,
-                "headline": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
-                "teaserTitle": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
-                "visual_caption": "Australian border authorities seized 3.5T of illicit cargo concealed within an ocean container from China. Commercial importers face intensified screening protocols and potential terminal examination holds."
+                "headline": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
+                "teaserTitle": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
+                "visual_caption": "New York City passed legislation requiring mandatory municipal licenses for all commercial last-mile delivery facilities. Retail delivery operations must redesign urban staging nodes to prevent severe municipal operational penalties and regional delays."
             },
             {
                 "slide_index": 7,
-                "headline": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Hub Group shares tumbled 20% following the unexpected resignation of its independent accounting auditor. Supply chain executives are reviewing counterparty financial stability to ensure continuous freight operations."
+                "headline": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
+                "teaserTitle": "",
+                "visual_caption": "New maritime intelligence indicates international sanctions now restrict 20% of the global crude tanker fleet. Commercial fuel buyers face sustained volatility and elevated voyage surcharges across primary international ocean transport corridors."
             },
             {
                 "slide_index": 8,

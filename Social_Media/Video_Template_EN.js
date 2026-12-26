@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "ASIA-US CONTAINER SPOT HITS $6,811",
+        "hookTitle": "USTR PROPOSES 35% SECTION 301 TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "RATES: ASIA-US CONTAINER SPOT HITS $6,811",
-                "teaserTitle": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
+                "headline": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Transpacific container spot freight rates climbed three percent to six thousand eight hundred eleven dollars per container amid tariff front-loading. Shippers face rising ocean transportation costs as carriers prepare further mid-January rate increases."
+                "narration_line": "The United States launched Section three oh one investigations against fourteen trade partners, proposing tariffs up to thirty-five percent. Importers must urgently audit overseas manufacturing allocations to mitigate impending multi-million dollar customs duty increases."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
-                "teaserTitle": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Delivery platform Gofo initiated emergency rescue operations for thousands of parcels stranded after regional carrier UniUni halted US logistics services. Retail shippers must diversify parcel carriers to mitigate urban delivery bottlenecks."
+                "narration_line": "C.H. Robinson finalized an agreement to purchase rival freight broker RXO for five point eight billion dollars. Shippers must review their domestic routing guides to navigate consolidating truckload capacity across North American networks."
             },
             {
                 "slide_index": 3,
-                "headline": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
-                "teaserTitle": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
+                "headline": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
+                "teaserTitle": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Federal Railroad Administration finalized mandatory crew safety standards for freight trains operating across the United States border with Mexico. Cross-border industrial supply chains must build additional lead-time buffers for cargo clearance."
+                "narration_line": "CMA CGM and the Port of Los Angeles are investing one billion dollars to expand Pier three hundred capacity by thirty percent. Ocean importers will gain long-term terminal fluidity but must manage temporary construction staging delays."
             },
             {
                 "slide_index": 4,
-                "headline": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
-                "teaserTitle": "PORTS: APMT ADDS BARCELONA STS CRANES",
+                "headline": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
+                "teaserTitle": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "North American intermodal rail volumes expanded ten point five percent in November, moving over one point six million units. Freight buyers are utilizing rail intermodal to lower baseline freight expenses."
+                "narration_line": "Federal resolutions were signed overriding California's strict harbor craft emissions and shore-power cold-ironing rules. Ocean carriers avoid billions in mandatory vessel retrofits, providing immediate financial relief across West Coast operating hubs."
             },
             {
                 "slide_index": 5,
-                "headline": "PORTS: APMT ADDS BARCELONA STS CRANES",
-                "teaserTitle": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
+                "headline": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
+                "teaserTitle": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "APM Terminals deployed two new ship-to-shore gantry cranes as part of a one hundred sixty-six million dollar Barcelona port modernization. The equipment improves berth velocity for twenty thousand TEU mega-vessels."
+                "narration_line": "Regulators granted expanded weekly Hong Kong freight frequencies to UPS and FedEx. Cross-border electronics and retail apparel shippers gain expanded transpacific main-deck lift capacity out of vital South China manufacturing centers."
             },
             {
                 "slide_index": 6,
-                "headline": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
-                "teaserTitle": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
+                "headline": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
+                "teaserTitle": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Australian border authorities seized three point five tonnes of illicit cargo concealed within an ocean container from China. Commercial importers face intensified screening protocols and potential terminal examination holds."
+                "narration_line": "New York City passed legislation requiring mandatory municipal licenses for all commercial last-mile delivery facilities. Retail delivery operations must redesign urban staging nodes to prevent severe municipal operational penalties and regional delays."
             },
             {
                 "slide_index": 7,
-                "headline": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Hub Group shares tumbled twenty percent following the unexpected resignation of its independent accounting auditor. Supply chain executives are reviewing counterparty financial stability to ensure continuous freight operations."
+                "narration_line": "New maritime intelligence indicates international sanctions now restrict twenty percent of the global crude tanker fleet. Commercial fuel buyers face sustained volatility and elevated voyage surcharges across primary international ocean transport corridors."
             },
             {
                 "slide_index": 8,

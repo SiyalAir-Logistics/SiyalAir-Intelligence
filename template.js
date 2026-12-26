@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "ASIA-US CONTAINER SPOT HITS",
-        "titleBlue": "$6,811",
-        "footerSummary": "Transpacific spot rates jump to $6,811 while cross-border rail and last-mile networks face acute operational reorganizations."
+        "titleWhite": "USTR PROPOSES 35% SECTION 301",
+        "titleBlue": "TARIFFS",
+        "footerSummary": "USTR targets 14 trade partners with 35% tariffs as Robinson absorbs RXO for $5.8B and LA port adds $1B terminal capacity."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "RATES: ASIA-US CONTAINER SPOT HITS $6,811",
+            "heading": "TRADE: USTR PROPOSES 35% SECTION 301 TARIFFS",
             "paragraphs": [
-                "Transpacific container spot freight rates climbed another 3% this week, reaching $6,811 per FEU across major Asia-to-US West Coast trade corridors. The persistent rate pressure stems from intense tariff front-loading by North American beneficial cargo owners and widespread vessel diversions around the Cape of Good Hope. Carriers report that outbound vessel utilization rates out of primary East Asian load ports remain effectively pinned at 100%.",
-                "Logistics procurement leads face compounded cost inflation as ocean liners prepare aggressive mid-January General Rate Increases. Shippers relying heavily on floating-tier ocean agreements must urgently balance spot exposure against long-term contract allocations to preserve landed product margins. Failure to secure rolling commitments now risks severe inventory stockouts ahead of Lunar New Year factory closures."
+                "The Office of the United States Trade Representative initiated formal investigations under Section 301 targeting 14 major trading partners over structural industrial excess capacity. The administrative action proposes punitive duty assessments scaling up to 35% on covered product categories. Customs authorities have scheduled expedited stakeholder reviews, setting the stage for swift implementation across affected transpacific and transatlantic origin points.",
+                "Enterprise cargo owners face sudden exposure to escalating landed costs and margin compression across primary raw material and subassembly lines. Procurement teams must immediately audit component bills of materials and evaluate tariff exemption eligibility before binding assessment lists take effect. Shippers that fail to build alternative supplier redundancies risk absorbing millions in unbudgeted duty disbursements."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
+            "nextUpTease": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-24T12:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation",
+                "Published: 2026-12-24T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PARCEL: GOFO RESCUES STRANDED UNIUNI VOLUMES",
+            "heading": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "paragraphs": [
-                "Delivery platform Gofo initiated an emergency freight recovery operation after regional delivery carrier UniUni halted US logistics operations during peak holiday volume. Thousands of commercial parcels were left stranded across regional sorting centers following liquidity freezes and carrier bankruptcies. Logistics partner networks are stepping in to clear terminal backlogs before warehouse storage fees accumulate.",
-                "Retail shippers and cross-border e-commerce brands face severe transit delays and elevated claims liability across regional urban markets. Corporate supply chain directors must diversify final-mile delivery vendors to eliminate single-point-of-failure vulnerabilities in metropolitan zones. Transitioning stranded parcel streams requires immediate API reconfiguration and expedited rate renegotiations with alternative courier partners."
+                "C.H. Robinson finalized a definitive cash-and-stock merger agreement to acquire freight brokerage competitor RXO for an enterprise valuation of $5.8B. The transaction consolidates the two largest North American third-party freight intermediaries, creating an unrivaled logistics network with expanded final-mile and expedited hauling capabilities. The combined entity is slated to close operations in early 2027 following federal antitrust regulatory review.",
+                "The brokerage consolidation will reshape contractual pricing leverage and domestic spot capacity routing across North American truckload markets. Mid-market shippers must review routing guide carrier allocations to avoid localized capacity bottlenecks as operational operating teams merge. Corporate logistics directors should assess contract terms and ensure competitive bidding across secondary non-asset freight broker partners."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
+            "nextUpTease": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-24T11:15:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash-and-stock_deal",
+                "Published: 2026-12-24T13:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "RAIL: FRA SETS US-MEXICO BORDER CREW RULE",
+            "heading": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
             "paragraphs": [
-                "The Federal Railroad Administration finalized an operational crew mandate establishing stringent operating guidelines for cross-border freight trains transiting the US-Mexico international frontier. The rule directly targets rampant cargo theft and operational processing delays at Southern border rail interchanges. Mandatory safety checks and staffing minimums now apply to Class 1 interchanges handling international carload interchange operations.",
-                "Industrial automotive and agricultural supply chains must accommodate longer border dwell cycles and elevated compliance documentation costs. Transcontinental shippers using Mexican manufacturing corridors should audit their intermodal lead-time buffers to avoid production line stoppages. Intermodal network managers must coordinate closely with border customs brokers to ensure manifest pre-clearance prevents extended terminal staging."
+                "French ocean liner CMA CGM partnered with the Port of Los Angeles to finance a $1B terminal modernization program at the Pier 300 container facility. The 50-50 capital infrastructure initiative will expand the marine terminal's annual handling capacity by 30%, adding 600K TEUs before 2030. Upgrades will incorporate automated container handling gear and reinforced berth infrastructure to service ultra-large container ships.",
+                "Beneficial cargo owners operating transpacific import strings will gain long-term gate fluidity and reduced vessel turn times across the San Pedro Bay gateway. However, ongoing berth expansion construction may restrict short-term vessel staging and create drayage transfer delays during peak inbound delivery cycles. Logistics managers must coordinate drayage appointments dynamically to prevent inland transfer dwell surcharges."
             ],
             "imageUrl": "",
-            "nextUpTease": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
+            "nextUpTease": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-24T09:15:00Z",
+                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
+                "Published: 2026-12-24T12:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "INTERMODAL: IANA POSTS 10.5% VOLUME SURGE",
+            "heading": "POLICY: TRUMP OVERRIDES CA MARITIME RULES",
             "paragraphs": [
-                "The Intermodal Association of North America reported a 10.5% year-over-year surge in domestic intermodal volume, processing 1.6M total units in November. Strong import volumes and ongoing truck-to-rail lane conversions fueled volume expansions across major interior US rail corridors. The double-digit expansion significantly outpaced previous quarterly gains, straining chassis supply at interior intermodal transfer ramps.",
-                "Enterprise freight buyers are capitalizing on lower baseline domestic rail rates to offset rising over-the-road freight and regional toll increases. However, elevated ramp congestion risks triggering demurrage penalties if container drayage power is not secured in advance. Fleet dispatchers must actively manage equipment turns to maintain velocity through inland logistics hubs."
+                "The federal executive branch signed congressional joint resolutions formally invalidating California's Commercial Harbor Craft rule and mandatory At-Berth clean energy regulations. The federal preemption nullifies state zero-emission repowering mandates for harbor tugs and suspends shore-power cold-ironing mandates across coastal container terminals. The ruling removes immediate equipment compliance deadlines that were projected to sideline dozens of regional service vessels.",
+                "Ocean carriers and harbor drayage operators avoid billions in mandatory vessel retrofits, providing immediate capital expenditure relief across West Coast operating hubs. Shippers face reduced risk of port service rate hikes tied to green transition surcharges, though state agencies are expected to mount protracted court appeals. Fleet directors must track federal-state jurisdictional litigation before modifying long-term emissions compliance budgets."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: APMT ADDS BARCELONA STS CRANES",
+            "nextUpTease": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-24T13:09:00Z",
+                "Source: https://maritime-executive.com/article/trump-signs-congressional-override-of-california-s-vessel-emissions-rules",
+                "Published: 2026-12-24T13:25:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "PORTS: APMT ADDS BARCELONA STS CRANES",
+            "heading": "AIR: FEDEX AND UPS SECURE HK FLIGHT RIGHTS",
             "paragraphs": [
-                "APM Terminals took delivery of two advanced ship-to-shore gantry cranes at the Port of Barcelona Muelle Sur container terminal, advancing a $166.7M facility modernization initiative. The heavy equipment deployment enables the Mediterranean hub to service ultra-large container vessels exceeding 20K TEU capacity with improved berth productivity. The expansion project aligns with strategic infrastructure investments designed to capture diverted southern European trade flows.",
-                "Global ocean shippers routing cargo into southern and central Europe gain increased schedule reliability and reduced vessel dwell times at the terminal. Shippers should evaluate Western Mediterranean discharge options to bypass chronic northern European port bottlenecks. Coordinated multi-modal rail feeder connections will be critical to capitalizing on Barcelona's newly expanded maritime gateway."
+                "Aviation regulators granted expanded transpacific commercial cargo frequencies to both UPS and FedEx, awarding additional weekly air traffic rotations through Hong Kong International Airport. The expanded traffic rights allow both US integrators to deploy dedicated widebody freighters directly into Pearl River Delta manufacturing zones. The capacity addition comes as cross-border e-commerce platforms absorb substantial belly space on conventional passenger corridors.",
+                "High-tech and retail apparel air freight buyers gain vital lift capacity and reduced transit volatility out of South China export centers. Enhanced integrator flight schedules provide more predictable line-haul commitments ahead of planned quarterly manufacturing cycles. Forwarders must evaluate locked air charter allocations against scheduled integrator rates to capture optimal transpacific yields."
             ],
             "imageUrl": "",
-            "nextUpTease": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
+            "nextUpTease": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-24T13:16:00Z",
+                "Source: https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights",
+                "Published: 2026-12-24T10:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "CUSTOMS: ABF SEIZES 3.5T ILLICIT CARGO",
+            "heading": "PARCEL: NYC MANDATES LAST-MILE HUB LICENSES",
             "paragraphs": [
-                "The Australian Border Force intercepted and seized more than 3.5T of undeclared commercial contraband concealed inside a maritime container arriving from China into Melbourne. The enforcement action follows intensified targeting algorithms that cross-reference commercial manifest disclosures against high-risk container routing profiles. Border authorities confirmed expanded manual physical inspections across inbound container freight stations nationwide.",
-                "Legitimate cross-border importers operating on transpacific and Australasian lanes face increased container examination holds and terminal inspection surcharges. Importers of record must maintain flawless customs declarations and complete bill of lading audit trails to avoid automated red-flag holds. Supply chain leaders must incorporate extended customs clearance buffers into southern hemisphere replenishment models."
+                "The New York City Council passed the Delivery Protection Act, establishing a mandatory municipal operating license framework for all commercial last-mile sorting and fulfillment facilities. The municipal legislation curtails micro-hub curb sorting and restricts contractual delivery partner oversight by retail enterprise operators. The statute now awaits executive signature, triggering direct pushback from enterprise logistics operators threatening fulfillment service restructuring.",
+                "Omnichannel retailers and contract courier fleets face surging regulatory overhead, urban staging restrictions, and potential delivery zone delivery surcharges across the metropolitan core. Logistics operators must redesign inner-city drop-off nodes and deploy off-street cross-dock hubs to maintain contracted delivery service levels. Shippers must audit urban carrier contracts to anticipate mandatory compliance surcharges and rerouted freight flows."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
+            "nextUpTease": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-24T08:00:00Z",
+                "Source: https://www.inboundlogistics.com/articles/nyc-council-votes-to-require-licenses-for-amazon-and-other-last-mile-operators",
+                "Published: 2026-12-24T11:40:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "FINANCE: HUB GROUP SINKS 20% ON AUDITOR EXIT",
+            "heading": "ENERGY: SANCTIONS HIT 20% OF CRUDE TANKERS",
             "paragraphs": [
-                "Shares of multi-modal freight provider Hub Group plummeted 20% following the abrupt resignation of its primary independent accounting auditor Ernst & Young. The sudden audit departure comes amid operational accounting reviews and heightens regulatory scrutiny over transportation financial reporting standards. The equity selloff introduces market volatility across asset-light and intermodal logistics corporate balance sheets.",
-                "Shippers partnering with major third-party logistics firms must review counterparty credit exposure and contractual service obligations during periods of corporate governance turbulence. Supply chain managers should conduct financial due diligence across primary logistics service providers to ensure operational continuity. Mitigating counterparty risk demands maintaining secondary transport provider agreements across essential freight corridors."
+                "Maritime research data from Clarksons Research revealed that international sanctions regimes now restrict exactly 20% of global crude oil tanker deadweight capacity. The expansion of shadow fleet interdictions and secondary trade sanctions has isolated over one-fifth of the active deep-sea liquid bulk fleet. Stringent enforcement protocols by maritime flag registries and global insurance clubs continue to restrict non-compliant tonnage from conventional trades.",
+                "Industrial energy supply chains and maritime fuel buyers face persistent vessel availability deficits and elevated dry-bulk and liquid tanker freight volatility. Bunker fuel procurement costs remain exposed to tight vessel availability, directly inflating voyage surcharges across major commercial ocean trade lanes. Corporate energy directors must review carrier compliance certifications to protect corporate supply chains from regulatory non-compliance liabilities."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-24T08:00:00Z",
+                "Source: https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
+                "Published: 2026-12-24T09:00:00Z",
                 "Status: Audited & True"
             ]
         }
