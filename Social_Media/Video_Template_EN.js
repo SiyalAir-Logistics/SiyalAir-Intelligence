@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "C.H. ROBINSON ACQUIRES RXO IN 5.8B DEAL",
+        "hookTitle": "RAS ISA TANKER STRIKES ESCALATE RED SEA DISRUPTIONS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "ACQUISITION: C.H. ROBINSON BUYS RXO",
-                "teaserTitle": "INVESTIGATION: USTR TARGETS 14 PARTNERS",
+                "headline": "MARITIME: RAS ISA TANKER STRIKES",
+                "teaserTitle": "REGULATION: CA VESSEL EMISSIONS OVERRIDE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson has agreed to acquire RXO in a five point eight billion dollar cash and stock deal. The major transaction adds expedited and last-mile services ahead of its expected close in the first half of twenty twenty-seven."
+                "narration_line": "Saudi forces struck four commercial product tankers at Yemen's Ras Isa terminal, suspending regional offloading operations. Ocean carriers face immediate ten to fourteen day diversions around the Cape of Good Hope."
             },
             {
                 "slide_index": 2,
-                "headline": "REGULATION: USTR SECTION 301 PROBE",
-                "teaserTitle": "INFRASTRUCTURE: LOS ANGELES PIER 300 EXPANSION",
+                "headline": "REGULATION: CA VESSEL EMISSIONS OVERRIDE",
+                "teaserTitle": "PARCEL: UNIUNI CEASES CANADIAN NETWORK",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen trading partners over excess capacity. Regulators proposed steep tariffs of up to thirty-five percent on targeted imported goods."
+                "narration_line": "Federal officials officially overturned California's strict harbor craft and at-berth emissions mandates for commercial shipping lines. Terminal operators gain immediate relief from multi-million dollar shore-power retrofit penalties while state litigation begins."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: PIER 300 CAPACITY UPGRADE",
-                "teaserTitle": "RELIABILITY: SCHEDULES HIT COVID-ERA LOWS",
+                "headline": "PARCEL: UNIUNI CEASES CANADIAN NETWORK",
+                "teaserTitle": "OCEAN RATES: TRANSPACIFIC SURGES TO $6,811",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "CMA CGM and the Port of Los Angeles backed a one billion dollar expansion project for Pier three hundred. The terminal initiative will increase regional container handling capacity by thirty percent by early twenty thirty."
+                "narration_line": "Parcel courier UniUni has completely terminated its Canadian distribution network, leaving hundreds of thousands of packages stranded across depots. Shippers must urgently divert cross-border freight to legacy couriers at significantly higher base rates."
             },
             {
                 "slide_index": 4,
-                "headline": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
-                "teaserTitle": "TRUCKING: SPOT RATES REACH RECORD HIGHS",
+                "headline": "OCEAN RATES: TRANSPACIFIC SURGES TO $6,811",
+                "teaserTitle": "FINANCE: HUB GROUP AUDITOR EXIT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Global ocean carrier schedule reliability plunged to its lowest level since the pandemic due to vessel bunching. Shippers must navigate erratic transit times and ongoing Red Sea routing disruptions."
+                "narration_line": "Transpacific container spot rates jumped three percent to sixty-eight hundred eleven dollars per forty-foot box. Importers face compounding peak-season surcharges as cargo volume surges ahead of anticipated early twenty-twenty-seven tariff deadlines."
             },
             {
                 "slide_index": 5,
-                "headline": "TRUCKING: SPOT RATES HIT RECORD 3.81",
-                "teaserTitle": "COMPLIANCE: FMCSA REVISED BROKER RULES",
+                "headline": "FINANCE: HUB GROUP AUDITOR EXIT",
+                "teaserTitle": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "U.S. truckload spot rates surged to a record three dollars and eighty-one cents per mile as capacity tightened. Refrigerated freight spot rates reached a November record of three dollars and sixty-four cents per mile."
+                "narration_line": "Hub Group shares tumbled twenty percent following the abrupt departure of its primary accounting auditor Ernst and Young. Logistics risk managers must evaluate counterparty carrier solvency and establish secondary intermodal network capacity."
             },
             {
                 "slide_index": 6,
-                "headline": "COMPLIANCE: FMCSA BROKER TRANSPARENCY",
-                "teaserTitle": "AIR CARGO: HONG KONG RIGHTS EXPANDED",
+                "headline": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
+                "teaserTitle": "RAIL: US WEEKLY VOLUMES SURGE 11.3%",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The FMCSA issued a revised broker transparency proposal focusing on anti-fraud measures and chain of custody. Brokers would be required to record specific carrier vehicle identifiers for every load."
+                "narration_line": "The New York City Council passed legislation requiring mandatory municipal licensing for all last-mile warehouse facilities. Urban logistics operators warn the regulatory mandate will elevate delivery costs and constrain regional fulfillment speed."
             },
             {
                 "slide_index": 7,
-                "headline": "AIR CARGO: UPS AND FEDEX HONG KONG RIGHTS",
+                "headline": "RAIL: US WEEKLY VOLUMES SURGE 11.3%",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "UPS and FedEx successfully won additional air traffic rights in Hong Kong to expand operations. The expansion strengthens integrator dominance across critical transpacific air cargo corridors."
+                "narration_line": "United States rail freight traffic expanded eleven point three percent year over year, led by heavy metals and coal shipments. Industrial shippers must prepare for localized terminal congestion and tightening specialized railcar availability."
             },
             {
                 "slide_index": 8,
