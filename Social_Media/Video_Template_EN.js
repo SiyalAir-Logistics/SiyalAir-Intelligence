@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR PROPOSES TARIFFS HIT 35%",
+        "hookTitle": "TRUCKERS FACE TOLL INCREASES UP TO 30%",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: PROPOSED TARIFFS HIT 35%",
-                "teaserTitle": "PARCEL: UNIUNI COLLAPSES IN CANADA",
+                "headline": "GOVERNMENT: TRUCKERS FACE TOLL INCREASES UP TO 30%",
+                "teaserTitle": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched Section three oh one probes proposing tariffs up to thirty-five percent on fourteen partners. Importers face steep margin risks and must audit origin compliance before enforcement begins."
+                "narration_line": "Commercial motor carriers face impending toll rate increases of up to thirty percent in twenty twenty-seven. State transportation authorities cite maintenance costs, forcing fleets to recalculate operating margins."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UNIUNI COLLAPSES IN CANADA",
-                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+                "headline": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
+                "teaserTitle": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Last-mile courier UniUni ceased operations across Canada, completely shutting down its remaining distribution facilities. Retailers face immediate cargo abandonment and must shift deliveries to regional parcel carriers."
+                "narration_line": "Average spot rates for refrigerated truckload freight surged to an all-time record of three dollars and sixty-four cents per mile in November. Strong seasonal demand propelled high equipment rejection rates across origin markets."
             },
             {
                 "slide_index": 3,
-                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "teaserTitle": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
+                "headline": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
+                "teaserTitle": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Clarksons Research reports that maritime sanctions now cover twenty percent of global crude tanker fleet capacity. Compliant tonnage premiums are rising sharply as enforcement limits available oil transport vessels."
+                "narration_line": "Brent crude futures dropped two point six percent to ninety-one dollars and forty-five cents per barrel following geopolitical statements. Energy markets remain volatile as export channels face continuous security risks."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
-                "teaserTitle": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
+                "headline": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
+                "teaserTitle": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Port of Tacoma approved a fifty million dollar berth deepening project to accommodate ultra-large container ships. Pacific Northwest shippers gain improved deep-water capacity to bypass southern gateway delays."
+                "narration_line": "Federal trade authorities increased anti-dumping duties on van trailer imports originating from Canada. The International Trade Commission will examine whether domestic manufacturers suffered material injury."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
-                "teaserTitle": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
+                "headline": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
+                "teaserTitle": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Two product tankers collided off southern South Korea, triggering fuel containment efforts and safety investigations. Coastal traffic faces navigation delays as maritime authorities inspect regional tanker movements."
+                "narration_line": "U.S. for-hire truck tonnage rose one point one percent in November, recovering previous monthly declines. Annualized freight volume remains on track for its strongest yearly gain since twenty twenty-two."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
-                "teaserTitle": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
+                "headline": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
+                "teaserTitle": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Regulators granted FedEx and UPS expanded Hong Kong traffic rights to support growing cross-border e-commerce. Importers secure vital main-deck air cargo space ahead of rising Asian shipping demand."
+                "narration_line": "The New York City Council passed the Delivery Protection Act requiring mandatory operational licenses for last-mile warehouses. The legislation curtails operator control over contracted delivery carriers."
             },
             {
                 "slide_index": 7,
-                "headline": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "C H Robinson agreed to acquire competitor RXO in a five point eight billion dollar freight transaction. Enterprise shippers face increased market consolidation and must review carrier broker allocations."
+                "narration_line": "Cybersecurity leaders warn that artificial intelligence is accelerating automated attacks targeting logistics infrastructure. Logistics firms must invest immediately in zero-trust architecture to protect digital assets."
             },
             {
                 "slide_index": 8,

@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: PROPOSED TARIFFS HIT 35%",
-                "teaserTitle": "PARCEL: UNIUNI COLLAPSES IN CANADA",
-                "visual_caption": "USTR initiated Section 301 investigations proposing tariffs up to 35% on 14 trading partners. Importers face severe margin exposure and must audit origin declarations immediately."
+                "headline": "GOVERNMENT: TRUCKERS FACE TOLL INCREASES UP TO 30%",
+                "teaserTitle": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
+                "visual_caption": "Commercial motor carriers face impending toll rate increases of up to 30% in 2027. State transportation authorities cite maintenance costs, forcing fleets to recalculate operating margins."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UNIUNI COLLAPSES IN CANADA",
-                "teaserTitle": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "visual_caption": "Parcel carrier UniUni ceased Canadian operations, completing its full corporate shutdown. Shippers face immediate parcel strandings and must reroute to alternate carriers."
+                "headline": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
+                "teaserTitle": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
+                "visual_caption": "Average spot rates for refrigerated truckload freight surged to a record $3.64 per mile in November. Strong seasonal demand propelled high equipment rejection rates across origin markets."
             },
             {
                 "slide_index": 3,
-                "headline": "TANKERS: SANCTIONS HIT 20% OF FLEET",
-                "teaserTitle": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
-                "visual_caption": "Sanctions now restrict 20% of global crude tanker capacity, according to Clarksons data. Charterers face higher spot rate premiums as usable tanker capacity tightens."
+                "headline": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
+                "teaserTitle": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
+                "visual_caption": "Brent crude futures dropped 2.6% to $91.45 per barrel following geopolitical statements. Energy markets remain volatile as export channels face continuous security risks."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
-                "teaserTitle": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
-                "visual_caption": "Port of Tacoma approved a $50M deepening program to handle larger container vessels. Importers secure expanded Pacific Northwest capacity to counter coastal congestion."
+                "headline": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
+                "teaserTitle": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
+                "visual_caption": "Federal trade authorities increased anti-dumping duties on van trailer imports originating from Canada. The International Trade Commission will examine whether domestic manufacturers suffered material injury."
             },
             {
                 "slide_index": 5,
-                "headline": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
-                "teaserTitle": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
-                "visual_caption": "Two product tankers collided off Yeosu, prompting emergency oil spill containment. Regional coastal shipping faces inspection holds and navigational slowdowns."
+                "headline": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
+                "teaserTitle": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
+                "visual_caption": "U.S. for-hire truck tonnage rose 1.1% in November, recovering previous monthly declines. Annualized freight volume remains on track for its strongest yearly gain since 2022."
             },
             {
                 "slide_index": 6,
-                "headline": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
-                "teaserTitle": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
-                "visual_caption": "FedEx and UPS won additional Hong Kong traffic rights for transpacific routes. Forwarders gain expanded scheduled freighter capacity for e-commerce shipments."
+                "headline": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
+                "teaserTitle": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "visual_caption": "The New York City Council passed the Delivery Protection Act requiring mandatory operational licenses for last-mile warehouses. The legislation curtails operator control over contracted delivery carriers."
             },
             {
                 "slide_index": 7,
-                "headline": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "C.H. Robinson reached a $5.8B cash-and-stock deal to acquire rival broker RXO. Shippers must review pricing terms as domestic freight brokerage consolidates further."
+                "headline": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "teaserTitle": "",
+                "visual_caption": "Cybersecurity leaders warn that artificial intelligence is accelerating automated attacks targeting logistics infrastructure. Logistics firms must invest immediately in zero-trust architecture to protect digital assets."
             },
             {
                 "slide_index": 8,

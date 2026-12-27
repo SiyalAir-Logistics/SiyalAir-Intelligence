@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "PROPOSED TARIFFS HIT",
-        "titleBlue": "35%",
-        "footerSummary": "USTR proposes tariffs up to 35% on 14 trading partners while UniUni halts Canadian ops and tanker sanctions impact 20% of global fleet."
+        "titleWhite": "TRUCKERS FACE TOLL INCREASES UP TO",
+        "titleBlue": "30%",
+        "footerSummary": "Truckers face 30% toll hikes in 2027 while oil drops to $91.45 and refrigerated spot rates hit a record $3.64 per mile."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: PROPOSED TARIFFS HIT 35%",
+            "heading": "GOVERNMENT: TRUCKERS FACE TOLL INCREASES UP TO 30%",
             "paragraphs": [
-                "The Office of the United States Trade Representative launched a formal Section 301 investigation targeting 14 key trade partners over persistent industrial excess capacity. The trade agency proposed sweeping tariff penalties reaching up to 35% across targeted manufacturing and industrial product categories. Federal trade regulators opened a public docket to solicit industry feedback through the first quarter of 2027.",
-                "Importers face severe margin compression and immediate landed cost volatility across major sourcing corridors. Procurement executives must evaluate bonded warehousing options and prepare alternate tariff classification appeals before final rates take effect. Sourcing leads should audit bill-of-materials origin data to mitigate potential exposure to unilateral duty adjustments."
+                "Motor carriers operating across key regional turnpikes and interstate corridors face impending toll rate increases of up to 30% slated for 2027. State transportation authorities cite escalating infrastructure maintenance expenses and declining fuel tax revenues as the primary drivers behind the aggressive toll restructuring. Commercial fleets must immediately update route optimization software to evaluate toll-free detours and recalculate lane-by-lane operating margins.",
+                "The steep tariff increases threaten to compress carrier operating margins and force difficult shipper rate negotiations across domestic freight lanes. Shippers should partner closely with core carriers to absorb incremental lane costs or restructure transit schedules to utilize lower-cost regional connectors. Failure to adjust baseline freight budgets for these surging transit fees will severely erode profitability in the upcoming fiscal year."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI COLLAPSES IN CANADA",
+            "nextUpTease": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation_proposes_tariffs_of_up_to_35",
-                "Published: 2026-12-24T18:00:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PARCEL: UNIUNI COLLAPSES IN CANADA",
+            "heading": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
             "paragraphs": [
-                "Last-mile courier UniUni ceased operations across Canada, completing an abrupt network shutdown following its earlier withdrawal from the US domestic delivery market. The sudden insolvency halted regional sorting hubs and stranded holiday parcel inventory inside key urban distribution nodes. Competing regional delivery carriers have begun onboarding orphaned freight to recover backlog volumes.",
-                "E-commerce merchants face sudden contract default, severe delivery delays, and unexpected recovery surcharges from emergency replacement carriers. Shippers must urgently reassign final-mile volume allocations to diversified national and regional parcel networks. Fulfillment directors must establish multi-carrier routing logic to prevent single-point logistics failures during peak delivery windows."
+                "DAT Freight & Analytics reported that the average spot rate for refrigerated truckload freight surged to an all-time record of $3.64 per mile in November. Strong seasonal perishables demand coupled with tightening reefer capacity across primary agricultural origin markets propelled the unprecedented rate hike. Motor carriers experienced high rejection rates as shippers competed aggressively for temperature-controlled equipment.",
+                "Food and beverage shippers face severe cost escalation and diminished routing guide compliance across critical cold chain distribution networks. Logistics directors must secure dedicated reefer capacity commitments now and explore intermodal temperature-controlled alternatives to hedge against further spot market spikes. Maintaining strict appointment adherence will be vital to avoid costly detention fees in a constrained equipment market."
             ],
             "imageUrl": "",
-            "nextUpTease": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+            "nextUpTease": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
             "tags": [
-                "Source: https://www.freightwaves.com/news/parcel-carrier-uniuni-ceases-canada-operations-completing-collapse",
-                "Published: 2026-12-25T01:30:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-21T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "TANKERS: SANCTIONS HIT 20% OF FLEET",
+            "heading": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
             "paragraphs": [
-                "Fresh data from Clarksons Research revealed that international maritime sanctions now encompass 20% of the entire global crude tanker fleet capacity. Regulatory enforcement agencies have intensified vessel designations, barring hundreds of commercial tankers from Western insurance coverage and maritime services. The expanding shadow fleet has created deep structural division across energy transport markets.",
-                "Energy charterers and compliance officers face extreme legal liability and surging freight rate premiums for fully compliant, vetted tanker tonnage. Tighter usable tanker capacity drives up spot fixture costs and lengthens transit legs as sanctioned vessels reroute through opaque corridors. Maritime supply chains must conduct continuous automated vessel screening to avoid non-compliance fines."
+                "Brent crude futures dropped 2.6% to settle at $91.45 per barrel following statements from political leadership indicating no immediate plans for military strikes against Iran. Despite this single-session relief, Brent crude has still surged approximately 50% over the course of the year, heading toward its biggest annual gain since 2021. Energy markets remain exceptionally volatile as geopolitical risks continue to threaten global crude export channels.",
+                "The temporary pullback in crude pricing provides brief relief for carrier fuel surcharges, though baseline diesel expenses remain historically elevated. Fleet fuel managers should utilize this dip to lock in forward fuel hedge contracts and protect operating margins against sudden geopolitical shocks. Shippers must maintain flexible fuel surcharge index mechanisms that reflect real-time diesel price fluctuations without destabilizing carrier partnerships."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
+            "nextUpTease": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
             "tags": [
-                "Source: https://splash247.com/sanctions-now-cover-a-fifth-of-global-crude-tanker-capacity",
-                "Published: 2026-12-24T10:15:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "PORTS: TACOMA APPROVES $50M BERTH UPGRADE",
+            "heading": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
             "paragraphs": [
-                "Port commissioners advanced a $50M capital deepening and infrastructure modernization project at the Port of Tacoma's primary container terminals. The engineering initiative deepens berths to accommodate fully loaded ultra-large container vessels operating along key Transpacific rotations. Terminal authorities scheduled dredging operations and berth reinforcement phases to proceed across early 2027.",
-                "Pacific Northwest importers and agricultural exporters gain long-term vessel handling capacity and reduced vessel turnaround times at Puget Sound gateways. The investment solidifies the port's competitive capability against rival West Coast intermodal entry points. Intermodal logistics planners should evaluate northern corridor rail routings to bypass chronic California port bottlenecks."
+                "Federal trade authorities increased anti-dumping duties on van trailer imports originating from Canada, intensifying regulatory pressure on cross-border equipment manufacturing. The focus now shifts to the International Trade Commission to formally examine whether domestic U.S. trailer manufacturers suffered material injury from subsidized imports. Equipment providers and cross-border carriers must navigate stringent customs audits on all incoming commercial chassis and van inventory.",
+                "Trailer acquisition costs are projected to climb further, forcing trucking fleets to extend equipment lifecycles and increase maintenance expenditures on aging assets. Fleet procurement teams must diversify equipment sourcing channels and evaluate domestic manufacturing partnerships to bypass rising import tariffs. Equipment scarcity will reward carriers that proactively manage preventive maintenance programs."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
+            "nextUpTease": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
             "tags": [
-                "Source: https://splash247.com/tacoma-advances-50m-berth-deepening-project",
-                "Published: 2026-12-24T09:40:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-21T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "MARITIME: TANKERS COLLIDE OFF SOUTH KOREA",
+            "heading": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
             "paragraphs": [
-                "The Korea Coast Guard deployed emergency containment operations following a maritime collision between two product tankers off the southern coast near Yeosu. The incident ruptured a fuel tank aboard the 12,898 DWT tanker DL Amber, releasing Bunker C heavy fuel oil into coastal coastal waters. Maritime authorities established protective booms and launched an official safety investigation into vessel navigation logs.",
-                "Vessel traffic in the surrounding coastal petrochemical corridor faces temporary navigation limits and inspection holds during recovery operations. Coastal refiners and marine fuel suppliers face brief vessel loading delays and heightened regional port inspections. Voyage planners must build navigational contingency buffers around southern Korean coastal lanes."
+                "American Trucking Associations reported that U.S. for-hire truck tonnage rose 1.1% in November, successfully recovering a portion of the sharp declines recorded in October. ATA chief economists noted that despite monthly volatility, annualized tonnage remains firmly on track to record its strongest overall gain since 2022. This rebound reflects resilient industrial freight demand and stabilizing retail replenishment cycles heading into year-end.",
+                "The modest volume recovery signals stabilizing economic freight fundamentals, offering much-needed operational consistency for for-hire motor carriers. Logistics planners should interpret the rebound as a signal to tighten baseline capacity allocations before spring demand surges take effect. Fleet executives must balance volume growth with disciplined pricing strategies to protect profitability."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
+            "nextUpTease": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
             "tags": [
-                "Source: https://maritime-executive.com/article/korea-coast-guard-responds-after-tankers-collide-off-southern-coast",
-                "Published: 2026-12-25T08:20:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-22T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "AIR CARGO: FEDEX AND UPS SECURE HK RIGHTS",
+            "heading": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
             "paragraphs": [
-                "Aviation regulators granted expanded Hong Kong commercial air traffic rights to global integrators FedEx and UPS to support expanding transpacific e-commerce volumes. The regulatory approval increases allowable weekly cargo frequencies between key Asian manufacturing centers and North American destination hubs. Both express carriers will deploy additional wide-body freighters into the Pearl River Delta corridor.",
-                "High-tech and cross-border e-commerce shippers secure reliable scheduled main-deck air cargo lift amid severe transpacific ocean equipment constraints. Expanded integrator flight frequencies help stabilize volatile spot air freight pricing along key East Asian export routes. Air freight logistics managers should leverage the expanded capacity to negotiate committed cargo volume allocations."
+                "The New York City Council passed the Delivery Protection Act, establishing mandatory operational licenses for major last-mile warehouse operators serving the metropolitan area. The new municipal framework curtails operator control over contracted final-mile carriers and introduces strict oversight on urban fulfillment hub locations. The legislation currently awaits mayoral signature before taking full legal effect across the five boroughs.",
+                "Urban logistics providers face increased compliance overhead, potential capacity bottlenecks, and restricted routing flexibility within dense metropolitan delivery zones. Retailers and parcel networks must adapt their final-mile delivery models to comply with municipal licensing mandates without triggering service failures. Sourcing teams should audit local carrier partner networks to ensure complete regulatory compliance."
             ],
             "imageUrl": "",
-            "nextUpTease": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
+            "nextUpTease": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
             "tags": [
-                "Source: https://www.freightwaves.com/news/ups-and-fedex-win-additional-hong-kong-air-traffic-rights",
-                "Published: 2026-12-24T14:10:00Z",
+                "Source: https://www.inboundlogistics.com",
+                "Published: 2026-12-18T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "BROKERAGE: CH ROBINSON BUYS RXO FOR $5.8B",
+            "heading": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
             "paragraphs": [
-                "Freight brokerage leader C.H. Robinson entered into a definitive agreement to acquire rival intermediary RXO in a $5.8B cash-and-stock consolidation deal. The transaction unites two of North America's largest freight brokerage networks and significantly expands the combined entity's last-mile and expedited presence. The corporate merger is scheduled to undergo antitrust review prior to expected closing in 2027.",
-                "Shippers face an increasingly consolidated North American freight brokerage landscape with reduced independent spot brokerage competition. Enterprise shippers should evaluate contract terms and digital tender strategies to avoid carrier pricing leverage as combined volume scale grows. Procurement directors must diversify their broker panels to maintain pricing tension and service resilience."
+                "Technology analysts and enterprise cybersecurity leaders issued urgent warnings that artificial intelligence is rapidly accelerating the frequency and sophistication of automated cyberattacks targeting financial and logistics infrastructure. Industry playbooks point to rising vulnerabilities across automated customs clearing houses, central banking networks, and digital freight management platforms. Security experts urge logistics firms to upgrade threat detection systems immediately.",
+                "A successful AI-driven cyber disruption against critical supply chain nodes could paralyze cross-border payments, customs clearance, and warehouse operations instantly. Enterprise shippers and logistics providers must invest heavily in zero-trust architecture and automated resilience testing to safeguard digital assets. Protecting network integrity is now a non-negotiable operational prerequisite for international trade continuity."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash_and_stock_deal",
-                "Published: 2026-12-24T17:45:00Z",
+                "Source: https://www.cnbc.com",
+                "Published: 2026-12-25T00:00:00Z",
                 "Status: Audited & True"
             ]
         }
