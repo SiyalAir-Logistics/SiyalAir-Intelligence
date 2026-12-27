@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 PARTNERS IN SECTION",
-        "titleBlue": "301",
-        "footerSummary": "USTR targets 14 global trading partners with proposed tariffs up to 35% under Section 301 investigations."
+        "titleWhite": "SANCTIONS COVER FIFTH OF CRUDE",
+        "titleBlue": "TANKERS",
+        "footerSummary": "Global crude tanker capacity faces a 20% sanction footprint, escalating maritime compliance risks and routing costs."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: TARIFFS UP TO 35%",
+            "heading": "MARITIME: CRUDE TANKER SANCTIONS",
             "paragraphs": [
-                "The Office of the United States Trade Representative formally targeted 14 international trading partners under Section 301 of the Trade Act of 1974. The aggressive trade action addresses structural excess capacity and unfair trade practices that disadvantage domestic manufacturers and shippers. Officials have proposed sweeping punitive tariffs reaching up to 35% on targeted import categories.",
-                "Importers face severe cost pressures and must immediately audit supply chain exposure across impacted trade lanes to avoid margin erosion. Sourcing executives should model alternative manufacturing origins and prepare for rapid customs enforcement shifts as final duty rates are codified. Proactive compliance planning is essential to maintain cost predictability."
+                "Fresh figures from Clarksons Research indicate that a fifth of the world's crude tanker capacity is now subject to international sanctions. The expanding restriction footprint significantly tightens available compliant tonnage for global crude shipping operations and long-haul energy corridors.",
+                "Shipowners and charterers face intensified vetting procedures and elevated operational friction when deploying compliant fleets across sensitive trade routes. Navigating these regulatory boundaries is vital to avoid severe detention risks and insurance penalties."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+            "nextUpTease": "PORTS: LOS ANGELES LOGS RECORD NOVEMBER",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+            "heading": "PORTS: LOS ANGELES RECORD NOVEMBER",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The strategic merger combines leading truckload brokerage operations with robust specialized last-mile and expedited delivery capabilities. Industry stakeholders anticipate the transaction will officially close in the first half of 2027 pending regulatory approvals.",
-                "The consolidation creates an enterprise brokerage titan with enhanced pricing leverage and expanded digital service offerings for enterprise shippers. Supply chain directors must evaluate how this mega-merger alters core carrier relationships, service level agreements, and routing guide stability. Monitoring post-merger integration milestones will be crucial for maintaining freight network continuity."
+                "The Port of Los Angeles officially logged the busiest November in its history, driven by sustained retail import volumes and early inventory replenishment surges. High container throughput continues to strain terminal gates and intermodal rail connections across the Southern California gateway.",
+                "Shippers must anticipate extended container dwell times and potential chassis shortages as port congestion mirrors historic peaks. Proactive appointment scheduling and drayage optimization remain essential to prevent costly demurrage accumulations."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: CONTAINER SPOT RATES UP 3% TO 6811 USD",
+            "nextUpTease": "REGULATION: CUBA SHIPPING ENFORCEMENT RISKS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://www.dcvelocity.com",
+                "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "MARITIME: SPOT RATES UP 3% TO 6811 USD",
+            "heading": "REGULATION: CUBA SHIPPING RISKS",
             "paragraphs": [
-                "Ongoing cargo demand surges combined with mounting tariff fears pushed Asia-to-US ocean container spot rates up 3% to reach $6,811 per FEU. Shippers are aggressively pulling forward spring replenishment orders to beat anticipated regulatory duty hikes and capacity squeezes. Ocean carriers continue to enforce strict blanked sailing schedules to prop up spot pricing across transpacific lanes.",
-                "The persistent elevation in maritime freight rates threatens to inflate landed inventory costs for major retail and industrial importers. Logistics managers should secure long-term service contracts now and utilize multi-port routing strategies to mitigate spot market volatility. Effective container tracking remains vital to prevent unexpected demurrage fees."
+                "Maritime security specialist Ambrey has issued a formal warning to shipowners trading with Cuba regarding mounting enforcement risks. Vessels operating within this corridor face heightened exposure to sudden interdictions, strict sanctions checks, and operational delays.",
+                "Compliance officers must conduct rigorous counterparty screenings and evaluate legal exposures before committing tonnage to Caribbean trade routes. Unforeseen vessel detentions can severely disrupt multi-port deployment schedules and inflate operating expenditures."
             ],
             "imageUrl": "",
-            "nextUpTease": "BANKRUPTCY: HUB GROUP STOCK SINKS 20% AFTER AUDITOR EXIT",
+            "nextUpTease": "INTERMODAL: NOVEMBER VOLUMES SURGE 10.5%",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "FINANCE: HUB GROUP STOCK SINKS 20%",
+            "heading": "INTERMODAL: NOVEMBER VOLUME GAINS",
             "paragraphs": [
-                "Hub Group shares plummeted 20% following the abrupt resignation of its independent auditor Ernst & Young amid mounting accounting turmoil. The sudden auditor departure triggered intense market scrutiny regarding the logistics provider's internal financial reporting controls and governance structures. Shippers and institutional investors are demanding immediate transparency to assess the firm's financial stability.",
-                "Severe financial distress at major logistics providers introduces counterparty risk and operational uncertainty for contracted enterprise shippers. Transportation executives must conduct rigorous financial health audits across all third-party logistics partners to safeguard supply chain networks. Contingency routing plans should be established immediately to absorb potential carrier service disruptions."
+                "Total North American intermodal volumes posted a strong 10.5% annual gain in November, reaching 1,609,038 units according to IANA reports. The robust growth outpaced previous monthly increases recorded in September and October as supply chains absorbed heavy peak season freight.",
+                "Carriers and rail operators must manage equipment turns tightly to support sustained volume momentum heading into the new year. Shippers should leverage intermodal contracts strategically to hedge against rising highway transport expenses."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+            "nextUpTease": "TECHNOLOGY: AI FIRMWARE BUG DETECTION",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+            "heading": "TECHNOLOGY: AI FIRMWARE DETECTION",
             "paragraphs": [
-                "The Federal Maritime Commission confirmed that its core business applications and regulatory oversight systems remain fully operational under strict federal compliance guidelines. The agency continues to enforce rigorous adherence to the Ocean Shipping Reform Act, targeting unfair demurrage and detention billing practices. Ocean carriers and marine terminal operators face continuous audits of their filed service contracts and tariff structures.",
-                "Strict federal oversight provides vital pricing transparency and legal protections for U.S. exporters and importers navigating congested port gateways. Shippers must leverage FMC compliance guidelines and charge complaint procedures to recover improper detention fees from ocean carriers. Maintaining detailed documentation of port gate transactions is essential for successful dispute resolution."
+                "An industry coalition has deployed artificial intelligence tools to identify and patch firmware bugs in logistics hardware before malicious actors can exploit them. The proactive security initiative targets vulnerable automated material handling systems and connected supply chain infrastructure.",
+                "Enterprise logistics leaders must prioritize cybersecurity investments across warehouse automation networks to safeguard operational continuity. Mitigating firmware vulnerabilities prevents costly system outages and protects sensitive proprietary operational data."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+            "nextUpTease": "MARITIME: MED EMRE SALVAGE COMPLETED",
             "tags": [
-                "Source: https://www.fmc.gov",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://www.dcvelocity.com",
+                "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+            "heading": "MARITIME: MED EMRE SALVAGE COMPLETE",
             "paragraphs": [
-                "Last-mile parcel carrier UniUni abruptly ceased all Canadian operations, completing a rapid corporate collapse following its sudden U.S. market exit right before Christmas. The unexpected shutdown left thousands of holiday packages stranded in regional sorting hubs and forced rival couriers to scramble for rescue capacity. E-commerce merchants relying on the carrier experienced immediate delivery blackouts across key metropolitan markets.",
-                "The sudden failure underscores extreme volatility within the low-margin last-mile delivery sector and highlights counterparty risks for digital retailers. E-commerce logistics directors must immediately diversify carrier partnerships and establish redundant regional fulfillment contracts to protect brand reputation. Relying on single-source delivery providers creates unacceptable exposure to sudden operational termination."
+                "Spanish authorities confirmed the successful stabilization of the overturned tanker Med Emre and the complete removal of its diesel fuel cargo. The operation marks the conclusion of the critical first phase of a complex salvage project to right the 8,300 DWT vessel.",
+                "Successful pollution prevention minimizes environmental liabilities and clears the path for final vessel recovery operations in the region. Marine underwriters and local port authorities continue to monitor channel safety protocols closely."
             ],
             "imageUrl": "",
-            "nextUpTease": "OFFSHORE: YINSON WINS 3.6B BRAZILIAN FPSO PROJECT",
+            "nextUpTease": "CUSTOMS: ILLICIT TOBACCO 3.5T SEIZURE",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "OFFSHORE: YINSON WINS 3.6B FPSO PROJECT",
+            "heading": "CUSTOMS: 3.5T TOBACCO SEIZURE",
             "paragraphs": [
-                "Malaysia\u2019s Yinson Production secured a massive dual contract worth approximately $3.6B to build and operate a floating production, storage, and offloading unit for Petrobras. The P-88 FPSO unit will replace aging production infrastructure across vital Brazilian deepwater oilfields to sustain long-term crude output. Heavy equipment manufacturers and maritime logistics providers are mobilizing specialized transport fleets to support the massive offshore buildout.",
-                "The multi-billion dollar energy infrastructure project drives sustained demand for heavy-lift shipping, specialized engineering talent, and cross-border maritime logistics support. Industrial supply chain managers must secure vessel charter commitments early to navigate escalating equipment scarcity across global shipyards. Long-term capital investments in offshore energy resilience remain a top priority for global logistics leaders."
+                "The Australian Border Force seized more than 3.5 tonnes of illicit tobacco concealed inside a cargo container arriving from China at the Melbourne Container Examination Facility. The high-value bust underscores aggressive inspection protocols targeting contraband entering lucrative domestic markets.",
+                "Importers face heightened scrutiny and extended cargo holds as customs authorities intensify inspections of high-risk container shipments. Ensuring complete customs documentation accuracy is imperative to prevent severe supply chain delays."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-27T08:00:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         }

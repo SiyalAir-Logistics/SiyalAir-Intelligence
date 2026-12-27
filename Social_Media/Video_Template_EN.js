@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 PARTNERS IN SECTION 301",
+        "hookTitle": "SANCTIONS COVER FIFTH OF CRUDE TANKERS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: TARIFFS UP TO 35%",
-                "teaserTitle": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+                "headline": "MARITIME: CRUDE TANKER SANCTIONS",
+                "teaserTitle": "PORTS: LOS ANGELES RECORD NOVEMBER",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three zero one. Officials proposed punitive import tariffs reaching up to thirty-five percent."
+                "narration_line": "Fresh data shows a fifth of global crude tanker capacity is now subject to sanctions. This tightens compliant tonnage and increases maritime routing friction."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
-                "teaserTitle": "MARITIME: CONTAINER SPOT RATES UP 3% TO 6811 USD",
+                "headline": "PORTS: LOS ANGELES RECORD NOVEMBER",
+                "teaserTitle": "REGULATION: CUBA SHIPPING RISKS",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a massive five point eight billion dollar transaction. The mega-deal combines brokerage operations and closes in early twenty twenty-seven."
+                "narration_line": "The Port of Los Angeles logged its busiest November in history. High container volumes continue to test regional intermodal rail connections."
             },
             {
                 "slide_index": 3,
-                "headline": "MARITIME: SPOT RATES UP 3% TO 6811 USD",
-                "teaserTitle": "FINANCE: HUB GROUP STOCK SINKS 20%",
+                "headline": "REGULATION: CUBA SHIPPING RISKS",
+                "teaserTitle": "INTERMODAL: NOVEMBER VOLUME GAINS",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Asia to United States container spot rates surged three percent to six thousand eight hundred eleven dollars. Shippers pulled forward orders to bypass impending tariff increases."
+                "narration_line": "Maritime security experts warn shipowners trading with Cuba of rising enforcement actions. Vessels face increased exposure to sudden interdictions and delays."
             },
             {
                 "slide_index": 4,
-                "headline": "FINANCE: HUB GROUP STOCK SINKS 20%",
-                "teaserTitle": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+                "headline": "INTERMODAL: NOVEMBER VOLUME GAINS",
+                "teaserTitle": "TECHNOLOGY: AI FIRMWARE DETECTION",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Hub Group stock plummeted twenty percent following the unexpected resignation of its auditor. The sudden management turmoil introduces severe counterparty risk for enterprise shippers."
+                "narration_line": "North American intermodal volumes posted a ten point five percent annual gain in November. Carriers must manage equipment turns tightly to sustain momentum."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
-                "teaserTitle": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+                "headline": "TECHNOLOGY: AI FIRMWARE DETECTION",
+                "teaserTitle": "MARITIME: MED EMRE SALVAGE COMPLETE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The Federal Maritime Commission confirmed normal operations while enforcing strict detention rules. Regulators continue targeting unfair ocean carrier billing practices."
+                "narration_line": "An industry coalition is using artificial intelligence to detect firmware bugs in supply chain hardware. This proactive measure prevents costly warehouse system outages."
             },
             {
                 "slide_index": 6,
-                "headline": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
-                "teaserTitle": "OFFSHORE: YINSON WINS 3.6B BRAZILIAN FPSO PROJECT",
+                "headline": "MARITIME: MED EMRE SALVAGE COMPLETE",
+                "teaserTitle": "CUSTOMS: 3.5T TOBACCO SEIZURE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Last-mile carrier UniUni abruptly ceased Canadian operations after a sudden market collapse. Thousands of holiday parcels remain stranded across regional sorting hubs."
+                "narration_line": "Spanish authorities completed the removal of diesel cargo from the capsized tanker Med Emre. This concludes the critical first phase of the salvage operation."
             },
             {
                 "slide_index": 7,
-                "headline": "OFFSHORE: YINSON WINS 3.6B FPSO PROJECT",
+                "headline": "CUSTOMS: 3.5T TOBACCO SEIZURE",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Yinson Production secured a three point six billion dollar contract for a Brazilian FPSO vessel. The offshore project drives sustained demand for heavy lift shipping."
+                "narration_line": "Australian border officials seized over three point five tonnes of illicit tobacco in Melbourne. Importers face heightened container scrutiny and inspections."
             },
             {
                 "slide_index": 8,
