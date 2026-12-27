@@ -1,112 +1,112 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SANCTIONS COVER FIFTH OF CRUDE",
-        "titleBlue": "TANKERS",
-        "footerSummary": "Global crude tanker capacity faces a 20% sanction footprint, escalating maritime compliance risks and routing costs."
+        "titleWhite": "C.H. ROBINSON ACQUIRES RXO IN 5.8B",
+        "titleBlue": "DEAL",
+        "footerSummary": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal, adding expedited and last-mile services by H1 2027."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: CRUDE TANKER SANCTIONS",
+            "heading": "ACQUISITION: C.H. ROBINSON BUYS RXO",
             "paragraphs": [
-                "Fresh figures from Clarksons Research indicate that a fifth of the world's crude tanker capacity is now subject to international sanctions. The expanding restriction footprint significantly tightens available compliant tonnage for global crude shipping operations and long-haul energy corridors.",
-                "Shipowners and charterers face intensified vetting procedures and elevated operational friction when deploying compliant fleets across sensitive trade routes. Navigating these regulatory boundaries is vital to avoid severe detention risks and insurance penalties."
+                "C.H. Robinson has officially agreed to acquire RXO in a massive $5.8B cash-and-stock transaction that reshapes the competitive logistics landscape. The strategic combination significantly expands service capabilities by integrating advanced expedited and last-mile delivery networks into a single enterprise platform.",
+                "Industry operators must evaluate how this major consolidation alters third-party freight brokerage pricing power and service level agreements. Closing of the transaction is formally anticipated during the first half of 2027."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: LOS ANGELES LOGS RECORD NOVEMBER",
+            "nextUpTease": "INVESTIGATION: USTR TARGETS 14 PARTNERS",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-24T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-26T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PORTS: LOS ANGELES RECORD NOVEMBER",
+            "heading": "REGULATION: USTR SECTION 301 PROBE",
             "paragraphs": [
-                "The Port of Los Angeles officially logged the busiest November in its history, driven by sustained retail import volumes and early inventory replenishment surges. High container throughput continues to strain terminal gates and intermodal rail connections across the Southern California gateway.",
-                "Shippers must anticipate extended container dwell times and potential chassis shortages as port congestion mirrors historic peaks. Proactive appointment scheduling and drayage optimization remain essential to prevent costly demurrage accumulations."
+                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 major U.S. trading partners over structural excess capacity. The regulatory action proposes aggressive new tariffs of up to 35% on targeted imported goods to protect domestic manufacturing.",
+                "Importers and supply chain executives face heightened compliance exposure and potential margin compression as trade barriers escalate globally. Comprehensive sourcing diversification strategies are urgently required to mitigate incoming tariff liabilities."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: CUBA SHIPPING ENFORCEMENT RISKS",
+            "nextUpTease": "INFRASTRUCTURE: LOS ANGELES PIER 300 EXPANSION",
             "tags": [
-                "Source: https://www.dcvelocity.com",
-                "Published: 2026-12-23T00:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-26T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "REGULATION: CUBA SHIPPING RISKS",
+            "heading": "PORTS: PIER 300 CAPACITY UPGRADE",
             "paragraphs": [
-                "Maritime security specialist Ambrey has issued a formal warning to shipowners trading with Cuba regarding mounting enforcement risks. Vessels operating within this corridor face heightened exposure to sudden interdictions, strict sanctions checks, and operational delays.",
-                "Compliance officers must conduct rigorous counterparty screenings and evaluate legal exposures before committing tonnage to Caribbean trade routes. Unforeseen vessel detentions can severely disrupt multi-port deployment schedules and inflate operating expenditures."
+                "CMA CGM and the Port of Los Angeles have committed to a $1B infrastructure investment to expand the Pier 300 terminal container capacity. The joint project will boost regional throughput by 30%, adding 600K TEUs of capacity by early 2030.",
+                "Terminal stakeholders and drayage operators must plan for extended construction zones while anticipating much-needed structural relief from chronic Southern California gateway congestion. Strategic terminal investments remain vital to absorb surging transpacific container volumes."
             ],
             "imageUrl": "",
-            "nextUpTease": "INTERMODAL: NOVEMBER VOLUMES SURGE 10.5%",
+            "nextUpTease": "RELIABILITY: SCHEDULES HIT COVID-ERA LOWS",
             "tags": [
-                "Source: https://splash247.com",
+                "Source: https://www.joc.com",
                 "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "INTERMODAL: NOVEMBER VOLUME GAINS",
+            "heading": "MARITIME: SCHEDULE RELIABILITY PLUNGES",
             "paragraphs": [
-                "Total North American intermodal volumes posted a strong 10.5% annual gain in November, reaching 1,609,038 units according to IANA reports. The robust growth outpaced previous monthly increases recorded in September and October as supply chains absorbed heavy peak season freight.",
-                "Carriers and rail operators must manage equipment turns tightly to support sustained volume momentum heading into the new year. Shippers should leverage intermodal contracts strategically to hedge against rising highway transport expenses."
+                "Global ocean carrier schedule reliability has plummeted to its lowest level since the pandemic era, driven by severe vessel bunching and ongoing Red Sea routing disruptions. Shippers continue to experience erratic transit times and unpredictable cargo arrivals across major international trade lanes.",
+                "Supply chain planners must build larger safety buffers into inventory holding costs to protect against chronic shipping delays. Carrier contingency agreements require active optimization to maintain baseline manufacturing continuity."
             ],
             "imageUrl": "",
-            "nextUpTease": "TECHNOLOGY: AI FIRMWARE BUG DETECTION",
+            "nextUpTease": "TRUCKING: SPOT RATES REACH RECORD HIGHS",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
+                "Source: https://theloadstar.com",
                 "Published: 2026-12-23T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "TECHNOLOGY: AI FIRMWARE DETECTION",
+            "heading": "TRUCKING: SPOT RATES HIT RECORD 3.81",
             "paragraphs": [
-                "An industry coalition has deployed artificial intelligence tools to identify and patch firmware bugs in logistics hardware before malicious actors can exploit them. The proactive security initiative targets vulnerable automated material handling systems and connected supply chain infrastructure.",
-                "Enterprise logistics leaders must prioritize cybersecurity investments across warehouse automation networks to safeguard operational continuity. Mitigating firmware vulnerabilities prevents costly system outages and protects sensitive proprietary operational data."
+                "DAT Freight & Analytics reports that U.S. truckload spot rates have surged to a record $3.81 per mile as market capacity tightens and load rejections climb. Refrigerated freight segments experienced particularly sharp November increases, averaging $3.64 per mile.",
+                "Shippers face mounting transportation budget pressures and must rely on core carrier partnerships to secure contracted capacity at sustainable rates. Spot market exposure should be minimized through dynamic routing guides and advance procurement."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: MED EMRE SALVAGE COMPLETED",
+            "nextUpTease": "COMPLIANCE: FMCSA REVISED BROKER RULES",
             "tags": [
-                "Source: https://www.dcvelocity.com",
-                "Published: 2026-12-23T00:00:00Z",
-                "Status: Audited & True"
-            ]
-        },
-        {
-            "id": 6,
-            "heading": "MARITIME: MED EMRE SALVAGE COMPLETE",
-            "paragraphs": [
-                "Spanish authorities confirmed the successful stabilization of the overturned tanker Med Emre and the complete removal of its diesel fuel cargo. The operation marks the conclusion of the critical first phase of a complex salvage project to right the 8,300 DWT vessel.",
-                "Successful pollution prevention minimizes environmental liabilities and clears the path for final vessel recovery operations in the region. Marine underwriters and local port authorities continue to monitor channel safety protocols closely."
-            ],
-            "imageUrl": "",
-            "nextUpTease": "CUSTOMS: ILLICIT TOBACCO 3.5T SEIZURE",
-            "tags": [
-                "Source: https://maritime-executive.com",
+                "Source: https://www.freightwaves.com",
                 "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
-            "id": 7,
-            "heading": "CUSTOMS: 3.5T TOBACCO SEIZURE",
+            "id": 6,
+            "heading": "COMPLIANCE: FMCSA BROKER TRANSPARENCY",
             "paragraphs": [
-                "The Australian Border Force seized more than 3.5 tonnes of illicit tobacco concealed inside a cargo container arriving from China at the Melbourne Container Examination Facility. The high-value bust underscores aggressive inspection protocols targeting contraband entering lucrative domestic markets.",
-                "Importers face heightened scrutiny and extended cargo holds as customs authorities intensify inspections of high-risk container shipments. Ensuring complete customs documentation accuracy is imperative to prevent severe supply chain delays."
+                "The Federal Motor Carrier Safety Administration published a revised supplemental proposal focusing heavily on chain-of-custody tracking and freight fraud prevention. Under the new rule, brokers would be mandated to record USDOT numbers, VINs, and license plates for every assigned carrier.",
+                "Freight brokers and 3PL providers must upgrade their compliance verification software to seamlessly capture mandatory equipment identifiers without slowing operations. Enhanced transparency aims to eliminate illicit bad actors from domestic brokerage networks."
+            ],
+            "imageUrl": "",
+            "nextUpTease": "AIR CARGO: HONG KONG RIGHTS EXPANDED",
+            "tags": [
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-10T00:00:00Z",
+                "Status: Audited & True"
+            ]
+        },
+        {
+            "id": 7,
+            "heading": "AIR CARGO: UPS AND FEDEX HONG KONG RIGHTS",
+            "paragraphs": [
+                "Major integrators UPS and FedEx have successfully secured additional air traffic rights in Hong Kong, expanding main-deck operating capacity across critical Asian export hubs. The expanded operating authorization reinforces major integrator dominance over transpacific air freight corridors.",
+                "Smaller freight forwarders face intensified competition and potential squeeze-outs from high-demand premium air cargo lanes. Securing reliable charter space requires proactive multi-carrier allocation strategies."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com",
+                "Source: https://www.freightwaves.com",
                 "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
