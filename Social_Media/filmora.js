@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "GOVERNMENT: TRUCKERS FACE TOLL INCREASES UP TO 30%",
-                "teaserTitle": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
-                "visual_caption": "Commercial motor carriers face impending toll rate increases of up to 30% in 2027. State transportation authorities cite maintenance costs, forcing fleets to recalculate operating margins."
+                "headline": "USTR: TARIFFS UP TO 35%",
+                "teaserTitle": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+                "visual_caption": "USTR targets 14 global trading partners under Section 301. Proposed punitive tariffs reach up to 35% on targeted imports."
             },
             {
                 "slide_index": 2,
-                "headline": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
-                "teaserTitle": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
-                "visual_caption": "Average spot rates for refrigerated truckload freight surged to a record $3.64 per mile in November. Strong seasonal demand propelled high equipment rejection rates across origin markets."
+                "headline": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+                "teaserTitle": "MARITIME: CONTAINER SPOT RATES UP 3% TO 6811 USD",
+                "visual_caption": "C.H. Robinson agrees to acquire RXO in a $5.8B cash-and-stock deal. The major logistics merger closes in H1 2027."
             },
             {
                 "slide_index": 3,
-                "headline": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
-                "teaserTitle": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
-                "visual_caption": "Brent crude futures dropped 2.6% to $91.45 per barrel following geopolitical statements. Energy markets remain volatile as export channels face continuous security risks."
+                "headline": "MARITIME: SPOT RATES UP 3% TO 6811 USD",
+                "teaserTitle": "FINANCE: HUB GROUP STOCK SINKS 20%",
+                "visual_caption": "Asia-US ocean container spot rates rise 3% to $6,811 per FEU. Shippers accelerate cargo movements ahead of duty hikes."
             },
             {
                 "slide_index": 4,
-                "headline": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
-                "teaserTitle": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
-                "visual_caption": "Federal trade authorities increased anti-dumping duties on van trailer imports originating from Canada. The International Trade Commission will examine whether domestic manufacturers suffered material injury."
+                "headline": "FINANCE: HUB GROUP STOCK SINKS 20%",
+                "teaserTitle": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+                "visual_caption": "Hub Group stock sinks 20% following auditor EY's sudden exit. Financial instability raises counterparty risk for shippers."
             },
             {
                 "slide_index": 5,
-                "headline": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
-                "teaserTitle": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
-                "visual_caption": "U.S. for-hire truck tonnage rose 1.1% in November, recovering previous monthly declines. Annualized freight volume remains on track for its strongest yearly gain since 2022."
+                "headline": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+                "teaserTitle": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+                "visual_caption": "FMC confirms normal operations and strict demurrage enforcement. Regulators protect shippers from unfair carrier charges."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
-                "teaserTitle": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
-                "visual_caption": "The New York City Council passed the Delivery Protection Act requiring mandatory operational licenses for last-mile warehouses. The legislation curtails operator control over contracted delivery carriers."
+                "headline": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+                "teaserTitle": "OFFSHORE: YINSON WINS 3.6B BRAZILIAN FPSO PROJECT",
+                "visual_caption": "Parcel carrier UniUni ceases all Canadian operations and collapses. Holiday shipments are stranded across regional hubs."
             },
             {
                 "slide_index": 7,
-                "headline": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "headline": "OFFSHORE: YINSON WINS 3.6B FPSO PROJECT",
                 "teaserTitle": "",
-                "visual_caption": "Cybersecurity leaders warn that artificial intelligence is accelerating automated attacks targeting logistics infrastructure. Logistics firms must invest immediately in zero-trust architecture to protect digital assets."
+                "visual_caption": "Yinson secures a $3.6B contract for a Brazilian FPSO vessel. The offshore project drives heavy-lift maritime shipping demand."
             },
             {
                 "slide_index": 8,

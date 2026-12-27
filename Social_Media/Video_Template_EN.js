@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "TRUCKERS FACE TOLL INCREASES UP TO 30%",
+        "hookTitle": "USTR TARGETS 14 PARTNERS IN SECTION 301",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "GOVERNMENT: TRUCKERS FACE TOLL INCREASES UP TO 30%",
-                "teaserTitle": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
+                "headline": "USTR: TARIFFS UP TO 35%",
+                "teaserTitle": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Commercial motor carriers face impending toll rate increases of up to thirty percent in twenty twenty-seven. State transportation authorities cite maintenance costs, forcing fleets to recalculate operating margins."
+                "narration_line": "The United States Trade Representative targeted fourteen trading partners under Section three zero one. Officials proposed punitive import tariffs reaching up to thirty-five percent."
             },
             {
                 "slide_index": 2,
-                "headline": "BUSINESS: REFRIGERATED TRUCKLOAD SPOT RATES HIT RECORD",
-                "teaserTitle": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
+                "headline": "ACQUISITION: ROBIN ACQUIRES RXO IN 5.8B DEAL",
+                "teaserTitle": "MARITIME: CONTAINER SPOT RATES UP 3% TO 6811 USD",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Average spot rates for refrigerated truckload freight surged to an all-time record of three dollars and sixty-four cents per mile in November. Strong seasonal demand propelled high equipment rejection rates across origin markets."
+                "narration_line": "C.H. Robinson agreed to acquire RXO in a massive five point eight billion dollar transaction. The mega-deal combines brokerage operations and closes in early twenty twenty-seven."
             },
             {
                 "slide_index": 3,
-                "headline": "FUEL: OIL PRICES FALL AFTER IRAN ANNOUNCEMENT",
-                "teaserTitle": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
+                "headline": "MARITIME: SPOT RATES UP 3% TO 6811 USD",
+                "teaserTitle": "FINANCE: HUB GROUP STOCK SINKS 20%",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Brent crude futures dropped two point six percent to ninety-one dollars and forty-five cents per barrel following geopolitical statements. Energy markets remain volatile as export channels face continuous security risks."
+                "narration_line": "Asia to United States container spot rates surged three percent to six thousand eight hundred eleven dollars. Shippers pulled forward orders to bypass impending tariff increases."
             },
             {
                 "slide_index": 4,
-                "headline": "GOVERNMENT: U.S. INCREASES VAN TRAILER DUMPING DUTIES",
-                "teaserTitle": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
+                "headline": "FINANCE: HUB GROUP STOCK SINKS 20%",
+                "teaserTitle": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Federal trade authorities increased anti-dumping duties on van trailer imports originating from Canada. The International Trade Commission will examine whether domestic manufacturers suffered material injury."
+                "narration_line": "Hub Group stock plummeted twenty percent following the unexpected resignation of its auditor. The sudden management turmoil introduces severe counterparty risk for enterprise shippers."
             },
             {
                 "slide_index": 5,
-                "headline": "BUSINESS: TRUCK TONNAGE REBOUNDS IN NOVEMBER",
-                "teaserTitle": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
+                "headline": "REGULATION: FMC AFFIRMS STRICT BILLING PRACTICES",
+                "teaserTitle": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "U.S. for-hire truck tonnage rose one point one percent in November, recovering previous monthly declines. Annualized freight volume remains on track for its strongest yearly gain since twenty twenty-two."
+                "narration_line": "The Federal Maritime Commission confirmed normal operations while enforcing strict detention rules. Regulators continue targeting unfair ocean carrier billing practices."
             },
             {
                 "slide_index": 6,
-                "headline": "REGULATION: NYC COUNCIL VOTES ON LAST-MILE LICENSES",
-                "teaserTitle": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "headline": "PARCEL: UNIUNI CESSATION CREATES CANADA CHAOS",
+                "teaserTitle": "OFFSHORE: YINSON WINS 3.6B BRAZILIAN FPSO PROJECT",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "The New York City Council passed the Delivery Protection Act requiring mandatory operational licenses for last-mile warehouses. The legislation curtails operator control over contracted delivery carriers."
+                "narration_line": "Last-mile carrier UniUni abruptly ceased Canadian operations after a sudden market collapse. Thousands of holiday parcels remain stranded across regional sorting hubs."
             },
             {
                 "slide_index": 7,
-                "headline": "CYBERSECURITY: EXPERTS WARN OF AI ATTACKS",
+                "headline": "OFFSHORE: YINSON WINS 3.6B FPSO PROJECT",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Cybersecurity leaders warn that artificial intelligence is accelerating automated attacks targeting logistics infrastructure. Logistics firms must invest immediately in zero-trust architecture to protect digital assets."
+                "narration_line": "Yinson Production secured a three point six billion dollar contract for a Brazilian FPSO vessel. The offshore project drives sustained demand for heavy lift shipping."
             },
             {
                 "slide_index": 8,
