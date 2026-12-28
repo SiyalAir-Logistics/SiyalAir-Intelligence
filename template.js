@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
-        "titleBlue": "INVESTIGATION",
-        "footerSummary": "USTR targets 14 trade partners in a new Section 301 probe proposing 35% tariffs, driving urgent shipper supply chain adjustments."
+        "titleWhite": "50% CANADA VEHICLE",
+        "titleBlue": "TARIFFS",
+        "footerSummary": "Trump signals a 50% tariff on Canadian auto parts by Jan 1, risking massive North American supply chain cost surges."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 INVESTIGATION",
+            "heading": "TRADE: 50% CANADA VEHICLE TARIFFS",
             "paragraphs": [
-                "The Office of the United States Trade Representative formally initiated a comprehensive Section 301 investigation targeting 14 key U.S. trading partners over structural excess capacity. Regulators have proposed sweeping punitive import tariffs of up to 35% across affected industrial categories and manufacturing inputs. This regulatory maneuver marks an aggressive escalation in federal trade enforcement aimed at protecting domestic producers from foreign market distortions.",
-                "Importers and global supply chain directors must immediately audit inventory sourcing origins to mitigate impending duty exposures and margin erosion. Forward-looking procurement strategies must factor in potential customs clearance delays and accelerated tariff implementation timelines. Shippers should evaluate alternative sourcing geographies to insulate distribution networks from escalating trade barriers."
+                "President-elect Trump signaled a potential 50% tariff hike on Canadian-made vehicles and automotive components effective Jan 1. This aggressive trade policy aims to force manufacturing concessions but threatens to immediately destabilize the highly integrated North American automotive supply chain. The sudden announcement has sent ripples through regional logistics planning for Q1.",
+                "Automotive logistics directors must immediately assess the financial impact of a 50% duty on cross-border inventory and work-in-progress components. Shippers should evaluate the feasibility of accelerated border crossings before the Jan 1 deadline to mitigate tax exposure. Long-term strategies may require shifting final assembly sites to insulate margins from recurring trade volatility."
             ],
             "imageUrl": "",
-            "nextUpTease": "ACQUISITION: CH ROBINSON BUYS RXO",
+            "nextUpTease": "SECURITY: TANKERS HIT AT RAS ISA",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-28T08:00:00Z",
+                "Source: https://www.cnbc.com/2026/12/29/trump-could-hike-tariffs-on-canadian-vehicles-to-50-percent",
+                "Published: 2026-12-29T05:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ACQUISITION: CH ROBINSON BUYS RXO",
+            "heading": "SECURITY: TANKERS HIT AT RAS ISA",
             "paragraphs": [
-                "C.H. Robinson Worldwide has officially reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The strategic combination significantly expands the combined entity's footprint across expedited freight brokerage, managed transportation, and specialized last-mile delivery networks. Deal closure is projected to occur during the first half of 2027 pending standard regulatory clearances.",
-                "Enterprise shippers relying on both brokerages must review their third-party logistics allocation models to prevent over-concentration of freight volume with a single provider. The consolidation alters competitive pricing dynamics across the domestic truckload and brokerage landscape. Logistics procurement teams should monitor carrier performance metrics closely during the post-merger integration phase."
+                "Saudi forces conducted strikes against 4 tankers at the Ras Isa terminal following an escalation in regional maritime hostilities. This tactical strike follows a precision U.S. air operation in the Caribbean, forcing the FAA to reroute all commercial flights from Cuban airspace. These dual-theater kinetic events represent a significant surge in global energy and air freight transit risk.",
+                "Energy logistics operators must prepare for immediate spikes in insurance premiums and potential rerouting of crude carriers away from the Red Sea corridors. Air cargo forwarders should anticipate capacity constraints and longer transit times as flight paths are restructured to avoid restricted zones. Supply chain resilience protocols must be activated to manage heightening geopolitical friction in critical trade lanes."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: FMC DEMURRAGE BRIEFING",
+            "nextUpTease": "PARCEL: UNIUNI COLLUSION LAWSUIT",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-28T08:00:00Z",
+                "Source: https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
+                "Published: 2026-12-28T22:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "REGULATION: FMC DEMURRAGE BRIEFING",
+            "heading": "PARCEL: UNIUNI COLLUSION LAWSUIT",
             "paragraphs": [
-                "The Federal Maritime Commission confirmed that all core business applications and regulatory filing portals remain fully operational following routine system audits. The agency continues to enforce strict compliance with the Ocean Shipping Reform Act of 2022, focusing heavily on demurrage and detention billing accuracy. Importers and marine terminal operators are reminded that documented export policies must be maintained to avoid regulatory penalties.",
-                "Supply chain executives must ensure their freight audit teams verify all carrier detention and demurrage invoices against active service contracts. Compliance failures can result in costly administrative disputes and prolonged cargo release delays at major container gateways. Maintaining transparent records of terminal gate receipts is essential for protecting operating margins."
+                "A major investor lawsuit alleges that failed parcel carrier UniUni schemed with rival Gofo to divide the U.S. and Canadian delivery markets. The litigation claims the firms engaged in anti-competitive market allocation to curb competition as UniUni faced internal operational collapse. This follows the total shutdown of UniUni\u2019s Canadian operations, leaving holiday parcels stranded across major distribution hubs.",
+                "E-commerce shippers must urgently diversify their last-mile carrier mix to avoid total reliance on distressed regional parcel startups. The collapse of UniUni highlights the high risk of carrier over-concentration in specialized delivery networks during peak volume cycles. Shippers should audit carrier financial stability to prevent sudden cargo abandonment and customer service failures."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
+            "nextUpTease": "PORT: CMA CGM $1B LA EXPANSION",
             "tags": [
-                "Source: https://www.fmc.gov",
-                "Published: 2026-12-28T08:00:00Z",
+                "Source: https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
+                "Published: 2026-12-29T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
+            "heading": "PORT: CMA CGM $1B LA EXPANSION",
             "paragraphs": [
-                "DAT Freight & Analytics reported that the average spot rate for refrigerated truckload freight surged to an all-time record of $3.64 per mile in November. Cold-chain capacity tightened significantly as holiday produce shipments collided with seasonal equipment imbalances across primary agricultural corridors. Refrigerated motor carriers experienced intense network demand that outpaced historical seasonal averages.",
-                "Food and beverage shippers must absorb sharply higher baseline linehaul costs or adjust distribution routing to secure guaranteed refrigerated capacity. Shippers relying heavily on spot market capacity face severe margin compression during peak demand cycles. Securing dedicated annual contract commitments remains imperative for maintaining stable cold-chain distribution budgets."
+                "CMA CGM and the Port of Los Angeles announced a $1B expansion project for the Pier 300 terminal to increase capacity by 600K TEUs. The shipping conglomerate will split the investment with the port authority to accommodate the recent surge in Trans-Pacific cargo volumes. The project aims to modernize terminal infrastructure and implement advanced automated container handling systems by 2030.",
+                "Importers utilizing the Southern California gateway should anticipate localized construction-related disruptions as berth deepening and terminal upgrades commence. The increased capacity is designed to mitigate future congestion spikes similar to those experienced in late 2026. Logistics planners should factor in these long-term infrastructure improvements when evaluating multi-year ocean freight contracts."
             ],
             "imageUrl": "",
-            "nextUpTease": "INTERMODAL: NOVEMBER VOLUMES SURGE",
+            "nextUpTease": "FINANCE: KOREA SHIPBUILDING CREDIT",
             "tags": [
-                "Source: https://www.ttnews.com",
-                "Published: 2026-12-21T00:00:00Z",
+                "Source: https://www.joc.com/maritime-news/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
+                "Published: 2026-12-28T16:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "INTERMODAL: NOVEMBER VOLUMES SURGE",
+            "heading": "FINANCE: KOREA SHIPBUILDING CREDIT",
             "paragraphs": [
-                "Total U.S. intermodal volumes reached 1,609,038 units in November, delivering a robust 10.5% annual gain that surpassed previous monthly growth metrics. The Intermodal Association of North America noted that this expansion accelerated past September and October growth rates of 6.1% and 6.4% respectively. Domestic container and trailer segments experienced broad-based utilization improvements across major rail corridors.",
-                "Intermodal shippers benefited from fluid rail network execution, though equipment availability tightened in key inland hub terminals. Shippers should evaluate shifting over-the-road freight to rail intermodal to capture structural cost savings ahead of expected 2027 linehaul rate increases. Early container repositioning planning will mitigate localized drayage capacity bottlenecks."
+                "South Korea has introduced new financial incentives and expanded state-backed shipbuilding guarantees to support smaller domestic shipowners. The Korea Ocean Business Corporation is offering preferential borrowing terms to stimulate newbuild orders at domestic shipyards. This policy shift aims to revitalize the nation's smaller fleet operators amid increasing global competition for modern, green-certified vessels.",
+                "The influx of state-backed credit will likely accelerate the retirement of older, inefficient tonnage and pressure charter rates for smaller vessel segments. Shippers focused on regional intra-Asia trade should monitor these fleet expansion plans for potential capacity gains in 2027 and 2028. Logistics providers may find more modern and fuel-efficient vessel options appearing in the regional spot market."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
+            "nextUpTease": "FLEET: INDONESIA FORMS ARNANTARA",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-28T08:00:00Z",
+                "Source: https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
+                "Published: 2026-12-28T14:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
+            "heading": "FLEET: INDONESIA FORMS ARNANTARA",
             "paragraphs": [
-                "Fresh trade data compiled by Clarksons Research reveals that international sanctions now encompass a staggering 20% of global crude tanker capacity. The expanding regulatory net has forced numerous vessels into alternative trading corridors or led to cold-stacked asset sales. Maritime security specialists warn that enforcement agencies are intensifying vessel interdictions and compliance audits worldwide.",
-                "Energy logistics operators and charterers face complex operational risks when vetting vessel ownership structures and flag-state registries. Compliance oversights can result in severe asset seizures, port entry denials, and extensive contractual liabilities. Risk mitigation protocols must include rigorous counterparty screening to avoid sanctioned maritime exposure."
+                "Indonesian state wealth fund Danantara is consolidating government-held merchant vessels into a single national shipping giant named Arnantara. The new entity will manage a combined fleet of approximately 176 ships, integrating several previously independent state-owned shipping lines. This move is designed to centralize maritime logistics power and improve the efficiency of domestic inter-island trade.",
+                "International carriers operating in Southeast Asia will face a more unified and powerful state competitor in the Indonesian market. Shippers moving cargo through the archipelago should prepare for potential changes in preferential port access or tariff structures favoring the national carrier. Consolidation may lead to improved schedule reliability but reduced pricing competition within domestic shipping routes."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
+            "nextUpTease": "ENERGY: ADNOC $525M VLGC DEAL",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-24T00:00:00Z",
+                "Source: https://maritime-executive.com/article/indonesia-is-creating-a-state-owned-shipping-giant",
+                "Published: 2026-12-28T18:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
+            "heading": "ENERGY: ADNOC $525M VLGC DEAL",
             "paragraphs": [
-                "Total weekly U.S. rail freight traffic jumped 11.3% year-over-year, driven by powerful surges across domestic coal and industrial metal shipments. Class I railroads reported sustained carload volume growth that significantly outpaced general merchandise traffic trends. Heavy industrial manufacturing demand absorbed available regional hopper and gondola equipment capacity across key Midwest interchange points.",
-                "Industrial shippers must prepare for localized rail network congestion and extended terminal dwell times heading into early 2027. Car supply shortages could pressure spot leasing rates for specialized rolling stock and compromise production schedules. Shippers should coordinate advance haulage commitments with Class I carriers to protect inventory flows."
+                "ADNOC Logistics & Services executed a $525M deal to acquire four very large gas carriers as global demand for LPG continues to climb. The acquisition expands the Abu Dhabi-based firm's footprint in the high-growth energy export market and secures critical transport capacity. This investment follows a trend of national oil companies aggressively expanding their own maritime logistics arms.",
+                "Global gas traders and utility shippers must account for ADNOC's increased control over specialized gas transport capacity. This vertical integration reduces the availability of independent charter tonnage for high-volume energy routes. Importers of liquefied petroleum products should evaluate long-term shipping agreements to hedge against tightening specialized carrier supply."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-28T08:00:00Z",
+                "Source: https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
+                "Published: 2026-12-28T11:00:00Z",
                 "Status: Audited & True"
             ]
         }

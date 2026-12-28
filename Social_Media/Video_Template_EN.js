@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301 INVESTIGATION",
+        "hookTitle": "50% CANADA VEHICLE TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 INVESTIGATION",
-                "teaserTitle": "ACQUISITION: CH ROBINSON BUYS RXO",
+                "headline": "TRADE: 50% CANADA VEHICLE TARIFFS",
+                "teaserTitle": "SECURITY: TANKERS HIT AT RAS ISA",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The Office of the United States Trade Representative launched a Section three oh one probe targeting fourteen trading partners. Importers must audit sourcing origins to mitigate impending tariff exposures."
+                "narration_line": "President-elect Trump announced a potential fifty percent tariff on Canadian vehicles starting January first. This move threatens to disrupt North American automotive supply chains and increase cross border production costs."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: CH ROBINSON BUYS RXO",
-                "teaserTitle": "REGULATION: FMC DEMURRAGE BRIEFING",
+                "headline": "SECURITY: TANKERS HIT AT RAS ISA",
+                "teaserTitle": "PARCEL: UNIUNI COLLUSION LAWSUIT",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a five point eight billion dollar transaction. The deal significantly expands combined brokerage and last-mile operations."
+                "narration_line": "Saudi forces struck four tankers at the Ras Isa terminal as regional maritime hostilities escalated. Logistics operators must prepare for immediate spikes in insurance premiums and energy transport disruptions."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: FMC DEMURRAGE BRIEFING",
-                "teaserTitle": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
+                "headline": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+                "teaserTitle": "PORT: CMA CGM $1B LA EXPANSION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Federal Maritime Commission confirmed all regulatory filing portals remain operational for carriers. Shippers must maintain documented export policies to avoid compliance penalties."
+                "narration_line": "Investors are suing parcel carrier UniUni for allegedly colluding with Gofo to divide market territory. E-commerce shippers must diversify their last mile networks as UniUni ceases Canadian operations."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
-                "teaserTitle": "INTERMODAL: NOVEMBER VOLUMES SURGE",
+                "headline": "PORT: CMA CGM $1B LA EXPANSION",
+                "teaserTitle": "FINANCE: KOREA SHIPBUILDING CREDIT",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Refrigerated truckload spot rates rose to a record three dollars and sixty-four cents per mile in November. Cold-chain capacity tightened sharply across primary agricultural corridors."
+                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion of the Pier three hundred terminal. This project will add six hundred thousand units of annual container capacity."
             },
             {
                 "slide_index": 5,
-                "headline": "INTERMODAL: NOVEMBER VOLUMES SURGE",
-                "teaserTitle": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
+                "headline": "FINANCE: KOREA SHIPBUILDING CREDIT",
+                "teaserTitle": "FLEET: INDONESIA FORMS ARNANTARA",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Total U.S. intermodal volume posted a ten point five percent annual gain in November. Strong container utilization improved performance across major rail networks."
+                "narration_line": "South Korea launched new financial incentives and state-backed shipbuilding guarantees for small shipowners. This credit surge aims to modernize regional fleets with fuel-efficient and green-certified vessels."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
-                "teaserTitle": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
+                "headline": "FLEET: INDONESIA FORMS ARNANTARA",
+                "teaserTitle": "ENERGY: ADNOC $525M VLGC DEAL",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "International sanctions now cover twenty percent of global crude tanker capacity. Charterers face complex regulatory risks and heightened vessel interdiction exposures."
+                "narration_line": "Indonesia is consolidating its state-owned merchant fleet into a new shipping giant named Arnantara. The entity will control one hundred and seventy-six ships to centralize national maritime power."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
-                "teaserTitle": "",
+                "headline": "ENERGY: ADNOC $525M VLGC DEAL",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Weekly U.S. rail traffic jumped eleven point three percent on strong coal and metals demand. Industrial shippers should coordinate advance commitments with Class I railroads."
+                "narration_line": "ADNOC Logistics and Services acquired four very large gas carriers in a deal worth five hundred and twenty-five million dollars. This expansion targets high-growth global demand for liquefied petroleum gas."
             },
             {
                 "slide_index": 8,

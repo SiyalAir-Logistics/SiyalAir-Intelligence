@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 INVESTIGATION",
-                "teaserTitle": "ACQUISITION: CH ROBINSON BUYS RXO",
-                "visual_caption": "The USTR launched a Section 301 probe targeting 14 trading partners. Importers must audit sourcing origins to mitigate impending tariff exposures."
+                "headline": "TRADE: 50% CANADA VEHICLE TARIFFS",
+                "teaserTitle": "SECURITY: TANKERS HIT AT RAS ISA",
+                "visual_caption": "Trump signals potential 50% tariff on Canadian vehicles starting Jan 1. Move threatens to disrupt North American auto supply chains and increase costs."
             },
             {
                 "slide_index": 2,
-                "headline": "ACQUISITION: CH ROBINSON BUYS RXO",
-                "teaserTitle": "REGULATION: FMC DEMURRAGE BRIEFING",
-                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B transaction. The deal significantly expands combined brokerage and last-mile operations."
+                "headline": "SECURITY: TANKERS HIT AT RAS ISA",
+                "teaserTitle": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+                "visual_caption": "Saudi forces hit 4 tankers at Ras Isa terminal amid rising regional hostilities. Operators must prepare for spikes in insurance and energy transport disruptions."
             },
             {
                 "slide_index": 3,
-                "headline": "REGULATION: FMC DEMURRAGE BRIEFING",
-                "teaserTitle": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
-                "visual_caption": "The FMC confirmed all regulatory filing portals remain operational for carriers. Shippers must maintain documented export policies to avoid compliance penalties."
+                "headline": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+                "teaserTitle": "PORT: CMA CGM $1B LA EXPANSION",
+                "visual_caption": "Lawsuit claims failed carrier UniUni colluded with Gofo to divide markets. Shippers must diversify networks as UniUni halts Canada operations."
             },
             {
                 "slide_index": 4,
-                "headline": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
-                "teaserTitle": "INTERMODAL: NOVEMBER VOLUMES SURGE",
-                "visual_caption": "Refrigerated truckload spot rates rose to a record $3.64 per mile in November. Cold-chain capacity tightened sharply across primary agricultural corridors."
+                "headline": "PORT: CMA CGM $1B LA EXPANSION",
+                "teaserTitle": "FINANCE: KOREA SHIPBUILDING CREDIT",
+                "visual_caption": "CMA CGM and Port of LA announce $1B expansion of Pier 300 terminal. Project will add 600K TEUs of container capacity by 2030."
             },
             {
                 "slide_index": 5,
-                "headline": "INTERMODAL: NOVEMBER VOLUMES SURGE",
-                "teaserTitle": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
-                "visual_caption": "Total U.S. intermodal volume posted a 10.5% annual gain in November. Strong container utilization improved performance across major rail networks."
+                "headline": "FINANCE: KOREA SHIPBUILDING CREDIT",
+                "teaserTitle": "FLEET: INDONESIA FORMS ARNANTARA",
+                "visual_caption": "S. Korea launches new incentives and state guarantees for small shipowners. Surge aims to modernize fleets with green-certified vessels."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
-                "teaserTitle": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
-                "visual_caption": "International sanctions now cover 20% of global crude tanker capacity. Charterers face complex regulatory risks and heightened vessel interdiction exposures."
+                "headline": "FLEET: INDONESIA FORMS ARNANTARA",
+                "teaserTitle": "ENERGY: ADNOC $525M VLGC DEAL",
+                "visual_caption": "Indonesia consolidates state fleet into new shipping giant Arnantara. Entity will manage 176 ships to centralize national logistics power."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
-                "teaserTitle": "",
-                "visual_caption": "Weekly U.S. rail traffic jumped 11.3% on strong coal and metals demand. Industrial shippers should coordinate advance commitments with Class I railroads."
+                "headline": "ENERGY: ADNOC $525M VLGC DEAL",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "ADNOC L&S buys 4 large gas carriers for $525M. Acquisition targets rising global demand for LPG exports."
             },
             {
                 "slide_index": 8,
