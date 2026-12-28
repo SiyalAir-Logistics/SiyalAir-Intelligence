@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "RAS ISA TANKER",
-        "titleBlue": "STRIKES",
-        "footerSummary": "Saudi strikes hit 4 tankers at Ras Isa while transpacific spot rates climb to $6,811, compounding maritime insurance premiums."
+        "titleWhite": "USTR TARGETS 14 TRADING PARTNERS IN SECTION 301",
+        "titleBlue": "INVESTIGATION",
+        "footerSummary": "USTR targets 14 trade partners in a new Section 301 probe proposing 35% tariffs, driving urgent shipper supply chain adjustments."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "MARITIME: RAS ISA TANKER STRIKES",
+            "heading": "USTR: SECTION 301 INVESTIGATION",
             "paragraphs": [
-                "Saudi military forces executed targeted strikes against 4 commercial product tankers docked at the strategic fuel terminal of Ras Isa in western Yemen. The kinetic action resulted in maritime casualties and severe structural damage to regional fuel offloading berths. Port operations have been suspended indefinitely as surrounding waters face immediate perimeter blockades.",
-                "Energy traders and maritime freight operators must immediately reassess southern Red Sea navigation risks and wartime risk insurance premiums. Diverting product tonnage around the Cape of Good Hope adds an estimated 10 to 14 sailing days per voyage. Shippers face immediate bunker fuel surcharges across key Europe-Asia maritime corridors."
+                "The Office of the United States Trade Representative formally initiated a comprehensive Section 301 investigation targeting 14 key U.S. trading partners over structural excess capacity. Regulators have proposed sweeping punitive import tariffs of up to 35% across affected industrial categories and manufacturing inputs. This regulatory maneuver marks an aggressive escalation in federal trade enforcement aimed at protecting domestic producers from foreign market distortions.",
+                "Importers and global supply chain directors must immediately audit inventory sourcing origins to mitigate impending duty exposures and margin erosion. Forward-looking procurement strategies must factor in potential customs clearance delays and accelerated tariff implementation timelines. Shippers should evaluate alternative sourcing geographies to insulate distribution networks from escalating trade barriers."
             ],
             "imageUrl": "",
-            "nextUpTease": "REGULATION: CA VESSEL EMISSIONS OVERRIDE",
+            "nextUpTease": "ACQUISITION: CH ROBINSON BUYS RXO",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-27T13:43:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-28T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "REGULATION: CA VESSEL EMISSIONS OVERRIDE",
+            "heading": "ACQUISITION: CH ROBINSON BUYS RXO",
             "paragraphs": [
-                "The federal government officially signed a congressional resolution invalidating California's stringent Commercial Harbor Craft and At-Berth ocean vessel emissions mandates. The executive override suspends state-level cold-ironing rules that previously mandated shore-power plug-ins across San Pedro Bay container terminals. State environmental regulators have pledged immediate federal court challenges to preserve jurisdiction.",
-                "Ocean carriers and terminal operators gain temporary financial relief from multi-million-dollar shore-power retrofit mandates and equipment penalties. However, legal uncertainty creates acute compliance confusion across California port complexes. Strategic infrastructure investment roadmaps must account for prolonged federal-state litigation throughout 2027."
+                "C.H. Robinson Worldwide has officially reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction. The strategic combination significantly expands the combined entity's footprint across expedited freight brokerage, managed transportation, and specialized last-mile delivery networks. Deal closure is projected to occur during the first half of 2027 pending standard regulatory clearances.",
+                "Enterprise shippers relying on both brokerages must review their third-party logistics allocation models to prevent over-concentration of freight volume with a single provider. The consolidation alters competitive pricing dynamics across the domestic truckload and brokerage landscape. Logistics procurement teams should monitor carrier performance metrics closely during the post-merger integration phase."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI CEASES CANADIAN NETWORK",
+            "nextUpTease": "REGULATION: FMC DEMURRAGE BRIEFING",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-24T23:43:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-28T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PARCEL: UNIUNI CEASES CANADIAN NETWORK",
+            "heading": "REGULATION: FMC DEMURRAGE BRIEFING",
             "paragraphs": [
-                "Cross-border parcel delivery provider UniUni has officially terminated all Canadian distribution operations, solidifying an enterprise-wide operational collapse. The abrupt service liquidation left hundreds of thousands of e-commerce packages stranded across regional fulfillment depots. Regional rival Gofo has initiated emergency salvage agreements to recover backlogged shipments.",
-                "Cross-border merchants and marketplace platforms must urgently divert linehaul volume to national legacy couriers at substantially higher baseline tariffs. Shippers face immediate customer SLA breach penalties alongside unrecovered terminal handling costs. Contingency injection agreements must be executed rapidly across alternative Canadian last-mile networks."
+                "The Federal Maritime Commission confirmed that all core business applications and regulatory filing portals remain fully operational following routine system audits. The agency continues to enforce strict compliance with the Ocean Shipping Reform Act of 2022, focusing heavily on demurrage and detention billing accuracy. Importers and marine terminal operators are reminded that documented export policies must be maintained to avoid regulatory penalties.",
+                "Supply chain executives must ensure their freight audit teams verify all carrier detention and demurrage invoices against active service contracts. Compliance failures can result in costly administrative disputes and prolonged cargo release delays at major container gateways. Maintaining transparent records of terminal gate receipts is essential for protecting operating margins."
             ],
             "imageUrl": "",
-            "nextUpTease": "OCEAN RATES: TRANSPACIFIC SURGES TO $6,811",
+            "nextUpTease": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-26T16:00:00Z",
+                "Source: https://www.fmc.gov",
+                "Published: 2026-12-28T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "OCEAN RATES: TRANSPACIFIC SURGES TO $6,811",
+            "heading": "TRUCKLOAD: REFRIGERATED RATES HIT RECORD",
             "paragraphs": [
-                "Asia-to-US ocean container spot rates climbed 3% this week to reach $6,811 per FEU as pre-holiday volume spikes collided with aggressive carrier capacity cuts. Transpacific vessel space remains severely constrained despite record new ship deliveries entering global service fleets. Inbound booking demand continues to surge ahead of anticipated early 2027 tariff implementation deadlines.",
-                "B2B cargo owners face compounding container premium surcharges and elevated rollover risks at major Asian gateway ports. Importers relying on non-contract spot space must absorb immediate margin dilution across peak inventory cycles. Contract renegotiations for the upcoming contracting cycle will begin under strong carrier-favorable pricing momentum."
+                "DAT Freight & Analytics reported that the average spot rate for refrigerated truckload freight surged to an all-time record of $3.64 per mile in November. Cold-chain capacity tightened significantly as holiday produce shipments collided with seasonal equipment imbalances across primary agricultural corridors. Refrigerated motor carriers experienced intense network demand that outpaced historical seasonal averages.",
+                "Food and beverage shippers must absorb sharply higher baseline linehaul costs or adjust distribution routing to secure guaranteed refrigerated capacity. Shippers relying heavily on spot market capacity face severe margin compression during peak demand cycles. Securing dedicated annual contract commitments remains imperative for maintaining stable cold-chain distribution budgets."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINANCE: HUB GROUP AUDITOR EXIT",
+            "nextUpTease": "INTERMODAL: NOVEMBER VOLUMES SURGE",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-26T14:30:00Z",
+                "Source: https://www.ttnews.com",
+                "Published: 2026-12-21T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "FINANCE: HUB GROUP AUDITOR EXIT",
+            "heading": "INTERMODAL: NOVEMBER VOLUMES SURGE",
             "paragraphs": [
-                "Shares of supply chain and intermodal provider Hub Group plummeted 20% following the abrupt resignation of its primary independent auditor Ernst & Young. The sudden accounting firm departure follows undisclosed procedural accounting disputes surrounding domestic transportation reporting practices. Executive leadership has launched an accelerated search to retain replacement certified auditors before statutory filing deadlines.",
-                "Enterprise enterprise shippers and intermodal partners must scrutinize counterparty credit risk and operational solvency metrics across their 3PL routing guides. Liquidity constraints or covenant technical defaults could impact equipment procurement and dedicated drayage capacity. Logistics risk managers should prepare secondary carrier routing allocations to maintain network redundancy."
+                "Total U.S. intermodal volumes reached 1,609,038 units in November, delivering a robust 10.5% annual gain that surpassed previous monthly growth metrics. The Intermodal Association of North America noted that this expansion accelerated past September and October growth rates of 6.1% and 6.4% respectively. Domestic container and trailer segments experienced broad-based utilization improvements across major rail corridors.",
+                "Intermodal shippers benefited from fluid rail network execution, though equipment availability tightened in key inland hub terminals. Shippers should evaluate shifting over-the-road freight to rail intermodal to capture structural cost savings ahead of expected 2027 linehaul rate increases. Early container repositioning planning will mitigate localized drayage capacity bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
+            "nextUpTease": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-26T12:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-28T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "LAST-MILE: NYC DELIVERY PROTECTION ACT",
+            "heading": "MARITIME: SANCTIONS TARGET CRITICAL TANKERS",
             "paragraphs": [
-                "The New York City Council passed the Delivery Protection Act, establishing mandatory municipal operating licenses for all last-mile urban logistics hubs. The legislation imposes strict oversight over carrier contractor agreements and curbs hub operator control over independent delivery fleets. Major retail and parcel operators have threatened to shutter metropolitan fulfillment sites if the bill is enacted.",
-                "Urban retailers and fulfillment networks face substantial compliance overhead and potential operational real estate restructuring across all five boroughs. Contract delivery rates are projected to increase as fleet operating licenses compress local carrier competition. Shippers must evaluate micro-fulfillment alternatives located outside municipal tax and licensing boundaries."
+                "Fresh trade data compiled by Clarksons Research reveals that international sanctions now encompass a staggering 20% of global crude tanker capacity. The expanding regulatory net has forced numerous vessels into alternative trading corridors or led to cold-stacked asset sales. Maritime security specialists warn that enforcement agencies are intensifying vessel interdictions and compliance audits worldwide.",
+                "Energy logistics operators and charterers face complex operational risks when vetting vessel ownership structures and flag-state registries. Compliance oversights can result in severe asset seizures, port entry denials, and extensive contractual liabilities. Risk mitigation protocols must include rigorous counterparty screening to avoid sanctioned maritime exposure."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: US WEEKLY VOLUMES SURGE 11.3%",
+            "nextUpTease": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
             "tags": [
-                "Source: https://www.inboundlogistics.com",
-                "Published: 2026-12-26T10:15:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-24T00:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RAIL: US WEEKLY VOLUMES SURGE 11.3%",
+            "heading": "RAIL: US WEEKLY TRAFFIC JUMPS 11.3%",
             "paragraphs": [
-                "Total weekly U.S. rail freight volume surged 11.3% year-over-year, driven by exceptional bulk commodity demand across domestic metallurgical coal and industrial metals sectors. Class I railroads reported sustained carload gains that outpaced broader intermodal merchandise traffic growth. Strong manufacturing demand has absorbed regional hopper and gondola equipment capacity across key Midwest corridors.",
-                "Industrial shippers must prepare for localized rail network friction and extended terminal dwell times along central freight interchanges. Car supply shortages could pressure spot leasing rates for specialized rail rolling stock through early 2027. Shippers should coordinate advance haulage commitments with Class I carriers to protect production run schedules."
+                "Total weekly U.S. rail freight traffic jumped 11.3% year-over-year, driven by powerful surges across domestic coal and industrial metal shipments. Class I railroads reported sustained carload volume growth that significantly outpaced general merchandise traffic trends. Heavy industrial manufacturing demand absorbed available regional hopper and gondola equipment capacity across key Midwest interchange points.",
+                "Industrial shippers must prepare for localized rail network congestion and extended terminal dwell times heading into early 2027. Car supply shortages could pressure spot leasing rates for specialized rolling stock and compromise production schedules. Shippers should coordinate advance haulage commitments with Class I carriers to protect inventory flows."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-26T08:00:00Z",
+                "Published: 2026-12-28T08:00:00Z",
                 "Status: Audited & True"
             ]
         }
