@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "301 TARIFF EXPANSION",
+        "hookTitle": "$5.8B CH ROBINSON ACQUISITION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 301 TARIFF EXPANSION",
-                "teaserTitle": "30% TOLL SURGE",
+                "headline": "M&A: $5.8B CH ROBINSON ACQUISITION",
+                "teaserTitle": "PORTS: $1B LA PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen nations. Proposed tariffs could reach thirty five percent on industrial and consumer goods."
+                "narration_line": "C H Robinson agreed to acquire R X O in a five point eight billion dollar transaction. This merger consolidates North American freight brokerage and expands last mile operations."
             },
             {
                 "slide_index": 2,
-                "headline": "INFRASTRUCTURE: 30% TOLL SURGE",
-                "teaserTitle": "PORT GATE FEE PROBE",
+                "headline": "PORTS: $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "CONTAINER: EUROPE CONGESTION SURCHARGES",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Major freight corridors will face highway toll increases of up to thirty percent starting in January. This hike will directly increase carrier operating costs and contract freight rates."
+                "narration_line": "C M A C G M committed one billion dollars to expand the Pier Three Hundred container terminal in Los Angeles. The project increases annual port capacity by thirty percent."
             },
             {
                 "slide_index": 3,
-                "headline": "FMC: PORT GATE FEE PROBE",
-                "teaserTitle": "UPS UNIUNI PARCEL RECOVERY",
+                "headline": "CONTAINER: EUROPE CONGESTION SURCHARGES",
+                "teaserTitle": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "The Federal Maritime Commission is investigating gate fees and truck appointments at the ports of Los Angeles and Long Beach. The probe targets potentially unfair billing practices."
+                "narration_line": "European ports face mounting cargo bottlenecks following scheduled holiday terminal shutdowns. Ocean carriers responded immediately by levying severe congestion surcharges across inbound freight."
             },
             {
                 "slide_index": 4,
-                "headline": "PARCEL: UPS UNIUNI PARCEL RECOVERY",
-                "teaserTitle": "US-CHINA TARIFF TRUCE",
+                "headline": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
+                "teaserTitle": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "U P S is seeking a court order to recover one hundred and seventy thousand parcels stranded by UniUni. This highlights the risk of relying on low cost regional parcel networks."
+                "narration_line": "A Union Pacific train derailed twenty one railcars east of Houston, blocking a critical highway. Rail freight flows face immediate diversions while recovery crews clear the mainline corridor."
             },
             {
                 "slide_index": 5,
-                "headline": "TRADE: US-CHINA TARIFF TRUCE",
-                "teaserTitle": "PIL LNG DUAL-FUEL ORDER",
+                "headline": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
+                "teaserTitle": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "The United States and China extended their tariff truce until July twenty twenty seven. This provides a six month window for shippers to adjust their manufacturing footprints."
+                "narration_line": "Samudera Shipping Line ordered two new container vessels from a Japanese shipyard. The contract strengthens regional feeder vessel schedules across high volume Southeast Asian trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: PIL LNG DUAL-FUEL ORDER",
-                "teaserTitle": "DRIVER RECRUITMENT SURGE",
+                "headline": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
+                "teaserTitle": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Pacific International Lines ordered two more thirteen thousand T E U dual fuel ships. This vessel expansion focuses on liquified natural gas to meet new carbon mandates."
+                "narration_line": "Transpacific container spot freight rates surged for a second straight week ahead of the Lunar New Year. High vessel utilization is forcing carriers to cap available booking space."
             },
             {
                 "slide_index": 7,
-                "headline": "LABOR: DRIVER RECRUITMENT SURGE",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Delivery drivers are ranked as the number one job to watch for twenty twenty seven. High driver demand will continue to pressure fleet compensation and logistics recruitment budgets."
+                "narration_line": "An electric harbor supply vessel sank after an incident in Singapore waters. Port authorities launched investigations that may tighten safety mandates for commercial battery craft."
             },
             {
                 "slide_index": 8,

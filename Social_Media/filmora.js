@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 301 TARIFF EXPANSION",
-                "teaserTitle": "30% TOLL SURGE",
-                "visual_caption": "USTR launched 301 probe on 14 nations for excess capacity. Proposed tariffs reach 35% on industrial and consumer goods."
+                "headline": "M&A: $5.8B CH ROBINSON ACQUISITION",
+                "teaserTitle": "PORTS: $1B LA PIER 300 EXPANSION",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B transaction. This merger consolidates North American freight brokerage and expands last-mile operations."
             },
             {
                 "slide_index": 2,
-                "headline": "INFRASTRUCTURE: 30% TOLL SURGE",
-                "teaserTitle": "PORT GATE FEE PROBE",
-                "visual_caption": "Truck tolls to surge up to 30% on key freight corridors in Jan 2027. Carrier operating costs will rise across contract freight lanes."
+                "headline": "PORTS: $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "CONTAINER: EUROPE CONGESTION SURCHARGES",
+                "visual_caption": "CMA CGM committed $1B to expand the Pier 300 container terminal in Los Angeles. The project increases annual port capacity by 30%."
             },
             {
                 "slide_index": 3,
-                "headline": "FMC: PORT GATE FEE PROBE",
-                "teaserTitle": "UPS UNIUNI PARCEL RECOVERY",
-                "visual_caption": "FMC probes gate fees and truck appointments at LA and Long Beach ports. Investigation centers on unfair detention and demurrage practices."
+                "headline": "CONTAINER: EUROPE CONGESTION SURCHARGES",
+                "teaserTitle": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
+                "visual_caption": "European ports face mounting cargo bottlenecks following scheduled holiday terminal shutdowns. Ocean carriers responded immediately by levying severe congestion surcharges across inbound freight."
             },
             {
                 "slide_index": 4,
-                "headline": "PARCEL: UPS UNIUNI PARCEL RECOVERY",
-                "teaserTitle": "US-CHINA TARIFF TRUCE",
-                "visual_caption": "UPS seeks court order to recover 170K stranded parcels from UniUni. Collapse of regional carriers forces return to higher cost integrators."
+                "headline": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
+                "teaserTitle": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
+                "visual_caption": "A Union Pacific train derailed 21 railcars east of Houston, blocking a critical highway. Rail freight flows face immediate diversions while recovery crews clear the mainline corridor."
             },
             {
                 "slide_index": 5,
-                "headline": "TRADE: US-CHINA TARIFF TRUCE",
-                "teaserTitle": "PIL LNG DUAL-FUEL ORDER",
-                "visual_caption": "US and China extend tariff truce until July 2027. Shippers gain 6 months for inventory frontloading and sourcing shifts."
+                "headline": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
+                "teaserTitle": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
+                "visual_caption": "Samudera Shipping Line ordered 2 new container vessels from a Japanese shipyard. The contract strengthens regional feeder vessel schedules across high-volume Southeast Asian trade lanes."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: PIL LNG DUAL-FUEL ORDER",
-                "teaserTitle": "DRIVER RECRUITMENT SURGE",
-                "visual_caption": "PIL orders two more 13,000 TEU LNG dual-fuel containerships. Modern vessels target compliance with upcoming global carbon mandates."
+                "headline": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
+                "teaserTitle": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
+                "visual_caption": "Transpacific container spot freight rates surged for a 2nd straight week ahead of the Lunar New Year. High vessel utilization is forcing carriers to cap available booking space."
             },
             {
                 "slide_index": 7,
-                "headline": "LABOR: DRIVER RECRUITMENT SURGE",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Delivery drivers ranked #1 job to watch for 2027 labor markets. Demand sustains upward pressure on driver pay and recruitment budgets."
+                "headline": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
+                "teaserTitle": "",
+                "visual_caption": "An electric harbor supply vessel sank after an incident in Singapore waters. Port authorities launched investigations that may tighten safety mandates for commercial battery craft."
             },
             {
                 "slide_index": 8,
