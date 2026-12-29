@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "C.H. ROBINSON BUYS RXO FOR $5.8B",
+        "hookTitle": "301 TARIFF EXPANSION",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "LOGISTICS: $5.8B CH ROBINSON RXO MERGER",
-                "teaserTitle": "ENERGY: ADNOC $525M GAS FLEET EXPANSION",
+                "headline": "USTR: 301 TARIFF EXPANSION",
+                "teaserTitle": "30% TOLL SURGE",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "C.H. Robinson has agreed to acquire RXO in a cash and stock transaction valued at five point eight billion dollars. The combination creates North America's largest freight brokerage footprint with closing planned in early twenty twenty-seven."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation targeting fourteen nations. Proposed tariffs could reach thirty five percent on industrial and consumer goods."
             },
             {
                 "slide_index": 2,
-                "headline": "ENERGY: ADNOC $525M GAS FLEET EXPANSION",
-                "teaserTitle": "FORWARDING: DANISH ACQUISITION OF OIA GLOBAL",
+                "headline": "INFRASTRUCTURE: 30% TOLL SURGE",
+                "teaserTitle": "PORT GATE FEE PROBE",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "ADNOC Logistics and Services acquired four very large gas carriers for five hundred twenty-five million dollars. The fleet acquisition locks in critical energy transport capacity amidst soaring global demand for cryogenic liquefied gas sailings."
+                "narration_line": "Major freight corridors will face highway toll increases of up to thirty percent starting in January. This hike will directly increase carrier operating costs and contract freight rates."
             },
             {
                 "slide_index": 3,
-                "headline": "FORWARDING: DANISH ACQUISITION OF OIA GLOBAL",
-                "teaserTitle": "PORTS: SHANGHAI SURPASSES 55M TEU PACE",
+                "headline": "FMC: PORT GATE FEE PROBE",
+                "teaserTitle": "UPS UNIUNI PARCEL RECOVERY",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Scan Global Logistics secured regulatory approval to execute its largest acquisition ever by purchasing American forwarder OIA Global. The integrated logistics network will manage automotive packaging and freight operations across sixty countries worldwide."
+                "narration_line": "The Federal Maritime Commission is investigating gate fees and truck appointments at the ports of Los Angeles and Long Beach. The probe targets potentially unfair billing practices."
             },
             {
                 "slide_index": 4,
-                "headline": "PORTS: SHANGHAI SURPASSES 55M TEU PACE",
-                "teaserTitle": "TARIFFS: 50% DUTY ON CANADIAN VEHICLES",
+                "headline": "PARCEL: UPS UNIUNI PARCEL RECOVERY",
+                "teaserTitle": "US-CHINA TARIFF TRUCE",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "The Port of Shanghai moved over forty-eight million container units through late Q4, tracking toward fifty-five million total units. Continued container volume records highlight robust export velocity across East Asian coastal gateways."
+                "narration_line": "U P S is seeking a court order to recover one hundred and seventy thousand parcels stranded by UniUni. This highlights the risk of relying on low cost regional parcel networks."
             },
             {
                 "slide_index": 5,
-                "headline": "TARIFFS: 50% DUTY ON CANADIAN VEHICLES",
-                "teaserTitle": "PARCEL: UNIUNI COLLAPSES ACROSS CANADA",
+                "headline": "TRADE: US-CHINA TARIFF TRUCE",
+                "teaserTitle": "PIL LNG DUAL-FUEL ORDER",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "Federal advisories signal that incoming US tariffs on Canadian vehicles and automotive components could reach fifty percent on January first. Cross-border manufacturers face immediate landed cost spikes and cross-border transit reclassifications."
+                "narration_line": "The United States and China extended their tariff truce until July twenty twenty seven. This provides a six month window for shippers to adjust their manufacturing footprints."
             },
             {
                 "slide_index": 6,
-                "headline": "PARCEL: UNIUNI COLLAPSES ACROSS CANADA",
-                "teaserTitle": "RAIL: IANA REPORTS 10.5% VOLUME GAIN",
+                "headline": "MARITIME: PIL LNG DUAL-FUEL ORDER",
+                "teaserTitle": "DRIVER RECRUITMENT SURGE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Parcel courier UniUni completely shut down Canadian operations amid financial insolvency and anti-competitive collusion claims. Stranded retail cargo forced ecommerce merchants to divert high volumes into premium legacy parcel channels."
+                "narration_line": "Pacific International Lines ordered two more thirteen thousand T E U dual fuel ships. This vessel expansion focuses on liquified natural gas to meet new carbon mandates."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: IANA REPORTS 10.5% VOLUME GAIN",
-                "teaserTitle": "",
+                "headline": "LABOR: DRIVER RECRUITMENT SURGE",
+                "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "North American rail intermodal volumes jumped ten point five percent year-over-year in November to one point six one million units. Rising intermodal traffic is straining terminal dwell times across major rail interchange hubs."
+                "narration_line": "Delivery drivers are ranked as the number one job to watch for twenty twenty seven. High driver demand will continue to pressure fleet compensation and logistics recruitment budgets."
             },
             {
                 "slide_index": 8,
