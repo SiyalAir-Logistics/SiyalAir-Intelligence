@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "50% CANADA VEHICLE",
+        "titleWhite": "35% SECTION 301",
         "titleBlue": "TARIFFS",
-        "footerSummary": "Trump signals a 50% tariff on Canadian auto parts by Jan 1, risking massive North American supply chain cost surges."
+        "footerSummary": "USTR proposes 35% tariffs on 14 trading partners, while the FMC probes SoCal port gate fees and Parana River transit halts."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "TRADE: 50% CANADA VEHICLE TARIFFS",
+            "heading": "TRADE: 35% SECTION 301 TARIFFS",
             "paragraphs": [
-                "President-elect Trump signaled a potential 50% tariff hike on Canadian-made vehicles and automotive components effective Jan 1. This aggressive trade policy aims to force manufacturing concessions but threatens to immediately destabilize the highly integrated North American automotive supply chain. The sudden announcement has sent ripples through regional logistics planning for Q1.",
-                "Automotive logistics directors must immediately assess the financial impact of a 50% duty on cross-border inventory and work-in-progress components. Shippers should evaluate the feasibility of accelerated border crossings before the Jan 1 deadline to mitigate tax exposure. Long-term strategies may require shifting final assembly sites to insulate margins from recurring trade volatility."
+                "The Office of the United States Trade Representative launched a Section 301 investigation into 14 trading partners, proposing tariffs of up to 35% over structural excess capacity. The action signals sweeping import duties across key intermediate goods and industrial commodities heading into 2027. Shippers face immediate uncertainty as bilateral trade agreements are subjected to aggressive federal scrutiny.",
+                "Procurement directors must prepare for substantial landed cost inflation across targeted country-of-origin matrices before official enforcement dates. Supply chain executives should conduct comprehensive bills-of-lading audits to evaluate alternate sourcing lanes outside the 14 named nations. Margin protection hinges on adjusting supply contracts and securing customs classification exemptions immediately."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: TANKERS HIT AT RAS ISA",
+            "nextUpTease": "PORTS: FMC PROBES SOCAL GATE FEES",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/29/trump-could-hike-tariffs-on-canadian-vehicles-to-50-percent",
-                "Published: 2026-12-29T05:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_us_trading_partners_in_section_301_investigation",
+                "Published: 2026-12-29T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "SECURITY: TANKERS HIT AT RAS ISA",
+            "heading": "PORTS: FMC PROBES SOCAL GATE FEES",
             "paragraphs": [
-                "Saudi forces conducted strikes against 4 tankers at the Ras Isa terminal following an escalation in regional maritime hostilities. This tactical strike follows a precision U.S. air operation in the Caribbean, forcing the FAA to reroute all commercial flights from Cuban airspace. These dual-theater kinetic events represent a significant surge in global energy and air freight transit risk.",
-                "Energy logistics operators must prepare for immediate spikes in insurance premiums and potential rerouting of crude carriers away from the Red Sea corridors. Air cargo forwarders should anticipate capacity constraints and longer transit times as flight paths are restructured to avoid restricted zones. Supply chain resilience protocols must be activated to manage heightening geopolitical friction in critical trade lanes."
+                "The Federal Maritime Commission initiated a formal investigation into mandatory truck appointment systems and rising gate fees at the ports of Los Angeles and Long Beach. Marine terminal operators face intense scrutiny over whether recurring access surcharges violate fair practice mandates under the Ocean Shipping Reform Act. Prolonged gate queues and restrictive appointment slots have severely impacted Southern California drayage efficiency.",
+                "Intermodal trucking carriers and beneficial cargo owners are facing compounding per-container fees during prolonged ocean terminal dwell cycles. Shippers must track regulatory charge complaints to seek potential restitution on improper detention and demurrage assessments. Carrier contracts must be re-evaluated to prevent drayage partners from passing through unverified accessorial gate charges."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+            "nextUpTease": "INFRASTRUCTURE: $126M NY BULK TERMINAL",
             "tags": [
-                "Source: https://maritime-executive.com/article/saudi-forces-hit-four-more-tankers-at-ras-isa",
-                "Published: 2026-12-28T22:00:00Z",
+                "Source: https://www.joc.com/maritime-news/fmc-to-probe-truck-appointments-gate-fees-socal-ports",
+                "Published: 2026-12-29T07:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+            "heading": "INFRASTRUCTURE: $126M NY BULK TERMINAL",
             "paragraphs": [
-                "A major investor lawsuit alleges that failed parcel carrier UniUni schemed with rival Gofo to divide the U.S. and Canadian delivery markets. The litigation claims the firms engaged in anti-competitive market allocation to curb competition as UniUni faced internal operational collapse. This follows the total shutdown of UniUni\u2019s Canadian operations, leaving holiday parcels stranded across major distribution hubs.",
-                "E-commerce shippers must urgently diversify their last-mile carrier mix to avoid total reliance on distressed regional parcel startups. The collapse of UniUni highlights the high risk of carrier over-concentration in specialized delivery networks during peak volume cycles. Shippers should audit carrier financial stability to prevent sudden cargo abandonment and customer service failures."
+                "The Port Authority of New York and New Jersey approved a $126M capital contract to comprehensively rebuild its primary bulk cargo terminal facilities. The capital expenditure will overhaul deteriorated maritime berths, expand deep-water vessel accommodations, and modernize heavy material conveyor corridors. Construction timelines are engineered to maintain high-throughput maritime commerce while upgrading long-term terminal resiliency.",
+                "Shippers of bulk commodities and raw industrial freight should prepare for localized berth diversions throughout the multi-year construction schedule. East Coast logistics networks will gain substantial throughput redundancy once the project delivers modernized handling infrastructure by 2028. Shippers should review regional terminal allocations to hedge against near-term project phasing bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORT: CMA CGM $1B LA EXPANSION",
+            "nextUpTease": "SECURITY: BULKER STRUCK IN HORMUZ",
             "tags": [
-                "Source: https://www.freightwaves.com/news/failed-parcel-carrier-uniuni-schemed-with-gofo-to-curb-competition-suit-claims",
-                "Published: 2026-12-29T10:00:00Z",
+                "Source: https://www.freightwaves.com/news/port-of-new-york-and-new-jersey-awards-126m-contract-for-bulk-cargo-rebuild-project",
+                "Published: 2026-12-28T21:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "PORT: CMA CGM $1B LA EXPANSION",
+            "heading": "SECURITY: BULKER STRUCK IN HORMUZ",
             "paragraphs": [
-                "CMA CGM and the Port of Los Angeles announced a $1B expansion project for the Pier 300 terminal to increase capacity by 600K TEUs. The shipping conglomerate will split the investment with the port authority to accommodate the recent surge in Trans-Pacific cargo volumes. The project aims to modernize terminal infrastructure and implement advanced automated container handling systems by 2030.",
-                "Importers utilizing the Southern California gateway should anticipate localized construction-related disruptions as berth deepening and terminal upgrades commence. The increased capacity is designed to mitigate future congestion spikes similar to those experienced in late 2026. Logistics planners should factor in these long-term infrastructure improvements when evaluating multi-year ocean freight contracts."
+                "Regional drone strikes in the Strait of Hormuz hit the commercial dry bulk carrier Ocean Freedom on its starboard superstructure during transit. Maritime security agencies confirmed repeated projectile attacks targeting commercial vessels operating within GCC transit corridors. The incident reinforces mounting physical security risks for merchant fleets operating across high-density Middle Eastern waterways.",
+                "Ocean carriers are adjusting war risk insurance premiums upwards, triggering direct freight rate surcharges across westbound Persian Gulf sailings. Energy and dry bulk charterers must incorporate additional transit contingencies and potential convoy requirements into delivery schedules. Supply chain planners should evaluate alternative transshipment nodes to protect high-value assets moving through active combat zones."
             ],
             "imageUrl": "",
-            "nextUpTease": "FINANCE: KOREA SHIPBUILDING CREDIT",
+            "nextUpTease": "BROKERAGE: TIA SEEKS TRANSPARENCY DELAY",
             "tags": [
-                "Source: https://www.joc.com/maritime-news/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
-                "Published: 2026-12-28T16:00:00Z",
+                "Source: https://maritime-executive.com/article/iran-continues-harassing-vessel-traffic-with-three-more-strikes",
+                "Published: 2026-12-29T06:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "FINANCE: KOREA SHIPBUILDING CREDIT",
+            "heading": "BROKERAGE: TIA SEEKS TRANSPARENCY DELAY",
             "paragraphs": [
-                "South Korea has introduced new financial incentives and expanded state-backed shipbuilding guarantees to support smaller domestic shipowners. The Korea Ocean Business Corporation is offering preferential borrowing terms to stimulate newbuild orders at domestic shipyards. This policy shift aims to revitalize the nation's smaller fleet operators amid increasing global competition for modern, green-certified vessels.",
-                "The influx of state-backed credit will likely accelerate the retirement of older, inefficient tonnage and pressure charter rates for smaller vessel segments. Shippers focused on regional intra-Asia trade should monitor these fleet expansion plans for potential capacity gains in 2027 and 2028. Logistics providers may find more modern and fuel-efficient vessel options appearing in the regional spot market."
+                "The Transportation Intermediaries Association formally petitioned the FMCSA for a 30-day extension on the pending broker transparency rule comment period. The regulatory proposal requires freight brokers to systematically record carrier USDOT numbers, vehicle VINs, and physical operational chain-of-custody data. Freight intermediaries argue that the complex operational mandate requires extensive technological adaptations across commercial dispatch software.",
+                "Freight brokers and shippers face shifting compliance burdens as federal regulators pivot audit protocols toward cargo fraud prevention. Implementation of mandatory dispatch tracking protocols will likely increase transaction overhead for smaller intermediaries and independent motor carriers. Logistics leaders should evaluate digital brokerage platforms to ensure automated compliance with upcoming federal tracking requirements."
             ],
             "imageUrl": "",
-            "nextUpTease": "FLEET: INDONESIA FORMS ARNANTARA",
+            "nextUpTease": "SHIPBUILDING: JAPAN TARGETS LNG EXPANSION",
             "tags": [
-                "Source: https://splash247.com/south-korea-sweetens-newbuild-financing-for-smaller-shipowners/",
-                "Published: 2026-12-28T14:30:00Z",
+                "Source: https://www.freightwaves.com/news/tia-asks-for-more-time-on-broker-transparency-comments",
+                "Published: 2026-12-29T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "FLEET: INDONESIA FORMS ARNANTARA",
+            "heading": "SHIPBUILDING: JAPAN TARGETS LNG EXPANSION",
             "paragraphs": [
-                "Indonesian state wealth fund Danantara is consolidating government-held merchant vessels into a single national shipping giant named Arnantara. The new entity will manage a combined fleet of approximately 176 ships, integrating several previously independent state-owned shipping lines. This move is designed to centralize maritime logistics power and improve the efficiency of domestic inter-island trade.",
-                "International carriers operating in Southeast Asia will face a more unified and powerful state competitor in the Indonesian market. Shippers moving cargo through the archipelago should prepare for potential changes in preferential port access or tariff structures favoring the national carrier. Consolidation may lead to improved schedule reliability but reduced pricing competition within domestic shipping routes."
+                "The Japanese government finalized direct state subsidies to restart domestic LNG carrier construction after a 7-year strategic market absence. State financial packages will back domestic shipbuilders and buyers to construct a target quartet of advanced gas carriers. The strategic initiative forms part of a wider national industrial policy designating maritime shipbuilding as a critical growth vector.",
+                "The reentry of Japanese shipyards into high-spec gas construction will relieve acute global shipbuilding bottlenecks dominated by South Korean and Chinese yards. Energy forwarders and utility importers should monitor newly allocated construction slots for potential long-term LNG charter relief. Fleet managers can leverage emerging yard capacity to secure competitive delivery windows for specialized cryogenic tonnage."
             ],
             "imageUrl": "",
-            "nextUpTease": "ENERGY: ADNOC $525M VLGC DEAL",
+            "nextUpTease": "RIVERWAYS: PARANA BARGE CRASH CLOSURE",
             "tags": [
-                "Source: https://maritime-executive.com/article/indonesia-is-creating-a-state-owned-shipping-giant",
-                "Published: 2026-12-28T18:00:00Z",
+                "Source: https://maritime-executive.com/article/japan-targets-orders-for-four-lng-carriers-this-year-after-seven-years",
+                "Published: 2026-12-28T18:37:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "ENERGY: ADNOC $525M VLGC DEAL",
+            "heading": "RIVERWAYS: PARANA BARGE CRASH CLOSURE",
             "paragraphs": [
-                "ADNOC Logistics & Services executed a $525M deal to acquire four very large gas carriers as global demand for LPG continues to climb. The acquisition expands the Abu Dhabi-based firm's footprint in the high-growth energy export market and secures critical transport capacity. This investment follows a trend of national oil companies aggressively expanding their own maritime logistics arms.",
-                "Global gas traders and utility shippers must account for ADNOC's increased control over specialized gas transport capacity. This vertical integration reduces the availability of independent charter tonnage for high-volume energy routes. Importers of liquefied petroleum products should evaluate long-term shipping agreements to hedge against tightening specialized carrier supply."
+                "Navigation on the Parana River was completely shut down after a convoy transporting Bolivian iron ore struck the General Manuel Belgrano Bridge. Record river flooding contributed to the maritime collision, marking the second major bridge strike along this primary South American inland waterway in 3 months. Authorities suspended all commercial river transit indefinitely while structural safety evaluations and channel clearance operations proceed.",
+                "Mineral and agricultural exporters throughout the Mercosur corridor face immediate cargo strandings and escalating export delays at regional terminals. Bulk shippers must rapidly arrange alternative overland trucking routes or secondary rail connections to access Atlantic deepwater ports. Diversion pressures will inevitably inflate localized drayage pricing and compress export operating margins throughout the shutdown."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://splash247.com/adnoc-ls-splashes-525m-on-vlgc-quartet/",
-                "Published: 2026-12-28T11:00:00Z",
+                "Source: https://maritime-executive.com/article/bridge-over-parana-river-hit-by-barge-tow-for-second-time-in-three-months",
+                "Published: 2026-12-28T16:47:00Z",
                 "Status: Audited & True"
             ]
         }

@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "50% CANADA VEHICLE TARIFFS",
+        "hookTitle": "35% SECTION 301 TRADE TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "TRADE: 50% CANADA VEHICLE TARIFFS",
-                "teaserTitle": "SECURITY: TANKERS HIT AT RAS ISA",
+                "headline": "TRADE: 35% SECTION 301 TARIFFS",
+                "teaserTitle": "PORTS: FMC PROBES SOCAL GATE FEES",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "President-elect Trump announced a potential fifty percent tariff on Canadian vehicles starting January first. This move threatens to disrupt North American automotive supply chains and increase cross border production costs."
+                "narration_line": "The United States Trade Representative launched an investigation into fourteen partner nations, proposing tariffs up to thirty-five percent. Shippers face immediate duty increases on key intermediate goods and industrial commodities."
             },
             {
                 "slide_index": 2,
-                "headline": "SECURITY: TANKERS HIT AT RAS ISA",
-                "teaserTitle": "PARCEL: UNIUNI COLLUSION LAWSUIT",
+                "headline": "PORTS: FMC PROBES SOCAL GATE FEES",
+                "teaserTitle": "INFRASTRUCTURE: $126M NY BULK TERMINAL",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Saudi forces struck four tankers at the Ras Isa terminal as regional maritime hostilities escalated. Logistics operators must prepare for immediate spikes in insurance premiums and energy transport disruptions."
+                "narration_line": "The Federal Maritime Commission opened a formal probe into mandatory truck appointment systems and gate fees at Southern California ports. Regulators are examining whether recurring access charges violate federal shipping protection standards."
             },
             {
                 "slide_index": 3,
-                "headline": "PARCEL: UNIUNI COLLUSION LAWSUIT",
-                "teaserTitle": "PORT: CMA CGM $1B LA EXPANSION",
+                "headline": "INFRASTRUCTURE: $126M NY BULK TERMINAL",
+                "teaserTitle": "SECURITY: BULKER STRUCK IN HORMUZ",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "Investors are suing parcel carrier UniUni for allegedly colluding with Gofo to divide market territory. E-commerce shippers must diversify their last mile networks as UniUni ceases Canadian operations."
+                "narration_line": "The Port Authority of New York and New Jersey approved a one hundred twenty-six million dollar terminal contract. The massive capital project will reconstruct deep-water bulk cargo berths to boost maritime throughput resilience."
             },
             {
                 "slide_index": 4,
-                "headline": "PORT: CMA CGM $1B LA EXPANSION",
-                "teaserTitle": "FINANCE: KOREA SHIPBUILDING CREDIT",
+                "headline": "SECURITY: BULKER STRUCK IN HORMUZ",
+                "teaserTitle": "BROKERAGE: TIA SEEKS TRANSPARENCY DELAY",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion of the Pier three hundred terminal. This project will add six hundred thousand units of annual container capacity."
+                "narration_line": "A commercial dry bulk carrier was struck by a projectile during transit through the Strait of Hormuz. Maritime insurers are raising war risk premiums across Persian Gulf sailings as regional hostility surges."
             },
             {
                 "slide_index": 5,
-                "headline": "FINANCE: KOREA SHIPBUILDING CREDIT",
-                "teaserTitle": "FLEET: INDONESIA FORMS ARNANTARA",
+                "headline": "BROKERAGE: TIA SEEKS TRANSPARENCY DELAY",
+                "teaserTitle": "SHIPBUILDING: JAPAN TARGETS LNG EXPANSION",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "South Korea launched new financial incentives and state-backed shipbuilding guarantees for small shipowners. This credit surge aims to modernize regional fleets with fuel-efficient and green-certified vessels."
+                "narration_line": "The Transportation Intermediaries Association requested a thirty-day extension on proposed federal broker transparency rules. The pending regulation requires freight brokers to log vehicle identification numbers and chain-of-custody data to combat fraud."
             },
             {
                 "slide_index": 6,
-                "headline": "FLEET: INDONESIA FORMS ARNANTARA",
-                "teaserTitle": "ENERGY: ADNOC $525M VLGC DEAL",
+                "headline": "SHIPBUILDING: JAPAN TARGETS LNG EXPANSION",
+                "teaserTitle": "RIVERWAYS: PARANA BARGE CRASH CLOSURE",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Indonesia is consolidating its state-owned merchant fleet into a new shipping giant named Arnantara. The entity will control one hundred and seventy-six ships to centralize national maritime power."
+                "narration_line": "Japan finalized state subsidies for domestic yards to construct four liquefied natural gas carriers after a seven-year absence. The government initiative aims to expand national shipbuilding capacity and diversify global energy transport options."
             },
             {
                 "slide_index": 7,
-                "headline": "ENERGY: ADNOC $525M VLGC DEAL",
-                "teaserTitle": "LIVE INTELLIGENCE",
+                "headline": "RIVERWAYS: PARANA BARGE CRASH CLOSURE",
+                "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "ADNOC Logistics and Services acquired four very large gas carriers in a deal worth five hundred and twenty-five million dollars. This expansion targets high-growth global demand for liquefied petroleum gas."
+                "narration_line": "Navigation on the Parana River is indefinitely suspended after an iron ore barge collided with a critical bridge. Bulk commodity exporters face immediate cargo strandings and must reroute freight to costly overland corridors."
             },
             {
                 "slide_index": 8,
