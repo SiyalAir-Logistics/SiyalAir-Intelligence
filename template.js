@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "$5.8B CH ROBINSON",
-        "titleBlue": "ACQUISITION",
-        "footerSummary": "C.H. Robinson agrees to $5.8B buyout of RXO to consolidate freight brokerage, while Transpacific container spot rates surge on frontloading."
+        "titleWhite": "SECTION 301 TARIFF",
+        "titleBlue": "EXPANSION",
+        "footerSummary": "USTR proposes 35% tariffs on 14 nations while SoCal port congestion exceeds pandemic-era levels through Q1 2027."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "M&A: $5.8B CH ROBINSON ACQUISITION",
+            "heading": "USTR: SECTION 301 TARIFF EXPANSION",
             "paragraphs": [
-                "C.H. Robinson entered a definitive agreement to acquire freight broker RXO in a $5.8B cash-and-stock transaction. The acquisition significantly consolidates the North American truckload brokerage sector, folding RXO's expedited freight and specialized last-mile networks into Robinson's core freight brokerage ecosystem ahead of a planned H1 2027 close.",
-                "Shippers face reduced intermediary competition and concentrated spot procurement pricing across high-density domestic trucking corridors. Logistics directors must review secondary and tertiary broker contracts to maintain competitive bidding leverage across key refrigerated and dry van freight networks."
+                "The Office of the U.S. Trade Representative initiated Section 301 investigations into 14 trading partners, proposing new tariffs of up to 35% to counter structural excess capacity. This regulatory escalation targets specific industrial sectors deemed to be utilizing unfair trade practices to flood global markets.",
+                "Importers face immediate landed cost escalations and must evaluate aggressive source diversification to mitigate exposure to these high-duty brackets. Supply chain leads should audit HTS codes immediately to identify potential impact zones across their Tier 1 and Tier 2 manufacturing hubs."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: $1B LA PIER 300 EXPANSION",
+            "nextUpTease": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_5.8_billion_cash_and_stock_deal",
-                "Published: 2026-12-30T10:00:00Z",
+                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation",
+                "Published: 2026-12-30T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PORTS: $1B LA PIER 300 EXPANSION",
+            "heading": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
             "paragraphs": [
-                "Ocean carrier CMA CGM and the Port of Los Angeles announced a joint $1B investment to modernize and expand the Pier 300 container terminal. The infrastructure initiative expands terminal container throughput capacity by 30%, adding 600K TEUs of annual capability prior to early 2030.",
-                "Transpacific importers gain expanded vessel berth windows and upgraded intermodal dockside rail access at the busiest West Coast container complex. Logistics procurement teams must balance anticipated long-term terminal productivity gains against localized gate congestion during multi-year terminal construction phases."
+                "UPS secured a federal court order to recover 170K parcels currently stranded within the warehouse network of UniUni following the carrier's operational collapse. This legal intervention allows UPS to re-induct thousands of high-value e-commerce shipments into its own logistics network for final delivery.",
+                "The failure of low-cost last-mile disruptors highlights the critical risk of carrier insolvency during period of high volume and thinning margins. Shippers must prioritize financial stability over bottom-line delivery costs when selecting regional parcel partners to avoid mass inventory stranding."
             ],
             "imageUrl": "",
-            "nextUpTease": "CONTAINER: EUROPE CONGESTION SURCHARGES",
+            "nextUpTease": "PORTS: SOCAL CONGESTION PEAKS",
             "tags": [
-                "Source: https://www.joc.com/article/cma-cgm-backs-1-billion-expansion-pier-300-terminal-los-angeles",
-                "Published: 2026-12-30T08:30:00Z",
+                "Source: https://www.freightwaves.com/news/ups-wins-court-order-to-recover-170k-stranded-parcels-from-uniuni",
+                "Published: 2026-12-30T11:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "CONTAINER: EUROPE CONGESTION SURCHARGES",
+            "heading": "PORTS: SOCAL CONGESTION PEAKS",
             "paragraphs": [
-                "Scheduled holiday port shutdowns across the United Kingdom and Northern Europe created severe vessel berthing queues and inland container bottlenecks. In response, global container liners instituted immediate congestion-related surcharges across major European import lanes to mitigate extended port turnaround times.",
-                "Shippers encounter immediate landed cost escalations and container rollovers at major European gateways heading into the new shipping quarter. Supply chain architects must evaluate rail and barge diversions through secondary coastal terminals to bypass congested primary container yards."
+                "The ports of Los Angeles and Long Beach are reporting cargo surges and vessel queues that now exceed the peak levels recorded during the pandemic-era spike. Record vessel calls combined with limited inland rail capacity have created a severe bottleneck at the nation's primary maritime gateway.",
+                "Logistics directors encounter escalating dwell fees and container rollovers as terminal productivity struggles to keep pace with sustained import volumes. Strategic rerouting to East Coast or Gulf gateways is increasingly necessary to bypass the West Coast gridlock and maintain inventory replenishment cycles."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
+            "nextUpTease": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
             "tags": [
-                "Source: https://www.joc.com/article/holiday-port-closures-europe-add-growing-vessel-delays",
-                "Published: 2026-12-29T15:20:00Z",
+                "Source: https://www.joc.com/article/southern-california-cargo-surge-extend-well-new-year",
+                "Published: 2026-12-30T09:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "RAIL: UP HOUSTON DERAILMENT DISRUPTION",
+            "heading": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
             "paragraphs": [
-                "A Union Pacific freight train derailed 21 railcars east of Houston, shutting down a critical highway and severing regional rail interchange points. The operational shutdown forced emergency rerouting of petrochemical and containerized rail cargo across regional Texas freight corridors.",
-                "Industrial shippers face cascading 24-to-48 hour rail transit delays and potential equipment positioning deficits along Gulf Coast connection lines. Cargo owners must secure short-term spot truckload capacity to bypass blocked mainline trackage and sustain critical factory supply schedules."
+                "Pacific International Lines finalized an agreement for two additional 13,000 TEU LNG dual-fuel container vessels at Hudong-Zhonghua Shipbuilding in China. This move expands the carrier's commitment to low-carbon tonnage as it scales up its transpacific and Asia-Europe service strings.",
+                "As global emissions regulations tighten, securing slots on dual-fuel vessels becomes a strategic priority for BCOs aiming to meet Scope 3 sustainability targets. Procurement teams must evaluate the long-term cost benefits of green-fuel premiums against potential future carbon taxes on traditional heavy fuel oil."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
+            "nextUpTease": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
             "tags": [
-                "Source: https://www.freightwaves.com/news/union-pacific-train-derailment-shuts-houston-highway",
-                "Published: 2026-12-30T06:45:00Z",
+                "Source: https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
+                "Published: 2026-12-30T10:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SHIPBUILDING: SAMUDERA BOXSHIP FLEET",
+            "heading": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
             "paragraphs": [
-                "Singapore-based Samudera Shipping Line signed contracts with Japanese shipbuilder Naikai Zosen to build two 2,900 TEU container vessels. This contract marks the carrier's second newbuild boxship agreement in two months, expanding regional feeder capacity starting in 2027.",
-                "The induction of dedicated 2,900 TEU feeder tonnage expands slot availability across high-growth manufacturing nodes throughout Southeast Asia. Cargo planners must secure direct feeder volume agreements to protect feedering transit reliability connecting factory ports with global mainline hubs."
+                "UPS reached a new agreement with Boeing to acquire additional freighter aircraft to bolster its international air cargo network. This fleet expansion is designed to enhance flight frequency and capacity across critical cross-border trade corridors in Asia and the Middle East.",
+                "Increased air capacity provides a buffer against maritime delays, yet shippers must balance the higher cost of air freight against the risk of production line shutdowns. Logistics planners should lock in blocked space agreements now to secure reliable uplift capacity before the 2027 peak season begins."
             ],
             "imageUrl": "",
-            "nextUpTease": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
+            "nextUpTease": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
             "tags": [
-                "Source: https://splash247.com/samudera-extends-newbuild-push-with-japanese-boxship-deal/",
-                "Published: 2026-12-30T09:15:00Z",
+                "Source: https://theloadstar.com/ups-aircraft-deal-with-boeing/",
+                "Published: 2026-12-29T16:20:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "RATES: TRANSPACIFIC SPOT FREIGHT SPIKE",
+            "heading": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
             "paragraphs": [
-                "Spot container freight rates from Asia to the US West Coast increased for the second consecutive week amid pre-Lunar New Year cargo frontloading. Vessel utilization rates exceeded 95% at major departure ports, driving carriers to tighten vessel allocation caps and roll non-premium bookings.",
-                "Importers face rising ocean freight spot costs and sudden booking cancellations across Transpacific container services. Freight managers should implement rolling split bookings and pre-negotiate equipment guarantees to secure factory departures before seasonal holiday factory shutdowns."
+                "China Merchants Energy Shipping deployed its first car carrier utilizing both methanol dual-fuel propulsion and wind-sail technology on an Indian Ocean transit. The CM Shang Hai represents the latest technical attempt to decarbonize the specialized Ro-Ro sector using hybrid renewable energy.",
+                "Fleet operators pursuing marine decarbonization must monitor the technical performance of these hybrid systems to validate real-world fuel savings and emission reductions. The successful deployment of wind-assisted methanol vessels may trigger a shift in capital allocation for the next generation of logistics infrastructure."
             ],
             "imageUrl": "",
-            "nextUpTease": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
+            "nextUpTease": "CYBER: AI CODE BREACH RISKS",
             "tags": [
-                "Source: https://www.freightwaves.com/news/asia-us-west-coast-container-rates-climb-second-week",
-                "Published: 2026-12-30T11:10:00Z",
+                "Source: https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
+                "Published: 2026-12-29T18:33:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "SAFETY: SINGAPORE ELECTRIC VESSEL CASUALTY",
+            "heading": "CYBER: AI CODE BREACH RISKS",
             "paragraphs": [
-                "A commercial battery-electric harbor delivery catamaran, Hydromover 002, sank in Singapore harbor following an impact with a bunkering vessel. Maritime regulators opened forensic safety inquiries into battery compartment resilience and commercial vessel navigation standards in high-density port waters.",
-                "The casualty introduces regulatory scrutiny and potential technical compliance revisions for harbor operators deploying battery-electric transport craft. Fleet operators pursuing marine decarbonization must account for revised hull safety protocols and higher hull insurance underwriting premiums."
+                "Google confirmed a significant security breach where attackers accessed the source code of Gemini AI models used extensively in supply chain optimization tools. This exposure raises concerns regarding the integrity of automated routing, forecasting, and procurement algorithms across the industry.",
+                "Logistics providers utilizing AI-driven platforms must conduct immediate security audits to prevent adversarial manipulation of their predictive data streams. Ensuring the resilience of AI logic is now a mission-critical component of supply chain risk management as algorithmic trade becomes the standard."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://maritime-executive.com/article/video-battery-electric-supply-boat-sinks-off-singapore",
-                "Published: 2026-12-29T15:16:00Z",
+                "Source: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
+                "Published: 2026-12-29T21:00:00Z",
                 "Status: Audited & True"
             ]
         }
