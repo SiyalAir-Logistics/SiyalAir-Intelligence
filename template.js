@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SECTION 301 TARIFF",
-        "titleBlue": "EXPANSION",
-        "footerSummary": "USTR proposes 35% tariffs on 14 nations while SoCal port congestion exceeds pandemic-era levels through Q1 2027."
+        "titleWhite": "CUSTOMS BROKERS HEAP NEW",
+        "titleBlue": "LIABILITY",
+        "footerSummary": "New CBP rules impose verification duties on customs brokers for foreign importers, elevating compliance liability across supply chains."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFF EXPANSION",
+            "heading": "CBP: CUSTOMS BROKERS HEAP NEW LIABILITY",
             "paragraphs": [
-                "The Office of the U.S. Trade Representative initiated Section 301 investigations into 14 trading partners, proposing new tariffs of up to 35% to counter structural excess capacity. This regulatory escalation targets specific industrial sectors deemed to be utilizing unfair trade practices to flood global markets.",
-                "Importers face immediate landed cost escalations and must evaluate aggressive source diversification to mitigate exposure to these high-duty brackets. Supply chain leads should audit HTS codes immediately to identify potential impact zones across their Tier 1 and Tier 2 manufacturing hubs."
+                "U.S. Customs and Border Protection has instituted new operational requirements that place additional verification duties directly onto customs brokers representing foreign importers of record. These regulatory adjustments demand rigorous up-front documentation audits to prevent illicit trade entries and ensure total compliance with federal import mandates.",
+                "Customs brokers face heightened legal exposure and administrative overhead as they absorb primary responsibility for vetting foreign supply chain entities. Importers must establish direct compliance channels with their broker partners to prevent clearance bottlenecks and eliminate costly border detentions."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
+            "nextUpTease": "MARITIME: FMC PROBES SOCAL FEES",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/ustr_targets_14_u.s._trading_partners_in_section_301_investigation",
-                "Published: 2026-12-30T14:00:00Z",
+                "Source: https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/",
+                "Published: 2026-12-30T08:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
+            "heading": "MARITIME: FMC PROBES SOCAL FEES",
             "paragraphs": [
-                "UPS secured a federal court order to recover 170K parcels currently stranded within the warehouse network of UniUni following the carrier's operational collapse. This legal intervention allows UPS to re-induct thousands of high-value e-commerce shipments into its own logistics network for final delivery.",
-                "The failure of low-cost last-mile disruptors highlights the critical risk of carrier insolvency during period of high volume and thinning margins. Shippers must prioritize financial stability over bottom-line delivery costs when selecting regional parcel partners to avoid mass inventory stranding."
+                "The Federal Maritime Commission has officially launched a formal investigation into contentious truck appointments and gate fees enforced at the ports of Los Angeles and Long Beach. This regulatory scrutiny targets terminal operating practices that allegedly penalize motor carriers with excessive charges during periods of peak congestion.",
+                "Drayage operators and cargo owners burdened by escalating terminal fees can anticipate potential regulatory relief and reformed billing transparency. Supply chain directors must document all terminal access surcharges closely to support ongoing federal compliance evaluations."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: SOCAL CONGESTION PEAKS",
+            "nextUpTease": "LOGISTICS: CH ROBINSON ACQUIRES RXO",
             "tags": [
-                "Source: https://www.freightwaves.com/news/ups-wins-court-order-to-recover-170k-stranded-parcels-from-uniuni",
-                "Published: 2026-12-30T11:45:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-30T07:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PORTS: SOCAL CONGESTION PEAKS",
+            "heading": "LOGISTICS: C.H. ROBINSON ACQUIRES RXO",
             "paragraphs": [
-                "The ports of Los Angeles and Long Beach are reporting cargo surges and vessel queues that now exceed the peak levels recorded during the pandemic-era spike. Record vessel calls combined with limited inland rail capacity have created a severe bottleneck at the nation's primary maritime gateway.",
-                "Logistics directors encounter escalating dwell fees and container rollovers as terminal productivity struggles to keep pace with sustained import volumes. Strategic rerouting to East Coast or Gulf gateways is increasingly necessary to bypass the West Coast gridlock and maintain inventory replenishment cycles."
+                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. This strategic consolidation significantly expands the combined entity's capabilities across expedited freight, brokerage, and last-mile delivery networks.",
+                "Shippers utilizing these legacy brokerage platforms must prepare for contract restructuring and consolidated service offerings as market dominance concentrates further. Logistics procurement teams should review existing 3PL allocations to safeguard pricing terms against post-merger adjustments."
             ],
             "imageUrl": "",
-            "nextUpTease": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
+            "nextUpTease": "OCEAN: SEATRIUM WINS FLNG DEAL",
             "tags": [
-                "Source: https://www.joc.com/article/southern-california-cargo-surge-extend-well-new-year",
-                "Published: 2026-12-30T09:30:00Z",
+                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_$5.8_billion_cash-and-stock_deal",
+                "Published: 2026-12-30T09:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
+            "heading": "SHIPYARDS: SEATRIUM WINS FLNG DEAL",
             "paragraphs": [
-                "Pacific International Lines finalized an agreement for two additional 13,000 TEU LNG dual-fuel container vessels at Hudong-Zhonghua Shipbuilding in China. This move expands the carrier's commitment to low-carbon tonnage as it scales up its transpacific and Asia-Europe service strings.",
-                "As global emissions regulations tighten, securing slots on dual-fuel vessels becomes a strategic priority for BCOs aiming to meet Scope 3 sustainability targets. Procurement teams must evaluate the long-term cost benefits of green-fuel premiums against potential future carbon taxes on traditional heavy fuel oil."
+                "Singapore's Seatrium has successfully broken into the floating liquefied natural gas newbuild market by securing a $2.3B contract with Mexico's Amigo LNG export project. The agreement involves constructing a pair of advanced processing barges designed to expand regional export infrastructure capacity.",
+                "Energy logistics planners must factor specialized offshore processing timelines into their long-term marine asset deployment strategies. Securing fabrication slots in premier Asian and Southeast Asian shipyards remains critical as global demand for LNG infrastructure surges."
             ],
             "imageUrl": "",
-            "nextUpTease": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
+            "nextUpTease": "TRADE: US CHINA EXTEND TARIFF TRUCE",
             "tags": [
-                "Source: https://splash247.com/pil-adds-to-hudong-zhonghua-newbuild-series/",
-                "Published: 2026-12-30T10:15:00Z",
+                "Source: https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
+                "Published: 2026-12-30T06:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
+            "heading": "TRADE: US CHINA EXTEND TARIFF TRUCE",
             "paragraphs": [
-                "UPS reached a new agreement with Boeing to acquire additional freighter aircraft to bolster its international air cargo network. This fleet expansion is designed to enhance flight frequency and capacity across critical cross-border trade corridors in Asia and the Middle East.",
-                "Increased air capacity provides a buffer against maritime delays, yet shippers must balance the higher cost of air freight against the risk of production line shutdowns. Logistics planners should lock in blocked space agreements now to secure reliable uplift capacity before the 2027 peak season begins."
+                "United States and Chinese trade officials have formally agreed to extend their ongoing tariff truce through July 2027, temporarily averting a escalation of punitive import duties. This diplomatic extension provides a predictable operational runway for transpacific importers navigating complex procurement cycles.",
+                "Supply chain executives must leverage this temporary regulatory stability to optimize inventory buffers and diversify manufacturing dependencies outside high-risk corridors. Proactive sourcing adjustments implemented now will mitigate severe financial exposure when the tariff moratorium eventually expires."
             ],
             "imageUrl": "",
-            "nextUpTease": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
+            "nextUpTease": "SHIPPING: HOUTHIS TARGET SAUDI PORTS",
             "tags": [
-                "Source: https://theloadstar.com/ups-aircraft-deal-with-boeing/",
-                "Published: 2026-12-29T16:20:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-30T10:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
+            "heading": "MARITIME: HOUTHIS TARGET SAUDI PORTS",
             "paragraphs": [
-                "China Merchants Energy Shipping deployed its first car carrier utilizing both methanol dual-fuel propulsion and wind-sail technology on an Indian Ocean transit. The CM Shang Hai represents the latest technical attempt to decarbonize the specialized Ro-Ro sector using hybrid renewable energy.",
-                "Fleet operators pursuing marine decarbonization must monitor the technical performance of these hybrid systems to validate real-world fuel savings and emission reductions. The successful deployment of wind-assisted methanol vessels may trigger a shift in capital allocation for the next generation of logistics infrastructure."
+                "Yemen's Houthis have issued an explicit demand for the immediate evacuation of 7 Saudi Arabian ports located along the Red Sea, warning carriers against scheduling voyages to the kingdom's western seaboard. This security escalation threatens vital regional maritime lanes and forces vessel operators to reassess Middle Eastern routing contingencies.",
+                "Marine underwriters are adjusting war risk premiums upward for any tonnage operating near the southern Red Sea and Gulf of Aden. Fleet managers must enforce strict security protocols and evaluate costly African cape detours to ensure crew safety and cargo protection."
             ],
             "imageUrl": "",
-            "nextUpTease": "CYBER: AI CODE BREACH RISKS",
+            "nextUpTease": "LABOR: DRIVER RANKINGS & MARGINS",
             "tags": [
-                "Source: https://maritime-executive.com/article/china-merchants-deploys-methanol-fueled-car-carrier-with-wind-sails",
-                "Published: 2026-12-29T18:33:00Z",
+                "Source: https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
+                "Published: 2026-12-30T05:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "CYBER: AI CODE BREACH RISKS",
+            "heading": "TRUCKING: DRIVER RANKINGS AND MARGINS",
             "paragraphs": [
-                "Google confirmed a significant security breach where attackers accessed the source code of Gemini AI models used extensively in supply chain optimization tools. This exposure raises concerns regarding the integrity of automated routing, forecasting, and procurement algorithms across the industry.",
-                "Logistics providers utilizing AI-driven platforms must conduct immediate security audits to prevent adversarial manipulation of their predictive data streams. Ensuring the resilience of AI logic is now a mission-critical component of supply chain risk management as algorithmic trade becomes the standard."
+                "Industry data reveals that truckload profit margins plummeted 24% between 2023 and 2025, even as delivery driver roles claimed the top spot on Monster's 2027 watch list. Depressed spot market earnings combined with aggressive driver retention costs continue to strain traditional motor carrier business models.",
+                "Fleet operators must embrace automated dispatching and intelligent load optimization to survive ongoing compression in operating margins. Shippers relying on truckload capacity should secure dedicated carrier agreements early to avoid sudden service failures as weaker operators exit the market."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-                "Published: 2026-12-29T21:00:00Z",
+                "Source: https://www.dcvelocity.com",
+                "Published: 2026-12-28T12:00:00Z",
                 "Status: Audited & True"
             ]
         }

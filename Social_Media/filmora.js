@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFF EXPANSION",
-                "teaserTitle": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
-                "visual_caption": "USTR targets 14 nations with Section 301 tariffs of up to 35%. Importers face immediate landed cost escalations across high-volume hubs."
+                "headline": "CBP: CUSTOMS BROKERS HEAP NEW LIABILITY",
+                "teaserTitle": "MARITIME: FMC PROBES SOCAL FEES",
+                "visual_caption": "CBP enacted new verification rules for customs brokers handling foreign importers of record. Importers face increased compliance liability and mandatory documentation audits."
             },
             {
                 "slide_index": 2,
-                "headline": "PARCEL: UPS RECOVERS STRANDED INVENTORY",
-                "teaserTitle": "PORTS: SOCAL CONGESTION PEAKS",
-                "visual_caption": "UPS wins court order to recover 170K parcels from failed carrier UniUni. The recovery highlights critical risks in last-mile carrier solvency."
+                "headline": "MARITIME: FMC PROBES SOCAL FEES",
+                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO",
+                "visual_caption": "The FMC opened a formal investigation into gate fees and truck appointments at LA and LB ports. Regulators are evaluating terminal penalties on drayage carriers."
             },
             {
                 "slide_index": 3,
-                "headline": "PORTS: SOCAL CONGESTION PEAKS",
-                "teaserTitle": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
-                "visual_caption": "SoCal port congestion exceeds pandemic-era records as vessel calls surge. Shippers must use inland diversions to bypass these maritime bottlenecks."
+                "headline": "LOGISTICS: C.H. ROBINSON ACQUIRES RXO",
+                "teaserTitle": "OCEAN: SEATRIUM WINS FLNG DEAL",
+                "visual_caption": "C.H. Robinson agreed to acquire RXO in a $5.8B cash-and-stock deal. The major transaction is scheduled to close in H1 2027."
             },
             {
                 "slide_index": 4,
-                "headline": "OCEAN: PIL LNG DUAL-FUEL EXPANSION",
-                "teaserTitle": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
-                "visual_caption": "PIL orders more 13,000 TEU LNG dual-fuel vessels to scale green capacity. Dual-fuel assets are now vital for meeting Scope 3 targets."
+                "headline": "SHIPYARDS: SEATRIUM WINS FLNG DEAL",
+                "teaserTitle": "TRADE: US CHINA EXTEND TARIFF TRUCE",
+                "visual_caption": "Seatrium landed a $2.3B contract to build FLNG processing barges for Mexico. The agreement marks the shipbuilder's expansion into offshore LNG infrastructure."
             },
             {
                 "slide_index": 5,
-                "headline": "AIR: UPS FREIGHTER ACQUISITION STRATEGY",
-                "teaserTitle": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
-                "visual_caption": "UPS acquires Boeing freighters to expand international air cargo network. New capacity offers a critical buffer against maritime and rail delays."
+                "headline": "TRADE: US CHINA EXTEND TARIFF TRUCE",
+                "teaserTitle": "SHIPPING: HOUTHIS TARGET SAUDI PORTS",
+                "visual_caption": "US and Chinese trade officials extended their tariff truce through July 2027. The agreement averts punitive duty hikes for transpacific shippers."
             },
             {
                 "slide_index": 6,
-                "headline": "VESSELS: METHANOL CAR CARRIER DEPLOYMENT",
-                "teaserTitle": "CYBER: AI CODE BREACH RISKS",
-                "visual_caption": "China Merchants deploys hybrid methanol and wind-sail car carrier. Hybrid propulsion provides a roadmap for zero-emission global shipping."
+                "headline": "MARITIME: HOUTHIS TARGET SAUDI PORTS",
+                "teaserTitle": "LABOR: DRIVER RANKINGS & MARGINS",
+                "visual_caption": "Houthis demanded the evacuation of 7 Saudi Red Sea ports, threatening vessel targets. Carriers must reroute to avoid high-risk maritime zones."
             },
             {
                 "slide_index": 7,
-                "headline": "CYBER: AI CODE BREACH RISKS",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Google confirms AI source code theft impacting logistics optimization tools. Security audits are required to prevent data manipulation in WMS systems."
+                "headline": "TRUCKING: DRIVER RANKINGS AND MARGINS",
+                "teaserTitle": "",
+                "visual_caption": "Truckload profit margins dropped 24% from 2023 to 2025 despite high labor demand. Motor carriers face persistent financial pressure across freight networks."
             },
             {
                 "slide_index": 8,
