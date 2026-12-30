@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "CUSTOMS BROKERS HEAP NEW",
-        "titleBlue": "LIABILITY",
-        "footerSummary": "New CBP rules impose verification duties on customs brokers for foreign importers, elevating compliance liability across supply chains."
+        "titleWhite": "35% SECTION 301",
+        "titleBlue": "TARIFFS",
+        "footerSummary": "USTR targets 14 trading partners with up to 35% duties while SoCal terminal expansions and parcel liquidations reshape shipper risk profiles."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "CBP: CUSTOMS BROKERS HEAP NEW LIABILITY",
+            "heading": "USTR: 35% SECTION 301 TARIFFS",
             "paragraphs": [
-                "U.S. Customs and Border Protection has instituted new operational requirements that place additional verification duties directly onto customs brokers representing foreign importers of record. These regulatory adjustments demand rigorous up-front documentation audits to prevent illicit trade entries and ensure total compliance with federal import mandates.",
-                "Customs brokers face heightened legal exposure and administrative overhead as they absorb primary responsibility for vetting foreign supply chain entities. Importers must establish direct compliance channels with their broker partners to prevent clearance bottlenecks and eliminate costly border detentions."
+                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 key trading partners over alleged industrial excess capacity. The federal probe proposes retaliatory import tariffs reaching up to 35% across targeted manufactured goods and critical materials.",
+                "Cargo owners face substantial landed cost volatility and immediate duty exposure across global sourcing lines. Trade compliance executives must audit Harmonized Tariff Schedule classifications immediately and model secondary routing alternatives through non-targeted origin markets."
             ],
             "imageUrl": "",
-            "nextUpTease": "MARITIME: FMC PROBES SOCAL FEES",
+            "nextUpTease": "PORTS: $1B LA PIER 300 EXPANSION",
             "tags": [
-                "Source: https://theloadstar.com/new-us-importer-rules-heap-more-liability-on-customs-brokers/",
-                "Published: 2026-12-30T08:00:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-30T11:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "MARITIME: FMC PROBES SOCAL FEES",
+            "heading": "PORTS: $1B LA PIER 300 EXPANSION",
             "paragraphs": [
-                "The Federal Maritime Commission has officially launched a formal investigation into contentious truck appointments and gate fees enforced at the ports of Los Angeles and Long Beach. This regulatory scrutiny targets terminal operating practices that allegedly penalize motor carriers with excessive charges during periods of peak congestion.",
-                "Drayage operators and cargo owners burdened by escalating terminal fees can anticipate potential regulatory relief and reformed billing transparency. Supply chain directors must document all terminal access surcharges closely to support ongoing federal compliance evaluations."
+                "Ocean carrier CMA CGM and the Port of Los Angeles have finalized a $1B joint investment to expand the Pier 300 container terminal. The project will boost terminal capacity by 30%, adding 600K TEUs of throughput prior to 2030.",
+                "The long-term terminal enhancement aims to alleviate chronic transpacific bottlenecks and improve inland intermodal rail transfer speeds. BCOs negotiating multi-year ocean service contracts must balance near-term construction-related berth disruption against anticipated long-term container velocity gains."
             ],
             "imageUrl": "",
-            "nextUpTease": "LOGISTICS: CH ROBINSON ACQUIRES RXO",
+            "nextUpTease": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-30T07:30:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-30T10:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "LOGISTICS: C.H. ROBINSON ACQUIRES RXO",
+            "heading": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
             "paragraphs": [
-                "C.H. Robinson has reached a definitive agreement to acquire RXO in a massive $5.8B cash-and-stock transaction slated to close in the first half of 2027. This strategic consolidation significantly expands the combined entity's capabilities across expedited freight, brokerage, and last-mile delivery networks.",
-                "Shippers utilizing these legacy brokerage platforms must prepare for contract restructuring and consolidated service offerings as market dominance concentrates further. Logistics procurement teams should review existing 3PL allocations to safeguard pricing terms against post-merger adjustments."
+                "Cross-border parcel delivery provider UniUni has entered formal liquidation across North American networks after abruptly shutting down Canadian hub operations. A federal court order granted UPS emergency authority to access closed warehouses and recover 170K stranded e-commerce parcels.",
+                "E-commerce brands and third-party fulfillment centers face inventory write-offs, sharp delivery delays, and unexpected recovery surcharges. Shippers must immediately diversify final-mile delivery vendor allocations across regional parcel networks to eliminate critical single-carrier failure points."
             ],
             "imageUrl": "",
-            "nextUpTease": "OCEAN: SEATRIUM WINS FLNG DEAL",
+            "nextUpTease": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
             "tags": [
-                "Source: https://www.logisticsmgmt.com/article/c.h._robinson_agrees_to_acquire_rxo_in_$5.8_billion_cash-and-stock_deal",
-                "Published: 2026-12-30T09:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-30T12:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "SHIPYARDS: SEATRIUM WINS FLNG DEAL",
+            "heading": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
             "paragraphs": [
-                "Singapore's Seatrium has successfully broken into the floating liquefied natural gas newbuild market by securing a $2.3B contract with Mexico's Amigo LNG export project. The agreement involves constructing a pair of advanced processing barges designed to expand regional export infrastructure capacity.",
-                "Energy logistics planners must factor specialized offshore processing timelines into their long-term marine asset deployment strategies. Securing fabrication slots in premier Asian and Southeast Asian shipyards remains critical as global demand for LNG infrastructure surges."
+                "The Chinese-operated pure car and truck carrier YT Victory was struck by an unidentified airborne projectile while anchored five nautical miles off Fujairah. The kinetic impact punctured the hull and ignited fires, prompting emergency maritime intervention in the Gulf of Oman.",
+                "Marine insurance underwriters are aggressively revising additional war risk premiums across Middle Eastern anchorages and strategic bunkering straits. Maritime logistics teams must evaluate immediate anchorage rerouting options and implement enhanced armed watch protocols for regional calls."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRADE: US CHINA EXTEND TARIFF TRUCE",
+            "nextUpTease": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
             "tags": [
-                "Source: https://splash247.com/seatrium-breaks-into-flng-newbuild-market-with-2-3bn-mexican-deal/",
-                "Published: 2026-12-30T06:15:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-30T07:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "TRADE: US CHINA EXTEND TARIFF TRUCE",
+            "heading": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
             "paragraphs": [
-                "United States and Chinese trade officials have formally agreed to extend their ongoing tariff truce through July 2027, temporarily averting a escalation of punitive import duties. This diplomatic extension provides a predictable operational runway for transpacific importers navigating complex procurement cycles.",
-                "Supply chain executives must leverage this temporary regulatory stability to optimize inventory buffers and diversify manufacturing dependencies outside high-risk corridors. Proactive sourcing adjustments implemented now will mitigate severe financial exposure when the tariff moratorium eventually expires."
+                "Singapore-based carrier Pacific International Lines has expanded its newbuilding program with an order for two additional 13K TEU dual-fuel containerships at China's Hudong-Zhonghua shipyard. The contract exercises existing yard options to secure mid-decade delivery slots amid tight berth availability.",
+                "Liner operators continue pouring capital into fleet modernizations to replace aging tonnage and fulfill stringent global emissions mandates. Shippers should anticipate structural green surcharges across long-haul loops as maritime carriers absorb higher capital expenditures on alternative-fuel tonnage."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPPING: HOUTHIS TARGET SAUDI PORTS",
+            "nextUpTease": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-30T10:00:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-30T08:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "MARITIME: HOUTHIS TARGET SAUDI PORTS",
+            "heading": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
             "paragraphs": [
-                "Yemen's Houthis have issued an explicit demand for the immediate evacuation of 7 Saudi Arabian ports located along the Red Sea, warning carriers against scheduling voyages to the kingdom's western seaboard. This security escalation threatens vital regional maritime lanes and forces vessel operators to reassess Middle Eastern routing contingencies.",
-                "Marine underwriters are adjusting war risk premiums upward for any tonnage operating near the southern Red Sea and Gulf of Aden. Fleet managers must enforce strict security protocols and evaluate costly African cape detours to ensure crew safety and cargo protection."
+                "National truckload spot rates surged to a five-year data series record of $3.92 per mile as holiday network shutdowns sharply constrained equipment availability. FreightWaves SONAR indices fell to 71 while electronic tender rejections spiked across primary outbound manufacturing corridors.",
+                "Transportation procurement leaders face significant budget overruns when moving uncommitted spot freight during regional capacity deficits. Fleet managers must enforce routing guide compliance and lock in committed contract volumes to insulate balance sheets from carrier attrition."
             ],
             "imageUrl": "",
-            "nextUpTease": "LABOR: DRIVER RANKINGS & MARGINS",
+            "nextUpTease": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
             "tags": [
-                "Source: https://splash247.com/houthis-demand-evacuation-of-saudi-red-sea-ports/",
-                "Published: 2026-12-30T05:45:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-30T09:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "TRUCKING: DRIVER RANKINGS AND MARGINS",
+            "heading": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
             "paragraphs": [
-                "Industry data reveals that truckload profit margins plummeted 24% between 2023 and 2025, even as delivery driver roles claimed the top spot on Monster's 2027 watch list. Depressed spot market earnings combined with aggressive driver retention costs continue to strain traditional motor carrier business models.",
-                "Fleet operators must embrace automated dispatching and intelligent load optimization to survive ongoing compression in operating margins. Shippers relying on truckload capacity should secure dedicated carrier agreements early to avoid sudden service failures as weaker operators exit the market."
+                "United States weekly rail traffic advanced 6.1% year-over-year, lifted by robust domestic intermodal transfers and expanding industrial metals volume. Class I railroads maintained operational fluidities despite localized terminal bottlenecks in the Midwest and Pacific Northwest.",
+                "Intermodal network resilience provides shippers with a reliable cost hedge against elevated over-the-road trucking spot rates. Corporate freight planners should analyze lane-by-lane rail conversion opportunities to protect operational margins as truckload rates remain volatile."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.dcvelocity.com",
-                "Published: 2026-12-28T12:00:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-30T11:45:00Z",
                 "Status: Audited & True"
             ]
         }

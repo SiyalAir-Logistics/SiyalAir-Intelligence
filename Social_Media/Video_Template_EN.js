@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "CUSTOMS BROKERS HEAP NEW LIABILITY",
+        "hookTitle": "35% SECTION 301 TARIFFS",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "CBP: CUSTOMS BROKERS HEAP NEW LIABILITY",
-                "teaserTitle": "MARITIME: FMC PROBES SOCAL FEES",
+                "headline": "USTR: 35% SECTION 301 TARIFFS",
+                "teaserTitle": "PORTS: $1B LA PIER 300 EXPANSION",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "U.S. Customs and Border Protection enforced new verification duties on customs brokers for foreign importers. This mandate elevates compliance liability and demands rigorous documentation audits across international supply chains."
+                "narration_line": "The United States Trade Representative launched a Section three oh one investigation proposing tariffs up to thirty-five percent on fourteen trading partners. Shippers must review duty exposures immediately to prevent procurement bottlenecks."
             },
             {
                 "slide_index": 2,
-                "headline": "MARITIME: FMC PROBES SOCAL FEES",
-                "teaserTitle": "LOGISTICS: CH ROBINSON ACQUIRES RXO",
+                "headline": "PORTS: $1B LA PIER 300 EXPANSION",
+                "teaserTitle": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "The Federal Maritime Commission launched a formal investigation into truck appointments and gate fees at Southern California ports. Regulators are targeting terminal operating practices that penalize motor carriers."
+                "narration_line": "CMA CGM and the Port of Los Angeles announced a one billion dollar expansion of the Pier three hundred container terminal. The project expands facility capacity by six hundred thousand container units before twenty thirty."
             },
             {
                 "slide_index": 3,
-                "headline": "LOGISTICS: C.H. ROBINSON ACQUIRES RXO",
-                "teaserTitle": "OCEAN: SEATRIUM WINS FLNG DEAL",
+                "headline": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
+                "teaserTitle": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "C.H. Robinson agreed to acquire RXO in a 5.8 billion dollar cash-and-stock transaction. The major consolidation deal closes in the first half of 2027."
+                "narration_line": "Delivery carrier UniUni entered liquidation proceedings across North America after shutting down its primary Canadian transit hubs. United Parcel Service obtained federal court authorization to retrieve one hundred and seventy thousand stranded packages."
             },
             {
                 "slide_index": 4,
-                "headline": "SHIPYARDS: SEATRIUM WINS FLNG DEAL",
-                "teaserTitle": "TRADE: US CHINA EXTEND TARIFF TRUCE",
+                "headline": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
+                "teaserTitle": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "Seatrium secured a 2.3 billion dollar contract to build floating LNG barges for Mexico. The historic deal marks the yard's entry into the floating export market."
+                "narration_line": "A commercial car carrier was struck by a projectile while anchored off the coast of Fujairah. Underwriters are immediately reviewing war risk surcharges across Middle Eastern shipping lanes."
             },
             {
                 "slide_index": 5,
-                "headline": "TRADE: US CHINA EXTEND TARIFF TRUCE",
-                "teaserTitle": "SHIPPING: HOUTHIS TARGET SAUDI PORTS",
+                "headline": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
+                "teaserTitle": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "United States and Chinese officials agreed to extend their tariff truce through July 2027. The diplomatic extension provides critical relief for transpacific importers."
+                "narration_line": "Pacific International Lines ordered two additional thirteen thousand container vessels from a Chinese shipyard. Fleet operators are securing newbuild positions to fulfill environmental standards and expand long-haul trade routes."
             },
             {
                 "slide_index": 6,
-                "headline": "MARITIME: HOUTHIS TARGET SAUDI PORTS",
-                "teaserTitle": "LABOR: DRIVER RANKINGS & MARGINS",
+                "headline": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
+                "teaserTitle": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Yemeni Houthis demanded the immediate evacuation of 7 Saudi Arabian ports on the Red Sea. Shipowners face severe routing threats and rising war risk insurance."
+                "narration_line": "United States truckload spot rates surged to a record three dollars and ninety-two cents per mile. Carriers rejected secondary tenders as regional capacity tightens across major manufacturing corridors."
             },
             {
                 "slide_index": 7,
-                "headline": "TRUCKING: DRIVER RANKINGS AND MARGINS",
+                "headline": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
                 "teaserTitle": "",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Truckload profit margins fell 24% from 2023 to 2025 despite delivery driver job growth. Carriers must adopt automation to survive margin compression."
+                "narration_line": "Weekly rail freight traffic increased six point one percent driven by intermodal demand and industrial shipments. Shippers are using rail capacity to avoid rising truckload spot costs."
             },
             {
                 "slide_index": 8,
