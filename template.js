@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "35% SECTION 301",
-        "titleBlue": "TARIFFS",
-        "footerSummary": "USTR targets 14 trading partners with up to 35% duties while SoCal terminal expansions and parcel liquidations reshape shipper risk profiles."
+        "titleWhite": "CH ROBINSON BUYS RXO FOR",
+        "titleBlue": "$5.8B",
+        "footerSummary": "C.H. Robinson acquires RXO for $5.8B while expanded CBP broker liability and escalated Red Sea tanker strikes disrupt global forwarding routes."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: 35% SECTION 301 TARIFFS",
+            "heading": "M&A: CH ROBINSON BUYS RXO FOR $5.8B",
             "paragraphs": [
-                "The Office of the United States Trade Representative has initiated a formal Section 301 investigation targeting 14 key trading partners over alleged industrial excess capacity. The federal probe proposes retaliatory import tariffs reaching up to 35% across targeted manufactured goods and critical materials.",
-                "Cargo owners face substantial landed cost volatility and immediate duty exposure across global sourcing lines. Trade compliance executives must audit Harmonized Tariff Schedule classifications immediately and model secondary routing alternatives through non-targeted origin markets."
+                "C.H. Robinson has entered into a definitive agreement to acquire freight brokerage competitor RXO in a cash-and-stock transaction valued at $5.8B. The acquisition integrates RXO's specialized last-mile and expedited networks, creating the largest combined logistics intermediary in North America prior to mid-2027.",
+                "The consolidation reduces procurement competition across domestic truckload and final-mile brokerage sectors, shifting pricing leverage toward the combined entity. Enterprise shippers must reassess transportation routing guides and evaluate diversified non-asset 3PL counterweights to safeguard freight tender compliance."
             ],
             "imageUrl": "",
-            "nextUpTease": "PORTS: $1B LA PIER 300 EXPANSION",
+            "nextUpTease": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
             "tags": [
                 "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-30T11:00:00Z",
+                "Published: 2026-12-30T14:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "PORTS: $1B LA PIER 300 EXPANSION",
+            "heading": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
             "paragraphs": [
-                "Ocean carrier CMA CGM and the Port of Los Angeles have finalized a $1B joint investment to expand the Pier 300 container terminal. The project will boost terminal capacity by 30%, adding 600K TEUs of throughput prior to 2030.",
-                "The long-term terminal enhancement aims to alleviate chronic transpacific bottlenecks and improve inland intermodal rail transfer speeds. BCOs negotiating multi-year ocean service contracts must balance near-term construction-related berth disruption against anticipated long-term container velocity gains."
+                "US Customs and Border Protection has instituted revised regulatory verification standards that mandate customs brokers assume expanded legal liability for foreign importers of record. The new compliance directive enforces mandatory secondary audits on foreign non-resident entities entering commercial goods through US maritime gateways.",
+                "Customs brokerages are implementing strict indemnity riders, heightened surety bond thresholds, and higher per-entry clearance surcharges to mitigate exposure. Importers utilizing foreign legal structures face extended entry processing delays and must establish direct domestic compliance representations."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
+            "nextUpTease": "SECURITY: TANKER HIT AT PORT OF JAZAN",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-30T10:30:00Z",
+                "Source: https://theloadstar.com",
+                "Published: 2026-12-30T13:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
+            "heading": "SECURITY: TANKER HIT AT PORT OF JAZAN",
             "paragraphs": [
-                "Cross-border parcel delivery provider UniUni has entered formal liquidation across North American networks after abruptly shutting down Canadian hub operations. A federal court order granted UPS emergency authority to access closed warehouses and recover 170K stranded e-commerce parcels.",
-                "E-commerce brands and third-party fulfillment centers face inventory write-offs, sharp delivery delays, and unexpected recovery surcharges. Shippers must immediately diversify final-mile delivery vendor allocations across regional parcel networks to eliminate critical single-carrier failure points."
+                "The 110K DWT crude tanker Ursus Arctos was struck by an explosive projectile while operating near Saudi Arabia's Jazan refinery complex on the southern Red Sea coast. Emergency response units contained the damage without casualties or cargo spills, but terminal operations experienced immediate marine safety stoppages.",
+                "War risk underwriters have expanded high-risk territorial boundaries around Saudi Red Sea energy terminals, driving up voyage charter premiums by up to 15%. Liquid bulk and container operators must factor escalating security escort costs and potential port diverts into Arabian Peninsula logistics schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
+            "nextUpTease": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-30T12:15:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-30T17:28:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
+            "heading": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
             "paragraphs": [
-                "The Chinese-operated pure car and truck carrier YT Victory was struck by an unidentified airborne projectile while anchored five nautical miles off Fujairah. The kinetic impact punctured the hull and ignited fires, prompting emergency maritime intervention in the Gulf of Oman.",
-                "Marine insurance underwriters are aggressively revising additional war risk premiums across Middle Eastern anchorages and strategic bunkering straits. Maritime logistics teams must evaluate immediate anchorage rerouting options and implement enhanced armed watch protocols for regional calls."
+                "Yemen's Houthi forces have issued an ultimatum demanding the complete evacuation of commercial shipping across 7 major Saudi Arabian Red Sea ports. The warning threatens direct kinetic strikes on commercial vessels calling at ports along the kingdom's western maritime boundary.",
+                "Maritime carriers operating feeder loops and direct liner services to Jeddah, Yanbu, and Jazan are preparing emergency port diversions to Arabian Gulf hubs. Supply chain managers moving cargo to Saudi infrastructure projects face extended multi-week transit delays and severe multimodal transshipment bottlenecks."
             ],
             "imageUrl": "",
-            "nextUpTease": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
+            "nextUpTease": "REGULATION: FMC PROBES SOCAL GATE FEES",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-30T07:00:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-30T15:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
+            "heading": "REGULATION: FMC PROBES SOCAL GATE FEES",
             "paragraphs": [
-                "Singapore-based carrier Pacific International Lines has expanded its newbuilding program with an order for two additional 13K TEU dual-fuel containerships at China's Hudong-Zhonghua shipyard. The contract exercises existing yard options to secure mid-decade delivery slots amid tight berth availability.",
-                "Liner operators continue pouring capital into fleet modernizations to replace aging tonnage and fulfill stringent global emissions mandates. Shippers should anticipate structural green surcharges across long-haul loops as maritime carriers absorb higher capital expenditures on alternative-fuel tonnage."
+                "The Federal Maritime Commission has opened a formal investigatory inquiry into truck appointment rules and mandatory terminal gate access fees at the ports of Los Angeles and Long Beach. Motor carriers and harbor trucking associations filed petitions citing restrictive appointment rationing and unjust access billing.",
+                "Marine terminal operators face potential regulatory mandates altering appointment algorithms and penalizing unserved trucker booking slots. Intermodal logistics managers should anticipate revised gate hour schedules and adjusted terminal demurrage liabilities as the federal review unfolds."
             ],
             "imageUrl": "",
-            "nextUpTease": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
+            "nextUpTease": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
             "tags": [
-                "Source: https://splash247.com",
-                "Published: 2026-12-30T08:45:00Z",
+                "Source: https://www.freightwaves.com",
+                "Published: 2026-12-30T12:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
+            "heading": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
             "paragraphs": [
-                "National truckload spot rates surged to a five-year data series record of $3.92 per mile as holiday network shutdowns sharply constrained equipment availability. FreightWaves SONAR indices fell to 71 while electronic tender rejections spiked across primary outbound manufacturing corridors.",
-                "Transportation procurement leaders face significant budget overruns when moving uncommitted spot freight during regional capacity deficits. Fleet managers must enforce routing guide compliance and lock in committed contract volumes to insulate balance sheets from carrier attrition."
+                "Cosco Shipping has concluded a $1B shipbuilding contract for 12 new 16K TEU methanol-ready container vessels scheduled for staged delivery by 2028. The mega-ship order reinforces the carrier's commitment to fleet modernizations across high-volume East-West maritime corridors.",
+                "The influx of ultra-large tonnage will structurally widen the container shipping capacity overhang on core transpacific and Asia-Europe lanes. Beneficial cargo owners entering annual contract cycles can leverage future tonnage additions to negotiate downward rate provisions against long-term carrier commitments."
             ],
             "imageUrl": "",
-            "nextUpTease": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
+            "nextUpTease": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-30T09:15:00Z",
+                "Source: https://www.joc.com",
+                "Published: 2026-12-30T16:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
+            "heading": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
             "paragraphs": [
-                "United States weekly rail traffic advanced 6.1% year-over-year, lifted by robust domestic intermodal transfers and expanding industrial metals volume. Class I railroads maintained operational fluidities despite localized terminal bottlenecks in the Midwest and Pacific Northwest.",
-                "Intermodal network resilience provides shippers with a reliable cost hedge against elevated over-the-road trucking spot rates. Corporate freight planners should analyze lane-by-lane rail conversion opportunities to protect operational margins as truckload rates remain volatile."
+                "International naval authorities have issued an urgent maritime advisory following the confirmed hijack of an offshore commercial fishing vessel off the coast of Durdura, Somalia. Security coordinators warn armed pirate action groups intend to deploy the seized vessel as a mothership for long-range oceanic raids.",
+                "Vessels transiting the Gulf of Aden and northern Indian Ocean face heightened board-and-seize risk, necessitating immediate adherence to Best Management Practices standards. Commercial ship operators must verify armed security team readiness and model wider offshore navigational routes to safeguard crews and cargo."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
-                "Source: https://www.freightwaves.com",
-                "Published: 2026-12-30T11:45:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-30T16:38:00Z",
                 "Status: Audited & True"
             ]
         }

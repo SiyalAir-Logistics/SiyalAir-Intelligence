@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: 35% SECTION 301 TARIFFS",
-                "teaserTitle": "PORTS: $1B LA PIER 300 EXPANSION",
-                "visual_caption": "USTR initiated a Section 301 probe proposing tariffs up to 35% across 14 trading partners. Cargo owners must review landed cost exposures to prevent procurement disruption."
+                "headline": "M&A: CH ROBINSON BUYS RXO FOR $5.8B",
+                "teaserTitle": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
+                "visual_caption": "C.H. Robinson has agreed to acquire freight broker RXO in a deal valued at $5.8B. The consolidation creates North America's largest non-asset intermediary and consolidates domestic truckload pricing leverage."
             },
             {
                 "slide_index": 2,
-                "headline": "PORTS: $1B LA PIER 300 EXPANSION",
-                "teaserTitle": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
-                "visual_caption": "CMA CGM and the Port of Los Angeles announced a $1B Pier 300 terminal expansion. The project adds 600K TEUs of container capacity before 2030."
+                "headline": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
+                "teaserTitle": "SECURITY: TANKER HIT AT PORT OF JAZAN",
+                "visual_caption": "US Customs has enforced strict rules making customs brokers legally liable for foreign importers of record. Brokerages are implementing strict indemnity requirements and raising compliance clearance surcharges on non-resident trade entities."
             },
             {
                 "slide_index": 3,
-                "headline": "PARCEL: UNIUNI STRANDS 170K PACKAGES",
-                "teaserTitle": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
-                "visual_caption": "Carrier UniUni began formal liquidation across North America following abrupt Canadian hub shutdowns. UPS secured emergency court clearance to retrieve 170K stranded packages."
+                "headline": "SECURITY: TANKER HIT AT PORT OF JAZAN",
+                "teaserTitle": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
+                "visual_caption": "A crude oil tanker was struck by an explosive projectile near the Jazan refinery complex in Saudi Arabia. Maritime insurers have widened regional high-risk zones, driving up tanker charter rates and war risk surcharges."
             },
             {
                 "slide_index": 4,
-                "headline": "SECURITY: VESSEL STRUCK OFF FUJAIRAH",
-                "teaserTitle": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
-                "visual_caption": "Car carrier YT Victory was struck by a projectile while anchored off Fujairah. Marine insurers are lifting war risk premiums across Middle Eastern corridors."
+                "headline": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
+                "teaserTitle": "REGULATION: FMC PROBES SOCAL GATE FEES",
+                "visual_caption": "Yemeni Houthis have ordered the total evacuation of commercial shipping across 7 Saudi Red Sea maritime ports. Shippers moving regional freight face emergency vessel diversions and severe bottlenecks at alternative Arabian Gulf hubs."
             },
             {
                 "slide_index": 5,
-                "headline": "SHIPBUILDING: PIL ADDS 13K TEU BOXSHIPS",
-                "teaserTitle": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
-                "visual_caption": "PIL ordered 2 additional 13K TEU container vessels from Hudong-Zhonghua. Carriers continue locking down yard slots to replace aging fleet capacity."
+                "headline": "REGULATION: FMC PROBES SOCAL GATE FEES",
+                "teaserTitle": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
+                "visual_caption": "The FMC has opened a formal probe into terminal truck appointment systems and gate fees across SoCal ports. Terminal operators face strict federal scrutiny over access policies and container dwell penalties."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKING: SPOT RATES REACH $3.92 RECORD",
-                "teaserTitle": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
-                "visual_caption": "US truckload spot rates hit a record $3.92 per mile following holiday shutdowns. Rejections spiked across primary freight corridors amid tight dry van equipment."
+                "headline": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
+                "teaserTitle": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
+                "visual_caption": "Cosco has ordered 12 new 16K TEU container ships in a major $1B fleet expansion. The multi-vessel order increases future fleet capacity across premier transpacific and Asia-Europe trade lanes."
             },
             {
                 "slide_index": 7,
-                "headline": "RAIL: US WEEKLY VOLUMES GROW 6.1%",
+                "headline": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
                 "teaserTitle": "",
-                "visual_caption": "US weekly rail volume expanded 6.1% led by gains in intermodal units and metals. Shippers are leveraging rail routes to curb road transportation expenses."
+                "visual_caption": "Naval agencies have issued critical piracy alerts after an offshore fishing vessel was hijacked off the coast of Somalia. Maritime coordinators warn armed pirate groups intend to use the ship to launch long-range commercial attacks."
             },
             {
                 "slide_index": 8,
