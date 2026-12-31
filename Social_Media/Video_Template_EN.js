@@ -1,57 +1,57 @@
 module.exports = {
     "language": "EN",
     "video_shorts_data": {
-        "hookTitle": "SECTION 301 TARIFFS HIT 35%",
+        "hookTitle": "TANKER HIT AT JAZAN",
         "totalDurationSeconds": 30,
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "USTR: SECTION 301 TARIFFS HIT 35%",
-                "teaserTitle": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
+                "headline": "SECURITY: SECOND TANKER STRUCK AT JAZAN",
+                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
                 "visual_asset": "backgroundyt1.png",
-                "narration_line": "Trade officials initiated Section three oh one investigations against fourteen countries with proposed tariffs reaching thirty-five percent. Shippers must review supplier origins to quantify direct landed cost exposure."
+                "narration_line": "A projectile struck a one hundred ten thousand ton crude oil tanker off the Port of Jazan. Marine underwriters are immediately expanding regional war-risk zones and raising transit surcharges."
             },
             {
                 "slide_index": 2,
-                "headline": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
-                "teaserTitle": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
+                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
+                "teaserTitle": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
                 "visual_asset": "backgroundyt2.png",
-                "narration_line": "Automaker BMW finalized a twenty-four million dollar settlement amid intense federal scrutiny of import manifests. Forwarders and brokers now face heightened liabilities on misdeclared cross-border automotive shipments."
+                "narration_line": "C.H. Robinson has agreed to acquire freight broker RXO in a deal valued at five point eight billion dollars. Shippers face a more consolidated domestic freight market with reduced brokerage competition."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
-                "teaserTitle": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
+                "headline": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
+                "teaserTitle": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
                 "visual_asset": "backgroundyt3.png",
-                "narration_line": "A commercial car carrier sustained damage from an offshore strike near Fujairah in the Gulf of Oman. Underwriters are lifting war-risk premiums and carriers must evaluate alternate sailing routes."
+                "narration_line": "The United States has imposed a fifteen percent tariff on all refined copper imports. Manufacturers face higher raw material procurement expenses and immediate balance sheet adjustments."
             },
             {
                 "slide_index": 4,
-                "headline": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
-                "teaserTitle": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
+                "headline": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
+                "teaserTitle": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
                 "visual_asset": "backgroundyt4.png",
-                "narration_line": "UPS secured a federal court order releasing one hundred seventy thousand parcels stranded by UniUni's insolvency. Shippers must reassess single-carrier dependency to protect cross-border retail deliveries."
+                "narration_line": "A federal appeals court has ruled that freight brokers are not required to disclose commercial transaction data to hired carriers. The decision preserves proprietary margin records across the brokerage industry."
             },
             {
                 "slide_index": 5,
-                "headline": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
-                "teaserTitle": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
+                "headline": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
+                "teaserTitle": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
                 "visual_asset": "backgroundyt5.png",
-                "narration_line": "CMA CGM launched a one billion dollar terminal expansion to lift Los Angeles capacity by thirty percent. Transpacific importers will benefit from increased rail throughput once construction concludes."
+                "narration_line": "COSCO Shipping has placed a one billion dollar order for twelve new containerships. The expansion will add seventy-two thousand containers of capacity across regional trade routes."
             },
             {
                 "slide_index": 6,
-                "headline": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
-                "teaserTitle": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+                "headline": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
+                "teaserTitle": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
                 "visual_asset": "backgroundyt6.png",
-                "narration_line": "Panama's Manzanillo terminal processed a record three million container units throughout twenty twenty-six. Cargo planners must monitor Latin American transshipment hubs to prevent regional transit bottlenecks."
+                "narration_line": "Refrigerated truckload rejection rates have climbed to twenty-five percent heading into the new year. Food and pharmaceutical shippers must utilize costly spot capacity to cover urgent perishable runs."
             },
             {
                 "slide_index": 7,
-                "headline": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+                "headline": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
                 "teaserTitle": "LIVE INTELLIGENCE",
                 "visual_asset": "backgroundyt7.png",
-                "narration_line": "Holiday terminal closures and winter weather generated four-day vessel berthing delays across northern European ports. Shippers face rising demurrage costs and should arrange off-dock container options."
+                "narration_line": "Maritime regulators in China have issued fines against ocean carriers for improper freight tariff filings. Shippers face potential export clearance delays if carrier filings fail regulatory audits."
             },
             {
                 "slide_index": 8,

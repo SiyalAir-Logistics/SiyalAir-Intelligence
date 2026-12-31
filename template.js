@@ -1,113 +1,113 @@
 const dailyData = {
     "main": {
         "kicker": "",
-        "titleWhite": "SECTION 301 TARIFFS HIT",
-        "titleBlue": "35%",
-        "footerSummary": "USTR targets 14 trading partners with up to 35% Section 301 duties as CBP customs audits penalize auto imports by $24M."
+        "titleWhite": "SECOND TANKER STRUCK AT",
+        "titleBlue": "JAZAN",
+        "footerSummary": "Red Sea attacks hit crude tanker off Jazan as C.H. Robinson buys RXO for $5.8B and US levies 15% copper tariffs."
     },
     "slides": [
         {
             "id": 1,
-            "heading": "USTR: SECTION 301 TARIFFS HIT 35%",
+            "heading": "SECURITY: SECOND TANKER STRUCK AT JAZAN",
             "paragraphs": [
-                "The Office of the United States Trade Representative has formally initiated Section 301 investigations targeting 14 key trade partners over structural excess industrial capacity. The agency has proposed corrective tariff schedules reaching up to 35% across targeted manufactured goods and critical materials. Federal dockets establish expedited procedural review timelines entering early 2027.",
-                "Importers across North American manufacturing corridors must immediately audit Tier-1 and Tier-2 supplier origins to quantify baseline landed cost exposure. Shippers relying on tariff mitigation bonded facilities face immediate margin compression if final duty schedules are enacted. Procurement executives must evaluate alternative non-targeted sourcing regions to hedge contractual delivery obligations."
+                "A projectile struck the 110K DWT crude tanker Ursus Arctos off the Port of Jazan near Saudi Arabia's southern Red Sea refining complex. Maritime security agencies confirmed the vessel maintained structural integrity without reported crew casualties or environmental spillage. Houthi regional forces concurrently escalated operational threats by demanding the total commercial evacuation of 7 Saudi maritime terminals.",
+                "Underwriters are instantly expanding high-risk maritime insurance zones across the southern Red Sea basin, triggering immediate double-digit war-risk surcharge adjustments for commercial energy and cargo carriers. Energy supply chains face direct maritime scheduling interruptions as regional terminal loading queues extend across the corridor. Shippers moving petrochemicals must review transit indemnification clauses and prepare alternate bunkering contingency routes."
             ],
             "imageUrl": "",
-            "nextUpTease": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
+            "nextUpTease": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "tags": [
-                "Source: https://www.logisticsmgmt.com",
-                "Published: 2026-12-31T09:15:00Z",
+                "Source: https://maritime-executive.com",
+                "Published: 2026-12-30T17:28:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 2,
-            "heading": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
+            "heading": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
             "paragraphs": [
-                "Automotive manufacturer BMW has finalized a $24M legal settlement with US authorities following heightened regulatory scrutiny over customs declaration filings and component origin tracking. Legal advisories warn that US Customs and Border Protection is expanding rigorous tariff enforcement sweeps across finished vehicle import manifests. Multi-agency task forces are targeting automated entry filings that understate component values.",
-                "Freight forwarders and customs brokerages face acute audit liabilities if partner filings contain valuation discrepancies or unverified commercial country-of-origin tags. Logistics operators are establishing strict compliance holds on high-value industrial manifests to avoid federal penalties. Enterprise supply chains must enforce digital audit trails across cross-border automotive sub-assemblies."
+                "Third-party logistics giant C.H. Robinson has entered into a definitive agreement to acquire freight brokerage competitor RXO in a cash-and-stock transaction valued at $5.8B. The acquisition consolidates extensive domestic truckload brokerage capacity, expedited linehaul freight, and scalable middle-mile e-commerce networks ahead of anticipated closure in H1 2027. The merged operation will control significant market share across North American surface transport routing.",
+                "Enterprise shippers face a consolidated freight brokerage landscape with reduced pricing competition across contract dry van and managed freight corridors. Logistics procurement directors must reassess spot tender distribution and secondary routing guides to mitigate carrier volume dependency. Contract renegotiations will demand stringent service-level performance benchmarks to maintain competitive enterprise pricing leverage."
             ],
             "imageUrl": "",
-            "nextUpTease": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
+            "nextUpTease": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
             "tags": [
-                "Source: https://theloadstar.com",
-                "Published: 2026-12-31T08:30:00Z",
+                "Source: https://www.logisticsmgmt.com",
+                "Published: 2026-12-31T11:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 3,
-            "heading": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
+            "heading": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
             "paragraphs": [
-                "A commercial vehicle carrier operating off the coast of Fujairah was struck and damaged in an offshore kinetic incident in the Gulf of Oman. Marine security task forces mobilized immediate response operations as the damaged vessel maintained structural integrity without reported crew fatalities. Coastal maritime authorities have elevated threat alerts across regional tanker and Ro-Ro anchorages.",
-                "Underwriters are adjusting regional war-risk perimeter terms across the Strait of Hormuz approaches, increasing vessel transit surcharges for automotive and dry bulk carriers. Fleet operators must calculate additional detour steaming schedules or secure costly private armed security escorts. Automotive supply chain managers face severe maritime schedule delays on shipments bound for Middle Eastern discharge hubs."
+                "The United States has formally implemented an immediate 15% import tariff on refined copper products, triggering an immediate upward spike across global commodity futures. Federal trade filings indicate the cross-border duties target structural import dependencies while attempting to accelerate domestic smelting infrastructure development. Border enforcement agencies have updated customs tariff classification matrices to capture all incoming refined cathode shipments.",
+                "Industrial manufacturers and electrical equipment supply chains face sudden double-digit increases in raw material procurement expenses. Importers must audit foreign supplier bills of lading to assess landed cost exposure and evaluate alternative bonded processing structures. Operations executives must rebalance cross-border procurement budgets before component pricing pressures hit commercial production schedules."
             ],
             "imageUrl": "",
-            "nextUpTease": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
+            "nextUpTease": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
             "tags": [
-                "Source: https://maritime-executive.com",
-                "Published: 2026-12-31T07:45:00Z",
+                "Source: https://www.cnbc.com",
+                "Published: 2026-12-31T06:00:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 4,
-            "heading": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
+            "heading": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
             "paragraphs": [
-                "United Parcel Service has secured a federal court order enabling the emergency recovery of 170K parcels stranded within bankrupt delivery firm UniUni hubs. The judicial intervention resolves acute fulfillment halts across cross-border e-commerce networks across the United States and Canada following the sudden insolvency filing. Ground logistics teams have initiated triage sorting to redirect distressed freight back into primary linehaul networks.",
-                "Retail shippers and enterprise merchants face mounting chargeback risks, inventory write-downs, and unexpected secondary handling charges during recovery processing. B2B brands that integrated non-traditional last-mile consolidators must reconsider single-vendor reliance during critical peak sales quarters. Logistics directors must construct contract contingency clauses that protect parcel titles during third-party asset liquidations."
+                "The US Court of Appeals for the District of Columbia has ruled in favor of Total Quality Logistics, overturning mandated disclosures of freight transaction records to third-party motor carriers. The federal appellate ruling comes immediately after regulatory authorities proposed expanded federal broker transparency requirements. The decision preserves proprietary commercial transaction records and contract margin structures within established logistics intermediaries.",
+                "Motor carriers face continued informational asymmetries regarding broker gross margins and shipper billing rates across brokered freight spot lanes. Logistics brokerages retain greater leverage in spot-market rate negotiations without mandatory disclosure of contract differentials. Shippers and motor carriers must utilize independent freight benchmarking indices to ensure competitive market pricing across major shipping corridors."
             ],
             "imageUrl": "",
-            "nextUpTease": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
+            "nextUpTease": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-31T06:20:00Z",
+                "Published: 2026-12-31T10:45:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 5,
-            "heading": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
+            "heading": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
             "paragraphs": [
-                "Ocean carrier CMA CGM and the Port of Los Angeles have formalized a $1B joint capital investment to expand the Pier 300 marine facility. The infrastructure project will expand the terminal's container throughput capacity by 30%, adding 600K TEUs of annual handling volume by early 2030. Construction plans mandate zero-emission container handling equipment and upgraded rail interconnectivity.",
-                "Transpacific importers will gain expanded intermodal velocity and lower container dwell times as clean dockside rail infrastructure becomes fully active. However, phased marine construction schedules between 2027 and 2029 could introduce localized gate queuing and temporary vessel berthing reassignments. Shippers moving transpacific maritime volumes should monitor terminal operational advisories to avoid drayage bottlenecks."
+                "State-owned ocean carrier COSCO Shipping has finalized a $1B shipbuilding contract for 12 containerships at Huangpu Wenchong Shipbuilding. Each newbuild will possess a nominal cargo-carrying capacity of 6K TEUs designed to service expanding regional transshipment and intra-Asia trade corridors. Vessel delivery timelines are slated across the next multi-year build cycle through 2029.",
+                "Ocean freight markets face an influx of mid-size vessel capacity that could accelerate structural tonnage imbalances on regional secondary shipping loops. Shippers moving regional manufacturing components may benefit from expanded sailing frequencies and competitive base rates on intra-Asia feeder lanes. Logistics managers should model medium-term container freight contracts around anticipated regional fleet growth."
             ],
             "imageUrl": "",
-            "nextUpTease": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
+            "nextUpTease": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
             "tags": [
-                "Source: https://www.joc.com",
-                "Published: 2026-12-31T05:10:00Z",
+                "Source: https://splash247.com",
+                "Published: 2026-12-31T08:15:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 6,
-            "heading": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
+            "heading": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
             "paragraphs": [
-                "SSA Marine's Manzanillo International Terminal in Panama handled a historic volume of 3M TEUs over the course of 2026. The record milestone reflects heavy transshipment rerouting by global liner carriers seeking reliable trans-isthmus connectivity around regional canal constraints. Modernized terminal operating systems and expanded yard automation supported consistent double-digit throughput growth.",
-                "Transshipment hub concentration across Central America presents both enhanced transfer efficiency and heightened single-node exposure for Latin American trade loops. Logistics planners moving cargo between East Coast ports and the Pacific basin must assess terminal capacity thresholds to avoid feeder delays. Shippers should evaluate dual-hub transshipment options to maintain supply chain resilience."
+                "Contract rejection rates for refrigerated truckload freight have climbed to nearly 25% nationwide as temperature-controlled capacity diverges from standard dry van transport. Higher spot premium surcharges have failed to rebalance carrier fleet routing toward long-haul contracted reefer lanes. Operating costs associated with specialized temperature equipment and cold-chain compliance are constraining available truck supply.",
+                "Food and pharmaceutical shippers face severe routing volatility and rising spot market surcharges to secure prompt equipment for temperature-sensitive shipments. Procurement executives must expand primary backup carrier commitments or risk load delays and distribution center dock congestion. Logistics directors should negotiate dedicated fleet contracts to protect seasonal perishable freight movements."
             ],
             "imageUrl": "",
-            "nextUpTease": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+            "nextUpTease": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
             "tags": [
                 "Source: https://www.freightwaves.com",
-                "Published: 2026-12-31T04:40:00Z",
+                "Published: 2026-12-31T09:30:00Z",
                 "Status: Audited & True"
             ]
         },
         {
             "id": 7,
-            "heading": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+            "heading": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
             "paragraphs": [
-                "Major Northern European maritime hubs are experiencing compounding vessel berthing backlogs caused by synchronized year-end holiday gate shutdowns and adverse winter weather. Container dwell times at major hubs across Rotterdam, Antwerp, and Hamburg have climbed by up to 4 days over seasonal baselines. Inland feeder barge and rail networks are struggling to clear dockside container stacks.",
-                "Ocean carriers are deploying blank sailings and operational port omissions to preserve main-line loop schedules, forcing cargo onto secondary discharge facilities. Importers moving European industrial exports face escalating demurrage exposure, stranded container inventories, and delayed factory replenishment cycles. Freight forwarders must pre-book off-dock container yards and secure alternative trucking drayage capacity."
+                "Maritime regulators in China have issued administrative penalties against several ocean container carriers and non-vessel-operating common carriers for serious freight rate filing non-compliance. Regulatory audits uncovered significant discrepancies between published tariff rates and negotiated contract rates on primary export shipping lanes. Maritime trade authorities have announced intensified regulatory audits across international export manifests.",
+                "Ocean freight forwarders and liner operators face heightened scrutiny and direct compliance risks when managing export filings from major Asian manufacturing ports. Shippers must ensure all contracted freight rates and accessorial fee adjustments match regulatory filings to prevent customs departure holds. B2B global supply chain directors must demand complete audit transparency from shipping lines to safeguard scheduled cargo deliveries."
             ],
             "imageUrl": "",
             "nextUpTease": "",
             "tags": [
                 "Source: https://www.joc.com",
-                "Published: 2026-12-31T03:15:00Z",
+                "Published: 2026-12-31T07:20:00Z",
                 "Status: Audited & True"
             ]
         }
