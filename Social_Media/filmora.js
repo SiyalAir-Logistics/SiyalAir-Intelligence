@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "M&A: CH ROBINSON BUYS RXO FOR $5.8B",
-                "teaserTitle": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
-                "visual_caption": "C.H. Robinson has agreed to acquire freight broker RXO in a deal valued at $5.8B. The consolidation creates North America's largest non-asset intermediary and consolidates domestic truckload pricing leverage."
+                "headline": "USTR: SECTION 301 TARIFFS HIT 35%",
+                "teaserTitle": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
+                "visual_caption": "USTR initiated Section 301 investigations against 14 countries with proposed tariffs reaching 35%. Shippers must review supplier origins to quantify direct landed cost exposure."
             },
             {
                 "slide_index": 2,
-                "headline": "CUSTOMS: BROKER LIABILITY EXPANDS UNDER CBP",
-                "teaserTitle": "SECURITY: TANKER HIT AT PORT OF JAZAN",
-                "visual_caption": "US Customs has enforced strict rules making customs brokers legally liable for foreign importers of record. Brokerages are implementing strict indemnity requirements and raising compliance clearance surcharges on non-resident trade entities."
+                "headline": "ENFORCEMENT: BMW PAYS $24M CUSTOMS FINE",
+                "teaserTitle": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
+                "visual_caption": "Automaker BMW finalized a $24M settlement amid intense federal scrutiny of import manifests. Forwarders and brokers now face heightened liabilities on misdeclared cross-border automotive shipments."
             },
             {
                 "slide_index": 3,
-                "headline": "SECURITY: TANKER HIT AT PORT OF JAZAN",
-                "teaserTitle": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
-                "visual_caption": "A crude oil tanker was struck by an explosive projectile near the Jazan refinery complex in Saudi Arabia. Maritime insurers have widened regional high-risk zones, driving up tanker charter rates and war risk surcharges."
+                "headline": "SECURITY: CAR CARRIER HIT OFF FUJAIRAH",
+                "teaserTitle": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
+                "visual_caption": "A commercial car carrier sustained damage from an offshore strike near Fujairah in the Gulf of Oman. Underwriters are lifting war-risk premiums and carriers must evaluate alternate sailing routes."
             },
             {
                 "slide_index": 4,
-                "headline": "RED SEA: HOUTHIS TARGET 7 SAUDI PORTS",
-                "teaserTitle": "REGULATION: FMC PROBES SOCAL GATE FEES",
-                "visual_caption": "Yemeni Houthis have ordered the total evacuation of commercial shipping across 7 Saudi Red Sea maritime ports. Shippers moving regional freight face emergency vessel diversions and severe bottlenecks at alternative Arabian Gulf hubs."
+                "headline": "PARCEL: UPS RECOVERS 170K STRANDED PACKAGES",
+                "teaserTitle": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
+                "visual_caption": "UPS secured a federal court order releasing 170K parcels stranded by UniUni's insolvency. Shippers must reassess single-carrier dependency to protect cross-border retail deliveries."
             },
             {
                 "slide_index": 5,
-                "headline": "REGULATION: FMC PROBES SOCAL GATE FEES",
-                "teaserTitle": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
-                "visual_caption": "The FMC has opened a formal probe into terminal truck appointment systems and gate fees across SoCal ports. Terminal operators face strict federal scrutiny over access policies and container dwell penalties."
+                "headline": "TERMINALS: CMA CGM EXPANDS LA PIER 300",
+                "teaserTitle": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
+                "visual_caption": "CMA CGM launched a $1B terminal expansion to lift Los Angeles capacity by 30%. Transpacific importers will benefit from increased rail throughput once construction concludes."
             },
             {
                 "slide_index": 6,
-                "headline": "CONTAINERS: COSCO ORDERS 12 16K TEU SHIPS",
-                "teaserTitle": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
-                "visual_caption": "Cosco has ordered 12 new 16K TEU container ships in a major $1B fleet expansion. The multi-vessel order increases future fleet capacity across premier transpacific and Asia-Europe trade lanes."
+                "headline": "CAPACITY: SSA PANAMA POSTS RECORD 3M TEU",
+                "teaserTitle": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+                "visual_caption": "Panama's Manzanillo terminal processed a record 3M TEUs throughout 2026. Cargo planners must monitor Latin American transshipment hubs to prevent regional transit bottlenecks."
             },
             {
                 "slide_index": 7,
-                "headline": "PIRACY: SOMALI THREAT ESCALATES OFF DURDURA",
-                "teaserTitle": "",
-                "visual_caption": "Naval agencies have issued critical piracy alerts after an offshore fishing vessel was hijacked off the coast of Somalia. Maritime coordinators warn armed pirate groups intend to use the ship to launch long-range commercial attacks."
+                "headline": "CONGESTION: EUROPEAN PORTS FACE DELAYS",
+                "teaserTitle": "LIVE INTELLIGENCE",
+                "visual_caption": "Holiday terminal closures and winter weather generated 4-day vessel berthing delays across northern European ports. Shippers face rising demurrage costs and should arrange off-dock container options."
             },
             {
                 "slide_index": 8,
