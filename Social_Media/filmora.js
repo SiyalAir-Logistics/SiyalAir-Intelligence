@@ -4,45 +4,45 @@ module.exports = {
         "script_slides": [
             {
                 "slide_index": 1,
-                "headline": "SECURITY: SECOND TANKER STRUCK AT JAZAN",
-                "teaserTitle": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "visual_caption": "A projectile struck a 110K DWT crude tanker off the Port of Jazan. Marine underwriters are immediately expanding regional war-risk zones and raising transit surcharges."
+                "headline": "TARIFFS: USTR PROPOSES 35% IMPORT PENALTIES",
+                "teaserTitle": "TRADE: US HIKES CANADA AUTO TARIFFS TO 35%",
+                "visual_caption": "USTR launched Section 301 probes against 14 trade partners proposing tariffs up to 35%. Over $120B in annual import cargo classifications now face direct customs audit scrutiny."
             },
             {
                 "slide_index": 2,
-                "headline": "M&A: CH ROBINSON ACQUIRES RXO FOR $5.8B",
-                "teaserTitle": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
-                "visual_caption": "C.H. Robinson has agreed to acquire freight broker RXO in a deal valued at $5.8B. Shippers face a more consolidated domestic freight market with reduced brokerage competition."
+                "headline": "TRADE: US HIKES CANADA AUTO TARIFFS TO 35%",
+                "teaserTitle": "SECURITY: HOUTHIS SEED RED SEA WITH MINES",
+                "visual_caption": "The US hiked Canadian auto tariffs to 35%, triggering border clearance delays at major bridge crossings. Assembled vehicle manufacturing costs face immediate increases exceeding $2.8K per unit."
             },
             {
                 "slide_index": 3,
-                "headline": "TARIFFS: US LEVIES 15% REFINED COPPER DUTY",
-                "teaserTitle": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
-                "visual_caption": "The US has imposed a 15% tariff on all refined copper imports. Manufacturers face higher raw material procurement expenses and immediate balance sheet adjustments."
+                "headline": "SECURITY: HOUTHIS SEED RED SEA WITH MINES",
+                "teaserTitle": "PARCEL: UNIUNI COLLAPSE STRANDS 170K PACKAGES",
+                "visual_caption": "Naval forces confirmed unmoored sea mines deployed across southern Red Sea commercial shipping lanes. Tankers and boxships rerouting around Africa face 10 to 14 additional sailing days."
             },
             {
                 "slide_index": 4,
-                "headline": "BROKERAGE: TQL WINS TRANSPARENCY APPEAL",
-                "teaserTitle": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
-                "visual_caption": "A federal appeals court has ruled that freight brokers are not required to disclose commercial transaction data to hired carriers. The decision preserves proprietary margin records across the brokerage industry."
+                "headline": "PARCEL: UNIUNI COLLAPSE STRANDS 170K PACKAGES",
+                "teaserTitle": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
+                "visual_caption": "Courier UniUni abruptly shut down operations, stranding 170K customer parcels across its hub network. Retail shippers are forced to secure emergency delivery capacity at high spot market rates."
             },
             {
                 "slide_index": 5,
-                "headline": "FLEET: COSCO ORDERS 12 BOXSHIPS FOR $1B",
-                "teaserTitle": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
-                "visual_caption": "COSCO Shipping has placed a $1B order for 12 new containerships. The expansion will add 72K TEU of capacity across regional trade routes."
+                "headline": "PORTS: CMA CGM COMMITS $1B TO LA PIER 300",
+                "teaserTitle": "CUSTOMS: CBP EXPANDS BROKER LEGAL LIABILITIES",
+                "visual_caption": "CMA CGM and the Port of Los Angeles announced a $1B expansion project at Pier 300. The upgrade will expand annual terminal cargo throughput by 30%, adding 600K TEUs of capacity."
             },
             {
                 "slide_index": 6,
-                "headline": "TRUCKLOAD: REEFER REJECTIONS SURGE TO 25%",
-                "teaserTitle": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
-                "visual_caption": "Refrigerated truckload rejection rates have climbed to 25% heading into the new year. Food and pharmaceutical shippers must utilize costly spot capacity to cover urgent perishable runs."
+                "headline": "CUSTOMS: CBP EXPANDS BROKER LEGAL LIABILITIES",
+                "teaserTitle": "REGULATION: FMC PROBES SOCAL PORT GATE FEES",
+                "visual_caption": "CBP issued directives expanding legal liability on customs brokers handling foreign importers of record. The mandate follows a recent $24M enforcement settlement over documentation non-compliance."
             },
             {
                 "slide_index": 7,
-                "headline": "COMPLIANCE: CHINA FINES LINERS OVER RATES",
-                "teaserTitle": "LIVE INTELLIGENCE",
-                "visual_caption": "Maritime regulators in China have issued fines against ocean carriers for improper freight tariff filings. Shippers face potential export clearance delays if carrier filings fail regulatory audits."
+                "headline": "REGULATION: FMC PROBES SOCAL PORT GATE FEES",
+                "teaserTitle": "",
+                "visual_caption": "The FMC opened a formal probe into truck gate appointments and fee structures across SoCal ports. Federal examiners are auditing whether terminal gate practices violate the Shipping Act."
             },
             {
                 "slide_index": 8,
